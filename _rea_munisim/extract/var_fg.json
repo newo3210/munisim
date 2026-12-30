@@ -1,0 +1,6 @@
+{
+  "maxPendientes": 3,
+  "probabilidadMensual": 0.7,
+  "_enfriamientoMeses": "Ajuste de juego (dic 2026): meses sin repetir un reclamo después de resolverlo, si no define el suyo. Con 1, en un mandato salían 450 reclamos de solo 46 tipos y el mismo volvía casi textual al mes siguiente.",
+  "enfriamientoMeses": 3
+}

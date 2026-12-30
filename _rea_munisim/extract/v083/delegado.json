@@ -1,0 +1,277 @@
+{
+  "_nota": "Modo delegado municipal (game/Delegacion.ts): al elegir una localidad de un partido no gobernás como intendente sino como delegado municipal de esa localidad (cargo real: lo designa el intendente). No tenés caja propia: el municipio te gira una partida por mes (la coparticipación del juego, renombrada) y refuerzos según cómo estés con el intendente (las transferencias). No cobrás tasas ni tomás préstamos. Las obras grandes que paga el municipio se las pedís al intendente (gestiones 'ante el intendente'): sale o no según la relación. El resto del partido sigue en segundo plano (imagen del intendente y caja del municipio); si la caja del municipio se complica, te recortan la partida. No vas a elecciones: el día de la elección municipal se evalúa tu gestión. Valores de juego.",
+  "cargo": {
+    "delegado": "delegado",
+    "Delegado": "Delegado",
+    "delegados": "delegados",
+    "largo": "delegado municipal",
+    "delegacion": "delegación",
+    "laDelegacion": "la delegación",
+    "Delegacion": "Delegación",
+    "jefe": "el intendente",
+    "Jefe": "El intendente",
+    "municipio": "el municipio",
+    "nombra": "Te nombró el intendente"
+  },
+  "intendente": {
+    "rol": "Intendente de {{municipio}}",
+    "presentacion": "Te puso al frente de la delegación. Es tu jefe: decide tu partida, aprueba (o no) las obras grandes y, el día de la elección, si seguís. Le importa que la delegación no le traiga problemas."
+  },
+  "pedidos": {
+    "ante": "el intendente",
+    "contraparte": 0.1,
+    "dias": 30,
+    "probabilidad": {
+      "base": 0.45,
+      "porPunto": 0.012,
+      "min": 0.1,
+      "max": 0.9
+    },
+    "porCajaMala": -0.15
+  },
+  "municipio": {
+    "aprobacionInicial": 52,
+    "cajaInicial": 55,
+    "_cajaNota": "Índice 0-100 de cómo está la caja del municipio (no la tuya). Se mueve sola con algo de azar y vuelve hacia el medio.",
+    "ruido": 3,
+    "vuelta": 0.06,
+    "pesoTuLocalidad": 0.08,
+    "recorte": {
+      "debajo": 32,
+      "factor": 0.85,
+      "mesesEntre": 4
+    },
+    "refuerzo": {
+      "arriba": 72,
+      "factor": 1.1,
+      "mesesEntre": 4
+    },
+    "partidaMin": 0.6,
+    "partidaMax": 1.3
+  },
+  "evaluacion": {
+    "_nota": "Puntaje de tu gestión el día de la elección municipal: aprobación en tu localidad, relación con el intendente y control político, más lo que suman o restan las promesas y la amenaza. Si el intendente pierde su elección (su imagen por debajo de 'intendentePierde'), el que llega te mantiene solo si te llevás bien con él (relación con el opositor desde 'opositorTeMantiene').",
+    "pesos": {
+      "aprobacion": 0.55,
+      "intendente": 0.3,
+      "control": 0.15
+    },
+    "intendentePierde": 45,
+    "opositorTeMantiene": 55,
+    "categorias": [
+      {
+        "id": "candidato",
+        "desde": 68,
+        "gano": true,
+        "seguir": false,
+        "icono": "⭐",
+        "titulo": "Candidato a intendente",
+        "texto": "Tu gestión en {{localidad}} se hizo conocida en todo {{municipio}}. El partido te eligió candidato a intendente. Ahora podés jugar {{municipio}} entero, y arrancás con la imagen que te ganaste."
+      },
+      {
+        "id": "concejal",
+        "desde": 58,
+        "gano": true,
+        "seguir": false,
+        "icono": "🏛️",
+        "titulo": "Concejal electo",
+        "texto": "El intendente te puso en la lista y entraste {{T.alConcejo}}. Dejás la delegación de {{localidad}} con buena imagen."
+      },
+      {
+        "id": "sigue",
+        "desde": 46,
+        "gano": true,
+        "seguir": true,
+        "icono": "🤝",
+        "titulo": "Seguís como delegado",
+        "texto": "El intendente te confirma al frente de {{localidad}} un mandato más. Ni para festejar ni para preocuparse."
+      },
+      {
+        "id": "afuera",
+        "desde": -999,
+        "gano": false,
+        "seguir": false,
+        "icono": "📦",
+        "titulo": "Te sacaron de la delegación",
+        "texto": "El intendente puso a otro al frente de {{localidad}}. Dijo que buscaba \"otra impronta\"."
+      }
+    ],
+    "cambioDeGobierno": {
+      "mantiene": {
+        "icono": "🔄",
+        "titulo": "Cambio de gobierno: te mantienen",
+        "texto": "Perdió el intendente y asumió {{opositor}}. Como se llevaban bien, te dejó al frente de {{localidad}}."
+      },
+      "afuera": {
+        "icono": "🔄",
+        "titulo": "Cambio de gobierno",
+        "texto": "Perdió el intendente y asumió {{opositor}}, que puso a uno de los suyos en la delegación de {{localidad}}."
+      }
+    }
+  },
+  "candidatura": {
+    "_nota": "Cierre de listas: unos meses antes de la elección municipal el delegado puede candidatearse (Gobernar → Candidatearte). A intendente: solo con buena gestión, y le cuesta la relación con el intendente (menos si el intendente está flojo en las encuestas); en campaña su localidad pesa más en la imagen del gobierno y el día de la elección compite contra la oposición. Sin candidatearse, el intendente decide si sigue. Valores de juego.",
+    "mesesAntes": 4,
+    "cierreMesesAntes": 1,
+    "intendente": {
+      "desde": 62,
+      "costoRelacion": -20,
+      "costoRelacionDebil": -6,
+      "intendenteDebil": 48,
+      "pesoLocalidadCampana": 3
+    },
+    "eleccion": {
+      "pesoLocalidad": 0.45,
+      "pesoImagenGobierno": 0.35,
+      "pesoControl": 0.2,
+      "porPuntoIndice": 0.8
+    },
+    "textos": {
+      "aviso": "Se vienen los cierres de listas. Con lo que hiciste en {{localidad}} podés pedir un lugar: tenés tiempo hasta un mes antes de la elección.",
+      "cerro": "Se cerraron las listas y no te anotaste: seguís como delegado y el intendente decide si te deja.",
+      "intendenteGano": {
+        "icono": "⭐",
+        "titulo": "¡Ganaste la intendencia de {{municipio}}!",
+        "texto": "Lo que hiciste en {{localidad}} se conoció en todo {{municipio}} y los vecinos te votaron. Ahora gobernás el partido entero."
+      },
+      "intendentePerdio": {
+        "icono": "🗳️",
+        "titulo": "Perdiste la elección",
+        "texto": "Fuiste por la intendencia de {{municipio}} y ganó {{opositor}}. Sin cargo y peleado con tu ex jefe: te toca volver al llano."
+      }
+    }
+  },
+  "derrotas": {
+    "revuelta": {
+      "titulo": "Los vecinos pidieron tu cabeza",
+      "texto": "La aprobación en {{localidad}} tocó fondo. Los vecinos fueron al municipio y el intendente te pidió la renuncia."
+    },
+    "quiebra": {
+      "titulo": "Delegación quebrada",
+      "texto": "Las deudas de la delegación se comieron la partida. El intendente te sacó y mandó a alguien de Hacienda a ordenar."
+    },
+    "intervencion": {
+      "titulo": "Te intervinieron la delegación",
+      "texto": "Tres meses seguidos en rojo. El intendente intervino la delegación de {{localidad}} y te quedaste sin firma."
+    },
+    "destitucion": {
+      "titulo": "Te soltó la mano",
+      "texto": "Sin respaldo político, el intendente no te pudo sostener más y te reemplazó."
+    }
+  },
+  "epilogoIntendente": {
+    "alta": {
+      "gano": "{{nombre}} te presenta en todos los actos como \"el que hizo las cosas bien\".",
+      "perdio": "{{nombre}} te defendió hasta el final, pero no le alcanzó para sostenerte."
+    },
+    "media": {
+      "gano": "{{nombre}} te saluda en los actos, sin mucho más.",
+      "perdio": "{{nombre}} dijo que fue \"una decisión política, nada personal\"."
+    },
+    "baja": {
+      "gano": "{{nombre}} te tiene en la mira: al primer problema, te cambia.",
+      "perdio": "{{nombre}} ni siquiera te llamó: te enteraste por el diario."
+    }
+  },
+  "reunion": {
+    "_nota": "Reunión con el intendente (Gobernar): una cada tantos días. Valores de juego.",
+    "cadaDias": 30,
+    "rendir": {
+      "relacion": 5
+    },
+    "refuerzo": {
+      "factor": 1.1,
+      "costoRelacion": -2,
+      "fallaRelacion": -5
+    },
+    "visita": {
+      "relacionMin": 55,
+      "aprobacion": 3,
+      "costoRelacion": -1
+    }
+  },
+  "ciudad": {
+    "_nota": "Comunas de la Ciudad: el mismo modo, como jefe comunal (presidente de la Junta Comunal: encabeza la lista más votada de la comuna, elegida junto con el jefe de Gobierno). No cobra impuestos: la comuna vive del presupuesto que le gira el Gobierno de la Ciudad, y las obras grandes las hace la Ciudad. Pisa los textos de arriba.",
+    "cargo": {
+      "delegado": "jefe comunal",
+      "Delegado": "Jefe comunal",
+      "delegados": "jefes comunales",
+      "largo": "jefe comunal",
+      "delegacion": "comuna",
+      "laDelegacion": "la comuna",
+      "Delegacion": "Comuna",
+      "jefe": "el jefe de Gobierno",
+      "Jefe": "El jefe de Gobierno",
+      "municipio": "la Ciudad",
+      "nombra": "Te votaron los vecinos de la comuna"
+    },
+    "intendente": {
+      "rol": "Jefe de Gobierno de la Ciudad",
+      "presentacion": "Gobierna la Ciudad y maneja la plata: decide cuánto le gira a tu comuna, aprueba (o no) las obras grandes y en la elección te banca o te suelta. Le importa que la comuna no le traiga problemas."
+    },
+    "pedidos": {
+      "ante": "el jefe de Gobierno"
+    },
+    "evaluacion": {
+      "categorias": {
+        "candidato": {
+          "titulo": "Candidato a jefe de Gobierno",
+          "texto": "Tu gestión en {{localidad}} se hizo conocida en toda la Ciudad. El partido te eligió candidato a jefe de Gobierno. Ahora podés jugar la Ciudad entera, y arrancás con la imagen que te ganaste."
+        },
+        "concejal": {
+          "icono": "🏛️",
+          "titulo": "Legislador electo",
+          "texto": "El jefe de Gobierno te puso en la lista y entraste a la Legislatura. Dejás la comuna con buena imagen."
+        },
+        "sigue": {
+          "titulo": "Reelecto en la comuna",
+          "texto": "Tu lista volvió a ganar en {{localidad}}: seguís presidiendo la Junta Comunal un mandato más. Ni para festejar ni para preocuparse."
+        },
+        "afuera": {
+          "titulo": "Perdiste la comuna",
+          "texto": "En {{localidad}} ganó otra lista y la presidencia de la Junta Comunal pasó a otras manos."
+        }
+      },
+      "cambioDeGobierno": {
+        "mantiene": {
+          "titulo": "Cambio de gobierno: seguís en la comuna",
+          "texto": "Perdió el jefe de Gobierno y asumió {{opositor}}, pero tu lista aguantó en {{localidad}}: seguís al frente de la comuna."
+        },
+        "afuera": {
+          "titulo": "Cambio de gobierno",
+          "texto": "Perdió el jefe de Gobierno y asumió {{opositor}}. La ola se llevó también tu lista en {{localidad}}: la comuna queda en manos de los suyos."
+        }
+      }
+    },
+    "candidatura": {
+      "textos": {
+        "cerro": "Se cerraron las listas y no te anotaste: vas por la reelección en la comuna.",
+        "intendenteGano": {
+          "titulo": "¡Ganaste la Jefatura de Gobierno!",
+          "texto": "Lo que hiciste en {{localidad}} se conoció en toda la Ciudad y los porteños te votaron. Ahora gobernás la Ciudad entera."
+        },
+        "intendentePerdio": {
+          "texto": "Fuiste por la Jefatura de Gobierno y ganó {{opositor}}. Sin cargo y peleado con tu ex jefe político: te toca volver al llano."
+        }
+      }
+    },
+    "derrotas": {
+      "revuelta": {
+        "titulo": "Los vecinos pidieron tu cabeza",
+        "texto": "La aprobación en {{localidad}} tocó fondo. Los vecinos coparon la sede comunal, la Junta te dio la espalda y tuviste que renunciar a la presidencia."
+      },
+      "quiebra": {
+        "titulo": "Comuna quebrada",
+        "texto": "Las deudas de la comuna se comieron el presupuesto. El Gobierno de la Ciudad tomó las cuentas y te apartaron."
+      },
+      "intervencion": {
+        "titulo": "Te intervinieron la comuna",
+        "texto": "Tres meses seguidos en rojo. El Gobierno de la Ciudad intervino la comuna de {{localidad}} y te quedaste sin firma."
+      },
+      "destitucion": {
+        "titulo": "Te soltaron la mano",
+        "texto": "Sin respaldo político, la Junta Comunal votó a otro para la presidencia."
+      }
+    }
+  }
+}

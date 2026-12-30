@@ -1,0 +1,78 @@
+{
+  "_doc": "Qué dicen los vecinos al tocar un barrio del mapa. Se eligen frases según la situación del barrio (ver cronica/Cronica.ts → vecinos): primero lo concreto (promesas, historias, reclamos, obras, el referente) y siempre una del humor general según la aprobación del barrio. Variables: {{zona}}, {{referente}}, {{obra}}, {{reclamo}}, {{promesa}}, {{historia}}.",
+  "cantidad": 3,
+  "aprobacion": {
+    "alta": 60,
+    "baja": 35
+  },
+  "frases": {
+    "catastrofe": [
+      "«Todavía estamos acomodando las cosas después de lo que pasó»",
+      "«Lo de la otra vez nos dejó mal. Hay que ver si el municipio vuelve»"
+    ],
+    "aprobacionAlta": [
+      "«La verdad, el barrio está mejor que hace un tiempo»",
+      "«Se nota que alguien se ocupa de {{zona}}»",
+      "«No me quejo. Bah, un poco, pero menos que antes»"
+    ],
+    "aprobacionMedia": [
+      "«Ni fu ni fa. Algunas cosas se hacen, otras no»",
+      "«Hay días buenos y días que no viene nadie»",
+      "«Vamos a ver qué hace. Por ahora, regular»"
+    ],
+    "aprobacionBaja": [
+      "«A {{zona}} no lo mira nadie»",
+      "«Se acuerdan del barrio solo cuando hay elecciones»",
+      "«Llamás al municipio y no atiende nadie»"
+    ],
+    "reclamoAbierto": [
+      "«Seguimos esperando por esto: {{reclamo}}»",
+      "«Avisamos hace días: {{reclamo}}. Y nada»",
+      "«Lo que reclamamos sigue igual: {{reclamo}}»"
+    ],
+    "rutinaMal": [
+      "«Vinieron a arreglar esto ({{reclamo}}) y quedó peor»",
+      "«Lo hicieron a las apuradas: {{reclamo}}. Se nota»"
+    ],
+    "rutinaBien": [
+      "«Lo arreglaron rápido ({{reclamo}}), hay que decirlo»",
+      "«Llamamos por esto ({{reclamo}}) y a los dos días estaba hecho»"
+    ],
+    "obraEnCurso": [
+      "«Están con la obra de {{obra}}. Ojalá la terminen»",
+      "«Hay máquinas trabajando: la obra de {{obra}} avanza»"
+    ],
+    "obraTrabada": [
+      "«La obra de {{obra}} está parada. Otra más»",
+      "«Pusieron el cartel de la obra de {{obra}} y se fueron»"
+    ],
+    "obraTerminada": [
+      "«Quedó linda la obra de {{obra}}»",
+      "«Con la obra de {{obra}} el barrio cambió»"
+    ],
+    "promesaAbierta": [
+      "«Nos prometieron {{promesa}}. Vamos a ver si cumplen»",
+      "«Dijeron que iban a cumplir con esto: {{promesa}}. Lo anoté»"
+    ],
+    "promesaRota": [
+      "«Prometieron {{promesa}} y nada. No les creo más»",
+      "«¿Te acordás que nos prometieron {{promesa}}? Yo sí»"
+    ],
+    "historia": [
+      "«Todo el barrio habla de lo mismo: {{historia}}»",
+      "«Lo de “{{historia}}” no se termina más»"
+    ],
+    "referenteLeal": [
+      "«{{referente}} habla bien de vos en el barrio»",
+      "«{{referente}} dice que con vos se puede hablar»"
+    ],
+    "referenteEnojado": [
+      "«{{referente}} anda diciendo que lo dejaste solo»",
+      "«{{referente}} está caliente con el municipio»"
+    ],
+    "referenteOpositor": [
+      "«{{referente}} ya trabaja para la oposición»",
+      "«{{referente}} se fue con los de enfrente»"
+    ]
+  }
+}

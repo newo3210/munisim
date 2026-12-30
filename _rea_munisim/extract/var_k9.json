@@ -1,0 +1,14 @@
+{
+  "_nota": "Expropiar un lote o un edificio privado para que quede libre y construir ahí (una calle, un hospital, viviendas). En la Argentina la utilidad pública se declara por ley (Constitución Nacional art. 17; en la provincia de Buenos Aires, ley 5708; en la Ciudad, ley de la Legislatura): en el juego el intendente manda el proyecto al Concejo (o a la Legislatura) y si se aprueba el municipio consigna la indemnización y toma posesión. La indemnización sigue la ley: valor objetivo del bien (terreno + lo construido) y los daños directos (mudanza, tasación, juicio), sin lucro cesante ni valor afectivo. Superficie: los tiles del lote (metrosPorTile del mapa, 20 m = 400 m2 por tile); lo construido, la planta de cada edificio por sus pisos por el factor de ocupación. Precios por m2 a valores de Ituzaingó al empezar (escalan con el distrito y la inflación): terreno unos 60 USD/m2 y construcción usada unos 290 USD/m2, valores de juego. No se puede expropiar equipamiento público, templos, estadios, barrios cerrados ni casas de un barrio popular (ley 27.453).",
+  "terrenoM2": 75000,
+  "construidoM2": 350000,
+  "ocupacion": 0.6,
+  "ocupacionCasa": 0.5,
+  "danosDirectos": 0.1,
+  "dificultad": -0.1,
+  "dias": 20,
+  "maxEnTramite": 2,
+  "maxLotes": 6,
+  "aprobacionPorInmueble": -0.5,
+  "aprobacionMaxima": -5
+}

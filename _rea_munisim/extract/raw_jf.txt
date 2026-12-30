@@ -1,0 +1,1 @@
+"El elenco fijo del mandato (game/Elenco.ts): seis personas con nombre y cara que te acompañan los 4 años. Antes de las 

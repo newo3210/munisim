@@ -1,0 +1,8 @@
+{
+  "ajusteMaximo": 10,
+  "pasoAjuste": 5,
+  "_pozoAjuste": "Ajuste de juego: puntos para repartir entre todo el gabinete al armarlo. Cada atributo visible se mueve hasta ajusteMaximo; subir gasta puntos del pozo y bajar los devuelve.",
+  "pozoAjuste": 20,
+  "_elegirLocalidad": "Paso para gobernar el partido entero (intendente) o una sola localidad (delegado municipal; ver delegado.json). Las estrellas de complejidad son las del partido entero.",
+  "elegirLocalidad": true
+}

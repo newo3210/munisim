@@ -1,0 +1,446 @@
+{
+  "pending": [
+    "af",
+    "jf",
+    "Of",
+    "W8",
+    "y9",
+    "_8",
+    "ay",
+    "Uf",
+    "s9",
+    "Kg",
+    "zf",
+    "Df",
+    "of",
+    "A9",
+    "U8",
+    "iy",
+    "B9",
+    "F9",
+    "cg",
+    "i9",
+    "g9",
+    "Eg",
+    "Xg",
+    "Pf",
+    "$f",
+    "tg",
+    "sg"
+  ],
+  "report": {
+    "af": {
+      "idx": 752760,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Entrevistas en vivo (game/Entrevistas.ts). Después de ciertos hechos, un medio ",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "jf": {
+      "idx": 818137,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"El elenco fijo del mandato (game/Elenco.ts): seis personas con nombre y cara qu",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "Of": {
+      "idx": 832913,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"La amenaza del mandato (game/Amenaza.ts): al asumir (y en cada mandato nuevo) t",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "W8": {
+      "idx": 749580,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Catástrofes típicas del AMBA (game/Catastrofes.ts). Cada una: su evento en even",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "y9": {
+      "idx": 855342,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Qué dicen los vecinos al tocar un barrio del mapa. Se eligen frases según la si",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "_8": {
+      "idx": 743909,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Tapa del diario local al cerrar cada mes. 'medios': nombres FICTICIOS del diari",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "ay": {
+      "idx": 1119500,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Asistente de la primera partida: habla tu jefe de gabinete. 'recorrido' se mues",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "$9": {
+      "idx": 860748,
+      "kind": "[",
+      "bytes": 1539,
+      "preview": "[{id:\"revuelta\",icono:\"🔥\",titulo:\"Revuelta popular\",texto:\"La aprobación tocó f",
+      "ok": true
+    },
+    "U9": {
+      "idx": 874327,
+      "kind": "{",
+      "bytes": 15523,
+      "preview": "{maxEnCurso:4,insigniaDesdeDias:180,_rubros:\"Cómo se agrupan las obras en «Lanza",
+      "ok": true
+    },
+    "Uf": {
+      "idx": 838144,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Promesas de campaña, campaña y finales (game/Campana.ts). Al asumir (y en cada ",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "s9": {
+      "idx": 845864,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Modo delegado municipal (game/Delegacion.ts): al elegir una localidad de un par",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "ug": {
+      "idx": 905716,
+      "kind": "{",
+      "bytes": 185,
+      "preview": "{_nota:\"inicio y diaInicio solo se usan en partidas guardadas antes de que la as",
+      "ok": true
+    },
+    "Kg": {
+      "idx": 1116497,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Nombres y apellidos comunes en la Argentina, para personajes ficticios. Los nom",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "$d": {
+      "idx": 743445,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "Object.entries(O8).map(([l,e])=>{const o=Gn(l),a=Object.entries(B8).find(([i])=>",
+      "error": "other:Object.entries(O8).map(([l,e])=>{const o=Gn(l),a=Object.entr"
+    },
+    "zf": {
+      "idx": 817870,
+      "kind": "{",
+      "bytes": 263,
+      "preview": "{_doc:af,mesesEntre:tf,segundosPorPregunta:nf,factorAprobacion:sf,topeImagen:rf,",
+      "error": "ReferenceError: tf is not defined"
+    },
+    "Df": {
+      "idx": 832760,
+      "kind": "{",
+      "bytes": 149,
+      "preview": "{_nota:jf,personajes:Cf,deltas:Sf,_deriva:Pf,deriva:Ef,efectos:qf,_dichos:wf,dic",
+      "error": "ReferenceError: Cf is not defined"
+    },
+    "Ff": {
+      "idx": 838061,
+      "kind": "{",
+      "bytes": 79,
+      "preview": "{_nota:Of,inicial:Bf,etapas:Vf,limite:Nf,umbrales:_f,resultados:Gf,amenazas:Hf}",
+      "ok": true
+    },
+    "of": {
+      "idx": 752637,
+      "kind": "{",
+      "bytes": 119,
+      "preview": "{_doc:W8,_fuentes:Q8,probabilidadMensual:K8,mesesEntre:J8,dia:Z8,_alivioPluviale",
+      "error": "ReferenceError: Q8 is not defined"
+    },
+    "A9": {
+      "idx": 857814,
+      "kind": "{",
+      "bytes": 45,
+      "preview": "{_doc:y9,cantidad:v9,aprobacion:x9,frases:M9}",
+      "error": "ReferenceError: v9 is not defined"
+    },
+    "U8": {
+      "idx": 749529,
+      "kind": "{",
+      "bytes": 47,
+      "preview": "{_doc:_8,medios:G8,secundarios:H8,titulares:F8}",
+      "error": "ReferenceError: G8 is not defined"
+    },
+    "iy": {
+      "idx": 1124983,
+      "kind": "{",
+      "bytes": 35,
+      "preview": "{_nota:ay,recorrido:ty,consejos:ny}",
+      "error": "ReferenceError: ty is not defined"
+    },
+    "B9": {
+      "idx": 870236,
+      "kind": "{",
+      "bytes": 86,
+      "preview": "{derrotas:$9,legislativas:T9,eleccion:L9,anios:R9,temporadas:I9,puntaje:D9,aport",
+      "error": "ReferenceError: T9 is not defined"
+    },
+    "F9": {
+      "idx": 874264,
+      "kind": "{",
+      "bytes": 59,
+      "preview": "{concejo:V9,referentes:N9,oposicion:_9,medios:G9,deudas:H9}",
+      "error": "ReferenceError: V9 is not defined"
+    },
+    "cg": {
+      "idx": 900570,
+      "kind": "{",
+      "bytes": 236,
+      "preview": "{obras:U9,inauguracion:W9,terrenos:Q9,expropiacion:K9,credibilidad:J9,campana:Z9",
+      "error": "ReferenceError: rg is not defined"
+    },
+    "i9": {
+      "idx": 845650,
+      "kind": "{",
+      "bytes": 210,
+      "preview": "{_nota:Uf,cantidad:Wf,votosPorCumplida:Qf,votosPorRota:Kf,mesesCampana:Jf,avisoM",
+      "error": "ReferenceError: Wf is not defined"
+    },
+    "g9": {
+      "idx": 855198,
+      "kind": "{",
+      "bytes": 140,
+      "preview": "{_nota:s9,cargo:r9,intendente:l9,pedidos:c9,municipio:d9,evaluacion:u9,candidatu",
+      "error": "ReferenceError: r9 is not defined"
+    },
+    "Eg": {
+      "idx": 918087,
+      "kind": "{",
+      "bytes": 208,
+      "preview": "{juego:ug,presupuesto:pg,costoPolitico:mg,aprobacion:hg,npc:bg,eventos:fg,ritmo:",
+      "error": "ReferenceError: pg is not defined"
+    },
+    "Xg": {
+      "idx": 1117496,
+      "kind": "{",
+      "bytes": 45,
+      "preview": "{_nota:Kg,mujeres:Jg,varones:Zg,apellidos:Yg}",
+      "error": "ReferenceError: Jg is not defined"
+    },
+    "Sf": {
+      "idx": 820064,
+      "kind": "{",
+      "bytes": 21,
+      "preview": "{seguir:9,ignorar:-9}",
+      "ok": true
+    },
+    "Pf": {
+      "idx": 820089,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Cada mes la relación se acerca esta fracción a la inicial de cada uno (sin hace",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "Ef": {
+      "idx": 820230,
+      "kind": "other",
+      "bytes": 120,
+      "preview": ".05,qf={_nota:\"Por mes, según (relación − 50) / 50 (de −1 a 1). vecina: aprobaci",
+      "error": "other:.05,qf={_nota:\"Por mes, según (relación − 50) / 50 (de −1 a "
+    },
+    "qf": {
+      "idx": 820237,
+      "kind": "{",
+      "bytes": 480,
+      "preview": "{_nota:\"Por mes, según (relación − 50) / 50 (de −1 a 1). vecina: aprobación en s",
+      "ok": true
+    },
+    "wf": {
+      "idx": 820721,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Lo que dicen al cerrar el mes los que más cambiaron con vos (bien = les hiciste",
+      "ok": true
+    },
+    "kf": {
+      "idx": 820824,
+      "kind": "{",
+      "bytes": 1640,
+      "preview": "{jefe:{bien:[\"Con {{sobre}} hicimos lo que había que hacer. Así se gobierna.\",\"B",
+      "ok": true
+    },
+    "$f": {
+      "idx": 822468,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Antes de opinar, a veces se acuerdan de una vez anterior (si pasó más de un mes",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "Tf": {
+      "idx": 822630,
+      "kind": "{",
+      "bytes": 177,
+      "preview": "{bien:[\"Con {{sobre}} me hiciste caso y no te fue mal.\",\"Con {{sobre}} me escuch",
+      "ok": true
+    },
+    "Lf": {
+      "idx": 822811,
+      "kind": "{",
+      "bytes": 9600,
+      "preview": "{\"dilema-paritaria\":{sobre:\"la paritaria\",voces:[{quien:\"delegado\",opcion:\"aumen",
+      "ok": true
+    },
+    "Rf": {
+      "idx": 832415,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Decisiones sin consejo que igual mueven la relación con alguien (evento_opcion)",
+      "ok": true
+    },
+    "If": {
+      "idx": 832501,
+      "kind": "{",
+      "bytes": 255,
+      "preview": "{\"concejal-cobra-favor_pagar\":[{quien:\"periodista\",delta:-6,sobre:\"el contrato d",
+      "ok": true
+    },
+    "Bf": {
+      "idx": 833468,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "25,Vf=[.12,.42],Nf=.7,_f={superada:40,desastre:70},Gf={superada:{aprobacion:4,co",
+      "ok": true
+    },
+    "Vf": {
+      "idx": 833474,
+      "kind": "[",
+      "bytes": 9,
+      "preview": "[.12,.42]",
+      "ok": true
+    },
+    "Nf": {
+      "idx": 833487,
+      "kind": "other",
+      "bytes": 120,
+      "preview": ".7,_f={superada:40,desastre:70},Gf={superada:{aprobacion:4,control:3,votos:3},me",
+      "error": "other:.7,_f={superada:40,desastre:70},Gf={superada:{aprobacion:4,c"
+    },
+    "_f": {
+      "idx": 833493,
+      "kind": "{",
+      "bytes": 25,
+      "preview": "{superada:40,desastre:70}",
+      "ok": true
+    },
+    "Gf": {
+      "idx": 833522,
+      "kind": "{",
+      "bytes": 129,
+      "preview": "{superada:{aprobacion:4,control:3,votos:3},media:{aprobacion:-3,control:0,votos:",
+      "ok": true
+    },
+    "Hf": {
+      "idx": 833655,
+      "kind": "[",
+      "bytes": 4402,
+      "preview": "[{id:\"relleno\",icono:\"🗑️\",nombre:\"El relleno sanitario se llena\",corto:\"Relleno",
+      "ok": true
+    },
+    "W9": {
+      "idx": 889854,
+      "kind": "{",
+      "bytes": 57,
+      "preview": "{costo:2e7,aprobacionZona:5,aprobacionGlobal:1,control:1}",
+      "ok": true
+    },
+    "Q9": {
+      "idx": 889915,
+      "kind": "{",
+      "bytes": 531,
+      "preview": "{_nota:\"Obras con lugar sobre terreno ocupado: el municipio compra los inmuebles",
+      "ok": true
+    },
+    "K9": {
+      "idx": 890450,
+      "kind": "{",
+      "bytes": 1241,
+      "preview": "{_nota:\"Expropiar un lote o un edificio privado para que quede libre y construir",
+      "ok": true
+    },
+    "J9": {
+      "idx": 891695,
+      "kind": "{",
+      "bytes": 332,
+      "preview": "{_nota:\"Ajuste de juego: con reclamos vencidos (en rojo) sin atender, la publici",
+      "ok": true
+    },
+    "Z9": {
+      "idx": 892031,
+      "kind": "{",
+      "bytes": 269,
+      "preview": "{costo:7e7,aprobacionZona:5,control:1,cooldownDias:12,_saturacion:\"Ajuste de jue",
+      "ok": true
+    },
+    "Y9": {
+      "idx": 892304,
+      "kind": "{",
+      "bytes": 16,
+      "preview": "{maxEnTramite:2}",
+      "ok": true
+    },
+    "X9": {
+      "idx": 892324,
+      "kind": "[",
+      "bytes": 3212,
+      "preview": "[{id:\"presupuesto-participativo\",nombre:\"Presupuesto participativo\",descripcion:",
+      "ok": true
+    },
+    "eg": {
+      "idx": 895540,
+      "kind": "{",
+      "bytes": 19,
+      "preview": "{costo:4e7,dias:10}",
+      "ok": true
+    },
+    "og": {
+      "idx": 895563,
+      "kind": "{",
+      "bytes": 27,
+      "preview": "{cooldownDias:20,lealtad:8}",
+      "ok": true
+    },
+    "ag": {
+      "idx": 895594,
+      "kind": "{",
+      "bytes": 12,
+      "preview": "{control:-1}",
+      "ok": true
+    },
+    "tg": {
+      "idx": 895610,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Obras que hace otro nivel del Estado (cloacas y agua: la empresa de aguas, con ",
+      "error": "SyntaxError: Invalid or unexpected token"
+    },
+    "ng": {
+      "idx": 895991,
+      "kind": "{",
+      "bytes": 82,
+      "preview": "{maxEnTramite:2,probabilidad:{base:.5,porPunto:.012,min:.2,max:.85},devolucion:.",
+      "ok": true
+    },
+    "ig": {
+      "idx": 896077,
+      "kind": "{",
+      "bytes": 1021,
+      "preview": "{_nota:\"Campañas publicitarias: suben la aprobación de todo el distrito (y algo ",
+      "ok": true
+    },
+    "sg": {
+      "idx": 897102,
+      "kind": "other",
+      "bytes": 120,
+      "preview": "\"Operativos de control: el intendente sale a controlar. No es un gasto: recauda ",
+      "error": "SyntaxError: Invalid or unexpected token"
+    }
+  }
+}

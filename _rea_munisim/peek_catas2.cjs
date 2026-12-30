@@ -1,0 +1,12 @@
+const fs = require("fs");
+const s = fs.readFileSync("assets/jugar-Dfv5aqPm.js", "utf8");
+const j = s.indexOf("ef=[");
+const chunk = s.slice(j, j + 2500);
+const ids = [...chunk.matchAll(/id:"([^"]+)"/g)].map((m) => m[1]);
+console.log(ids.join("\n"));
+console.log("--- santafe ---");
+const i = s.indexOf("municipio-santafe");
+console.log(s.slice(i, i + 400));
+console.log("--- cordoba ---");
+const k = s.indexOf("municipio-cordoba");
+console.log(s.slice(k, k + 400));

@@ -1,0 +1,1 @@
+{_doc:af,mesesEntre:tf,segundosPorPregunta:nf,factorAprobacion:sf,topeImagen:rf,rechazar:lf,silencio:cf,chanceOyente:df,maxSorpresas:uf,medios:pf,reacciones:mf,oyentes:hf,cierres:bf,recuerda:ff,hizoMal:gf,temas:yf,llamado:vf,sorpresas:xf,final:Mf,mentiraPlata:Af}

@@ -1,0 +1,1067 @@
+{
+  "historias": [
+    {
+      "type": "historia",
+      "id": "historia-inunda-1",
+      "historia": {
+        "id": "inunda",
+        "nombre": "La calle que se inunda",
+        "etapa": 1,
+        "total": 3
+      },
+      "title": "Una calle de {{zone.nombre}} se inunda con cada lluvia",
+      "derivados": [
+        {
+          "evento": "historia-inunda-2",
+          "dias": 30,
+          "si": "opcion:sumideros"
+        },
+        {
+          "evento": "historia-inunda-2",
+          "dias": 20,
+          "si": "opcion:excusa"
+        }
+      ]
+    },
+    {
+      "type": "historia",
+      "id": "historia-inunda-2",
+      "historia": {
+        "id": "inunda",
+        "nombre": "La calle que se inunda",
+        "etapa": 2,
+        "total": 3
+      },
+      "title": "Otra vez bajo el agua en {{zone.nombre}}",
+      "derivados": [
+        {
+          "evento": "historia-inunda-3",
+          "dias": 25,
+          "si": "opcion:ayuda"
+        },
+        {
+          "evento": "historia-inunda-3",
+          "dias": 15,
+          "si": "opcion:esperar"
+        }
+      ]
+    },
+    {
+      "type": "historia",
+      "id": "historia-inunda-3",
+      "historia": {
+        "id": "inunda",
+        "nombre": "La calle que se inunda",
+        "etapa": 3,
+        "total": 3
+      },
+      "title": "Corte en {{zone.nombre}}: «¡Queremos los pluviales!»",
+      "derivados": []
+    },
+    {
+      "type": "historia",
+      "id": "historia-plaza-1",
+      "historia": {
+        "id": "plaza",
+        "nombre": "La plaza a oscuras",
+        "etapa": 1,
+        "total": 3
+      },
+      "title": "La plaza de {{zone.nombre}} quedó a oscuras",
+      "derivados": [
+        {
+          "evento": "historia-plaza-2",
+          "dias": 30,
+          "si": "opcion:luces"
+        },
+        {
+          "evento": "historia-plaza-2",
+          "dias": 30,
+          "si": "opcion:patrulla"
+        }
+      ]
+    },
+    {
+      "type": "historia",
+      "id": "historia-plaza-2",
+      "historia": {
+        "id": "plaza",
+        "nombre": "La plaza a oscuras",
+        "etapa": 2,
+        "total": 3
+      },
+      "title": "En {{zone.nombre}} piden la plaza entera",
+      "derivados": [
+        {
+          "evento": "historia-plaza-3",
+          "dias": 30,
+          "si": "opcion:jornada"
+        }
+      ]
+    },
+    {
+      "type": "historia",
+      "id": "historia-plaza-3",
+      "historia": {
+        "id": "plaza",
+        "nombre": "La plaza a oscuras",
+        "etapa": 3,
+        "total": 3
+      },
+      "title": "Los vecinos de {{zone.nombre}} quieren cuidar su plaza",
+      "derivados": []
+    },
+    {
+      "type": "historia",
+      "id": "historia-club-1",
+      "historia": {
+        "id": "club",
+        "nombre": "El club del barrio",
+        "etapa": 1,
+        "total": 3
+      },
+      "title": "El club de barrio de {{zone.nombre}} está por cerrar",
+      "derivados": [
+        {
+          "evento": "historia-club-2",
+          "dias": 35,
+          "si": "opcion:subsidio"
+        },
+        {
+          "evento": "historia-club-2",
+          "dias": 35,
+          "si": "opcion:convenio"
+        },
+        {
+          "evento": "historia-club-cierra",
+          "dias": 20,
+          "si": "opcion:no"
+        }
+      ]
+    },
+    {
+      "type": "historia",
+      "id": "historia-club-2",
+      "historia": {
+        "id": "club",
+        "nombre": "El club del barrio",
+        "etapa": 3,
+        "total": 3
+      },
+      "title": "El club de {{zone.nombre}} te invita a su torneo",
+      "derivados": []
+    },
+    {
+      "type": "historia",
+      "id": "historia-club-cierra",
+      "historia": {
+        "id": "club",
+        "nombre": "El club del barrio",
+        "etapa": 2,
+        "total": 3
+      },
+      "title": "Cerró el club de {{zone.nombre}}",
+      "derivados": [
+        {
+          "evento": "historia-club-2",
+          "dias": 30,
+          "si": "opcion:rescate"
+        }
+      ]
+    }
+  ],
+  "derivados": [
+    {
+      "type": "derivados",
+      "id": "deficit-proveedores",
+      "title": "Proveedores impagos",
+      "derivados": [
+        {
+          "evento": "corte-servicios",
+          "dias": 6,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "bache-avenida",
+      "title": "Bache gigante en la avenida",
+      "derivados": [
+        {
+          "evento": "protesta-bache",
+          "dias": 3,
+          "si": "pendiente"
+        },
+        {
+          "evento": "bache-reclamo",
+          "dias": 20,
+          "si": "opcion:licitacion"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "protesta-bache",
+      "title": "Protesta vecinal por el bache",
+      "derivados": [
+        {
+          "evento": "nota-diario",
+          "dias": 7,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "paro-recoleccion",
+      "title": "Paro de recolectores",
+      "derivados": [
+        {
+          "evento": "basura-acumulada",
+          "dias": 4,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "robos-barrio",
+      "title": "Ola de robos en un barrio",
+      "derivados": [
+        {
+          "evento": "marcha-inseguridad",
+          "dias": 4,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "marcha-inseguridad",
+      "title": "Marcha por inseguridad",
+      "derivados": [
+        {
+          "evento": "nota-diario",
+          "dias": 5,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "comedor-fondos",
+      "title": "Comedor comunitario sin fondos",
+      "derivados": [
+        {
+          "evento": "corte-ruta-organizaciones",
+          "dias": 6,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "corte-agua",
+      "title": "Corte de agua en pleno calor",
+      "derivados": [
+        {
+          "evento": "protesta-agua",
+          "dias": 2,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "protesta-agua",
+      "title": "Cortan la avenida por el agua",
+      "derivados": [
+        {
+          "evento": "nota-diario",
+          "dias": 4,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "luminarias-apagadas",
+      "title": "Cuadras enteras sin luz",
+      "derivados": [
+        {
+          "evento": "robos-barrio",
+          "dias": 5,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "guardia-colapsada",
+      "title": "Guardia colapsada",
+      "derivados": [
+        {
+          "evento": "nota-diario",
+          "dias": 4,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "denuncia-corrupcion",
+      "title": "Denuncia por sobreprecios",
+      "derivados": [
+        {
+          "evento": "nota-diario",
+          "dias": 5,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "queja-secretario",
+      "title": "{{subject.nombre}} está con demasiado",
+      "derivados": [
+        {
+          "evento": "amenaza-renuncia",
+          "dias": 7,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "incendio-terreno",
+      "title": "Incendio en un terreno baldío",
+      "derivados": [
+        {
+          "evento": "nota-diario",
+          "dias": 4,
+          "si": "cajoneado"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "historia-inunda-1",
+      "title": "Una calle de {{zone.nombre}} se inunda con cada lluvia",
+      "derivados": [
+        {
+          "evento": "historia-inunda-2",
+          "dias": 30,
+          "si": "opcion:sumideros"
+        },
+        {
+          "evento": "historia-inunda-2",
+          "dias": 20,
+          "si": "opcion:excusa"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "historia-inunda-2",
+      "title": "Otra vez bajo el agua en {{zone.nombre}}",
+      "derivados": [
+        {
+          "evento": "historia-inunda-3",
+          "dias": 25,
+          "si": "opcion:ayuda"
+        },
+        {
+          "evento": "historia-inunda-3",
+          "dias": 15,
+          "si": "opcion:esperar"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "historia-plaza-1",
+      "title": "La plaza de {{zone.nombre}} quedó a oscuras",
+      "derivados": [
+        {
+          "evento": "historia-plaza-2",
+          "dias": 30,
+          "si": "opcion:luces"
+        },
+        {
+          "evento": "historia-plaza-2",
+          "dias": 30,
+          "si": "opcion:patrulla"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "historia-plaza-2",
+      "title": "En {{zone.nombre}} piden la plaza entera",
+      "derivados": [
+        {
+          "evento": "historia-plaza-3",
+          "dias": 30,
+          "si": "opcion:jornada"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "historia-club-1",
+      "title": "El club de barrio de {{zone.nombre}} está por cerrar",
+      "derivados": [
+        {
+          "evento": "historia-club-2",
+          "dias": 35,
+          "si": "opcion:subsidio"
+        },
+        {
+          "evento": "historia-club-2",
+          "dias": 35,
+          "si": "opcion:convenio"
+        },
+        {
+          "evento": "historia-club-cierra",
+          "dias": 20,
+          "si": "opcion:no"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "historia-club-cierra",
+      "title": "Cerró el club de {{zone.nombre}}",
+      "derivados": [
+        {
+          "evento": "historia-club-2",
+          "dias": 30,
+          "si": "opcion:rescate"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "catastrofe-sudestada",
+      "title": "Sudestada: crece el río en {{zone.nombre}}",
+      "derivados": [
+        {
+          "evento": "catastrofe-sudestada-pico",
+          "dias": 2,
+          "si": "opcion:esperar"
+        },
+        {
+          "evento": "catastrofe-sudestada-pico",
+          "dias": 2,
+          "si": "opcion:avisar"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "basural-baldio",
+      "title": "Basural en un baldío de {{zone.nombre}}",
+      "derivados": [
+        {
+          "evento": "plaga-basural",
+          "dias": 25,
+          "si": "pendiente"
+        },
+        {
+          "evento": "incendio-terreno",
+          "dias": 15,
+          "si": "cajoneado"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "sueldos-atrasados",
+      "title": "No alcanza para pagar los sueldos",
+      "derivados": [
+        {
+          "evento": "paro-recoleccion",
+          "dias": 5,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "gremio-asamblea",
+      "title": "Asamblea de municipales",
+      "derivados": [
+        {
+          "evento": "basura-acumulada",
+          "dias": 7,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "gremio-paro-recortes",
+      "title": "Paro por los recortes",
+      "derivados": [
+        {
+          "evento": "basura-acumulada",
+          "dias": 4,
+          "si": "pendiente"
+        }
+      ]
+    },
+    {
+      "type": "derivados",
+      "id": "dilema-paro-municipal",
+      "title": "Paro de municipales",
+      "derivados": [
+        {
+          "evento": "basura-acumulada",
+          "dias": 5,
+          "si": "pendiente"
+        }
+      ]
+    }
+  ],
+  "follow": [
+    {
+      "from": "nota-diario",
+      "fromTitle": "Nota en el diario: \"{{T.ElMunicipio}} abandonó {{zone.nombre}}\"",
+      "option": "pauta",
+      "optionLabel": "Poner pauta en el diario",
+      "to": "escandalo-pauta",
+      "toTitle": "Se sabe que pagaste para que no salga una nota",
+      "inMonths": 3,
+      "chance": 0.3,
+      "latente": 0.03
+    },
+    {
+      "from": "puntero-favor",
+      "fromTitle": "Un puntero pide un favor",
+      "option": "dar",
+      "optionLabel": "Darle los planes",
+      "to": "escandalo-planes",
+      "toTitle": "Salen a la luz los planes del puntero",
+      "inMonths": 3,
+      "chance": 0.45,
+      "latente": 0.03
+    },
+    {
+      "from": "medio-ataca",
+      "fromTitle": "Un canal te apunta",
+      "option": "pauta",
+      "optionLabel": "Hablar con el dueño (pauta)",
+      "to": "escandalo-pauta",
+      "toTitle": "Se sabe que pagaste para que no salga una nota",
+      "inMonths": 2,
+      "chance": 0.4,
+      "latente": 0.03
+    },
+    {
+      "from": "pedido-coima",
+      "fromTitle": "Una propuesta por lo bajo",
+      "option": "aceptar",
+      "optionLabel": "Arreglar con él",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 2,
+      "chance": 0.5,
+      "latente": 0.03
+    },
+    {
+      "from": "empresario-licitacion",
+      "fromTitle": "El empresario viene a cobrar",
+      "option": "darsela",
+      "optionLabel": "Dársela",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 4,
+      "chance": 0.5,
+      "latente": 0.03
+    },
+    {
+      "from": "vereda-raices",
+      "fromTitle": "Una jubilada se cayó en una vereda rota de {{zone.nombre}}",
+      "option": "frentista",
+      "optionLabel": "Intimar al frentista a repararla",
+      "to": "vereda-raices",
+      "toTitle": "Una jubilada se cayó en una vereda rota de {{zone.nombre}}",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "cuidacoches",
+      "fromTitle": "Trapitos en el centro de {{zone.nombre}}",
+      "option": "operativo",
+      "optionLabel": "Operativo para sacarlos",
+      "to": "cuidacoches",
+      "toTitle": "Trapitos en el centro de {{zone.nombre}}",
+      "inMonths": 2,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "fabrica-olores",
+      "fromTitle": "Olor a químico en {{zone.nombre}}",
+      "option": "inspeccion",
+      "optionLabel": "Inspección, multa y plazo para adecuarse",
+      "to": "fabrica-olores",
+      "toTitle": "Olor a químico en {{zone.nombre}}",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "pibes-plaza",
+      "fromTitle": "Chicos consumiendo en la plaza de {{zone.nombre}}",
+      "option": "guardia",
+      "optionLabel": "Guardia urbana toda la noche",
+      "to": "pibes-plaza",
+      "toTitle": "Chicos consumiendo en la plaza de {{zone.nombre}}",
+      "inMonths": 2,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "centro-jubilados",
+      "fromTitle": "Al centro de jubilados de {{zone.nombre}} le cortan la luz",
+      "option": "pagar",
+      "optionLabel": "Pagar la boleta",
+      "to": "centro-jubilados",
+      "toTitle": "Al centro de jubilados de {{zone.nombre}} le cortan la luz",
+      "inMonths": 3,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "denuncia-acoso",
+      "fromTitle": "Una empleada denuncia a su director por acoso",
+      "option": "mover",
+      "optionLabel": "Pasarla a ella a otra área",
+      "to": "medio-ataca",
+      "toTitle": "Un canal te apunta",
+      "inMonths": 2,
+      "chance": 0.7,
+      "latente": null
+    },
+    {
+      "from": "dilema-paritaria",
+      "fromTitle": "Paritaria de los municipales",
+      "option": "bono",
+      "optionLabel": "Un bono por única vez",
+      "to": "dilema-paro-municipal",
+      "toTitle": "Paro de municipales",
+      "inMonths": 2,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "dilema-fondo-provincial",
+      "fromTitle": "Un fondo para una sola obra",
+      "option": "caps",
+      "optionLabel": "Un centro de salud",
+      "to": "reclamo-escuela",
+      "toTitle": "Escuela sin gas",
+      "inMonths": 2,
+      "chance": 0.7,
+      "latente": null
+    },
+    {
+      "from": "dilema-fondo-provincial",
+      "fromTitle": "Un fondo para una sola obra",
+      "option": "escuela",
+      "optionLabel": "Una escuela",
+      "to": "guardia-colapsada",
+      "toTitle": "Guardia colapsada",
+      "inMonths": 2,
+      "chance": 0.7,
+      "latente": null
+    },
+    {
+      "from": "dilema-recorte-transferencias",
+      "fromTitle": "Recortan los fondos que te mandan",
+      "option": "obras",
+      "optionLabel": "Recortar en Obras",
+      "to": "bache-avenida",
+      "toTitle": "Bache gigante en la avenida",
+      "inMonths": 2,
+      "chance": 0.8,
+      "latente": null
+    },
+    {
+      "from": "dilema-recorte-transferencias",
+      "fromTitle": "Recortan los fondos que te mandan",
+      "option": "social",
+      "optionLabel": "Recortar en Desarrollo Social",
+      "to": "comedor-fondos",
+      "toTitle": "Comedor comunitario sin fondos",
+      "inMonths": 1,
+      "chance": 0.8,
+      "latente": null
+    },
+    {
+      "from": "dilema-guardia-o-comedores",
+      "fromTitle": "La plata de emergencia alcanza para una cosa",
+      "option": "salud",
+      "optionLabel": "Equipar las salitas",
+      "to": "comedor-fondos",
+      "toTitle": "Comedor comunitario sin fondos",
+      "inMonths": 1,
+      "chance": 0.8,
+      "latente": null
+    },
+    {
+      "from": "dilema-guardia-o-comedores",
+      "fromTitle": "La plata de emergencia alcanza para una cosa",
+      "option": "comedores",
+      "optionLabel": "Reforzar los comedores",
+      "to": "guardia-colapsada",
+      "toTitle": "Guardia colapsada",
+      "inMonths": 2,
+      "chance": 0.8,
+      "latente": null
+    },
+    {
+      "from": "dilema-hipermercado",
+      "fromTitle": "Un hipermercado en {{zone.nombre}}",
+      "option": "habilitar",
+      "optionLabel": "Habilitarlo",
+      "to": "dilema-comercios-cierran",
+      "toTitle": "Cierran comercios en {{zone.nombre}}",
+      "inMonths": 4,
+      "chance": 0.75,
+      "latente": null
+    },
+    {
+      "from": "dilema-relleno-sanitario",
+      "fromTitle": "Sube lo que cuesta enterrar la basura",
+      "option": "separar",
+      "optionLabel": "Separación en origen obligatoria",
+      "to": "microbasural",
+      "toTitle": "Microbasural en una esquina de {{zone.nombre}}",
+      "inMonths": 1,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "dilema-linea-colectivo",
+      "fromTitle": "La línea del barrio deja de pasar",
+      "option": "recortar",
+      "optionLabel": "Que recorte",
+      "to": "asamblea-vecinos",
+      "toTitle": "Asamblea de vecinos en {{zone.nombre}}: «Nadie nos escucha»",
+      "inMonths": 1,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "local-concejal",
+      "fromTitle": "El salón de fiestas de la familia de un concejal no pasa la inspección",
+      "option": "plazo",
+      "optionLabel": "Darle 30 días para regularizar, sin clausura",
+      "to": "medio-ataca",
+      "toTitle": "Un canal te apunta",
+      "inMonths": 2,
+      "chance": 0.3,
+      "latente": null
+    },
+    {
+      "from": "local-concejal",
+      "fromTitle": "El salón de fiestas de la familia de un concejal no pasa la inspección",
+      "option": "archivar",
+      "optionLabel": "Que el acta se pierda",
+      "to": "medio-ataca",
+      "toTitle": "Un canal te apunta",
+      "inMonths": 2,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "mesas-vereda",
+      "fromTitle": "Los bares de {{zone.nombre}} ocupan toda la vereda",
+      "option": "dejar",
+      "optionLabel": "Dejarlo así: da vida al barrio",
+      "to": "rampas-esquinas",
+      "toTitle": "Sin rampas en las esquinas de {{zone.nombre}}",
+      "inMonths": 2,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "loteo-irregular",
+      "fromTitle": "Venden lotes sin aprobar en un campo de {{zone.nombre}}",
+      "option": "mirar",
+      "optionLabel": "Es un tema privado",
+      "to": "inundacion",
+      "toTitle": "Calles inundadas",
+      "inMonths": 4,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-marcha-jubilados",
+      "fromTitle": "Jubilados cortan una avenida en {{zone.nombre}}",
+      "option": "policia",
+      "optionLabel": "Mandar a la Policía de la Ciudad a despejar",
+      "to": "represion-video",
+      "toTitle": "Se viraliza un video de la represión",
+      "inMonths": 1,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-piquete",
+      "fromTitle": "Piquete en {{zone.nombre}}",
+      "option": "dejar",
+      "optionLabel": "Dejar el corte y desviar el tránsito",
+      "to": "catastrofe-piquete-vuelve",
+      "toTitle": "Volvió el piquete, el doble de grande",
+      "inMonths": 1,
+      "chance": 0.45,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-piquete",
+      "fromTitle": "Piquete en {{zone.nombre}}",
+      "option": "policia",
+      "optionLabel": "Mandar a la Policía de la Ciudad a despejar",
+      "to": "represion-video",
+      "toTitle": "Se viraliza un video de la represión",
+      "inMonths": 1,
+      "chance": 0.3,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-marcha-estudiantes",
+      "fromTitle": "Marcha estudiantil en {{zone.nombre}}",
+      "option": "policia",
+      "optionLabel": "Mandar a la Policía de la Ciudad a despejar",
+      "to": "represion-video",
+      "toTitle": "Se viraliza un video de la represión",
+      "inMonths": 1,
+      "chance": 0.7,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-piquete-vuelve",
+      "fromTitle": "Volvió el piquete, el doble de grande",
+      "option": "policia",
+      "optionLabel": "Mandar a la Policía de la Ciudad a despejar",
+      "to": "represion-video",
+      "toTitle": "Se viraliza un video de la represión",
+      "inMonths": 1,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-marcha-sigue",
+      "fromTitle": "Fracasó la negociación: la marcha sigue en {{zone.nombre}}",
+      "option": "policia",
+      "optionLabel": "Mandar a la Policía de la Ciudad a despejar",
+      "to": "represion-video",
+      "toTitle": "Se viraliza un video de la represión",
+      "inMonths": 1,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "barrio-cerrado-faltas",
+      "fromTitle": "Un barrio cerrado se adueñó de una calle",
+      "option": "arreglar",
+      "optionLabel": "Arreglar en la reunión",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": 0.03
+    },
+    {
+      "from": "boliche-sobrecupo",
+      "fromTitle": "Un boliche de {{zone.nombre}} con el doble de gente",
+      "option": "arreglar",
+      "optionLabel": "Hablarlo tranquilo",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 2,
+      "chance": 0.5,
+      "latente": 0.03
+    },
+    {
+      "from": "boliche-sobrecupo",
+      "fromTitle": "Un boliche de {{zone.nombre}} con el doble de gente",
+      "option": "intimar",
+      "optionLabel": "Intimarlo a que se adecúe",
+      "to": "boliche-sobrecupo",
+      "toTitle": "Un boliche de {{zone.nombre}} con el doble de gente",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "zanja-empresa-servicios",
+      "fromTitle": "Una empresa de servicios dejó la calle abierta",
+      "option": "arreglar",
+      "optionLabel": "Arreglar con el gerente",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 3,
+      "chance": 0.35,
+      "latente": 0.03
+    },
+    {
+      "from": "bromatologia-supermercado",
+      "fromTitle": "Mercadería vencida en un supermercado",
+      "option": "arreglar",
+      "optionLabel": "Que no salga del despacho",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 2,
+      "chance": 0.45,
+      "latente": 0.03
+    },
+    {
+      "from": "oferta-regularizacion",
+      "fromTitle": "Regularizar las construcciones sin plano",
+      "option": "si",
+      "optionLabel": "Lanzar el plan de regularización",
+      "to": "obra-sin-permiso",
+      "toTitle": "Se derrumbó una medianera en una obra sin permiso",
+      "inMonths": 4,
+      "chance": 0.3,
+      "latente": null
+    },
+    {
+      "from": "edificio-pisos-de-mas",
+      "fromTitle": "Un edificio de {{zone.nombre}} con tres pisos de más",
+      "option": "arreglar",
+      "optionLabel": "Encontrarle la vuelta",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": 0.03
+    },
+    {
+      "from": "edificio-pisos-de-mas",
+      "fromTitle": "Un edificio de {{zone.nombre}} con tres pisos de más",
+      "option": "arreglar",
+      "optionLabel": "Encontrarle la vuelta",
+      "to": "edificio-grietas",
+      "toTitle": "Grietas en el edificio de los pisos de más",
+      "inMonths": 8,
+      "chance": 0.3,
+      "latente": null
+    },
+    {
+      "from": "casona-demolida",
+      "fromTitle": "Demolieron una casona protegida en {{zone.nombre}}",
+      "option": "arreglar",
+      "optionLabel": "Aceptar la «compensación»",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 3,
+      "chance": 0.45,
+      "latente": 0.03
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "fromTitle": "Un galpón de {{zone.nombre}} convertido en salón de fiestas",
+      "option": "arreglar",
+      "optionLabel": "Charlarlo con un café",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 2,
+      "chance": 0.35,
+      "latente": 0.03
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "fromTitle": "Un galpón de {{zone.nombre}} convertido en salón de fiestas",
+      "option": "arreglar",
+      "optionLabel": "Charlarlo con un café",
+      "to": "galpon-incendio",
+      "toTitle": "Incendio en el salón de fiestas sin habilitación",
+      "inMonths": 5,
+      "chance": 0.35,
+      "latente": null
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "fromTitle": "Un galpón de {{zone.nombre}} convertido en salón de fiestas",
+      "option": "plazo",
+      "optionLabel": "Plazo de 60 días para adecuarse",
+      "to": "galpon-salon-eventos",
+      "toTitle": "Un galpón de {{zone.nombre}} convertido en salón de fiestas",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "inspector-coimero",
+      "fromTitle": "Un inspector que pide plata en {{zone.nombre}}",
+      "option": "cubrir",
+      "optionLabel": "Cubrirlo: pasarlo a otra área",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 2,
+      "chance": 0.4,
+      "latente": 0.03
+    },
+    {
+      "from": "inspector-coimero",
+      "fromTitle": "Un inspector que pide plata en {{zone.nombre}}",
+      "option": "compartir",
+      "optionLabel": "Que siga, pero que «comparta»",
+      "to": "escandalo-coima",
+      "toTitle": "Sale a la luz la coima",
+      "inMonths": 2,
+      "chance": 0.55,
+      "latente": 0.03
+    }
+  ],
+  "amenazas": [
+    "amenaza-renuncia",
+    "amenaza-relleno-1",
+    "amenaza-relleno-2",
+    "amenaza-relleno-colapso",
+    "amenaza-cuenca-1",
+    "amenaza-cuenca-2",
+    "amenaza-cuenca-colapso",
+    "amenaza-deuda-1",
+    "amenaza-deuda-2",
+    "amenaza-deuda-colapso",
+    "amenaza-dengue-1",
+    "amenaza-dengue-2",
+    "amenaza-dengue-colapso"
+  ],
+  "oposicion": [
+    "oposicion-denuncia",
+    "oposicion-protesta",
+    "oposicion-concejo",
+    "oposicion-video-redes",
+    "oposicion-diario-grande",
+    "oposicion-pedido-informes",
+    "oposicion-ollas",
+    "oposicion-tienta-referente",
+    "oposicion-asamblea",
+    "oposicion-interpelacion",
+    "oposicion-traba-ordenanza",
+    "oposicion-denuncia-penal"
+  ],
+  "catastrofes": [
+    "catastrofe-temporal",
+    "catastrofe-sudestada",
+    "catastrofe-sudestada-pico",
+    "catastrofe-tormenta",
+    "catastrofe-calor",
+    "catastrofe-dengue",
+    "catastrofe-incendio",
+    "catastrofe-marcha-jubilados",
+    "catastrofe-piquete",
+    "catastrofe-marcha-estudiantes",
+    "catastrofe-piquete-vuelve",
+    "catastrofe-marcha-sigue"
+  ]
+}

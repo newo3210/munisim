@@ -1,0 +1,1 @@
+{_nota:s9,cargo:r9,intendente:l9,pedidos:c9,municipio:d9,evaluacion:u9,candidatura:p9,derrotas:m9,epilogoIntendente:h9,reunion:b9,ciudad:f9}

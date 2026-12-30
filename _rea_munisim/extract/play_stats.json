@@ -1,0 +1,579 @@
+{
+  "bySec": {
+    "hacienda": 34,
+    "obras": 53,
+    "seguridad": 27,
+    "desarrolloSocial": 19,
+    "saludEducacion": 14,
+    "$subject": 5,
+    "(sin secretaria)": 8
+  },
+  "derivadosList": [
+    {
+      "from": "deficit-proveedores",
+      "evento": "corte-servicios",
+      "dias": 6,
+      "si": "pendiente"
+    },
+    {
+      "from": "bache-avenida",
+      "evento": "protesta-bache",
+      "dias": 3,
+      "si": "pendiente"
+    },
+    {
+      "from": "bache-avenida",
+      "evento": "bache-reclamo",
+      "dias": 20,
+      "si": "opcion:licitacion"
+    },
+    {
+      "from": "protesta-bache",
+      "evento": "nota-diario",
+      "dias": 7,
+      "si": "pendiente"
+    },
+    {
+      "from": "paro-recoleccion",
+      "evento": "basura-acumulada",
+      "dias": 4,
+      "si": "pendiente"
+    },
+    {
+      "from": "robos-barrio",
+      "evento": "marcha-inseguridad",
+      "dias": 4,
+      "si": "pendiente"
+    },
+    {
+      "from": "marcha-inseguridad",
+      "evento": "nota-diario",
+      "dias": 5,
+      "si": "pendiente"
+    },
+    {
+      "from": "comedor-fondos",
+      "evento": "corte-ruta-organizaciones",
+      "dias": 6,
+      "si": "pendiente"
+    },
+    {
+      "from": "corte-agua",
+      "evento": "protesta-agua",
+      "dias": 2,
+      "si": "pendiente"
+    },
+    {
+      "from": "protesta-agua",
+      "evento": "nota-diario",
+      "dias": 4,
+      "si": "pendiente"
+    },
+    {
+      "from": "luminarias-apagadas",
+      "evento": "robos-barrio",
+      "dias": 5,
+      "si": "pendiente"
+    },
+    {
+      "from": "guardia-colapsada",
+      "evento": "nota-diario",
+      "dias": 4,
+      "si": "pendiente"
+    },
+    {
+      "from": "denuncia-corrupcion",
+      "evento": "nota-diario",
+      "dias": 5,
+      "si": "pendiente"
+    },
+    {
+      "from": "queja-secretario",
+      "evento": "amenaza-renuncia",
+      "dias": 7,
+      "si": "pendiente"
+    },
+    {
+      "from": "incendio-terreno",
+      "evento": "nota-diario",
+      "dias": 4,
+      "si": "cajoneado"
+    },
+    {
+      "from": "historia-inunda-1",
+      "evento": "historia-inunda-2",
+      "dias": 30,
+      "si": "opcion:sumideros"
+    },
+    {
+      "from": "historia-inunda-1",
+      "evento": "historia-inunda-2",
+      "dias": 20,
+      "si": "opcion:excusa"
+    },
+    {
+      "from": "historia-inunda-2",
+      "evento": "historia-inunda-3",
+      "dias": 25,
+      "si": "opcion:ayuda"
+    },
+    {
+      "from": "historia-inunda-2",
+      "evento": "historia-inunda-3",
+      "dias": 15,
+      "si": "opcion:esperar"
+    },
+    {
+      "from": "historia-plaza-1",
+      "evento": "historia-plaza-2",
+      "dias": 30,
+      "si": "opcion:luces"
+    },
+    {
+      "from": "historia-plaza-1",
+      "evento": "historia-plaza-2",
+      "dias": 30,
+      "si": "opcion:patrulla"
+    },
+    {
+      "from": "historia-plaza-2",
+      "evento": "historia-plaza-3",
+      "dias": 30,
+      "si": "opcion:jornada"
+    },
+    {
+      "from": "historia-club-1",
+      "evento": "historia-club-2",
+      "dias": 35,
+      "si": "opcion:subsidio"
+    },
+    {
+      "from": "historia-club-1",
+      "evento": "historia-club-2",
+      "dias": 35,
+      "si": "opcion:convenio"
+    },
+    {
+      "from": "historia-club-1",
+      "evento": "historia-club-cierra",
+      "dias": 20,
+      "si": "opcion:no"
+    },
+    {
+      "from": "historia-club-cierra",
+      "evento": "historia-club-2",
+      "dias": 30,
+      "si": "opcion:rescate"
+    },
+    {
+      "from": "catastrofe-sudestada",
+      "evento": "catastrofe-sudestada-pico",
+      "dias": 2,
+      "si": "opcion:esperar"
+    },
+    {
+      "from": "catastrofe-sudestada",
+      "evento": "catastrofe-sudestada-pico",
+      "dias": 2,
+      "si": "opcion:avisar"
+    },
+    {
+      "from": "basural-baldio",
+      "evento": "plaga-basural",
+      "dias": 25,
+      "si": "pendiente"
+    },
+    {
+      "from": "basural-baldio",
+      "evento": "incendio-terreno",
+      "dias": 15,
+      "si": "cajoneado"
+    },
+    {
+      "from": "sueldos-atrasados",
+      "evento": "paro-recoleccion",
+      "dias": 5,
+      "si": "pendiente"
+    },
+    {
+      "from": "gremio-asamblea",
+      "evento": "basura-acumulada",
+      "dias": 7,
+      "si": "pendiente"
+    },
+    {
+      "from": "gremio-paro-recortes",
+      "evento": "basura-acumulada",
+      "dias": 4,
+      "si": "pendiente"
+    },
+    {
+      "from": "dilema-paro-municipal",
+      "evento": "basura-acumulada",
+      "dias": 5,
+      "si": "pendiente"
+    }
+  ],
+  "followList": [
+    {
+      "from": "nota-diario",
+      "option": "pauta",
+      "to": "escandalo-pauta",
+      "inMonths": 3,
+      "chance": 0.3,
+      "latente": 0.03
+    },
+    {
+      "from": "puntero-favor",
+      "option": "dar",
+      "to": "escandalo-planes",
+      "inMonths": 3,
+      "chance": 0.45,
+      "latente": 0.03
+    },
+    {
+      "from": "medio-ataca",
+      "option": "pauta",
+      "to": "escandalo-pauta",
+      "inMonths": 2,
+      "chance": 0.4,
+      "latente": 0.03
+    },
+    {
+      "from": "pedido-coima",
+      "option": "aceptar",
+      "to": "escandalo-coima",
+      "inMonths": 2,
+      "chance": 0.5,
+      "latente": 0.03
+    },
+    {
+      "from": "empresario-licitacion",
+      "option": "darsela",
+      "to": "escandalo-coima",
+      "inMonths": 4,
+      "chance": 0.5,
+      "latente": 0.03
+    },
+    {
+      "from": "vereda-raices",
+      "option": "frentista",
+      "to": "vereda-raices",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "cuidacoches",
+      "option": "operativo",
+      "to": "cuidacoches",
+      "inMonths": 2,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "fabrica-olores",
+      "option": "inspeccion",
+      "to": "fabrica-olores",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "pibes-plaza",
+      "option": "guardia",
+      "to": "pibes-plaza",
+      "inMonths": 2,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "centro-jubilados",
+      "option": "pagar",
+      "to": "centro-jubilados",
+      "inMonths": 3,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "denuncia-acoso",
+      "option": "mover",
+      "to": "medio-ataca",
+      "inMonths": 2,
+      "chance": 0.7,
+      "latente": null
+    },
+    {
+      "from": "dilema-paritaria",
+      "option": "bono",
+      "to": "dilema-paro-municipal",
+      "inMonths": 2,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "dilema-fondo-provincial",
+      "option": "caps",
+      "to": "reclamo-escuela",
+      "inMonths": 2,
+      "chance": 0.7,
+      "latente": null
+    },
+    {
+      "from": "dilema-fondo-provincial",
+      "option": "escuela",
+      "to": "guardia-colapsada",
+      "inMonths": 2,
+      "chance": 0.7,
+      "latente": null
+    },
+    {
+      "from": "dilema-recorte-transferencias",
+      "option": "obras",
+      "to": "bache-avenida",
+      "inMonths": 2,
+      "chance": 0.8,
+      "latente": null
+    },
+    {
+      "from": "dilema-recorte-transferencias",
+      "option": "social",
+      "to": "comedor-fondos",
+      "inMonths": 1,
+      "chance": 0.8,
+      "latente": null
+    },
+    {
+      "from": "dilema-guardia-o-comedores",
+      "option": "salud",
+      "to": "comedor-fondos",
+      "inMonths": 1,
+      "chance": 0.8,
+      "latente": null
+    },
+    {
+      "from": "dilema-guardia-o-comedores",
+      "option": "comedores",
+      "to": "guardia-colapsada",
+      "inMonths": 2,
+      "chance": 0.8,
+      "latente": null
+    },
+    {
+      "from": "dilema-hipermercado",
+      "option": "habilitar",
+      "to": "dilema-comercios-cierran",
+      "inMonths": 4,
+      "chance": 0.75,
+      "latente": null
+    },
+    {
+      "from": "dilema-relleno-sanitario",
+      "option": "separar",
+      "to": "microbasural",
+      "inMonths": 1,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "dilema-linea-colectivo",
+      "option": "recortar",
+      "to": "asamblea-vecinos",
+      "inMonths": 1,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "local-concejal",
+      "option": "plazo",
+      "to": "medio-ataca",
+      "inMonths": 2,
+      "chance": 0.3,
+      "latente": null
+    },
+    {
+      "from": "local-concejal",
+      "option": "archivar",
+      "to": "medio-ataca",
+      "inMonths": 2,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "mesas-vereda",
+      "option": "dejar",
+      "to": "rampas-esquinas",
+      "inMonths": 2,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "loteo-irregular",
+      "option": "mirar",
+      "to": "inundacion",
+      "inMonths": 4,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-marcha-jubilados",
+      "option": "policia",
+      "to": "represion-video",
+      "inMonths": 1,
+      "chance": 0.6,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-piquete",
+      "option": "dejar",
+      "to": "catastrofe-piquete-vuelve",
+      "inMonths": 1,
+      "chance": 0.45,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-piquete",
+      "option": "policia",
+      "to": "represion-video",
+      "inMonths": 1,
+      "chance": 0.3,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-marcha-estudiantes",
+      "option": "policia",
+      "to": "represion-video",
+      "inMonths": 1,
+      "chance": 0.7,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-piquete-vuelve",
+      "option": "policia",
+      "to": "represion-video",
+      "inMonths": 1,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "catastrofe-marcha-sigue",
+      "option": "policia",
+      "to": "represion-video",
+      "inMonths": 1,
+      "chance": 0.5,
+      "latente": null
+    },
+    {
+      "from": "barrio-cerrado-faltas",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": 0.03
+    },
+    {
+      "from": "boliche-sobrecupo",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "inMonths": 2,
+      "chance": 0.5,
+      "latente": 0.03
+    },
+    {
+      "from": "boliche-sobrecupo",
+      "option": "intimar",
+      "to": "boliche-sobrecupo",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "zanja-empresa-servicios",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "inMonths": 3,
+      "chance": 0.35,
+      "latente": 0.03
+    },
+    {
+      "from": "bromatologia-supermercado",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "inMonths": 2,
+      "chance": 0.45,
+      "latente": 0.03
+    },
+    {
+      "from": "oferta-regularizacion",
+      "option": "si",
+      "to": "obra-sin-permiso",
+      "inMonths": 4,
+      "chance": 0.3,
+      "latente": null
+    },
+    {
+      "from": "edificio-pisos-de-mas",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": 0.03
+    },
+    {
+      "from": "edificio-pisos-de-mas",
+      "option": "arreglar",
+      "to": "edificio-grietas",
+      "inMonths": 8,
+      "chance": 0.3,
+      "latente": null
+    },
+    {
+      "from": "casona-demolida",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "inMonths": 3,
+      "chance": 0.45,
+      "latente": 0.03
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "inMonths": 2,
+      "chance": 0.35,
+      "latente": 0.03
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "option": "arreglar",
+      "to": "galpon-incendio",
+      "inMonths": 5,
+      "chance": 0.35,
+      "latente": null
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "option": "plazo",
+      "to": "galpon-salon-eventos",
+      "inMonths": 3,
+      "chance": 0.4,
+      "latente": null
+    },
+    {
+      "from": "inspector-coimero",
+      "option": "cubrir",
+      "to": "escandalo-coima",
+      "inMonths": 2,
+      "chance": 0.4,
+      "latente": 0.03
+    },
+    {
+      "from": "inspector-coimero",
+      "option": "compartir",
+      "to": "escandalo-coima",
+      "inMonths": 2,
+      "chance": 0.55,
+      "latente": 0.03
+    }
+  ]
+}

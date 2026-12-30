@@ -1,0 +1,142 @@
+mes=13 rawNow=56.9 ap=72.2 ct=58.1 op=71 caja=6901.1 inc=13129.8 net=1355.8 salud=63.1 enc=62.9 ele=56.9 am=14 calles=49.8 luz=21.1 bas=0 fondo=53.5 fondoCt=59.3
+mes=14 rawNow=61.8 ap=79 ct=63.5 op=69.8 caja=7553.6 inc=13565.8 net=1606.1 salud=63.9 enc=67.8 ele=61.8 am=13.4 calles=51.3 luz=21.1 bas=0 fondo=53.2 fondoCt=59.3
+mes=15 rawNow=62.7 ap=77.7 ct=65 op=66.6 caja=9236.8 inc=13761.6 net=1531.5 salud=66.8 enc=68.7 ele=62.7 am=12.8 calles=52.9 luz=21.1 bas=0 fondo=54.3 fondoCt=61
+mes=16 rawNow=61.7 ap=76.4 ct=63.5 op=67.4 caja=10067.6 inc=14323.7 net=1975 salud=67.6 enc=67.7 ele=61.7 am=12.2 calles=54.5 luz=21.1 bas=0 fondo=53.1 fondoCt=61
+mes=17 rawNow=67.9 ap=79.7 ct=68.2 op=52.3 caja=11496.1 inc=14722.7 net=2178 salud=69.5 enc=73.9 ele=67.9 am=11.6 calles=56.2 luz=21.1 bas=0 fondo=53.4 fondoCt=62.4
+mes=18 rawNow=67.2 ap=75.1 ct=70.2 op=51.2 caja=13812.2 inc=14886 net=2102.9 salud=73.2 enc=73.2 ele=67.2 am=11 calles=57.9 luz=21.1 bas=0 fondo=53 fondoCt=62.4
+mes=19 rawNow=74.9 ap=81.5 ct=76.3 op=36.1 caja=14919.4 inc=15375.8 net=2032.2 salud=74.3 enc=80.9 ele=74.9 am=10.4 calles=59.5 luz=21.1 bas=0 fondo=53.5 fondoCt=63
+mes=20 rawNow=74.9 ap=80.5 ct=76.4 op=35 caja=16019.6 inc=15601.5 net=2093 salud=75.7 enc=80.9 ele=74.9 am=9.8 calles=61.2 luz=21.1 bas=0 fondo=53.7 fondoCt=63
+mes=21 rawNow=76.2 ap=80.7 ct=76.5 op=30.9 caja=17130.2 inc=15846.4 net=2058.1 salud=77 enc=82.2 ele=76.2 am=0 calles=62.8 luz=21.1 bas=0 fondo=53.3 fondoCt=63.4
+mes=22 rawNow=75.7 ap=79.2 ct=78.2 op=31.8 caja=17434.9 inc=16612.4 net=2562.1 salud=76.2 enc=81.7 ele=75.7 am=0 calles=64.3 luz=21.1 bas=0 fondo=54.3 fondoCt=63.4
+mes=23 rawNow=77 ap=79.2 ct=81.4 op=30.7 caja=19023.2 inc=16935.6 net=2661.2 salud=78.1 enc=83 ele=77 am=0 calles=66.1 luz=21.1 bas=0 fondo=54.3 fondoCt=63.6
+mes=24 rawNow=75.7 ap=81.5 ct=81.9 op=46.5 caja=21760.2 inc=17266.9 net=2097.8 salud=81.5 enc=81.7 ele=75.7 am=0 calles=67.9 luz=21.1 bas=0 fondo=54.9 fondoCt=63.6
+mes=25 rawNow=75.1 ap=80.2 ct=80.6 op=45.3 caja=22417.8 inc=17448.3 net=1840.3 salud=82.1 enc=81.1 ele=75.1 am=0 calles=69.2 luz=21.1 bas=0 fondo=55.8 fondoCt=63.6
+mes=26 rawNow=78 ap=82 ct=88.3 op=46.1 caja=23713.4 inc=17975.3 net=2116.1 salud=83 enc=84 ele=78 am=0 calles=70.8 luz=21.1 bas=0 fondo=55.1 fondoCt=63.6
+mes=27 rawNow=78.5 ap=82.7 ct=86.3 op=44.8 caja=25991.1 inc=18183.7 net=2023.2 salud=85.7 enc=84.5 ele=78.5 am=0 calles=72.7 luz=21.1 bas=0 fondo=54.3 fondoCt=63.6
+mes=28 rawNow=76.7 ap=80.2 ct=84.4 op=45.6 caja=27099 inc=18875.3 net=2302.8 salud=85.9 enc=82.7 ele=76.7 am=0 calles=73.8 luz=21.1 bas=0 fondo=54.9 fondoCt=63.6
+mes=29 rawNow=76.1 ap=76.3 ct=87.2 op=44.4 caja=28018.2 inc=19138.3 net=2307.4 salud=86.6 enc=82.1 ele=76.1 am=0 calles=75.1 luz=21.1 bas=0 fondo=54.7 fondoCt=63.6
+mes=30 rawNow=77.4 ap=77.6 ct=88.8 op=45.1 caja=30555.8 inc=19498.5 net=2323.9 salud=89.2 enc=83.4 ele=77.4 am=0 calles=76.7 luz=21.1 bas=0 fondo=54 fondoCt=63.6
+mes=31 rawNow=75.6 ap=74.2 ct=85.7 op=44 caja=32165 inc=19617.1 net=2108.6 salud=91 enc=81.6 ele=75.6 am=0 calles=77.9 luz=21.1 bas=0 fondo=54.2 fondoCt=63.2
+mes=32 rawNow=73.1 ap=69.3 ct=84.8 op=44.9 caja=32980.6 inc=19759.2 net=1948.4 salud=91.7 enc=79.1 ele=73.1 am=0 calles=79.2 luz=21.1 bas=0 fondo=55.7 fondoCt=63.2
+mes=33 rawNow=72.9 ap=69.4 ct=82.2 op=43.8 caja=34231.1 inc=19979.8 net=1830.7 salud=92.8 enc=78.9 ele=72.9 am=0 calles=80.5 luz=21.1 bas=0 fondo=56.6 fondoCt=63.6
+mes=34 rawNow=78.3 ap=74.2 ct=84.1 op=44.6 caja=35618.7 inc=21085.6 net=2583.7 salud=92.2 enc=84.3 ele=78.3 am=0 calles=81.7 luz=21.1 bas=0 fondo=57 fondoCt=63.6
+mes=35 rawNow=82 ap=80.4 ct=84.2 op=40.5 caja=36964.5 inc=21570.2 net=2726.9 salud=92.8 enc=85 ele=82 am=0 calles=83.3 luz=21.1 bas=0 fondo=56.7 fondoCt=63.6
+mes=36 rawNow=83.7 ap=76.8 ct=84.3 op=26.4 caja=39436.4 inc=21781 net=2576.6 salud=95.3 enc=85 ele=83.7 am=0 calles=84.6 luz=21.1 bas=0 fondo=57.1 fondoCt=63.6
+mes=37 rawNow=76.7 ap=63.1 ct=79.1 op=25.2 caja=40375.4 inc=21515.7 net=1935.8 salud=96.9 enc=82.7 ele=76.7 am=0 calles=85.7 luz=21.1 bas=0 fondo=57.2 fondoCt=63.2
+mes=38 rawNow=79.9 ap=71.3 ct=77.9 op=26.1 caja=41428.2 inc=22057.2 net=2161.7 salud=97 enc=85 ele=79.9 am=0 calles=87 luz=21.1 bas=0 fondo=55.4 fondoCt=61.8
+mes=39 rawNow=78.9 ap=70.6 ct=73.4 op=24.9 caja=43534.7 inc=22214.8 net=1884.1 salud=99 enc=84.9 ele=78.9 am=0 calles=88.3 luz=21.1 bas=0 fondo=55.7 fondoCt=62.2
+mes=40 rawNow=80.2 ap=75.5 ct=73.5 op=28.8 caja=44806.3 inc=23403.6 net=2485.4 salud=97.9 enc=85 ele=80.2 am=0 calles=89.4 luz=21.1 bas=0 fondo=55.9 fondoCt=62.2
+mes=41 rawNow=82.3 ap=78.1 ct=73.9 op=24.6 caja=45768.7 inc=23832.8 net=2627.4 salud=98 enc=85 ele=82.3 am=0 calles=90.5 luz=21.1 bas=0 fondo=56 fondoCt=62.6
+mes=42 rawNow=83.6 ap=81.6 ct=72.3 op=25.5 caja=48335.2 inc=24247.1 net=2457.2 salud=99.8 enc=85 ele=83.6 am=0 calles=91.7 luz=21.1 bas=0 fondo=55.7 fondoCt=62.6
+mes=43 rawNow=87.4 ap=84.1 ct=81.7 op=24.3 caja=49200.1 inc=25052.9 net=2813.3 salud=99.1 enc=85 ele=85 am=0 calles=92.4 luz=21.1 bas=0 fondo=56.5 fondoCt=63.1
+mes=44 rawNow=82 ap=76.2 ct=75.1 op=25.2 caja=49483 inc=24886.9 net=2297.6 salud=99.7 enc=85 ele=82 am=0 calles=93.8 luz=21.1 bas=0 fondo=57.2 fondoCt=63.1
+mes=45 rawNow=85.1 ap=81.4 ct=77 op=24 caja=51948.7 inc=25531.5 net=2503.1 salud=100 enc=85 ele=85 am=0 calles=94.9 luz=21.1 bas=0 fondo=56.4 fondoCt=63.1
+mes=46 rawNow=87.4 ap=81.6 ct=85.8 op=24.8 caja=55339.2 inc=27077.1 net=4147.5 salud=100 enc=85 ele=85 am=0 calles=95.8 luz=21.1 bas=0 fondo=55.9 fondoCt=63.1
+mes=47 rawNow=92.4 ap=85.4 ct=95.6 op=21.7 caja=58559.6 inc=28057.9 net=4752.8 salud=100 enc=85 ele=85 am=0 calles=96.5 luz=21.1 bas=0 fondo=55.3 fondoCt=63.7
+mes=48 rawNow=91.3 ap=86.7 ct=93.9 op=22.5 caja=63928.1 inc=28418.1 net=4670.1 salud=100 enc=85 ele=85 am=0 calles=97.2 luz=21.1 bas=1 fondo=56.3 fondoCt=63.7
+[m12 d12] D: Te ofrecen un préstamo -> No endeudarse
+[m15 d29] 🎯 Cumpliste la meta del trimestre: Proyectar.
+[m15 d1] Q2.1 Proyectar true {"monto":434022456,"fondo":"Fondo de Fortalecimiento Fiscal Municipal","gobierno":"Gobierno provincial (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m15 d15] D: Recortan los fondos que te mandan -> Recortar en Desarrollo Social
+[m16 d5] 🚨 Brote de dengue en Ituzaingó Sur
+[m18 d31] 🎯 Cumpliste la meta del trimestre: La primera grande.
+[m18 d1] Q2.2 La primera grande true {"monto":550372951,"fondo":"ATN (Aportes del Tesoro Nacional)","gobierno":"Gobierno nacional (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m18 d9] D: Sube lo que cuesta enterrar la basura -> Pagar la tarifa nueva
+[m20 d10] D: Los proveedores cortan el crédito -> Plan de pagos a proveedores
+[m20 d19] 🚨 Incendio de pastizales en Ituzaingó Norte
+[m21 d31] 🎯 Cumpliste la meta del trimestre: Inaugurar.
+[m21 d1] Q2.3 Inaugurar true {"monto":600744270,"fondo":"Fondo de Fortalecimiento Fiscal Municipal","gobierno":"Gobierno provincial (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m21 d15] D: Paritaria de los municipales -> Un bono por única vez
+[m22 d1] 🤝 Cumpliste lo que prometiste en Ituzaingó Norte: la obra de desagües pluviales.
+[m23 d1] D: Paro de municipales -> Darles el aumento
+[m23 d13] 🚨 Incendio de pastizales en Villa Gobernador Udaondo
+[m24 d30] 🎯 Cumpliste la meta del trimestre: Plan de obras.
+[m24 d30] 📅 Empieza el año 3: Sobrevivir la campaña mediática. La oposición sale con todo a los medios: aguantá la imagen y cuidá la rosca.
+[m24 d30] 🗳️ Legislativas: 81,7 % de los votos. Ganaste 8 de 10 bancas.
+[m24 d1] LEG {"votos":81.7,"rival":18.3,"renovadas":10,"ganadas":8,"antes":13,"despues":14,"mayoria":11}
+[m24 d1] Q2.4 Plan de obras true {"monto":839223290,"fondo":"ATN (Aportes del Tesoro Nacional)","gobierno":"Gobierno nacional (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m24 d11] D: Patrulleros o luces -> Más patrulleros
+[m27 d28] 🎯 Cumpliste la meta del trimestre: Aguantar.
+[m27 d1] Q3.1 Aguantar true {"monto":605007505,"fondo":"ATN (Aportes del Tesoro Nacional)","gobierno":"Gobierno nacional (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m27 d10] D: Un desarrollador quiere el predio del club -> Que el municipio le compre el predio al club
+[m30 d31] 🎯 Cumpliste la meta del trimestre: Ganar la calle.
+[m30 d1] Q3.2 Ganar la calle true {"monto":648724434,"fondo":"Fondo de Fortalecimiento Fiscal Municipal","gobierno":"Gobierno provincial (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m30 d10] D: Un hipermercado en Ituzaingó Norte -> Habilitarlo
+[m33 d31] 🎯 Cumpliste la meta del trimestre: Mayoría propia.
+[m33 d1] Q3.3 Mayoría propia true {"monto":781195322,"fondo":"Fondo de Fortalecimiento Fiscal Municipal","gobierno":"Gobierno provincial (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m33 d8] D: La plata de emergencia alcanza para una cosa -> Reforzar los comedores
+[m33 d30] 💸 ¡Lo lograste! La deuda heredada quedó saldada: Ituzaingó paga en fecha.
+[m34 d3] D: Cierran comercios en Villa Gobernador Udaondo -> Bajarles las tasas a los comercios chicos
+[m36 d30] 🎯 Cumpliste la meta del trimestre: Llegar con imagen.
+[m36 d30] 📅 Empieza el año 4: Año electoral. Todo lo que hacés pesa el doble: lo bueno y lo malo. Cuando termina el año, se vota.
+[m36 d1] Q3.4 Llegar con imagen true {"monto":1075393839,"fondo":"ATN (Aportes del Tesoro Nacional)","gobierno":"Gobierno nacional (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m36 d1] 📣 Falta un año para la elección y te quedan promesas sin cumplir: calles sin pozos, luz en todas las cuadras.
+[m36 d13] D: Un fondo para una sola obra -> Un centro de salud
+[m37 d15] D: Claudia Benítez amenaza con renunciar -> Aceptar la renuncia
+[m39 d28] 🎯 Cumpliste la meta del trimestre: Caja para la campaña.
+[m39 d1] Q4.1 Caja para la campaña true {"monto":846462403,"fondo":"Fondo de Fortalecimiento Fiscal Municipal","gobierno":"Gobierno provincial (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m39 d14] D: La línea del barrio deja de pasar -> Subsidiar la línea
+[m42 d31] 🎯 Cumpliste la meta del trimestre: Obras para mostrar.
+[m42 d1] Q4.2 Obras para mostrar true {"monto":893834662,"fondo":"ATN (Aportes del Tesoro Nacional)","gobierno":"Gobierno nacional (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m42 d1] 📣 Arrancó la campaña: faltan 6 meses para votar. Cada cierre de mes vas a ver la encuesta.
+[m42 d18] D: Te ofrecen un préstamo -> No endeudarse
+[m45 d31] 🎯 Cumpliste la meta del trimestre: Sin frentes abiertos.
+[m45 d1] Q4.3 Sin frentes abiertos true {"monto":968453576,"fondo":"Fondo de Fortalecimiento Fiscal Municipal","gobierno":"Gobierno provincial (Peronista)","signo":"peronista","afinidad":"opositor"}
+[m45 d1] D: La plaza de Ituzaingó Sur quedó a oscuras -> Patrullaje municipal de noche
+[m45 d5] D: Una propuesta por lo bajo -> Arreglar con él
+[m45 d6] D: Un canal te apunta -> Hablar con el dueño (pauta)
+[m45 d9] D: Recortan los fondos que te mandan -> Recortar en Obras
+[m46 d1] D: En Ituzaingó Sur piden la plaza entera -> Ahora sí, la puesta en valor
+[m46 d5] D: El salón de fiestas de la familia de un concejal no pasa la inspección -> Que el acta se pierda
+[m46 d6] D: Te llaman para una nota -> Hablar de la gestión
+[m46 d10] D: Intoxicación en un local de comidas de Villa Gobernador Udaondo -> Clausura y operativo en todos los locales de la zona
+[m46 d13] D: Trapitos en el centro de Ituzaingó Sur -> Estacionamiento medido municipal
+[m46 d14] D: Comedor comunitario sin fondos -> Subsidio mensual
+[m46 d16] D: Corte del Acceso Oeste -> Abrir una mesa de diálogo
+[m47 d1] DEBATE {"tema":"debate","zona":"","medio":"tv","mm":41}
+[m47 d1] Q: Buenas noches y bienvenidos al debate. {{opositor}} abrió diciendo que su gestión fue "puro anuncio". ¿Qué le contesta? -> Que salga a la calle: las obras están a la vista.
+[m47 d1] Q: Usted prometió {{promesaRota}} y no lo cumplió. {{opositor}} lo tiene impreso en un cartel. ¿Qué le dice a la gente que le creyó? -> Las circunstancias cambiaron.
+[m47 d1] Q: Muchos decían que {{amenaza}} iba a ser el gran problema de este mandato, y no explotó. ¿Mérito suyo o suerte? -> Fue trabajo de mucha gente, empezando por los vecinos.
+[m47 d1] Q: {{opositor}} promete bajar la tasa municipal un 20 % si gana. ¿Usted qué promete? -> No voy a prometer lo que no se puede cumplir sin cortar servicios.
+[m47 d1] Q: Una última, y es incómoda: hay versiones sobre negocios turbios en su gestión. ¿Pone las manos en el fuego por todo lo que se firmó? -> Sí, por todo.
+[m47 d1] Q: Tiene un minuto para hablarle a los vecinos de {{municipio}}. Mire a cámara. -> Les pido que me juzguen por lo que hice, no por lo que prometo.
+[m47 d1] 🎤 Debate: +4,5 votos según las encuestas.
+[m47 d1] D: Daniel Cáceres te pide una mano -> "Dejámelo a mí, después lo vemos"
+[m47 d4] D: Paro de recolectores -> Dar el aumento
+[m47 d7] D: El club de barrio de Villa Gobernador Udaondo está por cerrar -> Subsidio para pagar las deudas
+[m47 d9] D: Demolieron una casona protegida en Ituzaingó Sur -> Exigir que reconstruya la fachada
+[m48 d30] 🎯 Cumpliste la meta del trimestre: Recta final.
+[m48 d1] Q4.4 Recta final true {"monto":1419674666,"fondo":"ATN (Aportes del Tesoro Nacional)","gobierno":"Gobierno nacional (Peronista)","signo":"peronista","afinidad":"opositor"}
+{
+ "tipo": "eleccion",
+ "gano": true,
+ "titulo": "¡Reelecto! Paliza",
+ "texto": "Ganaste por paliza. Todo el partido habla de vos.",
+ "icono": "🏆",
+ "puntaje": 39790,
+ "desglose": [
+  "Aprobación 87 %: 3480",
+  "Control político 94 %: 1880",
+  "Caja 2,7 meses de gasto: 810",
+  "Obras terminadas 38: 7600",
+  "Obras grandes terminadas 13: 6500",
+  "Reclamos resueltos 251: 5020",
+  "Promesas cumplidas 2: 300",
+  "Promesas rotas 2: -300",
+  "Escándalos 12: -3600",
+  "Metas trimestrales 16: 6400",
+  "Meses gobernados 48: 4800",
+  "Logros 10: 6900"
+ ],
+ "mesesGobernados": 48,
+ "objetivosCumplidos": 16,
+ "reelecciones": 0,
+ "votos": 85,
+ "rival": 15,
+ "margen": 70,
+ "categoria": "Paliza"
+}
+[{"id":"calles","icono":"🛣️","titulo":"Calles sin pozos","detalle":"Llegar a la elección con menos del 4 % de las calles asfaltadas rotas.","cumple":false,"progreso":"97,2 % rotas"},{"id":"basurales","icono":"🧹","titulo":"Ni un basural","detalle":"Que el día de la elección no haya ni un basural en los baldíos del distrito.","cumple":false,"progreso":"1 basurales"},{"id":"luz","icono":"💡","titulo":"Luz en todas las cuadras","detalle":"Menos del 1 % de las cuadras a oscuras el día de la elección.","cumple":false,"progreso":"21,1 % a oscuras"}] {"id":"deuda","nivel":0,"mandato":1,"limite":34,"etapas":[6,20],"etapasHechas":2,"antes":0,"resultado":"superada"} 3 4.5
+epi epilogo(e,o,a){return o.flatMap(n=>{const t=this.cfg.epilogos[n.id];if(!t)return[];const i=n.relacion>=60?"alta":n.relacion<=35?"baja":"media",s=t[i][e?"gano":"perdio"],r={...a,nombre:n.nombre.split(" ")[0]};return[{id:n.id,texto:s.replace(/\{\{(\w+)\}\}/g,(c,d)=>r[d]??c),bien:i!=="baja"}]})}
+{"inaug":44,"pauta":18,"confront":4,"obras":40,"gastoObras":12852.616872,"nego":1,"tasa":75,"entrevistas":12,"entrevistaAp":9.299999999999999,"debate":3} {"lider":"Florencia Gómez","estrategia":"mediatica","fuerza":22.514296558271578,"ultimaConfrontacion":548,"ultimaNegociacion":427} [{"zona":"0641001001","nombre":"Daniel Cáceres","lealtad":80,"opositor":false,"ultimaAtencion":1400},{"zona":"0641001002","nombre":"Graciela Ponce","lealtad":67,"opositor":false,"ultimaAtencion":1400},{"zona":"0641001003","nombre":"Sergio Arias","lealtad":74,"opositor":false,"ultimaAtencion":1400}]
+[{"id":"jefe","nombre":"Florencia Silva","relacion":51.25529920742979,"recuerdos":[{"mes":25,"sobre":"el informe del canal","bien":true},{"mes":28,"sobre":"el paro de recolectores","bien":false},{"mes":32,"sobre":"el informe del canal","bien":false},{"mes":34,"sobre":"los comercios que cerraron","bien":false},{"mes":36,"sobre":"el informe del canal","bien":true},{"mes":39,"sobre":"la línea de colectivo","bien":false},{"mes":41,"sobre":"el informe del canal","bien":false},{"mes":42,"sobre":"el préstamo","bien":true},{"mes":44,"sobre":"el paro de recolectores","bien":false},{"mes":45,"sobre":"el informe del canal","bien":true},{"mes":45,"sobre":"el recorte de fondos","bien":true},{"mes":47,"sobre":"el paro de recolectores","bien":false}]},{"id":"vecina","nombre":"Julieta Vázquez","relacion":50.24322125075337,"recuerdos":[{"mes":9,"sobre":"la línea de colectivo","bien":false},{"mes":15,"sobre":"el recorte de fondos","bien":false},{"mes":21,"sobre":"el incendio","bien":false},{"mes":23,"sobre":"el paro","bien":true},{"mes":24,"sobre":"el incendio","bien":false},{"mes":24,"sobre":"la partida de seguridad","bien":false},{"mes":27,"sobre":"el predio del club","bien":true},{"mes":30,"sobre":"el hipermercado","bien":false},{"mes":33,"sobre":"la plata de emergencia","bien":true},{"mes":36,"sobre":"el fondo para una obra","bien":true},{"mes":39,"sobre":"la línea de colectivo","bien":true},{"mes":45,"sobre":"el recorte de fondos","bien":false}]},{"id":"delegado","relacion":65.4924447718737,"recuerdos":[{"mes":3,"sobre":"el paro de recolectores","bien":false},{"mes":3,"sobre":"la plata de emergencia","bien":false},{"mes":13,"sobre":"el paro de recolectores","bien":true},{"mes":16,"sobre":"el dengue","bien":true},{"mes":18,"sobre":"el paro de recolectores","bien":true},{"mes":18,"sobre":"la basura del relleno","bien":true},{"mes":21,"sobre":"la paritaria","bien":false},{"mes":23,"sobre":"el paro","bien":true},{"mes":28,"sobre":"el paro de recolectores","bien":true},{"mes":33,"sobre":"la plata de emergencia","bien":false},{"mes":44,"sobre":"el paro de recolectores","bien":true},{"mes":47,"sobre":"el paro de recolectores","bien":true}]},{"id":"empresario","nombre":"Marcela Herrera","relacion":30.374433843991287,"recuerdos":[{"mes":18,"sobre":"el paro de recolectores","bien":false},{"mes":22,"sobre":"lo del supermercado","bien":true},{"mes":26,"sobre":"lo del supermercado","bien":true},{"mes":27,"sobre":"el predio del club","bien":false},{"mes":28,"sobre":"el paro de recolectores","bien":false},{"mes":30,"sobre":"el hipermercado","bien":true},{"mes":34,"sobre":"los comercios que cerraron","bien":true},{"mes":42,"sobre":"el préstamo","bien":false},{"mes":44,"sobre":"el paro de recolectores","bien":false},{"mes":45,"sobre":"lo del supermercado","bien":true},{"mes":45,"sobre":"el recorte de fondos","bien":false},{"mes":47,"sobre":"el paro de recolectores","bien":false}]},{"id":"periodista","relacion":26.88276325461419,"recuerdos":[{"mes":11,"sobre":"el informe del canal","bien":true},{"mes":15,"sobre":"el informe del canal","bien":false},{"mes":22,"sobre":"lo del supermercado","bien":false},{"mes":25,"sobre":"el informe del canal","bien":false},{"mes":26,"sobre":"lo del supermercado","bien":false},{"mes":27,"sobre":"el predio del club","bien":true},{"mes":32,"sobre":"el informe del canal","bien":true},{"mes":36,"sobre":"el informe del canal","bien":false},{"mes":36,"sobre":"el fondo para una obra","bien":false},{"mes":41,"sobre":"el informe del canal","bien":true},{"mes":45,"sobre":"lo del supermercado","bien":false},{"mes":45,"sobre":"el informe del canal","bien":false}]},{"id":"opositor","relacion":22.309568992798475,"recuerdos":[{"mes":16,"sobre":"el dengue","bien":false},{"mes":24,"sobre":"la partida de seguridad","bien":true},{"mes":30,"sobre":"el hipermercado","bien":false}]}]

@@ -1,0 +1,17 @@
+{
+  "superada": {
+    "aprobacion": 4,
+    "control": 3,
+    "votos": 3
+  },
+  "media": {
+    "aprobacion": -3,
+    "control": 0,
+    "votos": -1
+  },
+  "desastre": {
+    "aprobacion": -6,
+    "control": -3,
+    "votos": -5
+  }
+}

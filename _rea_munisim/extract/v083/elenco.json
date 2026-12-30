@@ -1,0 +1,583 @@
+{
+  "_nota": "El elenco fijo del mandato (game/Elenco.ts): seis personas con nombre y cara que te acompañan los 4 años. Antes de las decisiones grandes (consejos) dos o tres de ellos te dicen qué harían; si les hacés caso sube su relación con vos (0-100) y si no, baja, y se acuerdan (recuerdos). Al cerrar el mes, los que cambiaron con vos dicen algo (dichos) y la relación tiene efectos chicos (efectos). Deltas, efectos y relaciones iniciales son VALORES DE JUEGO. Textos: {{sobre}} = de qué se acuerdan ('la paritaria'), {{barrio}} = el barrio de la vecina, {{medio}} = el medio de la periodista, {{municipio}}.",
+  "personajes": [
+    {
+      "id": "jefe",
+      "rol": "Jefatura de Gabinete",
+      "relacion": 65,
+      "presentacion": "Tu mano derecha. Conoce cada oficina del palacio y te va a decir lo que no querés escuchar. Cuida la caja y la gobernabilidad."
+    },
+    {
+      "id": "vecina",
+      "rol": "Sociedad de Fomento de {{barrio}}",
+      "relacion": 50,
+      "presentacion": "La conoce todo {{barrio}}. Organiza la olla, junta firmas y sabe antes que nadie qué le pasa al barrio. Si la escuchás, te banca; si no, te escracha."
+    },
+    {
+      "id": "delegado",
+      "rol": "Sindicato de trabajadores {{T.municipales}}",
+      "relacion": 45,
+      "presentacion": "Representa a los trabajadores {{T.municipales}}: recolectores, administrativos, enfermeras de las salitas. Si está con vos hay paz; si no, hay paro."
+    },
+    {
+      "id": "empresario",
+      "rol": "Cámara Empresaria de {{municipio}}",
+      "relacion": 50,
+      "presentacion": "Habla por los comercios, las constructoras y las fábricas de {{municipio}}. Siempre tiene una propuesta, y siempre se acuerda de quién le dijo que no."
+    },
+    {
+      "id": "periodista",
+      "rol": "Periodista de {{medio}}",
+      "relacion": 45,
+      "presentacion": "Hace el programa que escucha todo {{municipio}} a la mañana. No te quiere ni te odia: quiere la nota. En su programa, lo que hagas sale al aire."
+    },
+    {
+      "id": "opositor",
+      "rol": "Líder de la oposición",
+      "relacion": 25,
+      "presentacion": "Perdió la elección por poco y quiere tu sillón. Cada decisión tuya la va a usar: o para pegarte, o para sacarse la foto."
+    }
+  ],
+  "deltas": {
+    "seguir": 9,
+    "ignorar": -9
+  },
+  "_deriva": "Cada mes la relación se acerca esta fracción a la inicial de cada uno (sin hacer nada, con el tiempo se olvidan; los recuerdos quedan).",
+  "deriva": 0.05,
+  "efectos": {
+    "_nota": "Por mes, según (relación − 50) / 50 (de −1 a 1). vecina: aprobación en su barrio; periodista: aprobación en todo el distrito; jefe: control político; opositor: fuerza de la oposición (en contra: si te odia, crece). delegado y empresario: por debajo de 'enojadoDebajo', con esa probabilidad por mes, disparan su reclamo.",
+    "vecina": 0.8,
+    "periodista": 0.4,
+    "jefe": 0.4,
+    "opositor": 0.6,
+    "enojadoDebajo": 25,
+    "probabilidadEnojo": 0.25,
+    "reclamoEnojo": {
+      "delegado": "paro-recoleccion",
+      "empresario": "medio-ataca"
+    }
+  },
+  "_dichos": "Lo que dicen al cerrar el mes los que más cambiaron con vos (bien = les hiciste caso / mal = no).",
+  "dichos": {
+    "jefe": {
+      "bien": [
+        "Con {{sobre}} hicimos lo que había que hacer. Así se gobierna.",
+        "Bien con {{sobre}}. No da foto, pero ordena."
+      ],
+      "mal": [
+        "Con {{sobre}} te equivocaste, y lo vamos a pagar. Te avisé.",
+        "Te lo digo de frente: con {{sobre}} no me escuchaste."
+      ]
+    },
+    "vecina": {
+      "bien": [
+        "En {{barrio}} se habla bien de vos por {{sobre}}. Que siga así.",
+        "Con {{sobre}} cumpliste. Acá eso no se olvida."
+      ],
+      "mal": [
+        "Con {{sobre}} nos diste la espalda. En {{barrio}} tenemos memoria.",
+        "Con {{sobre}} nos dejaste solos. Que no venga a sacarse fotos al barrio."
+      ]
+    },
+    "delegado": {
+      "bien": [
+        "Con {{sobre}} estuviste a la altura. Los compañeros lo valoran.",
+        "Por {{sobre}}, por ahora hay paz. No es poco."
+      ],
+      "mal": [
+        "Con {{sobre}} nos ninguneaste. Los compañeros están calientes.",
+        "Con {{sobre}} no nos escuchaste, y no lo vamos a dejar pasar."
+      ]
+    },
+    "empresario": {
+      "bien": [
+        "Con {{sobre}} diste una señal: en {{municipio}} se puede invertir.",
+        "Con {{sobre}} entendiste cómo funciona esto. Lo tengo en cuenta."
+      ],
+      "mal": [
+        "Con {{sobre}} espantaste a los que invierten. Ojo.",
+        "Con {{sobre}} me dijiste que no. Me lo anoto: todos nos anotamos cosas."
+      ]
+    },
+    "periodista": {
+      "bien": [
+        "Con {{sobre}} jugaste limpio. Se nota al aire.",
+        "Por {{sobre}} te ganaste una buena nota. Gracias por atender."
+      ],
+      "mal": [
+        "Con {{sobre}} hay mucho para preguntar. Y lo voy a preguntar.",
+        "Con {{sobre}} algo no cierra. Mañana lo abrimos en el programa."
+      ]
+    },
+    "opositor": {
+      "bien": [
+        "Hasta un reloj parado da bien la hora: con {{sobre}} acertó.",
+        "Con {{sobre}} hizo lo que veníamos pidiendo. Llegó tarde, pero llegó."
+      ],
+      "mal": [
+        "Con {{sobre}} se mostró de cuerpo entero.",
+        "Con {{sobre}} eligió a los de siempre. Los vecinos van a elegir en las urnas."
+      ]
+    }
+  },
+  "_previo": "Antes de opinar, a veces se acuerdan de una vez anterior (si pasó más de un mes). Los textos usan 'con {{sobre}}' o 'por {{sobre}}' (no 'de': 'de el paro').",
+  "previo": {
+    "bien": [
+      "Con {{sobre}} me hiciste caso y no te fue mal.",
+      "Con {{sobre}} me escuchaste y salió bien."
+    ],
+    "mal": [
+      "Con {{sobre}} no me escuchaste.",
+      "Ya con {{sobre}} hiciste la tuya."
+    ]
+  },
+  "consejos": {
+    "dilema-paritaria": {
+      "sobre": "la paritaria",
+      "voces": [
+        {
+          "quien": "delegado",
+          "opcion": "aumento",
+          "texto": "Los compañeros llegan a fin de mes con lo justo. Si firmás, tenés paz todo el año. Si nos tirás un bono, te paramos el distrito."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "bono",
+          "texto": "Un aumento en el sueldo lo pagás todos los meses hasta el último día del mandato. Un bono se paga una vez. Aguantemos el ruido."
+        }
+      ]
+    },
+    "dilema-paro-municipal": {
+      "sobre": "el paro",
+      "voces": [
+        {
+          "quien": "delegado",
+          "opcion": "ceder",
+          "texto": "Esto se termina cuando firmes. Cada día que pasa, la basura es tuya, no nuestra."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "aguantar",
+          "texto": "Si cedés ahora, cada vez que quieran algo van a parar. Descontá los días y aguantá una semana."
+        },
+        {
+          "quien": "vecina",
+          "opcion": "ceder",
+          "texto": "En {{barrio}} la basura ya llega a la esquina y la salita atiende solo urgencias. Arreglen entre ustedes, pero arreglen ya."
+        }
+      ]
+    },
+    "dilema-fondo-provincial": {
+      "sobre": "el fondo para una obra",
+      "voces": [
+        {
+          "quien": "vecina",
+          "opcion": "caps",
+          "texto": "Las madres hacen cola desde las cinco de la mañana para un turno con el pediatra. La salita primero."
+        },
+        {
+          "quien": "periodista",
+          "opcion": "escuela",
+          "texto": "Tengo a veinte familias que no consiguen vacante. La escuela es la nota de este año, y lo sabés."
+        }
+      ]
+    },
+    "dilema-recorte-transferencias": {
+      "sobre": "el recorte de fondos",
+      "voces": [
+        {
+          "quien": "jefe",
+          "opcion": "obras",
+          "texto": "El bacheo puede esperar unos meses. Un comedor sin mercadería, no. Cortá en Obras."
+        },
+        {
+          "quien": "empresario",
+          "opcion": "social",
+          "texto": "Las calles rotas espantan a los que quieren invertir. Recortá en asistencia, que eso no genera trabajo."
+        },
+        {
+          "quien": "vecina",
+          "opcion": "caja",
+          "texto": "Para eso está la plata de la caja: para cuando las cosas se ponen feas. No cortes nada."
+        }
+      ]
+    },
+    "dilema-guardia-o-comedores": {
+      "sobre": "la plata de emergencia",
+      "voces": [
+        {
+          "quien": "vecina",
+          "opcion": "comedores",
+          "texto": "En la olla de {{barrio}} ya somos el doble que el año pasado. Sin refuerzo no llegamos a diciembre."
+        },
+        {
+          "quien": "delegado",
+          "opcion": "salud",
+          "texto": "Las enfermeras de las salitas atienden sin oxímetro y con una sola guardia. Si llega el invierno así, se nos muere alguien."
+        }
+      ]
+    },
+    "dilema-hipermercado": {
+      "sobre": "el hipermercado",
+      "voces": [
+        {
+          "quien": "empresario",
+          "opcion": "habilitar",
+          "texto": "Trescientos puestos de trabajo no aparecen todos los días. Si decís que no, se van al distrito de al lado."
+        },
+        {
+          "quien": "vecina",
+          "opcion": "rechazar",
+          "texto": "El almacén de la esquina me fía cuando no llego. El hipermercado no le fía a nadie."
+        },
+        {
+          "quien": "opositor",
+          "opcion": "rechazar",
+          "texto": "Si lo habilita, vamos a estar en cada persiana que se baje, con cámara y micrófono."
+        }
+      ]
+    },
+    "dilema-comercios-cierran": {
+      "sobre": "los comercios que cerraron",
+      "voces": [
+        {
+          "quien": "empresario",
+          "opcion": "alivio",
+          "texto": "Los chicos están en la lona. Un año sin tasa y los salvás, y la Cámara te lo devuelve."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "nada",
+          "texto": "No podemos bajarle la tasa a cada uno que le va mal. Hoy son los comercios, mañana es otro."
+        }
+      ]
+    },
+    "dilema-patrulleros-o-luces": {
+      "sobre": "la partida de seguridad",
+      "voces": [
+        {
+          "quien": "opositor",
+          "opcion": "patrulleros",
+          "texto": "Los vecinos quieren ver un patrullero en la esquina, no una lamparita. Si no los compra, se lo vamos a recordar cada vez que roben."
+        },
+        {
+          "quien": "vecina",
+          "opcion": "led",
+          "texto": "Las chicas que vuelven del colegio de noche caminan por cuadras a oscuras. Con luz, el barrio es otro."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "led",
+          "texto": "Los patrulleros hay que mantenerlos todos los meses. La luz se paga una vez y baja la factura."
+        }
+      ]
+    },
+    "dilema-relleno-sanitario": {
+      "sobre": "la basura del relleno",
+      "voces": [
+        {
+          "quien": "jefe",
+          "opcion": "separar",
+          "texto": "Pagar más todos los meses para enterrar lo mismo no tiene sentido. Separar cuesta al principio y después ahorra."
+        },
+        {
+          "quien": "delegado",
+          "opcion": "pagar",
+          "texto": "Separar en origen es más trabajo para los recolectores con los mismos camiones. Si cambiás el sistema, hablemos antes."
+        }
+      ]
+    },
+    "dilema-linea-colectivo": {
+      "sobre": "la línea de colectivo",
+      "voces": [
+        {
+          "quien": "vecina",
+          "opcion": "subsidiar",
+          "texto": "Sin el colectivo, los jubilados no llegan al hospital y los pibes no llegan a la escuela. Bancalo."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "recortar",
+          "texto": "Si subsidiás a una empresa privada, mañana viene la otra línea a pedir lo mismo. Que lo resuelva el que la concesionó."
+        }
+      ]
+    },
+    "dilema-predio-club": {
+      "sobre": "el predio del club",
+      "voces": [
+        {
+          "quien": "empresario",
+          "opcion": "rezonificar",
+          "texto": "Son viviendas nuevas, derechos de construcción y trabajo para dos años. El club está fundido igual."
+        },
+        {
+          "quien": "vecina",
+          "opcion": "salvar",
+          "texto": "En ese club aprendieron a nadar mis hijos y ahora mis nietos. Si se convierte en torres, el barrio pierde su lugar."
+        },
+        {
+          "quien": "periodista",
+          "opcion": "salvar",
+          "texto": "Esto huele a negocio inmobiliario. Si lo empujás, la nota se escribe sola."
+        }
+      ]
+    },
+    "dilema-deuda-provincia": {
+      "sobre": "el préstamo",
+      "voces": [
+        {
+          "quien": "empresario",
+          "opcion": "tomar",
+          "texto": "Con esa plata hacés el doble de obra, y las constructoras de acá tienen trabajo. Tomalo."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "no",
+          "texto": "Las cuotas las vas a pagar en el peor momento, en plena campaña. La caja aguanta sin endeudarnos."
+        }
+      ]
+    },
+    "catastrofe-temporal": {
+      "sobre": "el temporal",
+      "voces": [
+        {
+          "quien": "vecina",
+          "opcion": "operativo",
+          "texto": "Hay viejos en la planta baja con el agua a la rodilla. Mandá a todos, ahora."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "centro",
+          "texto": "Un centro de evacuados resuelve lo urgente sin vaciar la caja. Lo demás, cuando baje el agua."
+        }
+      ]
+    },
+    "catastrofe-sudestada": {
+      "sobre": "la sudestada",
+      "voces": [
+        {
+          "quien": "vecina",
+          "opcion": "preventiva",
+          "texto": "Mejor sacar a la gente de más que contar ahogados. La ribera ya sabe cómo es esto."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "esperar",
+          "texto": "Evacuar a todos cuesta una fortuna y a veces el agua no sube. Cuadrillas listas y esperamos el pico."
+        }
+      ]
+    },
+    "catastrofe-sudestada-pico": {
+      "sobre": "la crecida",
+      "voces": [
+        {
+          "quien": "vecina",
+          "opcion": "asistencia",
+          "texto": "Necesitan colchones, comida y alguien que les diga que no están solos. Ya."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "botes",
+          "texto": "Primero sacamos a la gente; la asistencia viene después, cuando sepamos qué perdió cada uno."
+        }
+      ]
+    },
+    "catastrofe-tormenta": {
+      "sobre": "la tormenta",
+      "voces": [
+        {
+          "quien": "delegado",
+          "opcion": "cuadrillas",
+          "texto": "Mis muchachos están listos para salir con las motosierras. Danos la orden y despejamos todo."
+        },
+        {
+          "quien": "vecina",
+          "opcion": "chapas",
+          "texto": "Hay familias que se quedaron sin techo y va a seguir lloviendo. Chapas y nylon primero."
+        }
+      ]
+    },
+    "catastrofe-calor": {
+      "sobre": "los cortes de luz",
+      "voces": [
+        {
+          "quien": "vecina",
+          "opcion": "asistencia",
+          "texto": "Doña Rosa tiene 84 años y está sola sin ventilador. Que alguien vaya a golpear puertas."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "reclamar",
+          "texto": "La luz es de la distribuidora. Si ponemos generadores, la próxima vez nos lo piden a nosotros."
+        },
+        {
+          "quien": "periodista",
+          "opcion": "asistencia",
+          "texto": "Tengo audios de vecinos llorando. Si mañana no hay nadie del municipio en el barrio, esto es la apertura."
+        }
+      ]
+    },
+    "catastrofe-dengue": {
+      "sobre": "el dengue",
+      "voces": [
+        {
+          "quien": "delegado",
+          "opcion": "descacharrado",
+          "texto": "Las promotoras de salud conocen cada casa. Mandalas puerta por puerta: es lo único que funciona."
+        },
+        {
+          "quien": "opositor",
+          "opcion": "fumigar",
+          "texto": "La gente quiere ver la máquina fumigando en la calle. Si no fumiga, vamos a decir que no hace nada."
+        }
+      ]
+    },
+    "catastrofe-incendio": {
+      "sobre": "el incendio",
+      "voces": [
+        {
+          "quien": "vecina",
+          "opcion": "apoyo",
+          "texto": "El humo ya entra a las casas y hay chicos con asma. Saquen a la gente primero."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "desmalezar",
+          "texto": "Ese baldío se prende todos los veranos. Apaguémoslo y cerquémoslo, así no volvemos a esto."
+        }
+      ]
+    },
+    "paro-recoleccion": {
+      "sobre": "el paro de recolectores",
+      "voces": [
+        {
+          "quien": "delegado",
+          "opcion": "aumento",
+          "texto": "Se levanta hoy si firmás. Los muchachos levantan la basura de todos con lo que cobran."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "negociar",
+          "texto": "En cuotas. Que vuelvan a trabajar y que la caja respire."
+        },
+        {
+          "quien": "empresario",
+          "opcion": "resistir",
+          "texto": "Hay empresas que recolectan más barato y sin paros. Es el momento de probar."
+        }
+      ]
+    },
+    "sueldos-atrasados": {
+      "sobre": "los sueldos atrasados",
+      "voces": [
+        {
+          "quien": "delegado",
+          "opcion": "adelanto",
+          "texto": "Los sueldos se pagan completos y en fecha. Pedí la plata a quien sea, pero pagá."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "cuotas",
+          "texto": "Un adelanto con intereses nos deja peor en tres meses. Pagá en dos veces y explicalo."
+        }
+      ]
+    },
+    "denuncia-corrupcion": {
+      "sobre": "la denuncia por sobreprecios",
+      "voces": [
+        {
+          "quien": "periodista",
+          "opcion": "renuncia",
+          "texto": "Tengo las facturas. Si lo bancás, mañana la pregunta es para vos."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "respaldo",
+          "texto": "Si cada vez que publican algo echamos a alguien, en un año no queda nadie. Esperemos a ver qué hay."
+        }
+      ]
+    },
+    "pedido-coima": {
+      "sobre": "lo del supermercado",
+      "voces": [
+        {
+          "quien": "empresario",
+          "opcion": "aceptar",
+          "texto": "Así se mueven las cosas acá. Todos lo hacen, nadie se entera y el trámite sale."
+        },
+        {
+          "quien": "periodista",
+          "opcion": "denunciar",
+          "texto": "Si es verdad lo que me cuentan, denuncialo vos antes de que lo cuente yo."
+        }
+      ]
+    },
+    "empresario-campana": {
+      "sobre": "la ayuda para la campaña",
+      "voces": [
+        {
+          "quien": "empresario",
+          "opcion": "aceptar",
+          "texto": "Es un amigo de la casa. Quiere que a {{municipio}} le vaya bien, nada más."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "rechazar",
+          "texto": "Nadie regala quinientos millones. Esa plata la vas a devolver con intereses."
+        }
+      ]
+    },
+    "empresario-licitacion": {
+      "sobre": "la licitación de la basura",
+      "voces": [
+        {
+          "quien": "empresario",
+          "opcion": "darsela",
+          "texto": "La palabra se cumple. Si no, nadie en esta ciudad va a volver a confiar en vos."
+        },
+        {
+          "quien": "periodista",
+          "opcion": "negar",
+          "texto": "Diez años sin competencia y al doble del precio. Si lo firmás, no voy a hablar de otra cosa."
+        }
+      ]
+    },
+    "medio-ataca": {
+      "sobre": "el informe del canal",
+      "voces": [
+        {
+          "quien": "periodista",
+          "opcion": "desmentir",
+          "texto": "Si tenés los papeles, mostralos. Pagar para que no salga siempre se termina sabiendo."
+        },
+        {
+          "quien": "jefe",
+          "opcion": "pauta",
+          "texto": "Una conferencia lo hace más grande. Un llamado al dueño y esto no sale."
+        }
+      ]
+    }
+  },
+  "_reacciones": "Decisiones sin consejo que igual mueven la relación con alguien (evento_opcion).",
+  "reacciones": {
+    "concejal-cobra-favor_pagar": [
+      {
+        "quien": "periodista",
+        "delta": -6,
+        "sobre": "el contrato de los semáforos"
+      },
+      {
+        "quien": "opositor",
+        "delta": -5,
+        "sobre": "el contrato de los semáforos"
+      }
+    ],
+    "concejal-cobra-favor_negar": [
+      {
+        "quien": "jefe",
+        "delta": 5,
+        "sobre": "el contrato de los semáforos"
+      }
+    ]
+  }
+}

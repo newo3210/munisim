@@ -1,0 +1,1 @@
+{_nota:"inicio y diaInicio solo se usan en partidas guardadas antes de que la asunción fuera el día en que se empieza a jugar.",inicio:{year:2027,month:12},diaInicio:10,mesesMandato:48}

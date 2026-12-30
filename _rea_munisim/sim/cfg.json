@@ -1,0 +1,2188 @@
+{
+ "kinds": {
+  "tasas": {
+   "n": 3,
+   "ex": [
+    {
+     "kind": "tasas",
+     "percent": {
+      "var": "vars.tasasCatchUpPercent"
+     }
+    },
+    {
+     "kind": "tasas",
+     "percent": {
+      "var": "vars.tasasCatchUpPercent",
+      "mul": 0.5
+     }
+    },
+    {
+     "kind": "tasas",
+     "percent": 15
+    }
+   ]
+  },
+  "approval": {
+   "n": 437,
+   "ex": [
+    {
+     "kind": "approval",
+     "delta": -4
+    },
+    {
+     "kind": "approval",
+     "delta": -2
+    },
+    {
+     "kind": "approval",
+     "delta": -3
+    }
+   ]
+  },
+  "politicalControl": {
+   "n": 167,
+   "ex": [
+    {
+     "kind": "politicalControl",
+     "delta": -2
+    },
+    {
+     "kind": "politicalControl",
+     "delta": -1
+    },
+    {
+     "kind": "politicalControl",
+     "delta": -6
+    }
+   ]
+  },
+  "budget": {
+   "n": 205,
+   "ex": [
+    {
+     "kind": "budget",
+     "amount": {
+      "indexed": 1500000000
+     },
+     "reason": "Adelanto de coparticipación",
+     "secretaria": "hacienda"
+    },
+    {
+     "kind": "budget",
+     "amount": {
+      "indexed": -420000000
+     },
+     "reason": "Pago a proveedores",
+     "secretaria": "hacienda"
+    },
+    {
+     "kind": "budget",
+     "amount": {
+      "indexed": -105000000
+     },
+     "reason": "Bacheo de urgencia",
+     "secretaria": "obras"
+    }
+   ]
+  },
+  "allocation": {
+   "n": 36,
+   "ex": [
+    {
+     "kind": "allocation",
+     "secretaria": "obras",
+     "percent": -15
+    },
+    {
+     "kind": "allocation",
+     "secretaria": "obras",
+     "percent": -1
+    },
+    {
+     "kind": "allocation",
+     "secretaria": "saludEducacion",
+     "percent": 3
+    }
+   ]
+  },
+  "followUp": {
+   "n": 46,
+   "ex": [
+    {
+     "kind": "followUp",
+     "templateId": "escandalo-pauta",
+     "inMonths": 3,
+     "chance": 0.3,
+     "latente": 0.03
+    },
+    {
+     "kind": "followUp",
+     "templateId": "escandalo-planes",
+     "inMonths": 3,
+     "chance": 0.45,
+     "latente": 0.03
+    },
+    {
+     "kind": "followUp",
+     "templateId": "escandalo-pauta",
+     "inMonths": 2,
+     "chance": 0.4,
+     "latente": 0.03
+    }
+   ]
+  },
+  "pagoDiferido": {
+   "n": 5,
+   "ex": [
+    {
+     "kind": "pagoDiferido",
+     "amount": {
+      "indexed": -150000000
+     },
+     "meses": 6,
+     "reason": "Acuerdo en cuotas (segunda parte)",
+     "secretaria": "obras"
+    },
+    {
+     "kind": "pagoDiferido",
+     "amount": {
+      "indexed": -860000000
+     },
+     "meses": 3,
+     "reason": "Devolución del adelanto de coparticipación"
+    },
+    {
+     "kind": "pagoDiferido",
+     "amount": {
+      "indexed": -700000000
+     },
+     "meses": 10,
+     "reason": "Préstamo provincial (primera cuota)",
+     "secretaria": "hacienda"
+    }
+   ]
+  },
+  "obra": {
+   "n": 8,
+   "ex": [
+    {
+     "kind": "obra",
+     "tipo": "camaras",
+     "zone": "$zone"
+    },
+    {
+     "kind": "obra",
+     "tipo": "pluviales",
+     "zone": "$zone"
+    },
+    {
+     "kind": "obra",
+     "tipo": "pluviales",
+     "zone": "$zone"
+    }
+   ]
+  },
+  "prevenir": {
+   "n": 22,
+   "ex": [
+    {
+     "kind": "prevenir",
+     "eventos": [
+      "robos-barrio",
+      "marcha-inseguridad"
+     ],
+     "dias": 365,
+     "factor": 0.3,
+     "zone": "$zone"
+    },
+    {
+     "kind": "prevenir",
+     "eventos": [
+      "dengue",
+      "catastrofe-dengue"
+     ],
+     "dias": 180,
+     "factor": 0.25
+    },
+    {
+     "kind": "prevenir",
+     "eventos": [
+      "guardia-colapsada"
+     ],
+     "dias": 365,
+     "factor": 0.3
+    }
+   ]
+  },
+  "dismiss": {
+   "n": 4,
+   "ex": [
+    {
+     "kind": "dismiss",
+     "secretario": "$subject"
+    },
+    {
+     "kind": "dismiss",
+     "secretario": "$subject"
+    },
+    {
+     "kind": "dismiss",
+     "secretario": "$subject"
+    }
+   ]
+  },
+  "npcAttribute": {
+   "n": 11,
+   "ex": [
+    {
+     "kind": "npcAttribute",
+     "secretario": "$subject",
+     "attribute": "lealtad",
+     "delta": 15
+    },
+    {
+     "kind": "npcAttribute",
+     "secretario": "$subject",
+     "attribute": "lealtad",
+     "delta": 8
+    },
+    {
+     "kind": "npcAttribute",
+     "secretario": "$subject",
+     "attribute": "lealtad",
+     "delta": -8
+    }
+   ]
+  },
+  "pausarObra": {
+   "n": 8,
+   "ex": [
+    {
+     "kind": "pausarObra",
+     "dias": 30
+    },
+    {
+     "kind": "pausarObra",
+     "dias": 45
+    },
+    {
+     "kind": "pausarObra",
+     "insignia": true,
+     "dias": 45
+    }
+   ]
+  },
+  "concejo": {
+   "n": 24,
+   "ex": [
+    {
+     "kind": "concejo",
+     "delta": -6
+    },
+    {
+     "kind": "concejo",
+     "delta": 3
+    },
+    {
+     "kind": "concejo",
+     "delta": 5
+    }
+   ]
+  },
+  "oposicion": {
+   "n": 35,
+   "ex": [
+    {
+     "kind": "oposicion",
+     "fuerza": 5
+    },
+    {
+     "kind": "oposicion",
+     "fuerza": -2
+    },
+    {
+     "kind": "oposicion",
+     "fuerza": -4
+    }
+   ]
+  },
+  "referente": {
+   "n": 48,
+   "ex": [
+    {
+     "kind": "referente",
+     "delta": 10,
+     "zone": "$zone"
+    },
+    {
+     "kind": "referente",
+     "delta": -25,
+     "zone": "$zone"
+    },
+    {
+     "kind": "referente",
+     "delta": 15,
+     "zone": "$zone"
+    }
+   ]
+  },
+  "deuda": {
+   "n": 4,
+   "ex": [
+    {
+     "kind": "deuda",
+     "acreedor": "Referente del barrio",
+     "motivo": "Le prometiste plata y puestos",
+     "cobro": "referente-cobra",
+     "zone": "$zone"
+    },
+    {
+     "kind": "deuda",
+     "acreedor": "Los vecinos",
+     "motivo": "Anunciaste una obra en la radio",
+     "cobro": "promesa-incumplida"
+    },
+    {
+     "kind": "deuda",
+     "acreedor": "Empresario de la recolección",
+     "motivo": "Te puso $500M para la campaña",
+     "cobro": "empresario-licitacion"
+    }
+   ]
+  },
+  "secuela": {
+   "n": 18,
+   "ex": [
+    {
+     "kind": "secuela",
+     "evento": "abandono-emergencia",
+     "zone": "$zone",
+     "dias": [
+      4,
+      9
+     ]
+    },
+    {
+     "kind": "secuela",
+     "evento": "abandono-emergencia",
+     "zone": "$zone",
+     "dias": [
+      4,
+      9
+     ]
+    },
+    {
+     "kind": "secuela",
+     "evento": "abandono-emergencia",
+     "zone": "$zone",
+     "dias": [
+      4,
+      9
+     ]
+    }
+   ]
+  },
+  "basural": {
+   "n": 3,
+   "ex": [
+    {
+     "kind": "basural",
+     "limpia": 0,
+     "vuelve": 0.5,
+     "vuelveEnDias": [
+      60,
+      150
+     ]
+    },
+    {
+     "kind": "basural",
+     "limpia": 60,
+     "vuelve": 0.15,
+     "vuelveEnDias": [
+      90,
+      180
+     ]
+    },
+    {
+     "kind": "basural",
+     "limpia": 0
+    }
+   ]
+  },
+  "gremio": {
+   "n": 6,
+   "ex": [
+    {
+     "kind": "gremio",
+     "delta": -30
+    },
+    {
+     "kind": "gremio",
+     "delta": -5
+    },
+    {
+     "kind": "gremio",
+     "delta": 15
+    }
+   ]
+  },
+  "ledQuemadas": {
+   "n": 1,
+   "ex": [
+    {
+     "kind": "ledQuemadas",
+     "tipo": "led-distrito",
+     "descuento": 0.3
+    }
+   ]
+  },
+  "amenaza": {
+   "n": 24,
+   "ex": [
+    {
+     "kind": "amenaza",
+     "delta": -15
+    },
+    {
+     "kind": "amenaza",
+     "delta": -6
+    },
+    {
+     "kind": "amenaza",
+     "delta": 6
+    }
+   ]
+  }
+ },
+ "anios": [
+  {
+   "anio": 1,
+   "nombre": "Estabilizar el municipio",
+   "descripcion": "Ordená la casa: caja en verde, reclamos bajo control y algo que se vea en los barrios.",
+   "trimestres": [
+    {
+     "nombre": "Ordenar la casa",
+     "descripcion": "Terminá el trimestre con la caja en verde y como mucho {{obj.vars.vencidosTrimestre}} reclamos vencidos.",
+     "objetivo": [
+      {
+       "path": "vars.balance",
+       "op": ">=",
+       "value": 0
+      },
+      {
+       "path": "vars.vencidosTrimestre",
+       "op": "<=",
+       "value": 3
+      }
+     ],
+     "aporte": {
+      "de": "provincia",
+      "monto": 500000000
+     },
+     "castigo": [
+      {
+       "kind": "politicalControl",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Que se note",
+     "descripcion": "Llegá al fin del trimestre con al menos {{obj.vars.aprobacion}} % de aprobación.",
+     "objetivo": [
+      {
+       "path": "vars.aprobacion",
+       "op": ">=",
+       "value": 40
+      }
+     ],
+     "aporte": {
+      "de": "nacion",
+      "monto": 500000000
+     },
+     "castigo": [
+      {
+       "kind": "approval",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Primera obra",
+     "descripcion": "Terminá al menos {{obj.vars.obrasTerminadasTrimestre}} obra en el trimestre.",
+     "objetivo": [
+      {
+       "path": "vars.obrasTerminadasTrimestre",
+       "op": ">=",
+       "value": 1
+      }
+     ],
+     "aporte": {
+      "de": "provincia",
+      "monto": 600000000
+     },
+     "castigo": [
+      {
+       "kind": "approval",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Cerrar el año",
+     "descripcion": "Cerrá el año con la caja en verde y al menos {{obj.vars.aprobacion}} % de aprobación.",
+     "objetivo": [
+      {
+       "path": "vars.balance",
+       "op": ">=",
+       "value": 0
+      },
+      {
+       "path": "vars.aprobacion",
+       "op": ">=",
+       "value": 45
+      }
+     ],
+     "aporte": {
+      "de": "nacion",
+      "monto": 800000000
+     },
+     "castigo": [
+      {
+       "kind": "politicalControl",
+       "delta": -3
+      }
+     ],
+     "premio": [
+      {
+       "kind": "politicalControl",
+       "delta": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "anio": 2,
+   "nombre": "Obras grandes",
+   "descripcion": "El año de las obras grandes: centros de salud, desagües, polideportivos, y gestionar cloacas, agua corriente y escuelas.",
+   "trimestres": [
+    {
+     "nombre": "Proyectar",
+     "descripcion": "Lanzá al menos {{obj.vars.obrasLanzadasTrimestre}} obras en el trimestre.",
+     "objetivo": [
+      {
+       "path": "vars.obrasLanzadasTrimestre",
+       "op": ">=",
+       "value": 2
+      }
+     ],
+     "aporte": {
+      "de": "provincia",
+      "monto": 600000000
+     },
+     "castigo": [
+      {
+       "kind": "politicalControl",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "La primera grande",
+     "descripcion": "Lanzá al menos {{obj.vars.obrasGrandesAnio}} obra grande en el año.",
+     "objetivo": [
+      {
+       "path": "vars.obrasGrandesAnio",
+       "op": ">=",
+       "value": 1
+      }
+     ],
+     "aporte": {
+      "de": "nacion",
+      "monto": 700000000
+     },
+     "castigo": [
+      {
+       "kind": "politicalControl",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Inaugurar",
+     "descripcion": "Terminá al menos {{obj.vars.obrasTerminadasTrimestre}} obras en el trimestre.",
+     "objetivo": [
+      {
+       "path": "vars.obrasTerminadasTrimestre",
+       "op": ">=",
+       "value": 2
+      }
+     ],
+     "aporte": {
+      "de": "provincia",
+      "monto": 700000000
+     },
+     "castigo": [
+      {
+       "kind": "approval",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Plan de obras",
+     "descripcion": "Cerrá el año con al menos {{obj.vars.obrasGrandesAnio}} obras grandes lanzadas y la caja en verde.",
+     "objetivo": [
+      {
+       "path": "vars.obrasGrandesAnio",
+       "op": ">=",
+       "value": 2
+      },
+      {
+       "path": "vars.balance",
+       "op": ">=",
+       "value": 0
+      }
+     ],
+     "aporte": {
+      "de": "nacion",
+      "monto": 900000000
+     },
+     "castigo": [
+      {
+       "kind": "approval",
+       "delta": -3
+      }
+     ],
+     "premio": [
+      {
+       "kind": "approval",
+       "delta": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "anio": 3,
+   "nombre": "Sobrevivir la campaña mediática",
+   "descripcion": "La oposición sale con todo a los medios: aguantá la imagen y cuidá la rosca.",
+   "alEmpezar": [
+    {
+     "kind": "oposicion",
+     "fuerza": 15,
+     "estrategia": "mediatica"
+    }
+   ],
+   "trimestres": [
+    {
+     "nombre": "Aguantar",
+     "descripcion": "Que la aprobación no baje de {{obj.vars.aprobacion}} % con la campaña en contra.",
+     "objetivo": [
+      {
+       "path": "vars.aprobacion",
+       "op": ">=",
+       "value": 38
+      }
+     ],
+     "aporte": {
+      "de": "nacion",
+      "monto": 600000000
+     },
+     "castigo": [
+      {
+       "kind": "approval",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Ganar la calle",
+     "descripcion": "Que no haya más de {{obj.vars.referentesOpositores}} referente barrial jugando para la oposición.",
+     "objetivo": [
+      {
+       "path": "vars.referentesOpositores",
+       "op": "<=",
+       "value": 1
+      }
+     ],
+     "aporte": {
+      "de": "provincia",
+      "monto": 600000000
+     },
+     "castigo": [
+      {
+       "kind": "politicalControl",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Mayoría propia",
+     "descripcion": "Terminá el trimestre con mayoría en el Concejo Deliberante.",
+     "objetivo": [
+      {
+       "path": "vars.concejoMayoria",
+       "op": ">=",
+       "value": 1
+      }
+     ],
+     "aporte": {
+      "de": "provincia",
+      "monto": 700000000
+     },
+     "castigo": [
+      {
+       "kind": "politicalControl",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Llegar con imagen",
+     "descripcion": "Cerrá el año con al menos {{obj.vars.aprobacion}} % de aprobación.",
+     "objetivo": [
+      {
+       "path": "vars.aprobacion",
+       "op": ">=",
+       "value": 40
+      }
+     ],
+     "aporte": {
+      "de": "nacion",
+      "monto": 900000000
+     },
+     "castigo": [
+      {
+       "kind": "oposicion",
+       "fuerza": 10
+      }
+     ],
+     "premio": [
+      {
+       "kind": "oposicion",
+       "fuerza": -15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "anio": 4,
+   "nombre": "Año electoral",
+   "descripcion": "Todo lo que hacés pesa el doble: lo bueno y lo malo. Cuando termina el año, se vota.",
+   "multiplicadorImpacto": 2,
+   "trimestres": [
+    {
+     "nombre": "Caja para la campaña",
+     "descripcion": "Terminá el trimestre con la caja en verde.",
+     "objetivo": [
+      {
+       "path": "vars.balance",
+       "op": ">=",
+       "value": 0
+      }
+     ],
+     "aporte": {
+      "de": "provincia",
+      "monto": 700000000
+     },
+     "castigo": [
+      {
+       "kind": "politicalControl",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Obras para mostrar",
+     "descripcion": "Terminá al menos {{obj.vars.obrasTerminadasTrimestre}} obra en el trimestre.",
+     "objetivo": [
+      {
+       "path": "vars.obrasTerminadasTrimestre",
+       "op": ">=",
+       "value": 1
+      }
+     ],
+     "aporte": {
+      "de": "nacion",
+      "monto": 700000000
+     },
+     "castigo": [
+      {
+       "kind": "approval",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Sin frentes abiertos",
+     "descripcion": "Como mucho {{obj.vars.vencidosTrimestre}} reclamos vencidos en el trimestre.",
+     "objetivo": [
+      {
+       "path": "vars.vencidosTrimestre",
+       "op": "<=",
+       "value": 2
+      }
+     ],
+     "aporte": {
+      "de": "provincia",
+      "monto": 700000000
+     },
+     "castigo": [
+      {
+       "kind": "approval",
+       "delta": -2
+      }
+     ]
+    },
+    {
+     "nombre": "Recta final",
+     "descripcion": "Llegá a la elección con al menos {{obj.vars.aprobacion}} % de aprobación.",
+     "objetivo": [
+      {
+       "path": "vars.aprobacion",
+       "op": ">=",
+       "value": 45
+      }
+     ],
+     "aporte": {
+      "de": "nacion",
+      "monto": 900000000
+     },
+     "castigo": [
+      {
+       "kind": "approval",
+       "delta": -2
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "derrotas": [
+  {
+   "id": "revuelta",
+   "icono": "🔥",
+   "titulo": "Revuelta popular",
+   "texto": "La aprobación tocó fondo. Los vecinos rodearon el Palacio Municipal y tuviste que renunciar.",
+   "condiciones": [
+    {
+     "path": "vars.aprobacion",
+     "op": "<",
+     "value": 15
+    }
+   ],
+   "mesesSeguidos": 2,
+   "aviso": "La aprobación está por debajo del 22 %: si cerrás 2 meses seguidos bajo el 15 %, te sacan.",
+   "avisoCondiciones": [
+    {
+     "path": "vars.aprobacion",
+     "op": "<",
+     "value": 22
+    }
+   ]
+  },
+  {
+   "id": "quiebra",
+   "icono": "💸",
+   "titulo": "Quiebra del municipio",
+   "texto": "La deuda superó la mitad de la caja con la que asumiste. Proveedores sin cobrar, sueldos atrasados y la Provincia te destituyó.",
+   "condiciones": [
+    {
+     "path": "vars.cajaVsInicial",
+     "op": "<",
+     "value": -50
+    }
+   ],
+   "mesesSeguidos": 1,
+   "aviso": "La deuda ya pasó el 25 % de la caja con la que asumiste: si llega a la mitad, te destituyen.",
+   "avisoCondiciones": [
+    {
+     "path": "vars.cajaVsInicial",
+     "op": "<",
+     "value": -25
+    }
+   ]
+  },
+  {
+   "id": "intervencion",
+   "icono": "🏦",
+   "titulo": "Intervención provincial",
+   "texto": "Tres meses seguidos con la caja en rojo. La Provincia intervino el municipio y te quedaste sin firma.",
+   "condiciones": [
+    {
+     "path": "vars.balance",
+     "op": "<",
+     "value": 0
+    }
+   ],
+   "mesesSeguidos": 3,
+   "aviso": "La caja está en rojo: a los 3 meses seguidos interviene la Provincia."
+  },
+  {
+   "id": "destitucion",
+   "icono": "🏛️",
+   "titulo": "Te voltearon en el Concejo Deliberante",
+   "texto": "Sin control político, la oposición juntó los votos para el juicio político. Destituido.",
+   "condiciones": [
+    {
+     "path": "vars.controlPolitico",
+     "op": "<",
+     "value": 10
+    }
+   ],
+   "mesesSeguidos": 1,
+   "aviso": "El control político está por debajo del 16 %: si baja del 10 % te voltean.",
+   "avisoCondiciones": [
+    {
+     "path": "vars.controlPolitico",
+     "op": "<",
+     "value": 16
+    }
+   ]
+  }
+ ],
+ "campana": {
+  "_nota": "Promesas de campaña, campaña y finales (game/Campana.ts). Al asumir (y en cada mandato nuevo) elegís 'cantidad' promesas; se miden el día de la elección. Cada cumplida suma 'votosPorCumplida' (también en las encuestas, apenas se cumple) y cada rota resta 'votosPorRota' (solo en la elección). Los últimos 'mesesCampana' meses son de campaña: encuesta en cada cierre y, 'debate.mesesAntes' antes de la elección, el debate en vivo con el opositor (tema 'debate' de entrevistas.json); cada punto que suma o resta en la imagen vale 'debate.votosPorPunto' votos, y no ir resta 'debate.noIr'. Valores de juego.",
+  "cantidad": 3,
+  "votosPorCumplida": 2.5,
+  "votosPorRota": 3,
+  "mesesCampana": 6,
+  "avisoMesesAntes": 12,
+  "debate": {
+   "mesesAntes": 1,
+   "votosPorPunto": 1.5,
+   "noIr": -4,
+   "tema": "debate"
+  },
+  "promesas": [
+   {
+    "id": "calles",
+    "icono": "🛣️",
+    "titulo": "Calles sin pozos",
+    "detalle": "Llegar a la elección con menos del 4 % de las calles asfaltadas rotas.",
+    "var": "callesMalasPct",
+    "op": "<",
+    "valor": 4,
+    "unidad": "% rotas"
+   },
+   {
+    "id": "basurales",
+    "icono": "🧹",
+    "titulo": "Ni un basural",
+    "detalle": "Que el día de la elección no haya ni un basural en los baldíos del distrito.",
+    "var": "basuralesActivos",
+    "op": "==",
+    "valor": 0,
+    "unidad": "basurales"
+   },
+   {
+    "id": "luz",
+    "icono": "💡",
+    "titulo": "Luz en todas las cuadras",
+    "detalle": "Menos del 1 % de las cuadras a oscuras el día de la elección.",
+    "var": "oscurasPct",
+    "op": "<",
+    "valor": 1,
+    "unidad": "% a oscuras"
+   },
+   {
+    "id": "salud",
+    "icono": "🏥",
+    "titulo": "Una salita nueva",
+    "detalle": "Inaugurar al menos un centro de salud en el mandato.",
+    "obras": [
+     "caps",
+     "hospital-municipal"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "plazas",
+    "icono": "🌳",
+    "titulo": "Plazas para los barrios",
+    "detalle": "Inaugurar al menos dos plazas en el mandato.",
+    "obras": [
+     "plaza",
+     "mejorar-plaza"
+    ],
+    "cantidad": 2
+   },
+   {
+    "id": "camaras",
+    "icono": "📹",
+    "titulo": "Cámaras en los barrios",
+    "detalle": "Inaugurar al menos dos obras de monitoreo con cámaras en el mandato.",
+    "obras": [
+     "monitoreo"
+    ],
+    "cantidad": 2
+   },
+   {
+    "id": "legado",
+    "icono": "🏛️",
+    "titulo": "Una obra que quede",
+    "detalle": "Terminar una obra insignia (hospital, planta de reciclaje o parque industrial).",
+    "obras": [
+     "hospital-municipal",
+     "planta-reciclaje",
+     "parque-industrial"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "caja",
+    "icono": "💰",
+    "titulo": "Las cuentas ordenadas",
+    "detalle": "Llegar a la elección con más plata en la caja que cuando asumiste.",
+    "var": "cajaVsInicial",
+    "op": ">=",
+    "valor": 0,
+    "unidad": "% de la caja inicial"
+   },
+   {
+    "id": "limpia",
+    "icono": "🤝",
+    "titulo": "Una gestión limpia",
+    "detalle": "Ni una coima, ni un contrato a dedo, ni un favor pagado con plata del municipio.",
+    "var": "decisionesTurbias",
+    "op": "==",
+    "valor": 0,
+    "unidad": "decisiones turbias"
+   }
+  ],
+  "_promesasReelecto": "Desde la primera reelección: grandes proyectos (obras con desdeMandato 2 en acciones.json, rubro Grandes proyectos). Cada rota resta votosPorRota × multiplicadorRotaReelecto. Las obras por cuadras cuentan cuadras terminadas.",
+  "multiplicadorRotaReelecto": 2,
+  "promesasReelecto": [
+   {
+    "id": "urbanizar",
+    "icono": "🏘️",
+    "titulo": "Urbanizar un barrio",
+    "detalle": "Viviendas, cloacas, agua y calles para todo un barrio: integrar una villa o crear un barrio nuevo.",
+    "obras": [
+     "urbanizacion"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "gastronomico",
+    "icono": "🍽️",
+    "titulo": "Un polo gastronómico",
+    "detalle": "Un predio con restaurantes, patio de comidas, food trucks y mesas afuera.",
+    "obras": [
+     "polo-gastronomico"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "universidad",
+    "icono": "🎓",
+    "titulo": "Un centro universitario municipal",
+    "detalle": "Edificio propio con carreras de universidades nacionales en convenio, para que los chicos no tengan que viajar.",
+    "obras": [
+     "centro-universitario"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "tecnologico",
+    "icono": "💻",
+    "titulo": "Un polo tecnológico",
+    "detalle": "Incubadora y oficinas para emprendedores y empresas de software.",
+    "obras": [
+     "polo-tecnologico"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "arbolado",
+    "icono": "🌳",
+    "titulo": "Arbolar el distrito",
+    "detalle": "Árboles nuevos en las veredas de al menos 60 cuadras.",
+    "obras": [
+     "arbolado"
+    ],
+    "cantidad": 60,
+    "unidad": "cuadras"
+   },
+   {
+    "id": "mercado",
+    "icono": "🧺",
+    "titulo": "Un mercado municipal",
+    "detalle": "Mercado cubierto con puestos de productores locales y patio de comidas.",
+    "obras": [
+     "mercado-municipal"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "cultura",
+    "icono": "🎭",
+    "titulo": "Un centro cultural municipal",
+    "detalle": "Sala de teatro, talleres gratuitos y espacio para muestras.",
+    "obras": [
+     "centro-cultural"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "oficios",
+    "icono": "🛠️",
+    "titulo": "Una escuela municipal de oficios",
+    "detalle": "Cursos gratuitos de electricidad, construcción, gastronomía y programación, con talleres equipados.",
+    "obras": [
+     "escuela-oficios"
+    ],
+    "cantidad": 1
+   },
+   {
+    "id": "complejo",
+    "icono": "🏟️",
+    "titulo": "Un complejo deportivo municipal",
+    "detalle": "Pista de atletismo, pileta olímpica, estadio chico y canchas de varios deportes en un predio grande.",
+    "obras": [
+     "complejo-deportivo"
+    ],
+    "cantidad": 1
+   }
+  ],
+  "_epilogos": "Qué fue de cada uno del elenco al terminar la partida (por la relación con vos: alta desde 60, baja hasta 35) y según ganaste o perdiste. {{nombre}}, {{barrio}}, {{municipio}}.",
+  "epilogos": 0
+ },
+ "amenaza": {
+  "id": "deuda",
+  "icono": "💸",
+  "nombre": "La deuda heredada",
+  "corto": "Deuda",
+  "descripcion": "La gestión anterior dejó cuotas atrasadas y proveedores sin cobrar. Si la caja no se ordena, en algún momento no va a alcanzar para pagar.",
+  "comoBajar": "Terminar meses con superávit, no endeudarse más y ordenar los pagos.",
+  "inicial": 35,
+  "crecimiento": 1.2,
+  "modificadores": [
+   {
+    "si": [
+     {
+      "path": "vars.cajaVsInicial",
+      "op": "<",
+      "value": 0
+     }
+    ],
+    "suma": 1.5
+   },
+   {
+    "si": [
+     {
+      "path": "vars.cajaVsInicial",
+      "op": ">",
+      "value": 60
+     }
+    ],
+    "suma": -1.8
+   }
+  ],
+  "opciones": {
+   "dilema-deuda-provincia_tomar": 12,
+   "dilema-deuda-provincia_no": -6,
+   "dilema-paritaria_aumento": 6,
+   "dilema-paritaria_bono": -3,
+   "sueldos-atrasados_adelanto": 6
+  },
+  "obras": {},
+  "etapas": [
+   "amenaza-deuda-1",
+   "amenaza-deuda-2"
+  ],
+  "colapso": "amenaza-deuda-colapso",
+  "textos": {
+   "superada": "La deuda heredada quedó saldada: {{municipio}} paga en fecha.",
+   "media": "La deuda sigue ahí, pero se paga. Nadie festeja, nadie se asusta.",
+   "desastre": "{{municipio}} no puede pagar: proveedores cortados y sueldos en duda."
+  }
+ },
+ "rosca": {
+  "concejo": {
+   "bancas": 20,
+   "mayoria": 11,
+   "_porPoblacion": "Decreto-Ley 6769/58 (Ley Orgánica de las Municipalidades, PBA), art. 2: concejales según los habitantes del partido (dato real; se usa la población del censo 2022 del partido). Los bloques de arriba son para 24 bancas y se escalan en la misma proporción (reparto de juego). La mayoría es la absoluta: la mitad más uno.",
+   "porPoblacion": [
+    {
+     "hasta": 5000,
+     "bancas": 6
+    },
+    {
+     "hasta": 10000,
+     "bancas": 10
+    },
+    {
+     "hasta": 20000,
+     "bancas": 12
+    },
+    {
+     "hasta": 30000,
+     "bancas": 14
+    },
+    {
+     "hasta": 40000,
+     "bancas": 16
+    },
+    {
+     "hasta": 80000,
+     "bancas": 18
+    },
+    {
+     "hasta": 200000,
+     "bancas": 20
+    },
+    {
+     "bancas": 24
+    }
+   ],
+   "bloques": [
+    {
+     "id": "oficialismo",
+     "nombre": "Oficialismo",
+     "color": "#4fb3ff",
+     "bancas": 8,
+     "lealtad": [
+      62,
+      85
+     ]
+    },
+    {
+     "id": "aliados",
+     "nombre": "Aliados",
+     "color": "#3ecf6a",
+     "bancas": 3,
+     "lealtad": [
+      50,
+      70
+     ]
+    },
+    {
+     "id": "independientes",
+     "nombre": "Vecinalistas",
+     "color": "#f2c14e",
+     "bancas": 2,
+     "lealtad": [
+      30,
+      52
+     ]
+    },
+    {
+     "id": "oposicion",
+     "nombre": "Oposición",
+     "color": "#e5534b",
+     "bancas": 7,
+     "lealtad": [
+      5,
+      28
+     ],
+     "oposicion": true
+    }
+   ],
+   "umbralVoto": 50,
+   "ruidoVoto": 6,
+   "porPuntoControl": 0.4,
+   "derivaMensual": 0.12,
+   "negociaciones": [
+    {
+     "id": "obra-barrio",
+     "icono": "🏗️",
+     "nombre": "Una obra en su barrio",
+     "descripcion": "Asfalto o luminarias donde vive su gente.",
+     "costo": 90000000,
+     "lealtad": 22,
+     "cooldownDias": 25
+    },
+    {
+     "id": "cargo",
+     "icono": "💼",
+     "nombre": "Un cargo para un familiar",
+     "descripcion": "Barato hoy. Si sale en los diarios, caro.",
+     "costo": 8000000,
+     "lealtad": 26,
+     "aprobacion": -0.5,
+     "cooldownDias": 30,
+     "deuda": {
+      "acreedor": "Concejal",
+      "motivo": "Le diste un cargo a su sobrino",
+      "cobro": "cargo-escandalo"
+     }
+    },
+    {
+     "id": "favor",
+     "icono": "🤝",
+     "nombre": "\"Te debo una\"",
+     "descripcion": "No cuesta nada… hasta que te la cobra.",
+     "costo": 0,
+     "lealtad": 16,
+     "cooldownDias": 20,
+     "deuda": {
+      "acreedor": "Concejal",
+      "motivo": "Le prometiste un favor",
+      "cobro": "concejal-cobra-favor"
+     }
+    }
+   ],
+   "pesoDificultad": 40,
+   "_pesoDificultad": "Cuántos puntos de lealtad resta a cada concejal la 'dificultad' de un proyecto (dificultad −0,2 × 40 = −8)."
+  },
+  "referentes": {
+   "lealtadInicial": [
+    38,
+    72
+   ],
+   "derivaMensual": -3,
+   "movilizaDesde": 70,
+   "aprobacionMovilizacion": 1.2,
+   "pasaOposicionDebajo": 25,
+   "probabilidadPase": 0.4,
+   "vuelveDesde": 60,
+   "castigoOpositor": -1.2,
+   "fuerzaPorPase": 4,
+   "atenciones": [
+    {
+     "id": "visita",
+     "icono": "🚶",
+     "nombre": "Ir a tomar mate con él",
+     "descripcion": "Gratis. Lo escuchás y te sacás una foto.",
+     "costo": 0,
+     "lealtad": 6,
+     "cooldownDias": 15
+    },
+    {
+     "id": "plata",
+     "icono": "💵",
+     "nombre": "Plata para su comedor",
+     "descripcion": "Mercadería y garrafas para el barrio.",
+     "costo": 25000000,
+     "lealtad": 14,
+     "aprobacionZona": 1,
+     "cooldownDias": 15
+    },
+    {
+     "id": "puestos",
+     "icono": "🪪",
+     "nombre": "Puestos en el municipio",
+     "descripcion": "Contratos para su gente. Mucha lealtad, poca prolijidad.",
+     "costo": 15000000,
+     "lealtad": 22,
+     "control": 1,
+     "cooldownDias": 30,
+     "deuda": {
+      "acreedor": "Referente",
+      "motivo": "Le diste contratos a su gente",
+      "cobro": "referente-cobra"
+     }
+    }
+   ]
+  },
+  "oposicion": {
+   "fuerzaInicial": 52,
+   "estrategias": [
+    {
+     "id": "mediatica",
+     "nombre": "Mediática",
+     "descripcion": "Te pega en la tele y en las redes todos los días."
+    },
+    {
+     "id": "territorial",
+     "nombre": "Territorial",
+     "descripcion": "Trabaja los barrios: te roba referentes y organiza protestas."
+    },
+    {
+     "id": "institucional",
+     "nombre": "Institucional",
+     "descripcion": "Arma mayoría en el Concejo Deliberante para trabarte todo."
+    }
+   ],
+   "crecimiento": {
+    "base": 0.5,
+    "porPuntoAprobacionBajo50": 0.12,
+    "porReferenteOpositor": 0.8
+   },
+   "probabilidadAccion": 0.8,
+   "golpe": {
+    "concejo": 6,
+    "referentes": 10
+   },
+   "_eventos": "Por estrategia, los reclamos que puede disparar la oposición cuando actúa: se elige uno que no esté abierto ni en su enfriamiento (cooldownMonths); si no queda ninguno, ese mes no hay reclamo.",
+   "eventos": {
+    "mediatica": [
+     "oposicion-denuncia",
+     "oposicion-video-redes",
+     "oposicion-diario-grande",
+     "oposicion-pedido-informes"
+    ],
+    "territorial": [
+     "oposicion-protesta",
+     "oposicion-ollas",
+     "oposicion-tienta-referente",
+     "oposicion-asamblea"
+    ],
+    "institucional": [
+     "oposicion-concejo",
+     "oposicion-interpelacion",
+     "oposicion-traba-ordenanza",
+     "oposicion-denuncia-penal"
+    ]
+   },
+   "negociar": {
+    "costo": 0,
+    "control": -3,
+    "fuerza": -10,
+    "cooldownDias": 40
+   },
+   "confrontar": {
+    "probabilidadBase": 0.45,
+    "porPuntoAprobacion": 0.01,
+    "exito": {
+     "fuerza": -14,
+     "control": 3
+    },
+    "fracaso": {
+     "fuerza": 8,
+     "aprobacion": -3
+    },
+    "cooldownDias": 25
+   }
+  },
+  "medios": {
+   "pauta": {
+    "costo": 70000000,
+    "aprobacion": 2,
+    "fuerzaOposicion": -2,
+    "cooldownDias": 15
+   }
+  },
+  "deudas": {
+   "minDias": 20,
+   "probabilidadDiaria": 0.025,
+   "umbralAprobacion": 40,
+   "factorAprobacionBaja": 2.5,
+   "factorAnioElectoral": 2
+  }
+ },
+ "approval": {
+  "inicial": 52,
+  "controlInicial": 40,
+  "_deriva": "Ajuste de juego (dic 2026, simulado en los 5 partidos): cada mes la aprobación y el control se acercan esta fracción a su nivel de fondo. Con 0,06 un jugador al azar quedaba casi igual que uno bueno (65 contra 75 %); con 0,12, bueno ~69 % y al azar ~55 %.",
+  "deriva": 0.12,
+  "pesoGabinete": 0.8,
+  "castigoDeficit": 6,
+  "_humoDecaimiento": "Ajuste de juego: de la aprobación que sale de publicidad y actos, cada mes se pierde el 40 % de lo que queda (a los 3 meses queda ~20 %). La que sale de gobernar se mueve con la deriva normal.",
+  "humoDecaimiento": 0.4,
+  "_rindeDesde": "Ajuste de juego: arriba de este nivel, cada suba de aprobación rinde (100 − nivel) / (100 − rindeDesde): a 80 % la mitad, a 90 % un cuarto. Las bajas pegan igual. Ningún intendente real sostiene 90 %.",
+  "rindeDesde": 60,
+  "_rindeDecisiones": "Ajuste de juego: las subas de aprobación de las decisiones rinden esta fracción (las bajas pegan entero). Con todo bien resuelto se sumaban 10 a 20 puntos por mes y se llegaba a 90 % en medio año.",
+  "rindeDecisiones": 0.5,
+  "_topeObras": "Ajuste de juego (dic 2026): lo que las obras terminadas suben el nivel de fondo de un barrio se satura hacia este tope. Sin tope, un jugador que hacía obras sin parar terminaba el mandato con 90 % y ganaba siempre por paliza.",
+  "topeObras": 12
+ },
+ "budget": {
+  "_balance": "Ajuste de juego (dic 2026), simulado 30 meses en los 5 partidos con tres estilos de jugador: uno que elige con criterio, actualiza tasas y hace obras junta caja para obras; uno a medias sobrevive con la caja justa; uno que elige al azar y no actualiza tasas termina en quiebra o intervención hacia los dos años. Antes sobraban ~$1.000M por mes sin importar cómo se jugara. Ajuste 2026-12-11: coparticipación 6000→5500 M; con 6000 un jugador que nunca actualizaba tasas terminaba el segundo año con la caja más llena que al asumir (en Morón, de 13.400 a 15.500 M); ahora se queda sin caja entre el mes 12 y el 18 si no actualiza tasas ni elige con cuidado.",
+  "saldoInicial": 8099988770,
+  "inflacionMensual": 0.02,
+  "tasas": {
+   "emision": 3999994454,
+   "baseCobrabilidad": 0.6,
+   "cobrabilidadPorAprobacion": 0.004,
+   "cobrabilidadPorGestionHacienda": 0.001,
+   "minCobrabilidad": 0.3,
+   "maxCobrabilidad": 0.85,
+   "_tope": "Arreglo 2026-12-27: antes se podía subir la tasa 100 % cada 6 meses sin límite y a los 5 años la recaudación quedaba cientos de veces arriba de la inflación. Ahora no puede pasar un 30 % por encima de la inflación acumulada, y desde un 10 % por encima los vecinos empiezan a dejar de pagar (subirla de más casi no rinde). 2026-12-28: la morosidad era de 1,5 por punto y por encima del 10 % bajar la tasa hacía recaudar MÁS (un jugador en San Fernando); con 0,6 subirla de 10 % a 30 % sobre la inflación rinde apenas un 4 % más, pero nunca menos.",
+   "topeSobreInflacion": 1.3,
+   "morosidadDesde": 1.1,
+   "morosidadPorPunto": 0.6
+  },
+  "coparticipacion": {
+   "mensual": 5499992375,
+   "indexacion": 1
+  },
+  "transferencias": {
+   "base": 1099998475,
+   "multiplicadorMinimo": 0.25,
+   "indexacion": 1
+  },
+  "indexacionGasto": 0.95,
+  "mesesEntreOrdenanzasTasas": 6,
+  "cambioTasas": {
+   "minPercent": -50,
+   "maxPercent": 100
+  },
+  "maxCambioGasto": 30,
+  "secretariaRecaudadora": "hacienda",
+  "deuda": {
+   "_nota": "Préstamos (autorización de endeudamiento): entra el monto de una vez y se devuelve en cuotas fijas (nominales) con interés. Uno a la vez. Valores de juego.",
+   "cuotas": 24,
+   "interesTotal": 0.5
+  },
+  "asignaciones": {
+   "obras": 3039995785,
+   "hacienda": 854998815,
+   "seguridad": 1329998156,
+   "desarrolloSocial": 1424998024,
+   "saludEducacion": 2279996839
+  },
+  "escalaMontos": 1
+ },
+ "costo": {
+  "aprobacionPorPuntoTasa": 0.25,
+  "aprobacionPorPuntoBajaTasa": 0.125,
+  "controlPorPuntoTasa": 0.1,
+  "aprobacionPorPuntoRecorte": 0.2,
+  "controlPorPuntoGasto": 0.1
+ },
+ "npc": {
+  "candidatosPorTerna": 3,
+  "gestion": {
+   "pesos": {
+    "capacidad": 0.35,
+    "eficiencia": 0.35,
+    "velocidad": 0.15,
+    "resiliencia": 0.15
+   },
+   "suavizado": 0.3,
+   "ruido": 10
+  },
+  "pesoPolitico": {
+   "conexiones": 1,
+   "territorialidad": 1,
+   "lealtad": 1
+  },
+  "financiamiento": {
+   "escalaPositiva": 40,
+   "escalaNegativa": 50,
+   "maximo": 20,
+   "atributoRendimiento": "capacidad"
+  },
+  "percepcion": {
+   "errorMaximo": 35,
+   "maxRasgos": 4,
+   "umbralAlto": 70,
+   "umbralBajo": 30,
+   "conocimientoBase": 0.2,
+   "conocimientoPorMes": 0.0556,
+   "conocimientoPorAtributo": {
+    "visibilidadMediatica": 0.002
+   }
+  },
+  "derivaMensual": [
+   {
+    "condiciones": [
+     {
+      "path": "attr.lealtad",
+      "op": "<",
+      "value": 40
+     },
+     {
+      "path": "attr.ambicion",
+      "op": ">",
+      "value": 55
+     }
+    ],
+    "atributo": "ambicion",
+    "delta": 0.5
+   }
+  ],
+  "costoSalida": {
+   "control": {
+    "conexiones": 0.05,
+    "territorialidad": 0.05
+   },
+   "aprobacion": {
+    "visibilidadMediatica": 0.025
+   },
+   "atributoLealtad": "lealtad"
+  },
+  "atributosVisibles": {
+   "min": 2,
+   "max": 3
+  },
+  "atributos": [
+   {
+    "id": "capacidad",
+    "nombre": "Capacidad",
+    "alto": {
+     "texto": "Mucha capacidad",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Poca preparación",
+     "tono": "negativo"
+    }
+   },
+   {
+    "id": "honestidad",
+    "nombre": "Honestidad",
+    "alto": {
+     "texto": "Intachable",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Fama de turbio",
+     "tono": "negativo"
+    }
+   },
+   {
+    "id": "lealtad",
+    "nombre": "Lealtad",
+    "alto": {
+     "texto": "Leal",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Juega para sí",
+     "tono": "negativo"
+    }
+   },
+   {
+    "id": "ambicion",
+    "nombre": "Ambición",
+    "alto": {
+     "texto": "Ambición política",
+     "tono": "neutro"
+    },
+    "bajo": {
+     "texto": "Sin aspiraciones",
+     "tono": "neutro"
+    }
+   },
+   {
+    "id": "carisma",
+    "nombre": "Carisma",
+    "alto": {
+     "texto": "Carisma",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Sin carisma",
+     "tono": "negativo"
+    }
+   },
+   {
+    "id": "conexiones",
+    "nombre": "Conexiones",
+    "alto": {
+     "texto": "Buenos contactos",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Sin contactos",
+     "tono": "negativo"
+    }
+   },
+   {
+    "id": "eficiencia",
+    "nombre": "Eficiencia",
+    "alto": {
+     "texto": "Eficiente",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Desorden",
+     "tono": "negativo"
+    }
+   },
+   {
+    "id": "velocidad",
+    "nombre": "Velocidad",
+    "alto": {
+     "texto": "Capacidad ejecutiva",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Lentitud",
+     "tono": "negativo"
+    }
+   },
+   {
+    "id": "resiliencia",
+    "nombre": "Resiliencia",
+    "alto": {
+     "texto": "Aguanta la presión",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Se quiebra fácil",
+     "tono": "negativo"
+    }
+   },
+   {
+    "id": "ideologia",
+    "nombre": "Ideología",
+    "alto": {
+     "texto": "De derecha",
+     "tono": "neutro"
+    },
+    "bajo": {
+     "texto": "De izquierda",
+     "tono": "neutro"
+    }
+   },
+   {
+    "id": "territorialidad",
+    "nombre": "Territorialidad",
+    "alto": {
+     "texto": "Peso territorial",
+     "tono": "positivo"
+    },
+    "bajo": {
+     "texto": "Sin territorio",
+     "tono": "neutro"
+    }
+   },
+   {
+    "id": "visibilidadMediatica",
+    "nombre": "Visibilidad mediática",
+    "alto": {
+     "texto": "Exposición mediática",
+     "tono": "neutro"
+    },
+    "bajo": {
+     "texto": "Perfil bajo",
+     "tono": "neutro"
+    }
+   }
+  ],
+  "nombres": 0,
+  "apellidos": 0,
+  "avatares": 37,
+  "generoAvatar": [
+   null,
+   "f",
+   null,
+   "m",
+   "f",
+   null,
+   "m",
+   null,
+   "f",
+   null,
+   "f",
+   "m",
+   "f",
+   "f",
+   "f",
+   "f",
+   "f",
+   "f",
+   "m",
+   "m",
+   "m",
+   "m",
+   "m",
+   "m",
+   "m",
+   "f",
+   "f",
+   "m",
+   "x",
+   "x",
+   "x",
+   "x",
+   "x",
+   "f",
+   "m",
+   "m",
+   "x"
+  ]
+ },
+ "elenco": {
+  "deltas": {
+   "seguir": 9,
+   "ignorar": -9
+  },
+  "efectos": {
+   "_nota": "Por mes, según (relación − 50) / 50 (de −1 a 1). vecina: aprobación en su barrio; periodista: aprobación en todo el distrito; jefe: control político; opositor: fuerza de la oposición (en contra: si te odia, crece). delegado y empresario: por debajo de 'enojadoDebajo', con esa probabilidad por mes, disparan su reclamo.",
+   "vecina": 0.8,
+   "periodista": 0.4,
+   "jefe": 0.4,
+   "opositor": 0.6,
+   "enojadoDebajo": 25,
+   "probabilidadEnojo": 0.25,
+   "reclamoEnojo": {
+    "delegado": "paro-recoleccion",
+    "empresario": "medio-ataca"
+   }
+  },
+  "deriva": 0.05
+ },
+ "cronica": {
+  "_nota": "Promesas a los vecinos (opciones con promesa en events.json): se cumplen lanzando una de sus obras en ese barrio antes del plazo. Valores de juego.",
+  "cumplida": {
+   "aprobacionZona": 1.5,
+   "referente": 8
+  },
+  "rota": {
+   "aprobacionZona": -2,
+   "referente": -12,
+   "evento": "promesa-rota"
+  }
+ },
+ "ent": {
+  "rechazar": {
+   "aprobacion": -1
+  },
+  "tope": 5,
+  "f": 0.3,
+  "medios": [
+   {
+    "id": "radio",
+    "tipo": "radio",
+    "nombre": "Radio Conurbano 99.3",
+    "porDistrito": {
+     "caba": "Radio Obelisco 98.7",
+     "rosario": "Radio Ribera Norte 94.5",
+     "general-pueyrredon": "Radio Rambla 101.9",
+     "cordoba": "Radio Docta 97.3",
+     "la-plata": "Radio Diagonal 89.9"
+    },
+    "programa": "Mañanas de {{municipio}}",
+    "multiplicador": 1,
+    "peso": 3
+   },
+   {
+    "id": "tv",
+    "tipo": "tv",
+    "nombre": "Canal Metropolitano",
+    "porDistrito": {
+     "caba": "Señal Porteña",
+     "rosario": "Canal Ribera",
+     "general-pueyrredon": "Canal Costanera",
+     "cordoba": "Canal Serrano",
+     "la-plata": "Canal Bosque"
+    },
+    "programa": "Noticiero central",
+    "multiplicador": 2.5,
+    "peso": 2
+   }
+  ],
+  "silencio": {
+   "efecto": -2,
+   "texto": "Silencio en el estudio… Veo que no tiene respuesta. Sigamos."
+  },
+  "hizoMal": [
+   "pedido-coima_aceptar",
+   "empresario-licitacion_darsela",
+   "concejal-cobra-favor_pagar",
+   "barrio-cerrado-faltas_arreglar",
+   "boliche-sobrecupo_arreglar",
+   "zanja-empresa-servicios_arreglar",
+   "bromatologia-supermercado_arreglar",
+   "edificio-pisos-de-mas_arreglar",
+   "casona-demolida_arreglar",
+   "galpon-salon-eventos_arreglar",
+   "inspector-coimero_cubrir",
+   "inspector-coimero_compartir"
+  ],
+  "meses": 3
+ },
+ "calles": {
+  "_nota": "Valores de juego: OSM casi nunca trae el estado del pavimento (smoothness), así que el reparto inicial y el ritmo de deterioro son supuestos del juego.",
+  "umbrales": {
+   "regular": 60,
+   "malo": 30
+  },
+  "inicial": {
+   "bueno": 0.5,
+   "regular": 0.32,
+   "malo": 0.18
+  },
+  "deterioroMensual": {
+   "avenida": 1.8,
+   "calle": 0.9,
+   "azar": 0.8
+  },
+  "bacheo": {
+   "deja": 75,
+   "factorDeterioro": 1.3
+  },
+  "reclamoBache": {
+   "_nota": "La cuadrilla del reclamo bachea de verdad las cuadras rotas más cerca del pozo (si no, el barrio sigue roto y el reclamo vuelve).",
+   "opciones": {
+    "bache-avenida": [
+     "urgente"
+    ],
+    "protesta-bache": [
+     "arreglar"
+    ],
+    "bache-reclamo": [
+     "adelantar"
+    ]
+   },
+   "cuadras": 4,
+   "radio": 12
+  },
+  "repavimentacion": {
+   "deja": 100
+  },
+  "catastrofe": {
+   "eventos": [
+    "catastrofe-temporal",
+    "catastrofe-sudestada",
+    "catastrofe-tormenta"
+   ],
+   "danio": 10
+  },
+  "aprobacion": {
+   "referenciaMalo": 15,
+   "puntosPorPunto": 0.12,
+   "maximo": 6
+  },
+  "inundacion": {
+   "_nota": "Valores de juego. Sin datos de altura del terreno, las cuadras más cercanas a ríos, arroyos o la costa se inundan primero. pct: parte de las cuadras del barrio; dias: días bajo agua (después, 2 de charcos).",
+   "eventos": {
+    "catastrofe-temporal": {
+     "pct": 0.25,
+     "dias": [
+      2,
+      4
+     ]
+    },
+    "catastrofe-sudestada": {
+     "pct": 0.4,
+     "dias": [
+      3,
+      4
+     ],
+     "soloCerca": true
+    },
+    "catastrofe-tormenta": {
+     "pct": 0.12,
+     "dias": [
+      1,
+      2
+     ]
+    },
+    "inundacion": {
+     "pct": 0.12,
+     "dias": [
+      1,
+      2
+     ]
+    },
+    "historia-inunda-1": {
+     "pct": 0.03,
+     "dias": [
+      1,
+      2
+     ]
+    },
+    "historia-inunda-2": {
+     "pct": 0.05,
+     "dias": [
+      2,
+      3
+     ]
+    }
+   },
+   "radioAgua": 25,
+   "pesoAgua": 0.7,
+   "pluviales": {
+    "factor": 0.4,
+    "diasMenos": 1
+   }
+  }
+ },
+ "luz": {
+  "_nota": "Valores de juego: OSM casi no trae dónde hay alumbrado (el tag lit está en muy pocas calles), así que el reparto inicial (por manchas, no cuadra por cuadra) y el ritmo con que se queman las luces son supuestos del juego. Distritos urbanos: casi todas las calles asfaltadas tienen alumbrado (a oscuras, muy pocas); las de tierra, casi todas a oscuras. Cada mes se quema 'quemaMensual' de las encendidas y la cuadrilla repara sola 'reparaMensual' de las quemadas (equilibrio cerca del 2-3% con fallas).",
+  "inicial": {
+   "avenida": {
+    "encendida": 0.985,
+    "quemada": 0.015,
+    "oscura": 0
+   },
+   "calle": {
+    "encendida": 0.965,
+    "quemada": 0.025,
+    "oscura": 0.01
+   },
+   "tierra": {
+    "encendida": 0.08,
+    "quemada": 0.04,
+    "oscura": 0.88
+   }
+  },
+  "mancha": {
+   "tiles": 14,
+   "peso": 0.7
+  },
+  "quemaMensual": {
+   "comun": 0.004,
+   "led": 0.001
+  },
+  "reparaMensual": 0.15,
+  "catastrofe": {
+   "eventos": [
+    "catastrofe-tormenta",
+    "catastrofe-temporal"
+   ],
+   "pct": 0.12
+  },
+  "reclamo": {
+   "evento": "luminarias-apagadas",
+   "radio": 10,
+   "minimo": 4,
+   "cuadras": 8,
+   "opciones": {
+    "reponer": "comun",
+    "led": "led"
+   }
+  }
+ },
+ "pend": {
+  "aprobacionPorDia": -0.03,
+  "multiplicadorCajoneado": 1.2,
+  "_urgencia": "Plazo de tolerancia: un reclamo sin cajonear no resta aprobación mientras está en verde o amarillo; desde rojoDias, cada día cuesta aprobacionPorDia en su zona. Lo cajoneado cuesta desde el primer día (×multiplicadorCajoneado).",
+  "urgencia": {
+   "amarilloDias": 8,
+   "rojoDias": 15
+  },
+  "_vencimiento": "Un reclamo sin atender (ni delegado) se cierra solo a los N meses de aparecido: aplica lo de cajonearlo y además resta aprobación en su zona. Los eventos con expiresInMonths propio usan el suyo. Aviso: cuando quedan estos días del mes, se avisa que lo pendiente pasa al siguiente.",
+  "vencimiento": {
+   "meses": 2,
+   "aprobacionZona": -2
+  },
+  "avisoFinDeMesDias": 3,
+  "ignorarPorDefecto": [
+   {
+    "kind": "approval",
+    "delta": -1,
+    "zone": "$zone"
+   }
+  ]
+ },
+ "ritmo": {
+  "_nota": "eventosPorMes: reclamos que llegan a tu mesa (dilemas). rutinaPorMes: reclamos de todos los días (los marcados \"rutina\" en events.json) que resuelve solo el secretario del área; el resultado sale en el resumen del mes. Ambos escalan con el distrito.",
+  "eventosPorMesMin": 3,
+  "eventosPorMesMax": 5,
+  "rutinaPorMesMin": 4,
+  "rutinaPorMesMax": 6,
+  "diasPorDecision": {
+   "min": 1,
+   "max": 4
+  },
+  "_arranque": "Los primeros meses de la partida llega una fracción de los reclamos de tu mesa, para entrar en ritmo. Valor de juego.",
+  "arranque": {
+   "meses": 2,
+   "factor": 0.6
+  },
+  "escalaReclamos": 1
+ },
+ "deleg": {
+  "dias": {
+   "min": 2,
+   "max": 8,
+   "atributo": "velocidad"
+  },
+  "habilidad": {
+   "gestion": 0.5,
+   "attr.capacidad": 0.25,
+   "attr.eficiencia": 0.25
+  },
+  "ruido": 15,
+  "cargaLibre": 2,
+  "penalizacionPorCarga": 5,
+  "umbrales": {
+   "bien": 58,
+   "mal": 42
+  },
+  "aprobacionMal": -1.5,
+  "corrupcion": {
+   "atributo": "honestidad",
+   "debajo": 35,
+   "probabilidad": 0.35,
+   "sobreprecio": 0.5,
+   "escandalo": "denuncia-corrupcion",
+   "chanceEscandalo": 0.4,
+   "enDias": 20
+  },
+  "revelarProbabilidad": 0.5,
+  "bonusRutina": 12
+ },
+ "srv": {
+  "_nota": "Valores de juego. Los edificios (hospitales y salitas, escuelas, comisarías) son los de OpenStreetMap; los alcances (en tiles, 1 tile ≈ 20 m) y cuánto pesan son del juego. La falta crece con la distancia al servicio más cercano: 0 al lado, 0,5 en el borde de su alcance, 1 a dos alcances o más. Cada reclamo con demanda aparece más seguido cuanto menos cubierto está el distrito (pisoFrecuencia = con todo cubierto) y más cerca de donde falta el servicio. Las obras terminadas suman cobertura con su alcance; las de todo el barrio bajan la falta a esa fracción.",
+  "pisoFrecuencia": 0.5,
+  "pisoUbicacion": 0.04,
+  "contraste": 2.5,
+  "diasHistorial": 90,
+  "demandas": {
+   "salud": {
+    "nombre": "Salud",
+    "edificios": {
+     "tipos": [
+      "hospital"
+     ],
+     "radio": 40,
+     "excluye": "sanatorio|cl[ií]nica|an[aá]lisis|laboratorio|odonto|privad|geri[aá]tric|veterinari"
+    },
+    "obras": {
+     "caps": 40,
+     "mejorar-salud": 50,
+     "hospital-municipal": 130
+    }
+   },
+   "educacion": {
+    "nombre": "Educación",
+    "edificios": {
+     "tipos": [
+      "school"
+     ],
+     "radio": 25,
+     "excluye": "instituto|colegio|privad|universidad"
+    },
+    "obras": {
+     "escuela": 25,
+     "mejorar-escuela": 30
+    }
+   },
+   "seguridad": {
+    "nombre": "Seguridad",
+    "edificios": {
+     "tipos": [
+      "police"
+     ],
+     "radio": 50
+    },
+    "obras": {
+     "monitoreo": 40
+    },
+    "obrasCuadras": {
+     "postes": 8,
+     "alumbrado": 3
+    }
+   },
+   "agua": {
+    "nombre": "Agua",
+    "obrasZona": {
+     "agua": 0.3,
+     "cloacas": 0.6
+    }
+   },
+   "inundacion": {
+    "nombre": "Inundaciones",
+    "obrasZona": {
+     "pluviales": 0.35
+    }
+   },
+   "luz": {
+    "nombre": "Alumbrado",
+    "obrasCuadras": {
+     "alumbrado": 10,
+     "postes": 10
+    },
+    "porAlumbrado": true
+   },
+   "calles": {
+    "nombre": "Calles",
+    "porCalles": true
+   },
+   "basura": {
+    "nombre": "Basura"
+   }
+  }
+ }
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "revuelta",
+    "icono": "🔥",
+    "titulo": "Revuelta popular",
+    "texto": "La aprobación tocó fondo. Los vecinos rodearon {{T.sede}} y tuviste que renunciar.",
+    "condiciones": [
+      {
+        "path": "vars.aprobacion",
+        "op": "<",
+        "value": 15
+      }
+    ],
+    "mesesSeguidos": 2,
+    "aviso": "La aprobación está por debajo del 22 %: si cerrás 2 meses seguidos bajo el 15 %, te sacan.",
+    "avisoCondiciones": [
+      {
+        "path": "vars.aprobacion",
+        "op": "<",
+        "value": 22
+      }
+    ]
+  },
+  {
+    "id": "quiebra",
+    "icono": "💸",
+    "titulo": "Quiebra {{T.delMunicipio}}",
+    "texto": "La deuda superó la mitad de la caja con la que asumiste. Proveedores sin cobrar, sueldos atrasados y {{T.laProvincia}} te destituyó.",
+    "condiciones": [
+      {
+        "path": "vars.cajaVsInicial",
+        "op": "<",
+        "value": -50
+      }
+    ],
+    "mesesSeguidos": 1,
+    "aviso": "La deuda ya pasó el 25 % de la caja con la que asumiste: si llega a la mitad, te destituyen.",
+    "avisoCondiciones": [
+      {
+        "path": "vars.cajaVsInicial",
+        "op": "<",
+        "value": -25
+      }
+    ]
+  },
+  {
+    "id": "intervencion",
+    "icono": "🏦",
+    "titulo": "{{T.intervencion}}",
+    "texto": "Tres meses seguidos con la caja en rojo. {{T.LaProvincia}} intervino {{T.elMunicipio}} y te quedaste sin firma.",
+    "condiciones": [
+      {
+        "path": "vars.balance",
+        "op": "<",
+        "value": 0
+      }
+    ],
+    "mesesSeguidos": 3,
+    "aviso": "La caja está en rojo: a los 3 meses seguidos interviene {{T.laProvincia}}."
+  },
+  {
+    "id": "destitucion",
+    "icono": "🏛️",
+    "titulo": "Te voltearon en {{T.elConcejo}}",
+    "texto": "Sin control político, la oposición juntó los votos para el juicio político. Destituido.",
+    "condiciones": [
+      {
+        "path": "vars.controlPolitico",
+        "op": "<",
+        "value": 10
+      }
+    ],
+    "mesesSeguidos": 1,
+    "aviso": "El control político está por debajo del 16 %: si baja del 10 % te voltean.",
+    "avisoCondiciones": [
+      {
+        "path": "vars.controlPolitico",
+        "op": "<",
+        "value": 16
+      }
+    ]
+  }
+]

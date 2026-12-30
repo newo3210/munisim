@@ -1,0 +1,30 @@
+{
+  "secretarias": [
+    "obras",
+    "saludEducacion",
+    "desarrolloSocial",
+    "seguridad",
+    "hacienda",
+    "$subject",
+    "$subject.secretaria"
+  ],
+  "rubros": [
+    "calles",
+    "plazas",
+    "agua",
+    "educacion",
+    "salud",
+    "vivienda",
+    "seguridad",
+    "ambiente",
+    "produccion",
+    "grandes",
+    "gestiones"
+  ],
+  "categorias": [],
+  "grupos": [
+    "Tu gestión"
+  ],
+  "areas": [],
+  "itemCount": 1946
+}

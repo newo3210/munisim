@@ -1,0 +1,292 @@
+{
+  "_nota": "Promesas de campaña, campaña y finales (game/Campana.ts). Al asumir (y en cada mandato nuevo) elegís 'cantidad' promesas; se miden el día de la elección. Cada cumplida suma 'votosPorCumplida' (también en las encuestas, apenas se cumple) y cada rota resta 'votosPorRota' (solo en la elección). Los últimos 'mesesCampana' meses son de campaña: encuesta en cada cierre y, 'debate.mesesAntes' antes de la elección, el debate en vivo con el opositor (tema 'debate' de entrevistas.json); cada punto que suma o resta en la imagen vale 'debate.votosPorPunto' votos, y no ir resta 'debate.noIr'. Valores de juego.",
+  "cantidad": 3,
+  "votosPorCumplida": 2.5,
+  "votosPorRota": 3,
+  "mesesCampana": 6,
+  "avisoMesesAntes": 12,
+  "debate": {
+    "mesesAntes": 1,
+    "votosPorPunto": 1.5,
+    "noIr": -4,
+    "tema": "debate"
+  },
+  "promesas": [
+    {
+      "id": "calles",
+      "icono": "🛣️",
+      "titulo": "Calles sin pozos",
+      "detalle": "Llegar a la elección con menos del 4 % de las calles asfaltadas rotas.",
+      "var": "callesMalasPct",
+      "op": "<",
+      "valor": 4,
+      "unidad": "% rotas"
+    },
+    {
+      "id": "basurales",
+      "icono": "🧹",
+      "titulo": "Ni un basural",
+      "detalle": "Que el día de la elección no haya ni un basural en los baldíos del distrito.",
+      "var": "basuralesActivos",
+      "op": "==",
+      "valor": 0,
+      "unidad": "basurales"
+    },
+    {
+      "id": "luz",
+      "icono": "💡",
+      "titulo": "Luz en todas las cuadras",
+      "detalle": "Menos del 1 % de las cuadras a oscuras el día de la elección.",
+      "var": "oscurasPct",
+      "op": "<",
+      "valor": 1,
+      "unidad": "% a oscuras"
+    },
+    {
+      "id": "salud",
+      "icono": "🏥",
+      "titulo": "Una salita nueva",
+      "detalle": "Inaugurar al menos un centro de salud en el mandato.",
+      "obras": [
+        "caps",
+        "hospital-municipal"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "plazas",
+      "icono": "🌳",
+      "titulo": "Plazas para los barrios",
+      "detalle": "Inaugurar al menos dos plazas en el mandato.",
+      "obras": [
+        "plaza",
+        "mejorar-plaza"
+      ],
+      "cantidad": 2
+    },
+    {
+      "id": "camaras",
+      "icono": "📹",
+      "titulo": "Cámaras en los barrios",
+      "detalle": "Inaugurar al menos dos obras de monitoreo con cámaras en el mandato.",
+      "obras": [
+        "monitoreo"
+      ],
+      "cantidad": 2
+    },
+    {
+      "id": "legado",
+      "icono": "🏛️",
+      "titulo": "Una obra que quede",
+      "detalle": "Terminar una obra insignia (hospital, planta de reciclaje o parque industrial).",
+      "obras": [
+        "hospital-municipal",
+        "planta-reciclaje",
+        "parque-industrial"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "caja",
+      "icono": "💰",
+      "titulo": "Las cuentas ordenadas",
+      "detalle": "Llegar a la elección con más plata en la caja que cuando asumiste.",
+      "var": "cajaVsInicial",
+      "op": ">=",
+      "valor": 0,
+      "unidad": "% de la caja inicial"
+    },
+    {
+      "id": "limpia",
+      "icono": "🤝",
+      "titulo": "Una gestión limpia",
+      "detalle": "Ni una coima, ni un contrato a dedo, ni un favor pagado con plata del municipio.",
+      "var": "decisionesTurbias",
+      "op": "==",
+      "valor": 0,
+      "unidad": "decisiones turbias"
+    }
+  ],
+  "_promesasReelecto": "Desde la primera reelección: grandes proyectos (obras con desdeMandato 2 en acciones.json, rubro Grandes proyectos). Cada rota resta votosPorRota × multiplicadorRotaReelecto. Las obras por cuadras cuentan cuadras terminadas.",
+  "multiplicadorRotaReelecto": 2,
+  "promesasReelecto": [
+    {
+      "id": "urbanizar",
+      "icono": "🏘️",
+      "titulo": "Urbanizar un barrio",
+      "detalle": "Viviendas, cloacas, agua y calles para todo un barrio: integrar una villa o crear un barrio nuevo.",
+      "obras": [
+        "urbanizacion"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "gastronomico",
+      "icono": "🍽️",
+      "titulo": "Un polo gastronómico",
+      "detalle": "Un predio con restaurantes, patio de comidas, food trucks y mesas afuera.",
+      "obras": [
+        "polo-gastronomico"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "universidad",
+      "icono": "🎓",
+      "titulo": "Un centro universitario municipal",
+      "detalle": "Edificio propio con carreras de universidades nacionales en convenio, para que los chicos no tengan que viajar.",
+      "obras": [
+        "centro-universitario"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "tecnologico",
+      "icono": "💻",
+      "titulo": "Un polo tecnológico",
+      "detalle": "Incubadora y oficinas para emprendedores y empresas de software.",
+      "obras": [
+        "polo-tecnologico"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "arbolado",
+      "icono": "🌳",
+      "titulo": "Arbolar el distrito",
+      "detalle": "Árboles nuevos en las veredas de al menos 60 cuadras.",
+      "obras": [
+        "arbolado"
+      ],
+      "cantidad": 60,
+      "unidad": "cuadras"
+    },
+    {
+      "id": "mercado",
+      "icono": "🧺",
+      "titulo": "Un mercado municipal",
+      "detalle": "Mercado cubierto con puestos de productores locales y patio de comidas.",
+      "obras": [
+        "mercado-municipal"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "cultura",
+      "icono": "🎭",
+      "titulo": "Un centro cultural municipal",
+      "detalle": "Sala de teatro, talleres gratuitos y espacio para muestras.",
+      "obras": [
+        "centro-cultural"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "oficios",
+      "icono": "🛠️",
+      "titulo": "Una escuela municipal de oficios",
+      "detalle": "Cursos gratuitos de electricidad, construcción, gastronomía y programación, con talleres equipados.",
+      "obras": [
+        "escuela-oficios"
+      ],
+      "cantidad": 1
+    },
+    {
+      "id": "complejo",
+      "icono": "🏟️",
+      "titulo": "Un complejo deportivo municipal",
+      "detalle": "Pista de atletismo, pileta olímpica, estadio chico y canchas de varios deportes en un predio grande.",
+      "obras": [
+        "complejo-deportivo"
+      ],
+      "cantidad": 1
+    }
+  ],
+  "_epilogos": "Qué fue de cada uno del elenco al terminar la partida (por la relación con vos: alta desde 60, baja hasta 35) y según ganaste o perdiste. {{nombre}}, {{barrio}}, {{municipio}}.",
+  "epilogos": {
+    "jefe": {
+      "alta": {
+        "gano": "{{nombre}} sigue a tu lado: ya te ordenó la agenda del próximo mandato.",
+        "perdio": "{{nombre}} te acompañó hasta el último día y te ayudó a hacer el traspaso en orden."
+      },
+      "media": {
+        "gano": "{{nombre}} sigue en la jefatura, aunque ya avisó que no es para siempre.",
+        "perdio": "{{nombre}} volvió a la actividad privada y no habla mucho de estos años."
+      },
+      "baja": {
+        "gano": "{{nombre}} renunció la semana después de la elección: \"no me escuchaba\", dijo.",
+        "perdio": "{{nombre}} ya trabaja con el que te ganó."
+      }
+    },
+    "vecina": {
+      "alta": {
+        "gano": "{{nombre}} va a ser candidata a concejal en tu lista, por {{barrio}}.",
+        "perdio": "En {{barrio}}, {{nombre}} todavía dice que fuiste el único que se acordó del barrio."
+      },
+      "media": {
+        "gano": "{{nombre}} sigue en la sociedad de fomento de {{barrio}}, esperando lo que falta.",
+        "perdio": "{{nombre}} sigue en {{barrio}}, golpeando puertas, gobierne quien gobierne."
+      },
+      "baja": {
+        "gano": "{{nombre}} juntó firmas contra tu reelección y no piensa parar.",
+        "perdio": "{{nombre}} festejó tu derrota en la puerta de la sociedad de fomento de {{barrio}}."
+      }
+    },
+    "delegado": {
+      "alta": {
+        "gano": "{{nombre}} firmó la paritaria más rápida de la historia de {{municipio}}.",
+        "perdio": "{{nombre}} te despidió con un asado de los trabajadores municipales."
+      },
+      "media": {
+        "gano": "{{nombre}} ya prepara el pliego de reclamos para el mandato nuevo.",
+        "perdio": "{{nombre}} espera al intendente nuevo con el mismo pliego de siempre."
+      },
+      "baja": {
+        "gano": "{{nombre}} anunció un paro el día de tu asunción.",
+        "perdio": "Los compañeros de {{nombre}} hicieron campaña contra vos casa por casa."
+      }
+    },
+    "empresario": {
+      "alta": {
+        "gano": "{{nombre}} anunció una inversión grande en {{municipio}} \"por la confianza\".",
+        "perdio": "{{nombre}} dice en todos lados que con vos se podía trabajar."
+      },
+      "media": {
+        "gano": "{{nombre}} espera a ver qué trae el mandato nuevo antes de invertir.",
+        "perdio": "{{nombre}} ya se sacó la foto con el intendente nuevo."
+      },
+      "baja": {
+        "gano": "{{nombre}} financió a tus rivales y perdió. No te saluda.",
+        "perdio": "{{nombre}} financió la campaña del que te ganó."
+      }
+    },
+    "periodista": {
+      "alta": {
+        "gano": "{{nombre}} te hizo la primera entrevista del mandato nuevo, en su programa.",
+        "perdio": "{{nombre}} escribió una columna sobre tu gestión: \"con aciertos y errores, dio la cara\"."
+      },
+      "media": {
+        "gano": "{{nombre}} ya tiene la lista de preguntas para el mandato nuevo.",
+        "perdio": "{{nombre}} cubrió el traspaso y pasó a otra cosa."
+      },
+      "baja": {
+        "gano": "{{nombre}} prepara un libro sobre tu gestión. No es un elogio.",
+        "perdio": "{{nombre}} abrió el programa con tu derrota: \"se veía venir\"."
+      }
+    },
+    "opositor": {
+      "alta": {
+        "gano": "{{nombre}} te llamó para felicitarte. Dicen que piensa sumarse a tu espacio.",
+        "perdio": "{{nombre}} asumió y te agradeció en público por dejar las cosas en orden."
+      },
+      "media": {
+        "gano": "{{nombre}} reconoció la derrota y ya piensa en la próxima.",
+        "perdio": "{{nombre}} asumió como intendente de {{municipio}}."
+      },
+      "baja": {
+        "gano": "{{nombre}} no reconoció el resultado y denunció fraude en la tele.",
+        "perdio": "{{nombre}} asumió como intendente de {{municipio}} prometiendo \"auditar todo\"."
+      }
+    }
+  }
+}

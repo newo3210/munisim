@@ -1,0 +1,244 @@
+s:base             win 100% early 0 v 85.0 raw 94.9±4.6 d 0.0(0.0) ap 81.9 ct 84.7 op 17.4 caja 72589 sal 100 leg 78.7/13.9 deb 6.4 am 1.00 metas 16.0 pts 39691 cal 98 luz 21
+    ap=14.3 ct=9.4 caja=9.0 op=6.5 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=75.0 entrevistas=10.3 entrevistaAp=6.9 debate=4.2
+s:low              win 100% early 0 v 83.4 raw 88.9±7.7 d -6.1(1.5) ap 73.3 ct 79.1 op 19.1 caja 102912 sal 100 leg 73.8/13.4 deb 6.0 am 1.00 metas 16.0 pts 30870 cal 98 luz 21
+    ap=10.5 ct=7.9 caja=9.0 op=6.2 prom=-3.7 deb=6.0 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=11.3 pauta=18.0 confront=3.6 obras=7.1 gastoObras=1855.6 dec=199.5 nego=0.7 tasa=75.0 entrevistas=10.4 entrevistaAp=6.3 debate=4.0 concejales=0.2 fail:Recta final=0.0
+s:high             win 79% early 7 v 82.2 raw 85.3±7.1 d -8.8(1.9) ap 80.5 ct 85.2 op 25.3 caja 7973 sal 57 leg 73.2/13.3 deb 6.4 am 0.88 metas 16.0 pts 47572 cal 98 luz 21
+    ap=13.7 ct=9.5 caja=1.3 op=4.9 prom=-3.5 deb=6.4 am=3.0 | Paliza=26 Intervención provincial=7
+    basurales=1.00 | inaug=49.6 pauta=8.1 confront=4.5 obras=47.9 gastoObras=22200.6 dec=178.2 nego=0.9 entrevistas=8.8 entrevistaAp=5.9 tasa=67.8 actos=5.7 debate=3.3 ads=1.1 fail:Plan de obras=0.0 concejales=0.1 fail:Caja para la campaña=0.0
+s:noExtra          win 100% early 0 v 84.2 raw 90.4±6.0 d -4.6(1.2) ap 78.0 ct 74.4 op 19.3 caja 83588 sal 100 leg 74.3/13.5 deb 6.7 am 1.00 metas 16.0 pts 30804 cal 98 luz 21
+    ap=12.6 ct=6.6 caja=9.0 op=6.1 prom=-3.7 deb=6.7 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=11.3 pauta=18.0 confront=3.6 obras=6.1 gastoObras=1448.5 dec=195.4 nego=0.6 tasa=75.0 entrevistas=10.5 entrevistaAp=7.0 debate=4.5 concejales=0.2
+s:noWorks          win 100% early 0 v 84.5 raw 89.9±4.6 d -5.0(1.2) ap 76.3 ct 77.1 op 20.5 caja 74982 sal 100 leg 69.4/13.0 deb 6.6 am 1.00 metas 11.8 pts 26393 cal 98 luz 21
+    ap=11.9 ct=7.3 caja=9.0 op=5.9 prom=-3.7 deb=6.6 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=5.3 pauta=18.0 confront=3.3 dec=197.7 nego=0.7 fail:Proyectar=1.0 tasa=75.0 entrevistas=10.6 entrevistaAp=7.4 fail:La primera grande=0.8 fail:Inaugurar=1.0 concejales=0.4 fail:Plan de obras=1.0 fail:Obras para mostrar=0.4 debate=4.4
+s:bigWorks         win 100% early 0 v 85.0 raw 93.5±5.0 d -1.5(1.2) ap 84.4 ct 83.5 op 20.3 caja 47672 sal 91 leg 77.3/13.7 deb 6.3 am 1.00 metas 16.0 pts 46797 cal 98 luz 21
+    ap=15.5 ct=9.0 caja=7.4 op=5.9 prom=-3.7 deb=6.3 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=62.4 pauta=18.0 confront=3.2 obras=59.6 gastoObras=29058.7 dec=196.6 tasa=75.0 entrevistas=10.2 entrevistaAp=7.3 nego=0.4 debate=4.2 concejales=0.1
+s:fourWorks        win 100% early 0 v 85.0 raw 95.8±4.4 d 0.9(1.1) ap 84.4 ct 86.3 op 19.3 caja 59488 sal 96 leg 80.2/14.0 deb 6.7 am 1.00 metas 16.0 pts 48820 cal 98 luz 21
+    ap=15.5 ct=9.8 caja=8.3 op=6.1 prom=-3.5 deb=6.7 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=83.7 pauta=18.0 confront=3.3 obras=81.0 gastoObras=26431.9 dec=195.3 nego=0.6 tasa=75.0 entrevistas=10.0 entrevistaAp=6.5 debate=4.4
+s:oneBlock         win 100% early 0 v 85.0 raw 98.5±3.2 d 3.6(1.0) ap 85.2 ct 91.0 op 19.2 caja 107591 sal 100 leg 83.8/14.6 deb 7.0 am 1.00 metas 16.0 pts 57436 cal 98 luz 21
+    ap=15.8 ct=11.1 caja=9.0 op=6.2 prom=-3.5 deb=7.0 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=140.9 pauta=18.0 confront=3.3 obras=137.1 gastoObras=2591.2 dec=196.3 nego=0.5 tasa=75.0 entrevistas=10.6 entrevistaAp=7.0 debate=4.6
+s:gestiones        win 100% early 0 v 85.0 raw 95.9±4.4 d 1.0(1.1) ap 83.7 ct 85.3 op 20.0 caja 73864 sal 100 leg 79.8/14.0 deb 6.7 am 1.00 metas 16.0 pts 43019 cal 98 luz 21
+    ap=15.2 ct=9.5 caja=9.0 op=6.0 prom=-3.5 deb=6.7 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=51.0 pauta=18.0 confront=3.4 obras=48.2 gastoObras=13785.5 dec=195.6 nego=0.6 tasa=75.0 entrevistas=10.2 entrevistaAp=7.3 debate=4.5 concejales=0.0
+s:recycle          win 100% early 0 v 84.8 raw 94.6±4.9 d -0.4(1.1) ap 81.7 ct 82.3 op 17.6 caja 78088 sal 100 leg 78.0/13.8 deb 6.6 am 1.00 metas 16.0 pts 41089 cal 98 luz 21
+    ap=14.3 ct=8.7 caja=9.0 op=6.5 prom=-3.5 deb=6.6 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=42.7 pauta=18.0 confront=3.7 obras=37.4 gastoObras=14037.1 dec=197.2 tasa=75.0 entrevistas=10.4 entrevistaAp=6.5 debate=4.4 nego=0.4 concejales=0.1
+s:hospital         win 100% early 0 v 84.9 raw 93.6±4.8 d -1.3(1.0) ap 80.7 ct 84.1 op 19.3 caja 69490 sal 99 leg 77.4/13.8 deb 6.4 am 1.00 metas 16.0 pts 40691 cal 98 luz 21
+    ap=13.8 ct=9.2 caja=8.8 op=6.1 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=41.4 pauta=18.0 confront=3.5 obras=36.0 gastoObras=15535.9 dec=196.3 tasa=75.0 entrevistas=10.3 entrevistaAp=6.6 debate=4.3 nego=0.4 concejales=0.2
+s:spend10          win 100% early 0 v 84.4 raw 88.8±4.9 d -6.1(1.2) ap 80.4 ct 82.5 op 19.4 caja 24809 sal 72 leg 73.4/13.4 deb 6.7 am 1.00 metas 16.0 pts 35925 cal 98 luz 21
+    ap=13.7 ct=8.8 caja=4.0 op=6.1 prom=-3.5 deb=6.7 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=35.7 pauta=18.0 confront=3.5 obras=30.8 gastoObras=9324.8 dec=195.6 nego=0.5 tasa=75.0 entrevistas=10.5 entrevistaAp=7.7 debate=4.5 concejales=0.0
+s:spend20          win 9% early 30 v 78.5 raw 78.5±4.9 d -15.4(3.2) ap 76.1 ct 64.5 op 26.7 caja 16973 sal 66 leg 65.9/12.5 deb 5.8 am 0.09 metas 16.0 pts 32687 cal 97 luz 21
+    ap=11.8 ct=3.9 caja=2.9 op=4.7 prom=-3.5 deb=5.8 am=3.0 | Intervención provincial=29 Paliza=3 Quiebra del municipio=1
+    basurales=1.00 | inaug=7.0 pauta=2.7 confront=2.7 obras=7.0 gastoObras=1488.4 dec=66.5 nego=0.5 tasa=22.4 entrevistas=3.1 entrevistaAp=1.9 fail:Plan de obras=0.1 debate=0.3 concejales=0.1
+s:cut10            win 100% early 0 v 85.0 raw 93.9±3.8 d -1.1(0.9) ap 81.8 ct 82.1 op 20.6 caja 128256 sal 100 leg 79.7/14.0 deb 6.7 am 1.00 metas 16.0 pts 40228 cal 98 luz 21
+    ap=14.3 ct=8.7 caja=9.0 op=5.9 prom=-3.7 deb=6.7 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.4 pauta=18.0 confront=3.3 obras=39.7 gastoObras=12520.7 dec=198.7 nego=0.5 tasa=75.0 entrevistas=10.2 entrevistaAp=7.4 debate=4.5 concejales=0.2
+s:surplus          win 58% early 14 v 76.0 raw 76.0±5.6 d -19.3(1.6) ap 75.0 ct 71.3 op 35.1 caja 2283 sal 52 leg 71.3/13.1 deb 6.2 am 0.97 metas 15.9 pts 29819 cal 97 luz 21
+    ap=11.2 ct=5.8 caja=0.4 op=3.0 prom=-3.5 deb=6.2 am=3.0 | Intervención provincial=14 Paliza=19
+    basurales=0.97 | inaug=15.0 pauta=8.8 confront=3.5 aumentos=18.8 obras=10.7 gastoObras=2153.1 dec=181.7 nego=0.6 tasa=69.8 entrevistas=9.3 entrevistaAp=6.0 debate=2.7 fail:Caja para la campaña=0.1 concejales=0.1
+s:lateSpend        win 100% early 0 v 85.0 raw 96.2±4.2 d 1.3(0.3) ap 82.2 ct 90.5 op 17.4 caja 59508 sal 98 leg 78.7/13.9 deb 6.4 am 1.00 metas 16.0 pts 39478 cal 98 luz 21
+    ap=14.5 ct=10.9 caja=8.6 op=6.5 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=75.0 entrevistas=10.3 entrevistaAp=6.9 debate=4.2
+s:lateHac          win 100% early 0 v 85.0 raw 95.5±4.5 d 0.6(0.0) ap 81.9 ct 86.8 op 17.4 caja 71993 sal 100 leg 78.7/13.9 deb 6.4 am 1.00 metas 16.0 pts 39697 cal 98 luz 21
+    ap=14.3 ct=9.9 caja=9.0 op=6.5 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=75.0 entrevistas=10.3 entrevistaAp=6.9 debate=4.2
+s:noTax            win 100% early 0 v 84.3 raw 91.2±5.8 d -3.8(1.3) ap 78.8 ct 81.2 op 16.9 caja 45589 sal 90 leg 78.3/13.9 deb 6.4 am 1.00 metas 16.0 pts 38974 cal 98 luz 21
+    ap=12.9 ct=8.4 caja=7.3 op=6.6 prom=-3.5 deb=6.4 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=44.4 pauta=18.0 confront=3.7 obras=39.6 gastoObras=12376.8 dec=196.2 nego=0.6 entrevistas=10.6 entrevistaAp=7.6 debate=4.3
+s:halfTax          win 100% early 0 v 84.7 raw 93.5±5.1 d -1.5(1.1) ap 81.7 ct 82.7 op 22.0 caja 62041 sal 98 leg 78.1/13.8 deb 6.7 am 1.00 metas 16.0 pts 39541 cal 98 luz 21
+    ap=14.3 ct=8.8 caja=8.7 op=5.6 prom=-3.7 deb=6.7 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.7 pauta=18.0 confront=3.6 obras=39.4 gastoObras=12457.3 dec=196.5 nego=0.6 tasa=59.6 entrevistas=10.2 entrevistaAp=6.8 debate=4.5 fail:Recta final=0.0
+s:taxCut           win 100% early 0 v 85.0 raw 95.3±4.5 d 0.4(0.0) ap 82.4 ct 85.3 op 17.4 caja 66548 sal 100 leg 78.7/13.9 deb 6.4 am 1.00 metas 16.0 pts 39649 cal 98 luz 21
+    ap=14.6 ct=9.5 caja=9.0 op=6.5 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=43.0 entrevistas=10.3 entrevistaAp=6.9 debate=4.2
+s:push1            win 100% early 0 v 85.0 raw 96.1±4.4 d 1.2(0.1) ap 83.3 ct 86.9 op 17.4 caja 68801 sal 100 leg 78.7/13.9 deb 6.4 am 1.00 metas 16.0 pts 39741 cal 98 luz 21
+    ap=15.0 ct=10.0 caja=9.0 op=6.5 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=75.0 entrevistas=10.3 entrevistaAp=6.9 debate=4.2 actos=1.3 ads=1.0
+s:push3            win 100% early 0 v 85.0 raw 95.4±4.3 d 0.5(0.1) ap 81.2 ct 88.7 op 17.4 caja 61567 sal 98 leg 78.7/13.9 deb 6.4 am 1.00 metas 16.0 pts 39602 cal 98 luz 21
+    ap=14.0 ct=10.5 caja=8.7 op=6.5 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=75.0 entrevistas=10.3 entrevistaAp=6.9 actos=4.0 ads=3.0 debate=4.2
+s:push12           win 100% early 0 v 84.8 raw 92.0±4.3 d -3.0(0.3) ap 80.6 ct 89.4 op 17.3 caja 33193 sal 80 leg 78.7/13.9 deb 6.4 am 1.00 metas 16.0 pts 39236 cal 98 luz 21
+    ap=13.8 ct=10.6 caja=5.3 op=6.5 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=75.0 entrevistas=10.3 entrevistaAp=6.9 actos=15.9 ads=11.8 debate=4.2
+s:hold             win 100% early 0 v 85.0 raw 97.7±4.9 d 2.8(0.7) ap 85.4 ct 90.8 op 18.1 caja 59797 sal 98 leg 73.8/13.3 deb 6.5 am 1.00 metas 16.0 pts 39759 cal 98 luz 21
+    ap=15.9 ct=11.0 caja=8.6 op=6.4 prom=-3.7 deb=6.5 am=3.0 | Paliza=33
+    basurales=0.97 | pauta=18.0 confront=3.5 obras=39.6 gastoObras=12540.9 dec=194.9 nego=0.7 tasa=75.0 entrevistas=10.3 entrevistaAp=6.7 inaug=44.7 debate=4.3 concejales=0.2
+s:noInaug          win 100% early 0 v 84.4 raw 91.0±5.3 d -4.0(0.7) ap 78.7 ct 76.7 op 18.1 caja 59577 sal 98 leg 73.8/13.3 deb 6.5 am 1.00 metas 16.0 pts 38022 cal 98 luz 21
+    ap=12.9 ct=7.2 caja=8.7 op=6.4 prom=-3.7 deb=6.5 am=3.0 | Paliza=33
+    basurales=0.97 | pauta=18.0 confront=3.5 obras=39.6 gastoObras=12540.9 dec=194.9 nego=0.7 tasa=75.0 entrevistas=10.3 entrevistaAp=6.7 debate=4.3 concejales=0.2
+s:noMeet           win 100% early 0 v 84.9 raw 93.2±4.5 d -1.7(0.1) ap 81.9 ct 78.7 op 17.4 caja 66869 sal 100 leg 77.4/13.8 deb 6.4 am 1.00 metas 16.0 pts 39376 cal 98 luz 21
+    ap=14.3 ct=7.7 caja=8.9 op=6.5 prom=-3.7 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=75.0 entrevistas=10.3 entrevistaAp=6.9 debate=4.2 concejales=0.1
+s:noRosca          win 100% early 0 v 75.1 raw 75.1±5.9 d -19.8(1.6) ap 73.5 ct 82.9 op 94.6 caja 68109 sal 100 leg 71.1/13.0 deb 6.1 am 1.00 metas 15.9 pts 39272 cal 98 luz 21
+    ap=10.6 ct=8.9 caja=8.9 op=-8.9 prom=-3.5 deb=6.1 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=44.5 obras=39.6 gastoObras=12441.4 dec=210.3 tasa=75.0 entrevistas=10.6 entrevistaAp=5.4 debate=4.1 concejales=0.2 fail:Ganar la calle=0.1
+s:noPauta          win 100% early 0 v 84.2 raw 89.9±5.8 d -5.0(1.1) ap 79.9 ct 81.7 op 36.1 caja 76782 sal 100 leg 77.1/13.8 deb 6.7 am 1.00 metas 16.0 pts 39229 cal 98 luz 21
+    ap=13.4 ct=8.6 caja=9.0 op=2.8 prom=-3.5 deb=6.7 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=44.7 confront=5.4 obras=39.6 gastoObras=12452.6 dec=198.2 nego=1.3 tasa=75.0 entrevistas=10.6 entrevistaAp=5.3 debate=4.4 concejales=0.1
+s:noRefs           win 100% early 0 v 83.4 raw 86.7±5.6 d -8.2(1.0) ap 77.9 ct 82.2 op 48.5 caja 69982 sal 100 leg 78.3/13.9 deb 6.7 am 1.00 metas 15.8 pts 39382 cal 98 luz 21
+    ap=12.6 ct=8.7 caja=9.0 op=0.3 prom=-3.5 deb=6.7 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=44.4 pauta=18.0 confront=4.5 obras=39.6 gastoObras=12454.7 dec=197.9 nego=0.8 tasa=75.0 entrevistas=10.2 entrevistaAp=6.8 debate=4.5 fail:Ganar la calle=0.2
+s:noFight          win 100% early 0 v 84.4 raw 90.2±5.0 d -4.7(1.3) ap 81.9 ct 82.3 op 38.5 caja 69395 sal 100 leg 74.7/13.5 deb 6.4 am 1.00 metas 16.0 pts 39582 cal 98 luz 21
+    ap=14.4 ct=8.7 caja=9.0 op=2.3 prom=-3.5 deb=6.4 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=44.8 pauta=18.0 obras=40.0 gastoObras=12607.4 dec=201.0 tasa=75.0 entrevistas=10.4 entrevistaAp=6.6 debate=4.3 concejales=0.1
+s:noTalk           win 100% early 0 v 84.8 raw 92.3±4.9 d -2.6(1.2) ap 80.9 ct 83.0 op 21.1 caja 73815 sal 100 leg 77.5/13.8 deb 5.3 am 1.00 metas 16.0 pts 39182 cal 98 luz 21
+    ap=13.9 ct=8.9 caja=8.9 op=5.8 prom=-3.5 deb=5.3 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=44.8 pauta=18.0 confront=3.6 obras=39.8 gastoObras=12509.5 dec=195.6 nego=0.6 tasa=75.0 entrevistas=1.0 debate=3.5 concejales=0.1
+s:noDebate         win 100% early 0 v 82.2 raw 82.9±4.1 d -12.0(0.5) ap 77.9 ct 84.8 op 16.8 caja 72416 sal 100 leg 78.7/13.9 deb -4.0 am 1.00 metas 16.0 pts 39540 cal 98 luz 21
+    ap=12.5 ct=9.4 caja=9.0 op=6.6 prom=-3.7 deb=-4.0 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.6 pauta=18.0 confront=3.4 obras=39.6 gastoObras=12530.8 dec=194.8 nego=0.6 tasa=75.0 entrevistas=9.3 entrevistaAp=6.6
+s:light            win 100% early 0 v 83.5 raw 87.1±6.0 d -7.9(1.1) ap 78.9 ct 77.7 op 17.8 caja 12250 sal 61 leg 78.7/13.9 deb 6.5 am 1.00 metas 16.0 pts 36946 cal 98 luz 3
+    ap=13.0 ct=7.5 caja=2.0 op=6.4 prom=-1.3 deb=6.5 am=3.0 | Paliza=33
+    basurales=1.00 luz=0.39 | inaug=39.7 pauta=18.0 confront=3.4 obras=131.5 gastoObras=73497.3 dec=195.1 nego=0.6 tasa=75.0 entrevistas=10.4 entrevistaAp=6.9 postes=1446.9 debate=4.3
+s:lightEarly       win 100% early 0 v 84.8 raw 91.7±5.4 d -3.2(1.3) ap 83.0 ct 80.9 op 20.5 caja 24818 sal 72 leg 77.5/13.8 deb 6.8 am 1.00 metas 16.0 pts 38644 cal 98 luz 3
+    ap=14.8 ct=8.3 caja=4.0 op=5.9 prom=-1.2 deb=6.8 am=3.0 | Paliza=33
+    basurales=1.00 luz=0.42 | inaug=44.7 pauta=18.0 confront=3.4 obras=134.1 gastoObras=62384.6 dec=195.1 nego=0.5 tasa=75.0 entrevistas=10.5 entrevistaAp=7.0 postes=1413.5 debate=4.5
+s:streets          win 100% early 0 v 84.2 raw 88.6±5.2 d -6.3(1.4) ap 82.1 ct 87.6 op 18.4 caja 13473 sal 62 leg 78.7/13.9 deb 6.2 am 1.00 metas 16.0 pts 45508 cal 59 luz 21
+    ap=14.5 ct=10.1 caja=2.2 op=6.3 prom=-3.7 deb=6.2 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=83.0 pauta=18.0 confront=3.3 obras=83.2 gastoObras=83812.5 dec=198.5 nego=0.5 tasa=75.0 entrevistas=10.4 entrevistaAp=6.7 bacheo=2541.0 debate=4.1
+s:easyProm         win 100% early 0 v 85.0 raw 105.1±5.9 d 10.2(1.3) ap 80.1 ct 81.1 op 17.4 caja 72882 sal 99 leg 82.9/14.3 deb 7.3 am 1.00 metas 16.0 pts 39505 cal 98 luz 21
+    ap=13.5 ct=8.4 caja=8.9 op=6.5 prom=7.5 deb=7.3 am=3.0 | Paliza=33
+    salud=1.00 plazas=1.00 camaras=1.00 | inaug=44.8 pauta=18.0 confront=3.4 obras=40.0 gastoObras=12874.4 dec=198.4 tasa=75.0 entrevistas=10.5 entrevistaAp=7.4 debate=4.9 nego=0.5 concejales=0.1
+s:otherProm        win 100% early 0 v 85.0 raw 99.4±4.1 d 4.5(0.9) ap 80.7 ct 82.4 op 19.4 caja 81060 sal 100 leg 79.2/14.0 deb 6.7 am 1.00 metas 16.0 pts 41026 cal 98 luz 21
+    ap=13.8 ct=8.8 caja=9.0 op=6.1 prom=2.0 deb=6.7 am=3.0 | Paliza=33
+    caja=1.00 legado=1.00 | inaug=41.6 pauta=18.0 confront=3.6 obras=36.5 gastoObras=14065.3 dec=197.6 tasa=75.0 entrevistas=10.2 entrevistaAp=6.6 debate=4.5 concejales=0.2 nego=0.3
+s:cabinet          win 100% early 0 v 84.7 raw 93.7±6.2 d -1.2(1.4) ap 81.1 ct 81.4 op 18.0 caja 70863 sal 99 leg 77.3/13.8 deb 6.4 am 1.00 metas 16.0 pts 39099 cal 98 luz 21
+    ap=14.0 ct=8.5 caja=8.9 op=6.4 prom=-3.5 deb=6.4 am=3.0 | Paliza=33
+    basurales=0.97 | inaug=44.5 pauta=18.0 confront=3.6 cambios=1.9 obras=39.8 gastoObras=12647.7 dec=197.2 nego=0.6 tasa=75.0 entrevistas=10.2 entrevistaAp=6.0 debate=4.3 concejales=0.2
+s:every1           win 100% early 0 v 85.0 raw 97.0±4.0 d 2.1(1.0) ap 82.5 ct 79.6 op 4.2 caja 71344 sal 99 leg 80.6/14.0 deb 6.8 am 1.00 metas 16.0 pts 39132 cal 98 luz 21
+    ap=14.6 ct=8.0 caja=8.9 op=9.2 prom=-3.5 deb=6.8 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=44.3 pauta=36.0 confront=2.6 obras=39.5 gastoObras=12496.1 dec=192.8 tasa=75.0 entrevistas=10.3 entrevistaAp=6.5 debate=4.6 concejales=0.0 nego=0.3
+s:project          win 100% early 0 v 85.0 raw 95.7±5.3 d 0.8(1.3) ap 80.8 ct 87.2 op 18.6 caja 79186 sal 100 leg 80.8/14.0 deb 7.0 am 1.00 metas 16.0 pts 39545 cal 98 luz 21
+    ap=13.8 ct=10.1 caja=9.0 op=6.3 prom=-3.5 deb=7.0 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=44.5 pauta=18.0 confront=3.3 obras=39.5 gastoObras=12487.2 dec=195.8 nego=0.5 tasa=75.0 entrevistas=10.4 entrevistaAp=7.4 debate=4.7
+s:passive          win 100% early 0 v 63.4 raw 63.4±6.0 d -31.5(1.0) ap 60.9 ct 68.0 op 96.6 caja 38808 sal 87 leg 59.7/11.9 deb 6.9 am 1.00 metas 11.5 pts 24338 cal 98 luz 21
+    ap=4.9 ct=4.9 caja=6.7 op=-9.3 prom=-3.7 deb=6.9 am=3.0 | Paliza=26 Triunfo cómodo=6 Ajustado=1
+    basurales=0.97 | dec=209.4 fail:Proyectar=1.0 entrevistas=10.6 entrevistaAp=4.7 fail:La primera grande=0.8 fail:Inaugurar=1.0 fail:Plan de obras=1.0 fail:Obras para mostrar=0.4 debate=4.6 fail:Ganar la calle=0.2 fail:Recta final=0.1 fail:Mayoría propia=0.1
+c:base             win 100% early 0 v 85.0 raw 105.3±0.8 d 0.0(0.0) ap 88.4 ct 94.9 op 0.8 caja 120713 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 44116 cal 97 luz 21
+    ap=17.3 ct=12.1 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=48.0 pauta=41.5 confront=5.0 cambios=1.8 obras=39.6 gastoObras=12326.0 dec=182.3 nego=1.7 tasa=63.0 entrevistas=9.4 entrevistaAp=19.6 debate=5.0
+c:low              win 100% early 0 v 85.0 raw 104.4±1.4 d -0.9(0.3) ap 87.0 ct 94.0 op 0.8 caja 133409 sal 100 leg 84.7/14.8 deb 7.5 am 1.00 metas 16.0 pts 36486 cal 97 luz 21
+    ap=16.6 ct=11.9 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=15.4 pauta=42.2 confront=4.9 cambios=2.2 obras=7.3 gastoObras=1370.2 dec=186.7 nego=1.5 tasa=63.0 entrevistas=9.3 entrevistaAp=20.2 debate=5.0 concejales=0.0
+c:high             win 97% early 1 v 85.0 raw 98.7±1.4 d -6.6(0.3) ap 89.6 ct 94.7 op 0.9 caja 12056 sal 61 leg 84.5/14.8 deb 7.5 am 0.97 metas 16.0 pts 57448 cal 97 luz 21
+    ap=17.8 ct=12.1 caja=1.9 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=32 Intervención provincial=1
+    basurales=1.00 | inaug=67.7 pauta=32.5 confront=5.3 cambios=1.5 obras=65.9 gastoObras=34244.5 dec=177.4 nego=1.9 entrevistas=8.9 entrevistaAp=18.1 tasa=48.5 actos=7.7 ads=5.2 debate=4.8
+c:noExtra          win 100% early 0 v 85.0 raw 104.4±1.7 d -0.9(0.3) ap 87.3 ct 93.6 op 0.8 caja 128544 sal 100 leg 84.6/14.7 deb 7.5 am 1.00 metas 16.0 pts 36267 cal 97 luz 21
+    ap=16.8 ct=11.8 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=14.8 pauta=41.9 confront=4.9 cambios=2.2 obras=6.3 gastoObras=1245.4 dec=185.9 nego=1.6 tasa=63.0 entrevistas=9.5 entrevistaAp=20.6 debate=5.0 concejales=0.0
+c:bigWorks         win 100% early 0 v 85.0 raw 105.7±1.7 d 0.4(0.3) ap 89.9 ct 94.0 op 0.8 caja 97652 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 51108 cal 97 luz 21
+    ap=18.0 ct=11.9 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=64.2 pauta=41.1 confront=5.1 cambios=1.7 obras=60.1 gastoObras=29220.6 dec=181.0 nego=1.7 tasa=63.0 entrevistas=9.5 entrevistaAp=19.1 debate=5.0
+c:oneBlock         win 100% early 0 v 85.0 raw 106.0±0.8 d 0.7(0.2) ap 89.5 ct 95.7 op 0.8 caja 145897 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 61590 cal 98 luz 21
+    ap=17.8 ct=12.3 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=142.5 pauta=41.5 confront=4.7 cambios=2.2 obras=136.3 gastoObras=2406.8 dec=181.8 nego=1.5 tasa=63.0 entrevistas=9.5 entrevistaAp=20.1 debate=5.0
+c:gestiones        win 100% early 0 v 85.0 raw 104.9±1.5 d -0.3(0.3) ap 87.9 ct 94.5 op 0.8 caja 123511 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 47626 cal 97 luz 21
+    ap=17.1 ct=12.0 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=54.4 pauta=41.2 confront=4.8 cambios=1.8 obras=48.4 gastoObras=13689.9 dec=181.4 nego=1.6 tasa=63.0 entrevistas=9.5 entrevistaAp=20.4 debate=5.0
+c:recycle          win 100% early 0 v 85.0 raw 105.3±1.3 d 0.0(0.3) ap 88.5 ct 94.8 op 0.8 caja 123478 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 45990 cal 97 luz 21
+    ap=17.3 ct=12.1 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=45.2 pauta=40.9 confront=4.7 cambios=2.0 obras=37.1 gastoObras=13739.3 dec=181.2 nego=1.5 tasa=63.0 entrevistas=9.2 entrevistaAp=19.3 debate=5.0 concejales=0.0
+c:spend10          win 100% early 0 v 85.0 raw 105.5±1.1 d 0.3(0.2) ap 89.4 ct 94.4 op 0.8 caja 69643 sal 100 leg 84.8/14.8 deb 7.5 am 1.00 metas 16.0 pts 43028 cal 97 luz 21
+    ap=17.7 ct=12.0 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=45.2 pauta=41.4 confront=4.8 cambios=1.4 obras=36.5 gastoObras=11462.6 dec=181.9 nego=1.5 tasa=63.0 entrevistas=9.6 entrevistaAp=21.0 debate=5.0
+c:cut10            win 100% early 0 v 85.0 raw 105.1±1.3 d -0.1(0.3) ap 88.2 ct 94.8 op 0.8 caja 169761 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 44487 cal 97 luz 21
+    ap=17.2 ct=12.1 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=47.8 pauta=41.8 confront=4.9 cambios=2.9 obras=39.3 gastoObras=12244.9 dec=185.3 nego=1.6 tasa=63.0 entrevistas=9.4 entrevistaAp=19.9 debate=5.0 concejales=0.0
+c:surplus          win 100% early 0 v 85.0 raw 95.1±2.5 d -10.1(0.4) ap 86.7 ct 91.8 op 2.1 caja 4529 sal 54 leg 83.5/14.2 deb 7.5 am 1.00 metas 16.0 pts 34750 cal 98 luz 21
+    ap=16.5 ct=11.3 caja=0.7 op=9.6 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=18.7 pauta=36.2 confront=4.9 aumentos=24.7 cambios=1.2 obras=10.4 gastoObras=1857.5 dec=181.8 nego=1.6 tasa=63.0 entrevistas=9.5 entrevistaAp=18.6 debate=5.0
+c:lateSpend        win 100% early 0 v 85.0 raw 105.7±0.7 d 0.5(0.1) ap 89.1 ct 95.5 op 0.8 caja 107926 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 43648 cal 97 luz 21
+    ap=17.6 ct=12.3 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=48.0 pauta=41.5 confront=5.0 cambios=1.8 obras=39.6 gastoObras=12326.0 dec=182.3 nego=1.7 tasa=63.0 entrevistas=9.4 entrevistaAp=19.6 debate=5.0
+c:noTax            win 100% early 0 v 85.0 raw 104.8±1.4 d -0.5(0.3) ap 87.9 ct 94.1 op 0.8 caja 104704 sal 100 leg 85.0/14.9 deb 7.5 am 1.00 metas 16.0 pts 43741 cal 97 luz 21
+    ap=17.1 ct=11.9 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=48.7 pauta=41.2 confront=4.8 cambios=2.1 obras=39.9 gastoObras=12471.3 dec=181.1 nego=1.5 entrevistas=9.4 entrevistaAp=19.3 debate=5.0
+c:push1            win 100% early 0 v 85.0 raw 105.6±0.6 d 0.4(0.1) ap 88.9 ct 95.5 op 0.8 caja 116791 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 44095 cal 97 luz 21
+    ap=17.5 ct=12.3 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=48.0 pauta=41.5 confront=5.0 cambios=1.8 obras=39.6 gastoObras=12326.0 dec=182.3 nego=1.7 tasa=63.0 entrevistas=9.4 entrevistaAp=19.6 debate=5.0 actos=1.2 ads=1.0
+c:push3            win 100% early 0 v 85.0 raw 105.2±0.7 d -0.1(0.1) ap 87.8 ct 95.7 op 0.8 caja 109225 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 43953 cal 97 luz 21
+    ap=17.0 ct=12.3 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=48.0 pauta=41.5 confront=5.0 cambios=1.8 obras=39.6 gastoObras=12326.0 dec=182.4 nego=1.7 tasa=63.0 entrevistas=9.4 entrevistaAp=19.6 actos=3.7 ads=3.0 debate=5.0
+c:hold             win 100% early 0 v 85.0 raw 106.1±1.5 d 0.8(0.3) ap 90.3 ct 94.8 op 0.8 caja 106189 sal 100 leg 83.7/14.4 deb 7.5 am 1.00 metas 16.0 pts 44885 cal 98 luz 21
+    ap=18.1 ct=12.1 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | pauta=41.4 confront=5.0 cambios=2.0 obras=39.5 gastoObras=12335.3 dec=184.3 nego=1.6 tasa=63.0 entrevistas=9.5 entrevistaAp=21.2 inaug=48.4 debate=5.0 concejales=0.1
+c:noRosca          win 100% early 0 v 85.0 raw 93.9±2.4 d -11.4(0.4) ap 83.5 ct 94.8 op 46.5 caja 118943 sal 100 leg 78.7/13.9 deb 7.5 am 1.00 metas 16.0 pts 44892 cal 97 luz 21
+    ap=15.1 ct=12.1 caja=9.0 op=0.7 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=48.3 cambios=1.8 obras=40.7 gastoObras=12674.7 dec=196.1 tasa=63.0 entrevistas=9.8 entrevistaAp=21.5 debate=5.0 fail:Ganar la calle=0.0
+c:noPauta          win 100% early 0 v 85.0 raw 103.8±1.4 d -1.4(0.3) ap 86.6 ct 94.9 op 3.7 caja 121781 sal 100 leg 84.9/14.9 deb 7.5 am 1.00 metas 16.0 pts 44409 cal 97 luz 21
+    ap=16.5 ct=12.1 caja=9.0 op=9.3 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=47.8 confront=6.3 cambios=1.9 obras=39.6 gastoObras=12503.5 dec=182.2 nego=1.8 tasa=63.0 entrevistas=9.4 entrevistaAp=18.6 debate=5.0
+c:light            win 100% early 0 v 85.0 raw 109.9±2.3 d 4.6(0.4) ap 88.6 ct 93.4 op 0.8 caja 53470 sal 97 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 43262 cal 97 luz 1
+    ap=17.4 ct=11.7 caja=8.4 op=9.8 prom=2.0 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 luz=1.00 | inaug=48.0 pauta=41.5 confront=5.0 cambios=1.8 obras=144.5 gastoObras=80078.5 dec=182.0 nego=1.7 tasa=63.0 entrevistas=9.5 entrevistaAp=19.2 postes=1566.0 debate=5.0
+c:lightEarly       win 100% early 0 v 85.0 raw 110.5±1.2 d 5.2(0.2) ap 88.3 ct 94.1 op 0.8 caja 71072 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 43513 cal 97 luz 1
+    ap=17.3 ct=11.9 caja=9.0 op=9.8 prom=2.0 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 luz=1.00 | inaug=47.6 pauta=41.2 confront=4.8 cambios=2.0 obras=144.5 gastoObras=62811.1 dec=183.3 nego=1.6 tasa=63.0 postes=1566.0 entrevistas=9.5 entrevistaAp=20.8 debate=5.0
+c:streets          win 100% early 0 v 85.0 raw 103.7±1.5 d -1.5(0.3) ap 89.3 ct 94.6 op 0.8 caja 44441 sal 90 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 51377 cal 53 luz 21
+    ap=17.7 ct=12.0 caja=7.1 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=93.2 pauta=41.4 confront=5.0 cambios=2.0 obras=93.3 gastoObras=97152.8 dec=182.8 nego=1.7 tasa=63.0 entrevistas=9.5 entrevistaAp=19.8 bacheo=2940.1 debate=5.0
+c:easyProm         win 100% early 0 v 85.0 raw 116.2±1.1 d 11.0(0.2) ap 88.4 ct 94.8 op 0.8 caja 118759 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 43745 cal 98 luz 21
+    ap=17.3 ct=12.1 caja=9.0 op=9.8 prom=7.5 deb=7.5 am=3.0 | Paliza=33
+    salud=1.00 plazas=1.00 camaras=1.00 | inaug=47.5 pauta=41.7 confront=5.1 cambios=1.7 obras=39.0 gastoObras=12624.9 dec=180.8 nego=1.6 tasa=63.0 entrevistas=9.5 entrevistaAp=18.3 debate=5.0
+c:noCabinet        win 100% early 0 v 85.0 raw 104.3±1.9 d -0.9(0.4) ap 87.4 ct 93.2 op 0.8 caja 119646 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 44558 cal 98 luz 21
+    ap=16.8 ct=11.7 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=48.0 pauta=41.2 confront=4.8 obras=39.2 gastoObras=12200.1 dec=181.8 nego=1.6 tasa=63.0 entrevistas=9.6 entrevistaAp=20.0 debate=5.0
+c:project          win 100% early 0 v 85.0 raw 105.4±1.1 d 0.2(0.2) ap 88.7 ct 95.1 op 0.8 caja 124423 sal 100 leg 85.0/15.0 deb 7.5 am 1.00 metas 16.0 pts 44342 cal 97 luz 21
+    ap=17.4 ct=12.2 caja=9.0 op=9.8 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | inaug=48.4 pauta=41.3 confront=4.8 cambios=1.7 obras=39.5 gastoObras=12292.1 dec=181.7 nego=1.4 tasa=63.0 entrevistas=9.3 entrevistaAp=19.8 debate=5.0
+l:base             win 97% early 0 v 74.5 raw 75.5±12.4 d 0.0(0.0) ap 62.9 ct 73.1 op 29.3 caja 45746 sal 89 leg 70.6/13.0 deb 4.2 am 1.00 metas 15.3 pts 36195 cal 98 luz 21
+    ap=5.8 ct=6.2 caja=7.1 op=4.1 prom=-5.0 deb=4.2 am=3.0 | Paliza=30 Triunfo cómodo=2 Derrota=1
+    basurales=0.73 | inaug=43.6 pauta=9.0 confront=3.3 obras=39.9 gastoObras=12323.9 dec=179.5 tasa=66.5 nego=0.7 entrevistas=10.4 entrevistaAp=0.5 concejales=0.5 fail:Sin frentes abiertos=0.5 debate=2.8 fail:Recta final=0.2
+l:low              win 73% early 2 v 61.5 raw 61.5±13.3 d -14.3(3.2) ap 41.0 ct 65.1 op 44.9 caja 57731 sal 96 leg 63.5/12.3 deb 4.2 am 1.00 metas 14.6 pts 25973 cal 98 luz 21
+    ap=-4.0 ct=4.1 caja=8.2 op=1.0 prom=-4.9 deb=4.2 am=3.0 | Derrota=7 Paliza=19 Revuelta popular=2 Triunfo cómodo=4 Ajustado=1
+    basurales=0.76 | inaug=10.2 pauta=8.9 confront=2.5 obras=7.0 gastoObras=1576.0 dec=177.9 tasa=64.0 nego=1.5 entrevistas=10.0 entrevistaAp=0.0 concejales=2.4 fail:Sin frentes abiertos=0.6 debate=2.8 fail:Recta final=0.5 fail:Aguantar=0.0 fail:Llegar con imagen=0.2
+l:high             win 39% early 20 v 72.4 raw 73.0±9.8 d -4.3(3.8) ap 71.4 ct 75.8 op 37.4 caja 6605 sal 56 leg 64.1/12.4 deb 5.1 am 0.36 metas 15.7 pts 42418 cal 98 luz 21
+    ap=9.7 ct=7.0 caja=1.1 op=2.5 prom=-3.5 deb=5.1 am=1.2 | Paliza=12 Intervención provincial=18 Quiebra del municipio=2 Triunfo cómodo=1
+    basurales=1.00 | inaug=30.1 pauta=2.1 confront=3.1 obras=29.2 gastoObras=12378.3 dec=129.5 tasa=43.7 nego=1.3 entrevistas=6.7 entrevistaAp=0.1 concejales=0.5 actos=2.0 ads=0.3 debate=1.3 fail:Sin frentes abiertos=0.1 fail:Plan de obras=0.1 fail:Caja para la campaña=0.1
+l:noExtra          win 76% early 4 v 66.7 raw 66.9±11.9 d -9.9(2.4) ap 52.9 ct 61.2 op 42.2 caja 41853 sal 88 leg 65.4/12.5 deb 5.1 am 1.00 metas 15.1 pts 26219 cal 98 luz 21
+    ap=1.3 ct=3.0 caja=6.8 op=1.6 prom=-3.9 deb=5.1 am=3.0 | Triunfo cómodo=3 Paliza=20 Ajustado=2 Derrota=4 Revuelta popular=4
+    basurales=0.88 | inaug=10.2 pauta=8.9 confront=2.6 obras=7.2 gastoObras=1544.3 dec=177.8 tasa=64.9 nego=1.3 entrevistas=10.0 entrevistaAp=-0.1 concejales=1.9 fail:Sin frentes abiertos=0.4 debate=3.3 fail:Recta final=0.3 fail:Llegar con imagen=0.2
+l:spend10          win 30% early 20 v 64.0 raw 64.3±14.7 d -10.8(4.3) ap 56.9 ct 67.1 op 37.3 caja 11596 sal 61 leg 64.4/12.5 deb 4.8 am 0.61 metas 15.5 pts 29185 cal 98 luz 21
+    ap=3.2 ct=4.6 caja=2.0 op=2.5 prom=-5.2 deb=4.8 am=2.4 | Intervención provincial=15 Derrota=3 Paliza=10 Quiebra del municipio=5
+    basurales=0.85 | inaug=16.1 pauta=5.5 confront=2.7 obras=13.9 gastoObras=2970.4 dec=134.7 tasa=47.1 nego=0.9 entrevistas=7.2 entrevistaAp=1.3 concejales=0.8 debate=1.4 fail:Recta final=0.1 fail:Sin frentes abiertos=0.2 fail:Plan de obras=0.0 fail:Llegar con imagen=0.0 fail:Caja para la campaña=0.0
+l:cut10            win 100% early 0 v 74.5 raw 74.9±7.5 d -0.6(2.4) ap 60.6 ct 68.8 op 30.3 caja 100918 sal 100 leg 71.6/13.2 deb 4.1 am 1.00 metas 15.5 pts 36831 cal 98 luz 21
+    ap=4.8 ct=5.1 caja=9.0 op=3.9 prom=-5.0 deb=4.1 am=3.0 | Paliza=33
+    basurales=0.73 | inaug=43.4 pauta=9.0 confront=2.9 obras=40.1 gastoObras=12393.3 dec=180.0 tasa=66.5 nego=0.9 entrevistas=10.0 entrevistaAp=-0.3 fail:Sin frentes abiertos=0.4 debate=2.8 concejales=0.4 fail:Llegar con imagen=0.0 fail:Recta final=0.0
+l:noTax            win 88% early 4 v 75.9 raw 76.8±10.9 d -0.3(2.6) ap 65.5 ct 73.7 op 29.4 caja 32227 sal 81 leg 70.6/13.0 deb 4.9 am 1.00 metas 15.4 pts 36290 cal 98 luz 21
+    ap=7.0 ct=6.4 caja=5.5 op=4.1 prom=-4.1 deb=4.9 am=3.0 | Paliza=26 Intervención provincial=3 Quiebra del municipio=1 Triunfo cómodo=3
+    basurales=0.88 | inaug=40.9 pauta=8.7 confront=3.6 obras=37.1 gastoObras=11376.6 dec=176.0 entrevistas=10.1 entrevistaAp=0.0 nego=0.6 fail:Sin frentes abiertos=0.4 debate=2.9 fail:Recta final=0.1
+l:push3            win 97% early 0 v 74.5 raw 75.3±12.3 d -0.2(0.2) ap 63.3 ct 76.3 op 29.0 caja 35286 sal 82 leg 70.6/13.0 deb 4.2 am 1.00 metas 15.2 pts 36150 cal 98 luz 21
+    ap=6.0 ct=7.1 caja=5.7 op=4.2 prom=-5.0 deb=4.2 am=3.0 | Paliza=30 Triunfo cómodo=2 Derrota=1
+    basurales=0.73 | inaug=43.5 pauta=9.0 confront=3.3 obras=39.8 gastoObras=12307.6 dec=179.5 tasa=66.5 nego=0.7 entrevistas=10.4 entrevistaAp=0.5 concejales=0.5 fail:Sin frentes abiertos=0.5 ads=2.9 actos=3.6 debate=2.8 fail:Recta final=0.2
+l:noRosca          win 52% early 3 v 50.8 raw 50.8±11.0 d -24.5(2.5) ap 41.3 ct 72.5 op 99.4 caja 36972 sal 84 leg 64.3/12.5 deb 4.3 am 1.00 metas 14.6 pts 34591 cal 98 luz 21
+    ap=-3.9 ct=6.1 caja=6.1 op=-9.9 prom=-5.0 deb=4.3 am=3.0 | Derrota=13 Paliza=11 Triunfo cómodo=5 Revuelta popular=2 Intervención provincial=1 Ajustado=1
+    basurales=0.76 | inaug=42.5 obras=39.2 gastoObras=11928.8 dec=179.6 tasa=63.9 entrevistas=10.0 entrevistaAp=-1.5 fail:Sin frentes abiertos=0.6 debate=2.8 fail:Recta final=0.5 concejales=1.6 fail:Ganar la calle=0.2 fail:Llegar con imagen=0.1
+l:noPauta          win 97% early 0 v 70.4 raw 70.5±10.5 d -5.0(2.5) ap 57.6 ct 75.5 op 39.3 caja 45405 sal 88 leg 68.8/12.9 deb 3.2 am 1.00 metas 15.4 pts 35882 cal 98 luz 21
+    ap=3.4 ct=6.9 caja=6.9 op=2.1 prom=-5.0 deb=3.2 am=3.0 | Paliza=29 Triunfo cómodo=3 Derrota=1
+    basurales=0.73 | inaug=43.0 confront=3.6 obras=40.3 gastoObras=12395.6 dec=179.5 tasa=65.9 nego=1.3 entrevistas=10.1 entrevistaAp=-0.9 concejales=0.7 fail:Sin frentes abiertos=0.4 debate=2.1 fail:Recta final=0.2
+l:noDebate         win 85% early 0 v 65.2 raw 65.2±12.3 d -10.3(0.7) ap 58.4 ct 73.4 op 29.9 caja 45515 sal 89 leg 70.6/13.0 deb -4.0 am 1.00 metas 15.3 pts 36012 cal 98 luz 21
+    ap=3.8 ct=6.3 caja=7.1 op=4.0 prom=-5.0 deb=-4.0 am=3.0 | Paliza=25 Derrota=5 Triunfo cómodo=3
+    basurales=0.73 | inaug=43.6 pauta=9.0 confront=3.3 obras=39.9 gastoObras=12323.9 dec=179.5 tasa=66.5 nego=0.7 entrevistas=9.4 entrevistaAp=0.8 concejales=0.5 fail:Sin frentes abiertos=0.5 fail:Recta final=0.2
+l:light            win 94% early 0 v 66.7 raw 66.9±13.4 d -8.6(1.5) ap 61.2 ct 70.1 op 30.0 caja 7999 sal 58 leg 70.6/13.0 deb 2.9 am 1.00 metas 15.3 pts 34071 cal 98 luz 9
+    ap=5.1 ct=5.4 caja=1.4 op=4.0 prom=-4.8 deb=2.9 am=3.0 | Triunfo cómodo=6 Paliza=23 Ajustado=2 Derrota=2
+    basurales=0.76 | inaug=38.7 pauta=8.9 confront=3.3 obras=98.5 gastoObras=51632.5 dec=179.6 tasa=66.5 nego=0.7 entrevistas=10.3 entrevistaAp=1.0 concejales=0.5 postes=954.1 fail:Sin frentes abiertos=0.6 debate=1.9 fail:Recta final=0.1
+l:easyProm         win 100% early 0 v 83.9 raw 92.2±8.1 d 16.7(1.8) ap 68.7 ct 70.7 op 28.6 caja 45033 sal 90 leg 74.5/13.5 deb 6.2 am 1.00 metas 15.5 pts 36338 cal 98 luz 21
+    ap=8.5 ct=5.6 caja=7.2 op=4.3 prom=7.5 deb=6.2 am=3.0 | Paliza=33
+    salud=1.00 plazas=1.00 camaras=1.00 | inaug=43.8 pauta=9.0 confront=3.3 obras=39.9 gastoObras=12552.6 dec=179.6 tasa=64.3 entrevistas=9.9 entrevistaAp=1.2 nego=0.7 fail:Sin frentes abiertos=0.5 debate=4.1 fail:Recta final=0.0 concejales=0.2
+l:lateSpend        win 97% early 1 v 76.7 raw 78.1±10.7 d 1.4(0.2) ap 65.0 ct 83.2 op 28.0 caja 34039 sal 80 leg 70.6/13.0 deb 4.3 am 1.00 metas 15.3 pts 36450 cal 98 luz 21
+    ap=6.8 ct=9.0 caja=5.5 op=4.4 prom=-4.9 deb=4.3 am=3.0 | Paliza=31 Quiebra del municipio=1 Triunfo cómodo=1
+    basurales=0.73 | inaug=43.6 pauta=9.0 confront=3.3 obras=39.9 gastoObras=12323.9 dec=179.5 tasa=66.5 nego=0.7 entrevistas=10.4 entrevistaAp=0.5 concejales=0.5 fail:Sin frentes abiertos=0.5 debate=2.8 fail:Recta final=0.1
+x:random           win 18% early 3 v 41.7 raw 41.7±10.2 d -53.2(2.0) ap 44.6 ct 52.7 op 98.9 caja 24373 sal 75 leg 54.0/11.4 deb -0.4 am 0.97 metas 10.4 pts 24372 cal 98 luz 21
+    ap=-2.4 ct=0.7 caja=4.4 op=-9.8 prom=-3.9 deb=-0.4 am=3.0 | Derrota=24 Triunfo cómodo=3 Revuelta popular=1 Quiebra del municipio=1 Paliza=2 Ajustado=1 Intervención provincial=1
+    basurales=0.91 | dec=206.5 fail:Proyectar=1.0 entrevistas=10.1 entrevistaAp=-13.2 fail:Inaugurar=1.0 fail:Plan de obras=0.9 fail:Mayoría propia=0.6 debate=-0.2 fail:La primera grande=0.8 fail:Recta final=0.4 fail:Ganar la calle=0.3 fail:Obras para mostrar=0.4
+x:calcPassive      win 100% early 0 v 84.6 raw 89.7±4.0 d -5.3(0.7) ap 76.7 ct 91.3 op 47.4 caja 102190 sal 100 leg 67.5/12.9 deb 7.5 am 1.00 metas 12.8 pts 32898 cal 98 luz 21
+    ap=12.0 ct=11.2 caja=9.0 op=0.5 prom=-3.5 deb=7.5 am=3.0 | Paliza=33
+    basurales=1.00 | dec=197.5 fail:Proyectar=1.0 entrevistas=9.4 entrevistaAp=20.9 fail:Inaugurar=0.7 fail:Plan de obras=0.9 debate=5.0 fail:La primera grande=0.5
+secs 651.086

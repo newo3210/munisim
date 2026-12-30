@@ -1,0 +1,39 @@
+
+== balance: #1 @905926
+que la asunción fuera el día en que se empieza a jugar.",inicio:{year:2027,month:12},diaInicio:10,mesesMandato:48},mg={_balance:"Ajuste de juego (dic 2026), simulado 30 meses en los 5 partidos con tres estilos de jugador: uno que elige con criterio, actualiza tasas y hace obras junta caja para obras; uno a medias sobrevive con la caja jus
+
+== balance: #2 @1126085
+tos] ${l}`)}function ua(l,e){const o=new Set;for(const a of l)o.has(a)&&Ce(`${e} duplicado: "${a}"`),o.add(a)}const ry={balance:wg,secretarias:ay,atributos:oy,nombres:ey,events:$g.map(l=>({...l,resumen:Bg[l.id]})),map:Kg,sesgos:kg,dificultades:qg,acciones:dg,avatares:ug,municipios:gd,partidos:Ld,rosca:U9,mandato:V9,audio:$9,tutorial:sy,di
+
+== balance: #3 @1126424
+iario:W8,vecinos:z9,catastrofes:af,entrevistas:jf,elenco:Of,amenazas:Uf,campana:s9,delegado:y9};function ly(l=ry){const{balance:e,secretarias:o,atributos:a,events:t,nombres:n}=l;o.length||Ce("no hay secretarías"),ua(o.map(M=>M.id),"Secretaría");const i=new Set(o.map(M=>M.id)),s=(M,z)=>{i.has(M)||Ce(`${z}: la secretaría "${M}" no existe en
+
+== vars.balance #1 @861783
+guidos con la caja en rojo. {{T.LaProvincia}} intervino {{T.elMunicipio}} y te quedaste sin firma.",condiciones:[{path:"vars.balance",op:"<",value:0}],mesesSeguidos:3,aviso:"La caja está en rojo: a los 3 meses seguidos interviene {{T.laProvincia}}."},{id:"destitucion",icono:"🏛️",titulo:"Te voltearon en {{T.elConcejo}}",texto:"Sin control
+
+== vars.balance #2 @863510
+miná el trimestre con la caja en verde y como mucho {{obj.vars.vencidosTrimestre}} reclamos vencidos.",objetivo:[{path:"vars.balance",op:">=",value:0},{path:"vars.vencidosTrimestre",op:"<=",value:3}],aporte:{de:"provincia",monto:5e8},castigo:[{kind:"politicalControl",delta:-2}]},{nombre:"Que se note",descripcion:"Llegá al fin del trimestr
+
+== vars.balance #3 @864302
+o",descripcion:"Cerrá el año con la caja en verde y al menos {{obj.vars.aprobacion}} % de aprobación.",objetivo:[{path:"vars.balance",op:">=",value:0},{path:"vars.aprobacion",op:">=",value:45}],aporte:{de:"nacion",monto:8e8},castigo:[{kind:"politicalControl",delta:-3}],premio:[{kind:"politicalControl",delta:3}]}]},{anio:2,nombre:"Obras gr
+
+== deficit #1 @285386
+gado. Cifra redondeada: no se encontró el texto oficial.',referencia:"https://unmedioenmoron.com.ar/municipio/arrojo-un-deficit-de-13-634m-el-hcd-de-moron-rechazo-la-rendicion-de-cuentas-del-2025/"},I6={estrellas:2,indice:.282,componentes:{presupuestoPerCapita:.272,poblacion:.4,zonas:.082},presupuestoPerCapita:534448,zonas:5},D6={id:x6,no
+
+== deficit #2 @922836
+ar:"vars.tasasCatchUpPercent",mul:.5}},{kind:"approval",delta:-2}]}],ignorar:[{kind:"politicalControl",delta:-1}]},{id:"deficit-proveedores",secretaria:"hacienda",icono:"💰",sonido:"telefono",ilustracion:"plata",weight:4,cooldownMonths:1,conditions:[{path:"vars.balance",op:"<",value:0}],title:"Proveedores impagos",description:"La caja est
+
+== deficit #3 @1104469
+da.",Bg={"actualizacion-tasas":"Hacienda avisa: {{T.tasaCorta}} viene {{vars.tasasAtraso|pct}} atrás de la inflación.","deficit-proveedores":"Caja en rojo: los proveedores amenazan con cortar.","corte-servicios":"Sin pago, se cortó el combustible y el alumbrado.","bache-avenida":"Un pozo en {{zone.nombre}} ya rompió tres autos.","protesta
+
+== castigoDeficit #1 @908309
+r quedaba casi igual que uno bueno (65 contra 75 %); con 0,12, bueno ~69 % y al azar ~55 %.",deriva:.12,pesoGabinete:.8,castigoDeficit:6,_humoDecaimiento:"Ajuste de juego: de la aprobación que sale de publicidad y actos, cada mes se pierde el 40 % de lo que queda (a los 3 meses queda ~20 %). La que sale de gobernar se mueve con la deriva 
+
+== castigoDeficit #2 @1190470
+argets(){const e=this.config;return{aprobacion:50+(this.deps.getGestion()-50)*e.pesoGabinete-(this.deps.isInDeficit()?e.castigoDeficit:0),control:50+(this.deps.getPesoPolitico()-50)*e.pesoGabinete}}onMonth(e){this.disiparHumo();const o=this.getTargets(),a=this.config.deriva;if(this.zones.length){for(const t of this.zones){const n=this.sta
+
+== ajusteVotos #1 @1276199
+?50)+o.pesos.presupuesto*this.saludPresupuesto(),n=this.cfg.temporadas.desgastePorMandato*this.reelecciones,i=this.deps.ajusteVotos?.(e)??0,s=Math.max(15,Math.min(85,50+(t-50)*o.porPuntoIndice-(this.deps.fuerzaOposicion()-50)*o.porPuntoFuerzaOposicion-n+i));return{votos:Math.round(s*10)/10,rival:Math.round((100-s)*10)/10,indice:t}}eleccio
+
+== ajusteVotos #2 @1356265
+,fondo:qe.nombre,gobierno:`${qe.gobierno} (${t.sesgos.find(Fe=>Fe.id===de)?.nombre??de})`,signo:de,afinidad:be.nombre}},ajusteVotos:B=>le.votos(B)+oe.votos,evaluacion:()=>r?.evaluar()??null});n.events.on("monthAdvanced",()=>d.enCierre(()=>D.onMonthClosed())),f.events.on("lanzada",B=>D.obraLanzada(!!B.tipo.grande)),f.events.on("terminada",

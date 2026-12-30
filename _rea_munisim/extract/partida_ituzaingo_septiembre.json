@@ -1,0 +1,42 @@
+{
+  "fuente": "localStorage munisim.partida.ituzaingo",
+  "guardado": "2026-12-29T22:52:51.512Z",
+  "nota": "El guardado quedó en el 1 sep 2027, antes de inaugurar los pluviales de Udaondo. El HUD posterior a esa inauguración mostró aprobación 74,7, caja $4.757 M y control 51,3.",
+  "resumenGuardado": {
+    "fecha": { "year": 2027, "month": 9, "day": 1 },
+    "aprobacion": 73.04258801920663,
+    "controlPolitico": 50.27322472528627,
+    "balance": 4780684651,
+    "priceIndex": 1.195092568622311,
+    "tasasIndex": 1,
+    "cobrabilidad": 0.724182368778015,
+    "oposicionFuerza": 57,
+    "gobiernos": { "nacion": "peronista", "provincia": "peronista" },
+    "amenazaDeuda": 17,
+    "cumplidos": [
+      { "anio": 1, "trimestre": 1, "ok": true },
+      { "anio": 1, "trimestre": 2, "ok": true },
+      { "anio": 1, "trimestre": 3, "ok": true }
+    ],
+    "cuenta": {
+      "obras": 2,
+      "obrasGrandes": 2,
+      "resueltos": 48,
+      "vencidos": 0,
+      "promesasCumplidas": 1,
+      "promesasRotas": 2,
+      "escandalos": 0
+    }
+  },
+  "historial": [
+    { "cierre": "dic 2026", "tasas": 2487, "copart": 5610, "transferencias": 956, "secretarias": 9100, "neto": -225, "caja": 7875 },
+    { "cierre": "ene 2027", "tasas": 2640, "copart": 5722, "transferencias": 992, "secretarias": 9273, "neto": -941, "caja": 6934 },
+    { "cierre": "feb 2027", "tasas": 2675, "copart": 5837, "transferencias": 1027, "secretarias": 9449, "neto": 158, "caja": 7092 },
+    { "cierre": "mar 2027", "tasas": 2803, "copart": 5953, "transferencias": 1152, "secretarias": 9693, "neto": -546, "caja": 6546 },
+    { "cierre": "abr 2027", "tasas": 2803, "copart": 6072, "transferencias": 1142, "secretarias": 9843, "neto": -196, "caja": 6349 },
+    { "cierre": "may 2027", "tasas": 2797, "copart": 6194, "transferencias": 1189, "secretarias": 10031, "neto": -164, "caja": 6186 },
+    { "cierre": "jun 2027", "tasas": 2923, "copart": 6318, "transferencias": 1234, "secretarias": 10227, "neto": -1309, "caja": 4877 },
+    { "cierre": "jul 2027", "tasas": 2915, "copart": 6444, "transferencias": 1239, "secretarias": 10387, "neto": -354, "caja": 4523 },
+    { "cierre": "ago 2027", "tasas": 2897, "copart": 6573, "transferencias": 1325, "secretarias": 10670, "neto": 258, "caja": 4781 }
+  ]
+}

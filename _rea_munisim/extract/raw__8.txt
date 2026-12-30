@@ -1,0 +1,1 @@
+"Tapa del diario local al cerrar cada mes. 'medios': nombres FICTICIOS del diario ({{municipio}}); se elige uno por part

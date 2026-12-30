@@ -1,0 +1,202 @@
+[
+  {
+    "id": "peronista",
+    "nombre": "Peronista",
+    "descripcion": "Llegás con la estructura del partido detrás: territorio, punteros y aliados en {{T.laProvincia}}. La caja es la de siempre.",
+    "color": "#4fb3ff",
+    "resumen": [
+      "+ Conexiones y territorio en el gabinete",
+      "+ Control político inicial",
+      "− Menos margen con los vecinos que no te votaron"
+    ],
+    "modificadores": [
+      {
+        "path": "approval.controlInicial",
+        "op": "add",
+        "value": 8
+      },
+      {
+        "path": "approval.inicial",
+        "op": "add",
+        "value": -3
+      }
+    ],
+    "gabinete": {
+      "conexiones": 10,
+      "territorialidad": 12,
+      "lealtad": 5
+    },
+    "eje": -1
+  },
+  {
+    "id": "radical",
+    "nombre": "Radical",
+    "descripcion": "Tradición institucional y equipos técnicos. Buena imagen de honestidad, menos aparato en los barrios.",
+    "color": "#ff7a6b",
+    "resumen": [
+      "+ Honestidad y capacidad en el gabinete",
+      "+ Aprobación inicial",
+      "− Menos territorio"
+    ],
+    "modificadores": [
+      {
+        "path": "approval.inicial",
+        "op": "add",
+        "value": 4
+      },
+      {
+        "path": "approval.controlInicial",
+        "op": "add",
+        "value": -2
+      }
+    ],
+    "gabinete": {
+      "honestidad": 10,
+      "capacidad": 6,
+      "territorialidad": -8
+    },
+    "eje": 0
+  },
+  {
+    "id": "libertario",
+    "nombre": "Libertario",
+    "descripcion": "Llegaste con la motosierra: achicar el Estado y bajar el gasto. La caja te lo agradece; los gremios y las organizaciones sociales, no.",
+    "color": "#b07cff",
+    "resumen": [
+      "+ Caja inicial más grande",
+      "+ Eficiencia y presencia en redes en el gabinete",
+      "− Oposición más fuerte desde el día uno",
+      "− Casi sin territorio ni control político"
+    ],
+    "modificadores": [
+      {
+        "path": "budget.saldoInicial",
+        "op": "mul",
+        "value": 1.35
+      },
+      {
+        "path": "approval.inicial",
+        "op": "add",
+        "value": 2
+      },
+      {
+        "path": "approval.controlInicial",
+        "op": "add",
+        "value": -10
+      },
+      {
+        "path": "rosca.oposicion.fuerzaInicial",
+        "op": "add",
+        "value": 12
+      }
+    ],
+    "gabinete": {
+      "eficiencia": 10,
+      "visibilidadMediatica": 8,
+      "territorialidad": -12,
+      "conexiones": -6
+    },
+    "eje": 2
+  },
+  {
+    "id": "pro",
+    "nombre": "Republicano",
+    "descripcion": "Gestión con perfil técnico y buena relación con el sector privado. Arrancás con la caja más ordenada.",
+    "color": "#f2c14e",
+    "resumen": [
+      "+ Presupuesto inicial",
+      "+ Eficiencia en el gabinete",
+      "− Menos peso en {{T.elConcejo}}"
+    ],
+    "modificadores": [
+      {
+        "path": "budget.saldoInicial",
+        "op": "mul",
+        "value": 1.6
+      },
+      {
+        "path": "approval.controlInicial",
+        "op": "add",
+        "value": -5
+      }
+    ],
+    "gabinete": {
+      "eficiencia": 10,
+      "visibilidadMediatica": 6,
+      "territorialidad": -5
+    },
+    "eje": 1
+  },
+  {
+    "id": "izquierda",
+    "nombre": "Izquierda",
+    "descripcion": "Ganaste con los movimientos sociales y la militancia de base. Los barrios te bancan; el mercado y los medios grandes, no tanto.",
+    "color": "#e8467c",
+    "resumen": [
+      "+ Aprobación inicial en los barrios",
+      "+ Honestidad y territorio en el gabinete",
+      "+ Los referentes se enfrían más despacio",
+      "− Caja inicial más chica",
+      "− Menos eficiencia de gestión"
+    ],
+    "modificadores": [
+      {
+        "path": "approval.inicial",
+        "op": "add",
+        "value": 5
+      },
+      {
+        "path": "approval.controlInicial",
+        "op": "add",
+        "value": -6
+      },
+      {
+        "path": "budget.saldoInicial",
+        "op": "mul",
+        "value": 0.75
+      },
+      {
+        "path": "rosca.referentes.derivaMensual",
+        "op": "add",
+        "value": 2
+      }
+    ],
+    "gabinete": {
+      "honestidad": 8,
+      "territorialidad": 8,
+      "ideologia": 10,
+      "eficiencia": -6
+    },
+    "eje": -2
+  },
+  {
+    "id": "independiente",
+    "nombre": "Independiente",
+    "descripcion": "Llegaste por fuera de los partidos grandes. Los vecinos te ven como algo nuevo; {{T.elConcejo}}, como un problema.",
+    "color": "#5fd38d",
+    "resumen": [
+      "+ Aprobación inicial",
+      "+ Carisma en el gabinete",
+      "− Control político bajo"
+    ],
+    "modificadores": [
+      {
+        "path": "approval.inicial",
+        "op": "add",
+        "value": 7
+      },
+      {
+        "path": "approval.controlInicial",
+        "op": "add",
+        "value": -12
+      }
+    ],
+    "gabinete": {
+      "carisma": 8,
+      "honestidad": 5,
+      "conexiones": -8
+    },
+    "eje": 0,
+    "gobiernaArriba": false
+  }
+]

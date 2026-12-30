@@ -1,0 +1,16 @@
+const fs = require("fs");
+const s = fs.readFileSync("assets/jugar-Dfv5aqPm.js", "utf8");
+const i = s.indexOf("this.s.events.onDay");
+console.log("onDay call", i);
+const j = s.indexOf("onDay(e,o,a)");
+console.log("onDay def", j);
+if (j >= 0) console.log(s.slice(j, j + 900));
+const k = s.indexOf("derived.filter");
+console.log("derived.filter", k);
+if (k >= 0) console.log(s.slice(Math.max(0, k - 200), k + 500));
+const m = s.indexOf("Fd=\"munisim.partida.\"");
+console.log("save key", m);
+if (m >= 0) console.log(s.slice(m, m + 700));
+const q = s.indexOf("function Qd(");
+console.log("Qd", q);
+if (q >= 0) console.log(s.slice(q, q + 900));

@@ -1,0 +1,8 @@
+{
+  "_nota": "Obras con lugar sobre terreno ocupado: el municipio compra los inmuebles (en la provincia de Buenos Aires expropiar necesita una ley provincial; en la Ciudad, una ley de la Legislatura, así que acá se compra). Precios por inmueble a valores de Ituzaingó al empezar (escalan con el distrito y la inflación) y enojo de los vecinos del barrio: valores de juego. No se puede demoler equipamiento público, templos ni estadios.",
+  "porVivienda": 60000000,
+  "porDepartamentos": 450000000,
+  "porComercio": 90000000,
+  "aprobacionPorInmueble": -0.4,
+  "aprobacionMaxima": -4
+}

@@ -1,0 +1,70 @@
+{
+  "fuerzaInicial": 40,
+  "estrategias": [
+    {
+      "id": "mediatica",
+      "nombre": "Mediática",
+      "descripcion": "Te pega en la tele y en las redes todos los días."
+    },
+    {
+      "id": "territorial",
+      "nombre": "Territorial",
+      "descripcion": "Trabaja los barrios: te roba referentes y organiza protestas."
+    },
+    {
+      "id": "institucional",
+      "nombre": "Institucional",
+      "descripcion": "Arma mayoría en {{T.elConcejo}} para trabarte todo."
+    }
+  ],
+  "crecimiento": {
+    "base": 0.5,
+    "porPuntoAprobacionBajo50": 0.12,
+    "porReferenteOpositor": 0.8
+  },
+  "probabilidadAccion": 0.8,
+  "golpe": {
+    "concejo": 6,
+    "referentes": 10
+  },
+  "_eventos": "Por estrategia, los reclamos que puede disparar la oposición cuando actúa: se elige uno que no esté abierto ni en su enfriamiento (cooldownMonths); si no queda ninguno, ese mes no hay reclamo.",
+  "eventos": {
+    "mediatica": [
+      "oposicion-denuncia",
+      "oposicion-video-redes",
+      "oposicion-diario-grande",
+      "oposicion-pedido-informes"
+    ],
+    "territorial": [
+      "oposicion-protesta",
+      "oposicion-ollas",
+      "oposicion-tienta-referente",
+      "oposicion-asamblea"
+    ],
+    "institucional": [
+      "oposicion-concejo",
+      "oposicion-interpelacion",
+      "oposicion-traba-ordenanza",
+      "oposicion-denuncia-penal"
+    ]
+  },
+  "negociar": {
+    "costo": 0,
+    "control": -3,
+    "fuerza": -10,
+    "cooldownDias": 40
+  },
+  "confrontar": {
+    "probabilidadBase": 0.45,
+    "porPuntoAprobacion": 0.01,
+    "exito": {
+      "fuerza": -14,
+      "control": 3
+    },
+    "fracaso": {
+      "fuerza": 8,
+      "aprobacion": -3
+    },
+    "cooldownDias": 25
+  }
+}

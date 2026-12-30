@@ -1,0 +1,3744 @@
+{
+  "_doc": "Entrevistas en vivo (game/Entrevistas.ts). Después de ciertos hechos, un medio llama al intendente para salir al aire. La entrevista tiene TRAMOS: el tema (el árbol principal), a veces el referente del barrio al teléfono ('llamado'), 1 o 2 temas sorpresa ('sorpresas': salen los que se cumplen, primero los de más prioridad) y la pregunta final. Cada pregunta tiene 3 respuestas: 'efecto' suma o resta al puntaje oculto, 'va' lleva a otra pregunta del tramo (sin 'va', pasa al tramo siguiente), 'reaccion' es lo que dice el periodista después (si empieza con '{{referente}}:' habla el referente), 'marca' deja algo dicho para el resto de la entrevista ('dijoNoHayPlata') y 'promesa' deja una promesa al barrio. Una pregunta con 'ruta' no se muestra: lleva a otra según la partida. 'efecto', 'va' y 'reaccion' pueden ser listas de { si, ... }: gana la primera que se cumple. Condiciones: variables (ver Entrevistas.ts → contexto) y marcas, con '!' para negar, '&' (todas) y '|' (alguna). Variables de la partida: barrio, vez, plazo, mmOficial, obraAca, obraEnCursoAca, obraOtroBarrio, barrioObra, diasObra, sinObraAca, obrasEnCurso, obraFrenada(+Nombre, +Barrio), emergenciaSinAtender, emergenciaCajoneada, emergenciaBien, emergenciaFloja, floja, estadoEmergencia, cajaRoja, cajaHolgada, pautaReciente, opositor, oposicionFuerte, referente, referenteEnojado, referenteLeal, vencidosAca, reclamosVencidosAca, barrioAbandonado, vencidosAbandonado, barrioEnojado, barrioPromesaRota, promesaRota, promesaRotaAca, promesaAbiertaAca, mesPromesa, primerAnio, mesesGestion, anioElectoral, prometio, loPrometido. Imagen al terminar = puntaje × multiplicador del medio × factorAprobacion (VALORES DE JUEGO). Los medios son FICTICIOS. Temas: 'sinBarrio' (denuncias, sueldos…: sin referente ni promesas de obras), 'sobre' (para el llamado y el diario), 'textos' (variables propias: {{mientras}}, {{paraQue}}, {{conLoQuePasa}}), 'llamado' y 'final' propios (si no, los generales). Más variables: op_<opción> (qué decidió con el evento que la disparó), sinResolver, hizo_<evento>_<opción> (de los eventos en 'recuerda'), corrupto (alguna de 'hizoMal'), tema_<id>, secretario, area, losVecinos. 'cierres' pueden tener 'textos' (una al azar). Variables d0, d1, d2: una sola es verdadera, al azar (para variar preguntas). 'mentiraPlata': repregunta que se agrega sola si contesta que no hay plata (marca dijoNoHayPlata) con la caja holgada; usa {{cajaSaldo}}.",
+  "mesesEntre": 3,
+  "segundosPorPregunta": 20,
+  "factorAprobacion": 0.3,
+  "topeImagen": 5,
+  "rechazar": {
+    "aprobacion": -1
+  },
+  "silencio": {
+    "efecto": -2,
+    "texto": "Silencio en el estudio… Veo que no tiene respuesta. Sigamos."
+  },
+  "chanceOyente": 0.7,
+  "maxSorpresas": 2,
+  "medios": [
+    {
+      "id": "radio",
+      "tipo": "radio",
+      "nombre": "Radio Conurbano 99.3",
+      "porDistrito": {
+        "caba": "Radio Obelisco 98.7",
+        "rosario": "Radio Ribera Norte 94.5",
+        "general-pueyrredon": "Radio Rambla 101.9",
+        "cordoba": "Radio Docta 97.3",
+        "la-plata": "Radio Diagonal 89.9"
+      },
+      "programa": "Mañanas de {{municipio}}",
+      "multiplicador": 1,
+      "peso": 3
+    },
+    {
+      "id": "tv",
+      "tipo": "tv",
+      "nombre": "Canal Metropolitano",
+      "porDistrito": {
+        "caba": "Señal Porteña",
+        "rosario": "Canal Ribera",
+        "general-pueyrredon": "Canal Costanera",
+        "cordoba": "Canal Serrano",
+        "la-plata": "Canal Bosque"
+      },
+      "programa": "Noticiero central",
+      "multiplicador": 2.5,
+      "peso": 2
+    }
+  ],
+  "reacciones": {
+    "buena": [
+      "Bien. Eso es concreto.",
+      "Le reconozco la respuesta.",
+      "Eso es lo que la gente quiere escuchar. Sigamos."
+    ],
+    "neutra": [
+      "Anotado.",
+      "Bueno… sigamos.",
+      "Vamos a ver si es así."
+    ],
+    "mala": [
+      "Mmm. Eso no responde la pregunta.",
+      "Los oyentes no van a estar contentos con eso.",
+      "No me convence, intendente."
+    ]
+  },
+  "oyentes": {
+    "buena": [
+      "{{nombre}}, de {{barrio}}: «Por lo menos da la cara»",
+      "{{nombre}}: «Eso es lo que queríamos escuchar»",
+      "{{nombre}}, de {{barrio}}: «Ojalá cumpla»"
+    ],
+    "neutra": [
+      "{{nombre}}: «Palabras, palabras…»",
+      "{{nombre}}, de {{barrio}}: «Eso ya lo escuché antes»",
+      "{{nombre}}: «¿Y la fecha?»"
+    ],
+    "mala": [
+      "{{nombre}}, de {{barrio}}: «¡Que diga la verdad!»",
+      "{{nombre}}: «Siempre la misma excusa»",
+      "{{nombre}}, de {{barrio}}: «Que venga al barrio a ver cómo estamos»",
+      "{{nombre}}: «Ni se le mueve un pelo»"
+    ]
+  },
+  "cierres": [
+    {
+      "min": 6,
+      "textos": [
+        "Gracias, intendente. Pocas veces un intendente viene, da la cara y contesta todo. Los vecinos lo van a valorar.",
+        "Así da gusto. Respuestas claras y sin vueltas: ojalá todos los funcionarios fueran así.",
+        "Gracias por venir y por no esquivar nada. Lo vamos a seguir de cerca, pero hoy sumó."
+      ]
+    },
+    {
+      "min": 3,
+      "textos": [
+        "Gracias por venir. Hubo respuestas concretas: ahora hay que cumplirlas.",
+        "Se agradece la presencia. Algunas respuestas convencen; las otras, las vamos a chequear.",
+        "Bien. Quedan cosas pendientes, pero por lo menos hoy dio la cara."
+      ]
+    },
+    {
+      "min": 0,
+      "textos": [
+        "Bueno… nos quedamos con gusto a poco. Vamos a seguir el tema de cerca.",
+        "Gracias por venir, aunque los vecinos esperaban algo más concreto.",
+        "Ni muy muy, ni tan tan. Volvemos a preguntar en unas semanas."
+      ]
+    },
+    {
+      "min": -3,
+      "textos": [
+        "Muchas preguntas quedaron sin respuesta. Y {{losVecinos}} merecían otra cosa.",
+        "Mucho discurso y pocas respuestas. Los mensajes de los oyentes no lo perdonan.",
+        "Se lo notó incómodo. Y los vecinos lo notaron también."
+      ]
+    },
+    {
+      "textos": [
+        "Sinceramente, intendente, fue una de las entrevistas más difíciles que tuvimos. Los oyentes juzgarán.",
+        "Fue duro, intendente. Mañana lo vamos a escuchar en todos lados, y no para bien.",
+        "Pocas veces vimos algo así al aire. Los oyentes ya están opinando, y no le va a gustar."
+      ]
+    }
+  ],
+  "recuerda": [
+    "pedido-coima",
+    "empresario-campana",
+    "empresario-licitacion",
+    "concejal-cobra-favor",
+    "medio-ataca",
+    "barrio-cerrado-faltas",
+    "boliche-sobrecupo",
+    "zanja-empresa-servicios",
+    "bromatologia-supermercado",
+    "edificio-pisos-de-mas",
+    "casona-demolida",
+    "galpon-salon-eventos",
+    "inspector-coimero"
+  ],
+  "hizoMal": [
+    "pedido-coima_aceptar",
+    "empresario-licitacion_darsela",
+    "concejal-cobra-favor_pagar",
+    "barrio-cerrado-faltas_arreglar",
+    "boliche-sobrecupo_arreglar",
+    "zanja-empresa-servicios_arreglar",
+    "bromatologia-supermercado_arreglar",
+    "edificio-pisos-de-mas_arreglar",
+    "casona-demolida_arreglar",
+    "galpon-salon-eventos_arreglar",
+    "inspector-coimero_cubrir",
+    "inspector-coimero_compartir"
+  ],
+  "temas": [
+    {
+      "id": "inundacion",
+      "nombre": "Inundación",
+      "_cuando": "Entre 2 y 5 días después de un temporal o una sudestada en un barrio.",
+      "disparadores": [
+        "catastrofe-temporal",
+        "catastrofe-sudestada"
+      ],
+      "dias": [
+        2,
+        5
+      ],
+      "cuentan": [
+        "catastrofe-temporal",
+        "catastrofe-sudestada",
+        "inundacion",
+        "historia-inunda-1",
+        "historia-inunda-2",
+        "historia-inunda-3"
+      ],
+      "obra": "pluviales",
+      "zocalo": "{{barrio}} bajo el agua",
+      "emergencia": {
+        "bien": [
+          "operativo",
+          "centro",
+          "preventiva",
+          "esperar"
+        ],
+        "floja": {
+          "minimo": "los que fueron al barrio fueron los bomberos voluntarios, no el municipio",
+          "avisar": "el municipio se limitó a avisar por redes sociales"
+        }
+      },
+      "inicio": [
+        {
+          "si": "promesaRotaAca",
+          "pregunta": "recuerdo"
+        },
+        {
+          "si": "promesaAbiertaAca",
+          "pregunta": "abierta"
+        },
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "Esta semana se inundó {{barrio}}{{vez}}. Hay familias que lo perdieron todo. ¿Qué les dice a los vecinos?",
+          "silencio": "obras",
+          "respuestas": [
+            {
+              "texto": "Estuvimos ahí desde la primera hora, con todo el operativo.",
+              "marca": "dijoOperativo",
+              "efecto": [
+                {
+                  "si": "emergenciaBien",
+                  "efecto": 2
+                },
+                {
+                  "si": "emergenciaSinAtender",
+                  "efecto": -2
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "emergenciaBien",
+                  "texto": "Es cierto: el operativo se vio, los vecinos lo reconocen. Pero vamos a lo de fondo."
+                },
+                {
+                  "si": "emergenciaSinAtender",
+                  "texto": "Mmm… tengo otra información."
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "texto": "«Todo el operativo»… ya vamos a eso."
+                },
+                {
+                  "texto": "Vamos a ver."
+                }
+              ],
+              "va": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "pregunta": "fotos"
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "pregunta": "bomberos"
+                },
+                {
+                  "pregunta": "obras"
+                }
+              ]
+            },
+            {
+              "texto": "Fue una lluvia excepcional: cayeron 120 milímetros.",
+              "marca": "culpaClima",
+              "efecto": 0,
+              "reaccion": "¿120? Anotado.",
+              "va": "clima"
+            },
+            {
+              "texto": "Lo lamento mucho. Les pido disculpas: no estuvimos a la altura.",
+              "efecto": [
+                {
+                  "si": "emergenciaBien",
+                  "efecto": 0
+                },
+                {
+                  "efecto": 1
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "emergenciaBien",
+                  "texto": "Raro escuchar a un intendente pedir disculpas… y eso que el operativo funcionó bastante bien."
+                },
+                {
+                  "texto": "Le reconozco que lo diga. No es habitual."
+                }
+              ],
+              "marca": "pidioDisculpas",
+              "va": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "pregunta": "fotos"
+                },
+                {
+                  "pregunta": "obras"
+                }
+              ]
+            }
+          ]
+        },
+        "fotos": {
+          "texto": "Intendente, los vecinos de {{barrio}} nos mandaron fotos: no se vio una sola cuadrilla municipal. El reclamo de la emergencia {{estadoEmergencia}}. ¿Dónde estaba el municipio?",
+          "respuestas": [
+            {
+              "texto": "Las fotos no muestran todo.",
+              "efecto": -2,
+              "reaccion": "Las fotos son de esta mañana, intendente.",
+              "va": "obras"
+            },
+            {
+              "texto": "Tiene razón. Hoy mismo mando a Defensa Civil al barrio.",
+              "efecto": 1,
+              "marca": "reconocio",
+              "reaccion": "Le tomo la palabra: mañana volvemos a llamar a los vecinos.",
+              "va": "obras"
+            },
+            {
+              "texto": "Estábamos atendiendo otras urgencias del distrito.",
+              "efecto": -1,
+              "reaccion": "¿Más urgente que un barrio bajo el agua?",
+              "va": "obras"
+            }
+          ]
+        },
+        "bomberos": {
+          "texto": "Según los vecinos, {{floja}}. ¿Eso es «todo el operativo»?",
+          "respuestas": [
+            {
+              "texto": "Los bomberos y las redes son parte del sistema de emergencias.",
+              "efecto": -1,
+              "reaccion": "Los bomberos voluntarios dependen de los vecinos, no del municipio.",
+              "va": "obras"
+            },
+            {
+              "texto": "Me expresé mal: el operativo fue chico. Hay que mejorarlo.",
+              "efecto": 1,
+              "reaccion": "Bien que lo corrija.",
+              "va": "obras"
+            },
+            {
+              "texto": "No es momento de buscar culpables.",
+              "efecto": -2,
+              "reaccion": "Nadie busca culpables: le pregunto qué hizo el municipio.",
+              "va": "obras"
+            }
+          ]
+        },
+        "clima": {
+          "texto": "El dato oficial es de {{mmOficial}} milímetros, no 120. ¿De dónde sacó ese número?",
+          "respuestas": [
+            {
+              "texto": "De nuestra propia estación meteorológica.",
+              "efecto": -2,
+              "reaccion": "Curioso: no encontramos ninguna estación municipal.",
+              "va": "obras"
+            },
+            {
+              "texto": "Me equivoqué con el dato. Igual, el barrio no da abasto.",
+              "efecto": 0,
+              "reaccion": "Bien que lo corrija.",
+              "va": "obras"
+            },
+            {
+              "texto": "Prefiero hablar de soluciones, no de números.",
+              "efecto": -1,
+              "reaccion": "Los números son parte de la solución, intendente.",
+              "va": "obras"
+            }
+          ]
+        },
+        "obras": {
+          "ruta": [
+            {
+              "si": "obraAca",
+              "pregunta": "sirvio"
+            },
+            {
+              "si": "obraEnCursoAca",
+              "pregunta": "tarde"
+            },
+            {
+              "si": "obraOtroBarrio",
+              "pregunta": "otraCuenca"
+            },
+            {
+              "pregunta": "nada"
+            }
+          ]
+        },
+        "nada": {
+          "texto": "Vamos al fondo: en desagües pluviales para {{barrio}} no hay una sola obra, ni hecha ni licitada. ¿Por qué?",
+          "respuestas": [
+            {
+              "texto": "Están licitados, arrancan pronto.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Revisamos el boletín oficial antes de salir al aire, intendente.",
+              "va": "mentira"
+            },
+            {
+              "texto": "No hay plata: los desagües son carísimos.",
+              "marca": "dijoNoHayPlata",
+              "efecto": [
+                {
+                  "si": "cajaRoja",
+                  "efecto": 1
+                },
+                {
+                  "si": "cajaHolgada",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "cajaRoja",
+                  "texto": "Eso es cierto: las cuentas del municipio están en rojo."
+                },
+                {
+                  "si": "cajaHolgada",
+                  "texto": "Qué raro… según el último balance, la caja municipal tiene fondos."
+                },
+                {
+                  "texto": "Vamos a hablar de la plata."
+                }
+              ],
+              "va": [
+                {
+                  "si": "cajaHolgada",
+                  "pregunta": "plataHay"
+                }
+              ]
+            },
+            {
+              "texto": "Es una deuda nuestra. Es la obra que más le debemos a {{barrio}}.",
+              "efecto": 1,
+              "marca": "reconocioDeuda",
+              "reaccion": "Le tomo la palabra. Y vamos a volver sobre eso."
+            }
+          ]
+        },
+        "mentira": {
+          "texto": "No hay ninguna licitación de desagües para {{barrio}}. Me está diciendo al aire algo que no es cierto. ¿Quiere corregirlo?",
+          "respuestas": [
+            {
+              "texto": "Me confundí de expediente, perdón.",
+              "efecto": 0,
+              "reaccion": "Bueno. Mejor corregirlo."
+            },
+            {
+              "texto": "Es un tema técnico, no lo voy a discutir acá.",
+              "efecto": -2,
+              "reaccion": "Es una licitación, intendente, no física cuántica."
+            },
+            {
+              "texto": "Lo sostengo.",
+              "efecto": -3,
+              "reaccion": "Bueno. Los oyentes sacarán sus conclusiones."
+            }
+          ]
+        },
+        "plataHay": {
+          "texto": "Pero si la caja tiene fondos… ¿no hay plata para desagües, o no es una prioridad?",
+          "respuestas": [
+            {
+              "texto": "Hay fondos, pero comprometidos en otras obras.",
+              "efecto": [
+                {
+                  "si": "obrasEnCurso",
+                  "efecto": 0
+                },
+                {
+                  "efecto": -2
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "obrasEnCurso",
+                  "texto": "Tiene obras en marcha, es cierto."
+                },
+                {
+                  "texto": "¿Qué otras obras? Hoy no hay ninguna en marcha en el distrito."
+                }
+              ]
+            },
+            {
+              "texto": "Tiene razón: no fue prioridad. Va a serlo.",
+              "efecto": 1,
+              "marca": "reconocioDeuda",
+              "reaccion": "Eso es honesto."
+            },
+            {
+              "texto": "No voy a discutir el presupuesto al aire.",
+              "efecto": -2,
+              "reaccion": "Es la plata de los vecinos, intendente."
+            }
+          ]
+        },
+        "sirvio": {
+          "texto": "Ustedes hicieron desagües en {{barrio}} y el barrio se inundó igual. ¿La obra no sirvió?",
+          "respuestas": [
+            {
+              "texto": "Sirvió: el agua bajó en horas y no en días.",
+              "efecto": 2,
+              "reaccion": "Es verdad, los vecinos dicen que esta vez bajó rápido."
+            },
+            {
+              "texto": "Ninguna obra aguanta una lluvia así.",
+              "efecto": 0
+            },
+            {
+              "texto": "La culpa es de Provincia, que no limpia los arroyos.",
+              "efecto": -2,
+              "reaccion": "Siempre es culpa de otro…"
+            }
+          ]
+        },
+        "tarde": {
+          "texto": "Los desagües de {{barrio}} todavía están en obra y el barrio ya se inundó. ¿No llegaron tarde?",
+          "respuestas": [
+            {
+              "texto": "Sí, llegamos tarde. En {{diasObra}} días la obra está terminada.",
+              "efecto": 2,
+              "reaccion": "{{diasObra}} días. Lo anotamos."
+            },
+            {
+              "texto": "La obra ya está funcionando.",
+              "efecto": -2,
+              "reaccion": "Si estuviera funcionando, no estaríamos hablando de esto."
+            },
+            {
+              "texto": "Las obras llevan su tiempo.",
+              "efecto": 0
+            }
+          ]
+        },
+        "otraCuenca": {
+          "texto": "Los desagües los hicieron en {{barrioObra}}. ¿Y {{barrio}}? ¿Los vecinos de acá son de segunda?",
+          "respuestas": [
+            {
+              "texto": "Esa obra cubrió otra cuenca: {{barrio}} es la próxima etapa, {{plazo}}.",
+              "efecto": 2,
+              "reaccion": "Quedó dicho al aire: {{plazo}}.",
+              "promesa": {
+                "texto": "los desagües pluviales",
+                "obras": [
+                  "pluviales"
+                ],
+                "plazo": "finDeAnio"
+              }
+            },
+            {
+              "texto": "Sin esas obras, hoy todo el distrito estaría peor.",
+              "efecto": 1
+            },
+            {
+              "texto": "El problema de fondo es de Provincia.",
+              "efecto": -2,
+              "reaccion": "Pero en {{barrioObra}} lo pudieron hacer ustedes…"
+            }
+          ]
+        },
+        "recuerdo": {
+          "texto": "En {{mesPromesa}}, en este mismo programa, usted prometió desagües para {{barrio}}. Hoy el barrio está bajo el agua otra vez. ¿Qué pasó?",
+          "respuestas": [
+            {
+              "texto": "Están licitados, arrancan en semanas.",
+              "efecto": -1,
+              "marca": "mintio",
+              "reaccion": "Revisamos antes de salir al aire, intendente.",
+              "va": "mentira"
+            },
+            {
+              "texto": "No llegaron los fondos de Provincia.",
+              "efecto": -1,
+              "reaccion": "Siempre falta algo…",
+              "va": "obras"
+            },
+            {
+              "texto": "Tiene razón: no cumplimos. Les pido disculpas a los vecinos.",
+              "efecto": 1,
+              "marca": "pidioDisculpas",
+              "reaccion": "Por lo menos lo reconoce.",
+              "va": "obras"
+            }
+          ]
+        },
+        "abierta": {
+          "texto": "En {{mesPromesa}} nos prometió desagües para {{barrio}}. Se volvió a inundar y la obra no arrancó. ¿La promesa sigue en pie?",
+          "respuestas": [
+            {
+              "texto": "Sigue en pie, y la vamos a cumplir.",
+              "efecto": 1,
+              "reaccion": "El plazo corre, intendente."
+            },
+            {
+              "texto": "Los plazos se corrieron un poco.",
+              "efecto": -1,
+              "reaccion": "¿Un poco?"
+            },
+            {
+              "texto": "Eso lo dije en otro contexto.",
+              "efecto": -2,
+              "reaccion": "El contexto es el mismo: el barrio bajo el agua."
+            }
+          ]
+        }
+      },
+      "sobre": "la inundación en {{barrio}}",
+      "textos": {
+        "mientras": "{{barrio}} se inundaba",
+        "paraQue": "desagües",
+        "conLoQuePasa": "Con un barrio que se acaba de inundar…"
+      },
+      "llamado": {
+        "id": "llamadoInundacion",
+        "intro": "Tenemos al teléfono a {{referente}}, referente de {{barrio}}. Adelante, {{referenteNombre}}.",
+        "inicio": [
+          {
+            "si": "referenteEnojado",
+            "pregunta": "enojado"
+          },
+          {
+            "si": "referenteLeal&!emergenciaSinAtender&!emergenciaFloja",
+            "pregunta": "leal"
+          },
+          {
+            "pregunta": "neutro"
+          }
+        ],
+        "preguntas": {
+          "enojado": {
+            "habla": "referente",
+            "texto": "Intendente, acá en {{barrio}} hace meses que nadie del municipio nos atiende el teléfono. Hoy usted habla {{enElMedio}}, pero al barrio no viene. ¿Cuándo va a venir?",
+            "respuestas": [
+              {
+                "texto": "Mañana mismo estoy en el barrio, con el equipo.",
+                "efecto": 2,
+                "reaccion": "{{referente}}: «Lo vamos a estar esperando. Todo el barrio escuchó.»"
+              },
+              {
+                "texto": "Con usted no hablo: usted hace política con la tragedia.",
+                "efecto": -3,
+                "reaccion": "Uy… eso no le va a caer bien a los vecinos de {{barrio}}."
+              },
+              {
+                "texto": "Mi equipo está en contacto permanente con el barrio.",
+                "efecto": [
+                  {
+                    "si": "reclamosVencidosAca",
+                    "efecto": -2
+                  },
+                  {
+                    "efecto": 0
+                  }
+                ],
+                "reaccion": [
+                  {
+                    "si": "reclamosVencidosAca",
+                    "texto": "{{referente}}: «¿En contacto? Tenemos {{vencidosAca}} reclamos vencidos sin respuesta.»"
+                  },
+                  {
+                    "texto": "{{referente}}: «Bueno… vamos a ver.»"
+                  }
+                ]
+              }
+            ]
+          },
+          "leal": {
+            "habla": "referente",
+            "texto": "Intendente, quiero decir que el municipio estuvo. Pero los vecinos necesitan saber si esto se va a repetir.",
+            "respuestas": [
+              {
+                "texto": "Gracias. Si no hacemos la obra de fondo, va a volver a pasar. Por eso la vamos a hacer.",
+                "efecto": [
+                  {
+                    "si": "obraAca",
+                    "efecto": 0
+                  },
+                  {
+                    "efecto": 2
+                  }
+                ],
+                "reaccion": "{{referente}}: «Así me gusta, que nos hablen claro.»"
+              },
+              {
+                "texto": "No se va a repetir, quédese tranquilo.",
+                "efecto": -1,
+                "reaccion": "¿Puede garantizar eso, intendente? Llueve cada vez más fuerte."
+              },
+              {
+                "texto": "Eso depende de Provincia.",
+                "efecto": -1,
+                "reaccion": "{{referente}}: «Uh… yo esperaba otra respuesta.»"
+              }
+            ]
+          },
+          "neutro": {
+            "habla": "referente",
+            "texto": "Intendente, ¿qué hacemos con las familias que perdieron todo? Colchones, chapas, ropa… ¿quién se los da?",
+            "respuestas": [
+              {
+                "texto": "Desde hoy, Desarrollo Social entrega colchones y chapas en el barrio.",
+                "efecto": 2,
+                "reaccion": "{{referente}}: «Ojalá. Lo vamos a estar esperando en la sociedad de fomento.»"
+              },
+              {
+                "texto": "Que se acerquen al municipio a hacer el trámite.",
+                "efecto": -2,
+                "reaccion": "{{referente}}: «¿Con el agua hasta la rodilla vamos a hacer trámites?»"
+              },
+              {
+                "texto": "Estamos evaluando la situación.",
+                "efecto": -1,
+                "reaccion": "{{referente}}: «Evalúen rápido, que hace frío.»"
+              }
+            ]
+          }
+        }
+      },
+      "final": {
+        "id": "finalInundacion",
+        "inicio": [
+          {
+            "si": "prometio",
+            "pregunta": "firma"
+          },
+          {
+            "pregunta": "promete"
+          }
+        ],
+        "preguntas": {
+          "promete": {
+            "texto": "Último minuto, intendente. ¿Qué le promete hoy a los vecinos de {{barrio}}?",
+            "respuestas": [
+              {
+                "texto": "Los desagües pluviales para {{barrio}}, {{plazo}}.",
+                "efecto": [
+                  {
+                    "si": "obraAca",
+                    "efecto": -1
+                  },
+                  {
+                    "si": "obraEnCursoAca",
+                    "efecto": 1
+                  },
+                  {
+                    "si": "mintio",
+                    "efecto": 0
+                  },
+                  {
+                    "efecto": 2
+                  }
+                ],
+                "reaccion": [
+                  {
+                    "si": "obraAca",
+                    "texto": "¿Otra vez? Si ya los hicieron…"
+                  },
+                  {
+                    "si": "obraEnCursoAca",
+                    "texto": "Ya están en obra: ojo con los plazos."
+                  },
+                  {
+                    "si": "mintio",
+                    "texto": "Después de lo de la licitación, cuesta creerle."
+                  },
+                  {
+                    "texto": "Quedó dicho al aire: {{plazo}}."
+                  }
+                ],
+                "promesa": {
+                  "texto": "los desagües pluviales",
+                  "obras": [
+                    "pluviales"
+                  ],
+                  "plazo": "finDeAnio",
+                  "si": "sinObraAca"
+                }
+              },
+              {
+                "texto": "No prometo nada: que me juzguen por lo que hago.",
+                "efecto": [
+                  {
+                    "si": "emergenciaBien|obraAca|obraEnCursoAca",
+                    "efecto": 1
+                  },
+                  {
+                    "efecto": -1
+                  }
+                ],
+                "reaccion": [
+                  {
+                    "si": "emergenciaBien|obraAca|obraEnCursoAca",
+                    "texto": "Algo hicieron, es verdad."
+                  },
+                  {
+                    "texto": "¿Y qué hizo, intendente?"
+                  }
+                ]
+              },
+              {
+                "texto": "Que {{barrio}} no se va a inundar nunca más.",
+                "efecto": -3,
+                "reaccion": "Eso no lo puede prometer nadie, intendente."
+              }
+            ]
+          },
+          "firma": {
+            "texto": "Último minuto. Hoy prometió {{loPrometido}}. ¿Pone la firma acá, al aire?",
+            "respuestas": [
+              {
+                "texto": "Pongo la firma.",
+                "efecto": 1,
+                "reaccion": "Queda grabado."
+              },
+              {
+                "texto": "Si las condiciones lo permiten, sí.",
+                "efecto": -2,
+                "reaccion": "O sea que no."
+              },
+              {
+                "texto": "Ya dije lo que tenía que decir.",
+                "efecto": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "sobreprecios",
+      "nombre": "Sobreprecios",
+      "sinBarrio": true,
+      "disparadores": [
+        "denuncia-corrupcion"
+      ],
+      "dias": [
+        2,
+        4
+      ],
+      "sobre": "la denuncia por sobreprecios",
+      "zocalo": "Sobreprecios en el municipio",
+      "textos": {
+        "secretario": "el funcionario denunciado",
+        "area": "una secretaría",
+        "mientras": "salía a la luz la denuncia de sobreprecios",
+        "paraQue": "controlar las compras",
+        "conLoQuePasa": "Con una denuncia de sobreprecios encima…"
+      },
+      "inicio": [
+        {
+          "si": "op_renuncia",
+          "pregunta": "echado"
+        },
+        {
+          "si": "op_respaldo",
+          "pregunta": "respaldo"
+        },
+        {
+          "pregunta": "abierta"
+        }
+      ],
+      "preguntas": {
+        "echado": {
+          "texto": "Le pidió la renuncia a {{secretario}} por las facturas con sobreprecios en {{area}}. ¿Usted no sabía nada?",
+          "respuestas": [
+            {
+              "texto": "No sabía. Apenas lo supe, actué.",
+              "efecto": 1,
+              "va": "control"
+            },
+            {
+              "texto": "Algo sabía, pero esperaba tener pruebas.",
+              "efecto": -2,
+              "reaccion": "¿Sabía y lo dejó seguir firmando?",
+              "va": "control"
+            },
+            {
+              "texto": "Fue una operación para voltear a un buen funcionario.",
+              "efecto": -2,
+              "reaccion": "¿Y por qué lo echó, entonces?",
+              "va": "control"
+            }
+          ]
+        },
+        "respaldo": {
+          "texto": "Usted salió a respaldar a {{secretario}}. Pero las facturas de {{area}} están publicadas. ¿Las vio?",
+          "respuestas": [
+            {
+              "texto": "Las vi y no prueban nada: son precios de mercado.",
+              "efecto": -1,
+              "reaccion": "Las comparamos con las de otros municipios.",
+              "va": "doble"
+            },
+            {
+              "texto": "Lo respaldo hasta que la Justicia diga otra cosa.",
+              "efecto": 0,
+              "va": "control"
+            },
+            {
+              "texto": "Me apresuré. Le voy a pedir que dé un paso al costado.",
+              "efecto": 1,
+              "reaccion": "Eso es un cambio fuerte, intendente.",
+              "va": "control"
+            }
+          ]
+        },
+        "abierta": {
+          "texto": "Hace días que se publicaron facturas de {{area}} con sobreprecios y {{secretario}} sigue en su cargo. ¿Qué espera para decidir?",
+          "respuestas": [
+            {
+              "texto": "Pedí un informe interno: en días tengo una decisión.",
+              "efecto": 0,
+              "va": "control"
+            },
+            {
+              "texto": "No voy a echar a nadie por una nota de un portal.",
+              "efecto": -2,
+              "reaccion": "Un portal con facturas, intendente.",
+              "va": "doble"
+            },
+            {
+              "texto": "Hoy mismo le pido la renuncia.",
+              "efecto": 2,
+              "reaccion": "Lo dijo al aire. Vamos a ver si mañana sigue en el cargo.",
+              "va": "control"
+            }
+          ]
+        },
+        "doble": {
+          "texto": "Los mismos productos, otros municipios los pagaron la mitad. ¿Sigue diciendo que está todo bien?",
+          "respuestas": [
+            {
+              "texto": "Sí, lo sostengo.",
+              "efecto": -3,
+              "marca": "mintio",
+              "reaccion": "Los oyentes sacarán sus conclusiones."
+            },
+            {
+              "texto": "Hay que ver el detalle de cada compra.",
+              "efecto": -1,
+              "va": "control"
+            },
+            {
+              "texto": "Si es así, hay que auditar todo.",
+              "efecto": 1,
+              "va": "control"
+            }
+          ]
+        },
+        "control": {
+          "texto": "¿Y qué va a cambiar para que no vuelva a pasar?",
+          "respuestas": [
+            {
+              "texto": "Todas las compras grandes se van a publicar en internet.",
+              "efecto": 2,
+              "reaccion": "Eso sería una novedad."
+            },
+            {
+              "texto": "Los controles ya existen y funcionaron.",
+              "efecto": -1,
+              "reaccion": "Si funcionaran, nos enterábamos por el municipio y no por un portal."
+            },
+            {
+              "texto": "Eso lo tiene que controlar el Concejo.",
+              "efecto": -1,
+              "reaccion": "El que firma las compras es usted, intendente."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "coima",
+      "nombre": "Coima",
+      "sinBarrio": true,
+      "disparadores": [
+        "escandalo-coima"
+      ],
+      "dias": [
+        1,
+        3
+      ],
+      "sobre": "el audio de la coima",
+      "zocalo": "El audio que complica al municipio",
+      "textos": {
+        "mientras": "circulaba el audio de la coima",
+        "paraQue": "hacer las cosas por derecha",
+        "conLoQuePasa": "Con el audio de la coima dando vueltas…"
+      },
+      "inicio": [
+        {
+          "si": "op_negar",
+          "pregunta": "nego"
+        },
+        {
+          "si": "op_fusible",
+          "pregunta": "fusible"
+        },
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "Circula un audio de un empresario que habla de «el arreglo con el municipio». ¿Usted recibió plata de ese empresario?",
+          "respuestas": [
+            {
+              "texto": "Jamás. Es una operación.",
+              "efecto": -1,
+              "reaccion": "Vamos a los hechos, entonces.",
+              "va": "dato"
+            },
+            {
+              "texto": "No voy a hablar de un audio trucho.",
+              "efecto": -2,
+              "reaccion": "Nadie dijo que fuera trucho. Usted sí.",
+              "va": "dato"
+            },
+            {
+              "texto": "Pedí que se investigue y me pongo a disposición de la Justicia.",
+              "efecto": 1,
+              "reaccion": "Eso dicen todos… pero vamos a los hechos.",
+              "va": "dato"
+            }
+          ]
+        },
+        "nego": {
+          "texto": "Usted negó todo. Pero nadie del municipio mostró un papel que lo desmienta. ¿Por qué?",
+          "respuestas": [
+            {
+              "texto": "Porque no hay nada que desmentir.",
+              "efecto": -1,
+              "va": "dato"
+            },
+            {
+              "texto": "Vamos a presentar todos los expedientes.",
+              "efecto": 1,
+              "va": "dato"
+            },
+            {
+              "texto": "No le voy a dar entidad.",
+              "efecto": -2,
+              "va": "dato"
+            }
+          ]
+        },
+        "fusible": {
+          "texto": "Ya echó a un funcionario por el audio. Pero el empresario habla de «el intendente», no de un funcionario. ¿Cómo se explica?",
+          "respuestas": [
+            {
+              "texto": "El funcionario actuaba por su cuenta.",
+              "efecto": -1,
+              "va": "dato"
+            },
+            {
+              "texto": "Asumo la responsabilidad política.",
+              "efecto": 1,
+              "va": "dato"
+            },
+            {
+              "texto": "Hablaba de la institución, no de mí.",
+              "efecto": -2,
+              "reaccion": "Muy fino eso…",
+              "va": "dato"
+            }
+          ]
+        },
+        "dato": {
+          "ruta": [
+            {
+              "si": "hizo_pedido-coima_aceptar",
+              "pregunta": "super"
+            },
+            {
+              "si": "hizo_empresario-licitacion_darsela",
+              "pregunta": "residuos"
+            },
+            {
+              "pregunta": "papeles"
+            }
+          ]
+        },
+        "super": {
+          "texto": "Dato: ese empresario consiguió la habilitación de su supermercado en días, cuando el resto de los comercios espera meses. ¿Casualidad?",
+          "respuestas": [
+            {
+              "texto": "El trámite estaba completo, por eso salió rápido.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Los comerciantes que esperan hace ocho meses no piensan lo mismo."
+            },
+            {
+              "texto": "No conozco ese expediente en particular.",
+              "efecto": -1,
+              "reaccion": "Es el expediente del que habla todo el distrito."
+            },
+            {
+              "texto": "Voy a pedir que se revise esa habilitación.",
+              "efecto": 1
+            }
+          ]
+        },
+        "residuos": {
+          "texto": "Dato: la recolección quedó para la empresa de ese empresario, sin competencia y al doble de precio. ¿Cómo lo explica?",
+          "respuestas": [
+            {
+              "texto": "Era la única empresa que cumplía los requisitos.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Hubo otras que ni siquiera pudieron presentarse."
+            },
+            {
+              "texto": "El precio se ajustó a los costos actuales.",
+              "efecto": -1,
+              "reaccion": "¿El doble?"
+            },
+            {
+              "texto": "Vamos a revisar ese contrato.",
+              "efecto": 1
+            }
+          ]
+        },
+        "papeles": {
+          "texto": "¿Va a presentar sus declaraciones juradas y los expedientes de ese empresario?",
+          "respuestas": [
+            {
+              "texto": "Sí, mañana mismo.",
+              "efecto": 1
+            },
+            {
+              "texto": "Ya están publicados.",
+              "efecto": -1,
+              "reaccion": "No los encontramos por ningún lado."
+            },
+            {
+              "texto": "No hace falta.",
+              "efecto": -2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "noquis",
+      "nombre": "Ñoquis",
+      "sinBarrio": true,
+      "disparadores": [
+        "cargo-escandalo"
+      ],
+      "dias": [
+        1,
+        3
+      ],
+      "sobre": "el pariente del concejal que cobra sin trabajar",
+      "zocalo": "Cobra del municipio y nunca fue",
+      "textos": {
+        "mientras": "un nombrado cobraba sin ir a trabajar",
+        "paraQue": "pagar sueldos",
+        "conLoQuePasa": "Con un ñoqui en la planta…"
+      },
+      "inicio": [
+        {
+          "si": "op_echarlo",
+          "pregunta": "echo"
+        },
+        {
+          "si": "op_bancarlo",
+          "pregunta": "banca"
+        },
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "Un pariente de un concejal cobra un sueldo del municipio y nunca fue a trabajar. ¿Usted lo nombró?",
+          "respuestas": [
+            {
+              "texto": "Lo nombró un área, yo no firmo cada nombramiento.",
+              "efecto": -1,
+              "marca": "mintio",
+              "reaccion": "El decreto lleva su firma, intendente.",
+              "va": "porque"
+            },
+            {
+              "texto": "Sí. Me equivoqué y lo voy a corregir.",
+              "efecto": 1,
+              "va": "porque"
+            },
+            {
+              "texto": "Es un trabajador más del municipio.",
+              "efecto": -2,
+              "va": "banca"
+            }
+          ]
+        },
+        "echo": {
+          "texto": "Lo echó después de que salió publicado. ¿Si no salía en los medios, seguía cobrando?",
+          "respuestas": [
+            {
+              "texto": "Lo hubiéramos detectado igual.",
+              "efecto": -1,
+              "reaccion": "¿Cuándo? Cobró meses sin ir.",
+              "va": "porque"
+            },
+            {
+              "texto": "Probablemente sí. Por eso vamos a revisar toda la planta.",
+              "efecto": 2,
+              "va": "porque"
+            },
+            {
+              "texto": "Ya está, el tema está cerrado.",
+              "efecto": -1,
+              "va": "porque"
+            }
+          ]
+        },
+        "banca": {
+          "texto": "Dice que es un trabajador más. Fuimos a la oficina: nadie lo conoce. ¿Lo sostiene?",
+          "respuestas": [
+            {
+              "texto": "Trabaja en territorio, no en la oficina.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Les preguntamos a tres referentes de barrio. Tampoco lo conocen.",
+              "va": "porque"
+            },
+            {
+              "texto": "Lo voy a revisar.",
+              "efecto": 0,
+              "va": "porque"
+            },
+            {
+              "texto": "Me equivoqué: hoy lo doy de baja.",
+              "efecto": 1,
+              "va": "porque"
+            }
+          ]
+        },
+        "porque": {
+          "texto": "¿Lo nombró para conseguir un voto en el Concejo?",
+          "respuestas": [
+            {
+              "texto": "Fue un error. No va a haber más cargos a cambio de votos.",
+              "efecto": 2,
+              "reaccion": "Lo vamos a controlar."
+            },
+            {
+              "texto": "No, fue por sus antecedentes.",
+              "efecto": -2,
+              "reaccion": "Nadie en el municipio supo decirnos cuáles."
+            },
+            {
+              "texto": "La política es así: hay que negociar.",
+              "efecto": -3,
+              "reaccion": "Al menos es sincero. Pero la plata es de los vecinos."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "recoleccion",
+      "nombre": "Paro de recolectores",
+      "sinBarrio": true,
+      "disparadores": [
+        "paro-recoleccion"
+      ],
+      "dias": [
+        2,
+        4
+      ],
+      "sobre": "el paro de recolectores",
+      "zocalo": "Basura en las calles",
+      "textos": {
+        "mientras": "la basura se juntaba en las esquinas",
+        "paraQue": "pagarles a los recolectores",
+        "conLoQuePasa": "Con la basura en las esquinas…"
+      },
+      "inicio": [
+        {
+          "si": "op_aumento",
+          "pregunta": "aumento"
+        },
+        {
+          "si": "op_negociar",
+          "pregunta": "cuotas"
+        },
+        {
+          "si": "op_resistir",
+          "pregunta": "privada"
+        },
+        {
+          "pregunta": "parado"
+        }
+      ],
+      "preguntas": {
+        "parado": {
+          "texto": "Hace días que no se junta la basura en {{municipio}}. ¿Por qué no arregló con los recolectores?",
+          "respuestas": [
+            {
+              "texto": "Estamos negociando: hoy hay reunión.",
+              "efecto": 0,
+              "reaccion": "Los vecinos no pueden esperar reuniones.",
+              "va": "ratas"
+            },
+            {
+              "texto": "No hay plata para el aumento que piden.",
+              "efecto": [
+                {
+                  "si": "cajaRoja",
+                  "efecto": 1
+                },
+                {
+                  "si": "cajaHolgada",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "marca": "dijoNoHayPlata",
+              "reaccion": [
+                {
+                  "si": "cajaRoja",
+                  "texto": "Es cierto: las cuentas del municipio están en rojo."
+                },
+                {
+                  "si": "cajaHolgada",
+                  "texto": "Qué raro… según el último balance, la caja tiene fondos."
+                },
+                {
+                  "texto": "Vamos a hablar de la plata."
+                }
+              ],
+              "va": "ratas"
+            },
+            {
+              "texto": "Los recolectores toman de rehenes a los vecinos.",
+              "efecto": -2,
+              "reaccion": "Son trabajadores del municipio, intendente. Usted es el empleador.",
+              "va": "ratas"
+            }
+          ]
+        },
+        "ratas": {
+          "texto": "Hay barrios con ratas y vecinos quemando basura. ¿Qué hace el municipio mientras tanto?",
+          "respuestas": [
+            {
+              "texto": "Operativo de limpieza en los puntos críticos, desde hoy.",
+              "efecto": 2,
+              "reaccion": "Lo vamos a ir a ver."
+            },
+            {
+              "texto": "Les pido a los vecinos que no saquen la basura.",
+              "efecto": 0
+            },
+            {
+              "texto": "Es responsabilidad del gremio.",
+              "efecto": -2,
+              "reaccion": "La recolección es del municipio, no del gremio."
+            }
+          ]
+        },
+        "aumento": {
+          "texto": "Les dio el aumento a los recolectores. ¿No premió el paro? Los demás gremios municipales ya avisan que van a hacer lo mismo.",
+          "respuestas": [
+            {
+              "texto": "Era un reclamo justo y la basura no podía esperar.",
+              "efecto": 1,
+              "va": "servicio"
+            },
+            {
+              "texto": "Fue una excepción.",
+              "efecto": -1,
+              "reaccion": "Eso dicen todos antes de la segunda excepción.",
+              "va": "servicio"
+            },
+            {
+              "texto": "Con la caja como está, no fue fácil.",
+              "efecto": [
+                {
+                  "si": "cajaRoja",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "cajaRoja",
+                  "texto": "¿Y de dónde sale la plata con la caja en rojo?"
+                },
+                {
+                  "texto": "Anotado."
+                }
+              ],
+              "va": "servicio"
+            }
+          ]
+        },
+        "cuotas": {
+          "texto": "Arregló el aumento en cuotas. Pero la segunda parte le sale más cara. ¿No está pateando el problema para adelante?",
+          "respuestas": [
+            {
+              "texto": "Es la forma de pagar sin desfinanciar al municipio.",
+              "efecto": 1,
+              "va": "servicio"
+            },
+            {
+              "texto": "No sale más caro.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Está en el acta: la segunda parte viene actualizada.",
+              "va": "servicio"
+            },
+            {
+              "texto": "El que venga verá.",
+              "efecto": -3,
+              "reaccion": "Qué manera de gobernar…",
+              "va": "servicio"
+            }
+          ]
+        },
+        "privada": {
+          "texto": "Contrató recolección privada para romper el paro. ¿Cuánto les cuesta eso a los vecinos?",
+          "respuestas": [
+            {
+              "texto": "Menos que tener la basura en la calle.",
+              "efecto": 1,
+              "va": "servicio"
+            },
+            {
+              "texto": "Lo mismo que antes.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Los números del contrato dicen otra cosa.",
+              "va": "servicio"
+            },
+            {
+              "texto": "Eso es reservado.",
+              "efecto": -2,
+              "reaccion": "Es plata pública, intendente.",
+              "va": "servicio"
+            }
+          ]
+        },
+        "servicio": {
+          "texto": "Más allá del paro: hay barrios donde el camión pasa dos veces por semana y otros donde pasa todos los días. ¿Por qué esa diferencia?",
+          "respuestas": [
+            {
+              "texto": "Tiene razón. Vamos a rehacer los recorridos para que sean parejos.",
+              "efecto": 2,
+              "reaccion": "Eso lo van a agradecer en los barrios de afuera."
+            },
+            {
+              "texto": "Depende de cuánta basura genera cada barrio.",
+              "efecto": 0,
+              "reaccion": "Puede ser… pero los vecinos pagan la misma tasa."
+            },
+            {
+              "texto": "No es así: pasa igual en todos lados.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Tenemos los horarios que nos mandaron los vecinos, intendente."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sueldos",
+      "nombre": "Sueldos atrasados",
+      "sinBarrio": true,
+      "disparadores": [
+        "sueldos-atrasados"
+      ],
+      "dias": [
+        1,
+        3
+      ],
+      "sobre": "los sueldos atrasados",
+      "zocalo": "Sueldos municipales en duda",
+      "textos": {
+        "mientras": "los municipales no sabían si cobraban",
+        "paraQue": "los sueldos",
+        "conLoQuePasa": "Con los sueldos en duda…"
+      },
+      "inicio": [
+        {
+          "si": "op_adelanto",
+          "pregunta": "adelanto"
+        },
+        {
+          "si": "op_cuotas",
+          "pregunta": "cuotas"
+        },
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "Los municipales no saben si este mes cobran. ¿Cómo llegó el municipio a esto?",
+          "respuestas": [
+            {
+              "texto": "Es la herencia de la gestión anterior.",
+              "efecto": [
+                {
+                  "si": "primerAnio",
+                  "efecto": 0
+                },
+                {
+                  "efecto": -2
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "primerAnio",
+                  "texto": "Recién asume… le damos el beneficio de la duda."
+                },
+                {
+                  "texto": "¿Herencia? Ya lleva {{mesesGestion}} meses de gestión."
+                }
+              ],
+              "va": "plata"
+            },
+            {
+              "texto": "Gastamos más de lo que entraba. Es mi responsabilidad.",
+              "efecto": 2,
+              "va": "plata"
+            },
+            {
+              "texto": "Es culpa de lo que no manda Provincia.",
+              "efecto": -1,
+              "reaccion": "Siempre es culpa de otro…",
+              "va": "plata"
+            }
+          ]
+        },
+        "adelanto": {
+          "texto": "Pidió un adelanto de coparticipación. Lo va a devolver con intereses en tres meses. ¿Y en tres meses qué?",
+          "respuestas": [
+            {
+              "texto": "Para entonces vamos a tener las cuentas ordenadas.",
+              "efecto": 0,
+              "reaccion": "Cuesta creerlo.",
+              "va": "plata"
+            },
+            {
+              "texto": "Vamos a pedir otro adelanto.",
+              "efecto": -3,
+              "reaccion": "Eso es una bola de nieve, intendente.",
+              "va": "plata"
+            },
+            {
+              "texto": "Vamos a recortar los gastos que no son urgentes.",
+              "efecto": 1,
+              "va": "plata"
+            }
+          ]
+        },
+        "cuotas": {
+          "texto": "Va a pagar los sueldos en dos veces. Hay familias que viven de ese sueldo. ¿Qué les dice?",
+          "respuestas": [
+            {
+              "texto": "Les pido disculpas. Es lo único que pudimos hacer.",
+              "efecto": 1,
+              "va": "plata"
+            },
+            {
+              "texto": "Hay municipios que están peor.",
+              "efecto": -2,
+              "reaccion": "Eso no les paga el alquiler.",
+              "va": "plata"
+            },
+            {
+              "texto": "Es una medida transitoria.",
+              "efecto": 0,
+              "va": "plata"
+            }
+          ]
+        },
+        "plata": {
+          "ruta": [
+            {
+              "si": "obrasEnCurso",
+              "pregunta": "obras"
+            },
+            {
+              "pregunta": "garantia"
+            }
+          ]
+        },
+        "obras": {
+          "texto": "Pero el municipio sigue con obras en marcha. ¿Hay plata para obras y no para sueldos?",
+          "respuestas": [
+            {
+              "texto": "Muchas obras tienen fondos propios que no se pueden usar para sueldos.",
+              "efecto": 0,
+              "reaccion": "Algunas sí, otras no… lo vamos a chequear.",
+              "va": "garantia"
+            },
+            {
+              "texto": "Las obras son inversión: no las voy a parar.",
+              "efecto": -1,
+              "va": "garantia"
+            },
+            {
+              "texto": "Vamos a frenar alguna para pagar los sueldos.",
+              "efecto": 1,
+              "va": "garantia"
+            }
+          ]
+        },
+        "garantia": {
+          "texto": "¿Puede garantizar al aire que el mes que viene los sueldos se pagan completos y a tiempo?",
+          "respuestas": [
+            {
+              "texto": "Sí, lo garantizo.",
+              "efecto": [
+                {
+                  "si": "cajaRoja",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 1
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "cajaRoja",
+                  "texto": "Con la caja en rojo, es mucho garantizar."
+                },
+                {
+                  "texto": "Queda grabado."
+                }
+              ]
+            },
+            {
+              "texto": "Voy a hacer todo lo posible.",
+              "efecto": 0
+            },
+            {
+              "texto": "No puedo garantizarlo.",
+              "efecto": 1,
+              "reaccion": "Por lo menos es honesto."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "calles",
+      "nombre": "Calles rotas",
+      "sinBarrio": true,
+      "disparadores": [
+        "ranking-calles"
+      ],
+      "dias": [
+        2,
+        5
+      ],
+      "sobre": "el mapa de las calles rotas",
+      "zocalo": "El mapa de los baches",
+      "textos": {
+        "mientras": "los vecinos subían fotos de baches",
+        "paraQue": "arreglar las calles",
+        "conLoQuePasa": "Con cientos de baches en el mapa…"
+      },
+      "inicio": [
+        {
+          "si": "op_plan",
+          "pregunta": "plan"
+        },
+        {
+          "si": "op_herencia",
+          "pregunta": "herencia"
+        },
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "Un portal ya juntó cientos de fotos de baches del distrito. ¿Lo vio?",
+          "respuestas": [
+            {
+              "texto": "Lo vi. Es un buen mapa: lo vamos a usar para trabajar.",
+              "efecto": 2,
+              "va": "cuando"
+            },
+            {
+              "texto": "Es una campaña de la oposición.",
+              "efecto": -2,
+              "reaccion": "Las fotos las mandan los vecinos, intendente.",
+              "va": "cuando"
+            },
+            {
+              "texto": "Muchas de esas calles son de Provincia.",
+              "efecto": -1,
+              "reaccion": "Algunas avenidas, sí. La mayoría son calles de barrio.",
+              "va": "cuando"
+            }
+          ]
+        },
+        "plan": {
+          "texto": "Anunció un plan de bacheo con fechas. ¿Cuándo vemos la primera cuadrilla?",
+          "respuestas": [
+            {
+              "texto": "Esta semana arrancan.",
+              "efecto": 1,
+              "reaccion": "Vamos a ir a mirar."
+            },
+            {
+              "texto": "Cuando termine la licitación.",
+              "efecto": -1,
+              "reaccion": "¿No era que tenía fechas?"
+            },
+            {
+              "texto": "Ya está casi todo arreglado.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "El mapa sigue lleno de fotos nuevas, intendente."
+            }
+          ]
+        },
+        "herencia": {
+          "texto": "Le echó la culpa a la gestión anterior. Pero hay calles que se rompieron en su gestión. ¿Hasta cuándo dura la herencia?",
+          "respuestas": [
+            {
+              "texto": "Recién empezamos: dennos tiempo.",
+              "efecto": [
+                {
+                  "si": "primerAnio",
+                  "efecto": 0
+                },
+                {
+                  "efecto": -2
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "primerAnio",
+                  "texto": "Le damos el beneficio de la duda."
+                },
+                {
+                  "texto": "¿Recién? Lleva {{mesesGestion}} meses."
+                }
+              ],
+              "va": "cuando"
+            },
+            {
+              "texto": "Tiene razón: ahora las calles son mías.",
+              "efecto": 2,
+              "va": "cuando"
+            },
+            {
+              "texto": "La herencia fue muy pesada.",
+              "efecto": -1,
+              "va": "cuando"
+            }
+          ]
+        },
+        "cuando": {
+          "texto": "¿Cuándo van a estar arregladas las calles del mapa?",
+          "respuestas": [
+            {
+              "texto": "Las principales, {{plazo}}.",
+              "efecto": 1,
+              "reaccion": "Lo anotamos: {{plazo}}."
+            },
+            {
+              "texto": "Todas, en un año.",
+              "efecto": -1,
+              "reaccion": "¿Todas? Hay cientos."
+            },
+            {
+              "texto": "No le voy a dar una fecha.",
+              "efecto": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dengue",
+      "nombre": "Dengue",
+      "disparadores": [
+        "catastrofe-dengue",
+        "dengue"
+      ],
+      "dias": [
+        2,
+        5
+      ],
+      "cuentan": [
+        "catastrofe-dengue",
+        "dengue"
+      ],
+      "obra": "caps",
+      "sobre": "el dengue en {{barrio}}",
+      "zocalo": "Dengue en {{barrio}}",
+      "textos": {
+        "mientras": "{{barrio}} se llenaba de casos de dengue",
+        "paraQue": "la salud",
+        "conLoQuePasa": "Con un brote de dengue en el barrio…"
+      },
+      "emergencia": {
+        "bien": [
+          "descacharrado",
+          "prevencion"
+        ],
+        "floja": {
+          "fumigar": "el municipio solo fumigó, y eso mata al mosquito adulto pero no los criaderos",
+          "fumigacion": "el municipio solo fumigó, y eso mata al mosquito adulto pero no los criaderos",
+          "redes": "el municipio se limitó a una campaña en redes"
+        }
+      },
+      "inicio": [
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "Hay un brote de dengue en {{barrio}}{{vez}} y los centros de salud no dan abasto. ¿Qué hizo el municipio?",
+          "respuestas": [
+            {
+              "texto": "Descacharrado casa por casa: sin criaderos, el mosquito no se reproduce.",
+              "efecto": [
+                {
+                  "si": "emergenciaBien",
+                  "efecto": 2
+                },
+                {
+                  "si": "emergenciaSinAtender",
+                  "efecto": -2
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "emergenciaBien",
+                  "texto": "Es cierto, los vecinos vieron a las cuadrillas."
+                },
+                {
+                  "si": "emergenciaSinAtender",
+                  "texto": "Mmm… tengo otra información."
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "texto": "¿Casa por casa? Ya vamos a eso."
+                },
+                {
+                  "texto": "Vamos a ver."
+                }
+              ],
+              "va": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "pregunta": "nadie"
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "pregunta": "floja"
+                },
+                {
+                  "pregunta": "salud"
+                }
+              ]
+            },
+            {
+              "texto": "Fumigamos todo el barrio.",
+              "efecto": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "efecto": -2
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "texto": "¿Fumigaron? Los vecinos no vieron a nadie."
+                },
+                {
+                  "texto": "Se vio el humo, es verdad."
+                }
+              ],
+              "va": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "pregunta": "nadie"
+                },
+                {
+                  "pregunta": "fumigar"
+                }
+              ]
+            },
+            {
+              "texto": "La salud es de Provincia.",
+              "efecto": -2,
+              "reaccion": "Los centros de salud del barrio y el descacharrado son del municipio, intendente.",
+              "va": "salud"
+            }
+          ]
+        },
+        "nadie": {
+          "texto": "Los vecinos de {{barrio}} dicen que no pasó nadie del municipio. El reclamo {{estadoEmergencia}}. ¿Dónde estaban?",
+          "respuestas": [
+            {
+              "texto": "Tienen razón. Hoy mismo mando un equipo al barrio.",
+              "efecto": 1,
+              "marca": "reconocio",
+              "reaccion": "Le tomo la palabra: mañana llamamos a los vecinos.",
+              "va": "salud"
+            },
+            {
+              "texto": "Estábamos atendiendo otras urgencias del distrito.",
+              "efecto": -1,
+              "reaccion": "¿Más urgente que esto?",
+              "va": "salud"
+            },
+            {
+              "texto": "No es así: estuvimos.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Tenemos los audios de los vecinos, intendente.",
+              "va": "salud"
+            }
+          ]
+        },
+        "floja": {
+          "texto": "Según los vecinos, {{floja}}. ¿Eso alcanza?",
+          "respuestas": [
+            {
+              "texto": "No alcanza: ahora vamos casa por casa.",
+              "efecto": 1,
+              "va": "salud"
+            },
+            {
+              "texto": "Es lo que dicen los protocolos.",
+              "efecto": -1,
+              "reaccion": "Los protocolos dicen descacharrar primero.",
+              "va": "salud"
+            },
+            {
+              "texto": "Los vecinos tienen que limpiar sus patios.",
+              "efecto": -1,
+              "va": "salud"
+            }
+          ]
+        },
+        "fumigar": {
+          "texto": "Los especialistas dicen que fumigar solo mata al mosquito adulto: si no se sacan los criaderos, vuelve. ¿Por qué fumigar?",
+          "respuestas": [
+            {
+              "texto": "Fumigar se ve y lleva tranquilidad.",
+              "efecto": -1,
+              "reaccion": "La tranquilidad dura hasta la próxima picadura.",
+              "va": "salud"
+            },
+            {
+              "texto": "Tienen razón: también vamos a descacharrar.",
+              "efecto": 1,
+              "va": "salud"
+            },
+            {
+              "texto": "Hicimos las dos cosas.",
+              "efecto": [
+                {
+                  "si": "emergenciaBien",
+                  "efecto": 1
+                },
+                {
+                  "efecto": -2
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "emergenciaBien",
+                  "texto": "Es cierto, hubo descacharrado."
+                },
+                {
+                  "texto": "No es lo que vimos en el barrio."
+                }
+              ],
+              "va": "salud"
+            }
+          ]
+        },
+        "salud": {
+          "ruta": [
+            {
+              "si": "obraAca",
+              "pregunta": "conSalita"
+            },
+            {
+              "si": "existeAca",
+              "pregunta": "conSalita"
+            },
+            {
+              "pregunta": "sinSalita"
+            }
+          ]
+        },
+        "conSalita": {
+          "texto": "El centro de salud de {{barrio}} está desbordado. ¿Va a reforzarlo?",
+          "respuestas": [
+            {
+              "texto": "Sí, con más médicos desde esta semana.",
+              "efecto": 1
+            },
+            {
+              "texto": "El centro de salud funciona bien.",
+              "efecto": -2,
+              "reaccion": "Hay gente esperando seis horas."
+            },
+            {
+              "texto": "Que vayan al hospital.",
+              "efecto": -1
+            }
+          ]
+        },
+        "sinSalita": {
+          "texto": "{{barrio}} ni siquiera tiene un centro de salud propio: los vecinos viajan para atenderse. ¿Va a haber uno?",
+          "respuestas": [
+            {
+              "texto": "Sí: el centro de salud de {{barrio}}, {{plazo}}.",
+              "efecto": 2,
+              "reaccion": "Quedó dicho al aire: {{plazo}}.",
+              "promesa": {
+                "texto": "un centro de salud",
+                "obras": [
+                  "caps"
+                ],
+                "plazo": "finDeAnio"
+              }
+            },
+            {
+              "texto": "No hay plata para eso ahora.",
+              "efecto": [
+                {
+                  "si": "cajaRoja",
+                  "efecto": 1
+                },
+                {
+                  "si": "cajaHolgada",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "marca": "dijoNoHayPlata",
+              "reaccion": [
+                {
+                  "si": "cajaRoja",
+                  "texto": "Es cierto: las cuentas del municipio están en rojo."
+                },
+                {
+                  "si": "cajaHolgada",
+                  "texto": "Qué raro… según el último balance, la caja tiene fondos."
+                },
+                {
+                  "texto": "Vamos a hablar de la plata."
+                }
+              ]
+            },
+            {
+              "texto": "Que se atiendan en el barrio de al lado.",
+              "efecto": -2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "calor",
+      "nombre": "Ola de calor",
+      "disparadores": [
+        "catastrofe-calor"
+      ],
+      "dias": [
+        2,
+        5
+      ],
+      "sobre": "los cortes de luz en {{barrio}}",
+      "zocalo": "{{barrio}}, días sin luz",
+      "textos": {
+        "mientras": "{{barrio}} pasaba días sin luz",
+        "paraQue": "asistir a los vecinos",
+        "conLoQuePasa": "Con un barrio que pasó días sin luz…"
+      },
+      "emergencia": {
+        "bien": [
+          "asistencia",
+          "hidratacion"
+        ],
+        "floja": {
+          "reclamar": "el municipio se limitó a mandarle notas a la distribuidora mientras ellos seguían sin luz"
+        }
+      },
+      "inicio": [
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "{{barrio}} pasó días sin luz con este calor. Hay adultos mayores encerrados sin ventilador. ¿Qué hizo el municipio?",
+          "respuestas": [
+            {
+              "texto": "Llevamos agua y generadores, y visitamos a los adultos mayores.",
+              "efecto": [
+                {
+                  "si": "emergenciaBien",
+                  "efecto": 2
+                },
+                {
+                  "si": "emergenciaSinAtender",
+                  "efecto": -2
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "emergenciaBien",
+                  "texto": "Es cierto, los vecinos lo reconocen."
+                },
+                {
+                  "si": "emergenciaSinAtender",
+                  "texto": "Mmm… tengo otra información."
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "texto": "¿Generadores? Ya vamos a eso."
+                },
+                {
+                  "texto": "Vamos a ver."
+                }
+              ],
+              "va": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "pregunta": "nadie"
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "pregunta": "floja"
+                },
+                {
+                  "pregunta": "luz"
+                }
+              ]
+            },
+            {
+              "texto": "La luz es responsabilidad de la distribuidora, no nuestra.",
+              "efecto": 0,
+              "reaccion": "Es cierto que la luz no es del municipio… pero los vecinos sí son suyos.",
+              "va": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "pregunta": "nadie"
+                },
+                {
+                  "pregunta": "luz"
+                }
+              ]
+            },
+            {
+              "texto": "Ya restablecimos el servicio en casi todo el barrio.",
+              "efecto": -3,
+              "marca": "mintio",
+              "reaccion": "¿Ustedes? El servicio es de la distribuidora, intendente. Y el barrio sigue a oscuras.",
+              "va": "luz"
+            }
+          ]
+        },
+        "nadie": {
+          "texto": "Los vecinos de {{barrio}} dicen que no pasó nadie del municipio. El reclamo {{estadoEmergencia}}. ¿Dónde estaban?",
+          "respuestas": [
+            {
+              "texto": "Tienen razón. Hoy mismo mando un equipo al barrio.",
+              "efecto": 1,
+              "marca": "reconocio",
+              "reaccion": "Le tomo la palabra: mañana llamamos a los vecinos.",
+              "va": "luz"
+            },
+            {
+              "texto": "Estábamos atendiendo otras urgencias del distrito.",
+              "efecto": -1,
+              "reaccion": "¿Más urgente que esto?",
+              "va": "luz"
+            },
+            {
+              "texto": "No es así: estuvimos.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Tenemos los audios de los vecinos, intendente.",
+              "va": "luz"
+            }
+          ]
+        },
+        "floja": {
+          "texto": "Según los vecinos, {{floja}}. ¿Eso es estar?",
+          "respuestas": [
+            {
+              "texto": "Hoy mismo llevamos agua y generadores.",
+              "efecto": 1,
+              "va": "luz"
+            },
+            {
+              "texto": "Es lo que nos corresponde.",
+              "efecto": -1,
+              "reaccion": "Le corresponde cuidar a los vecinos.",
+              "va": "luz"
+            },
+            {
+              "texto": "La distribuidora es la responsable.",
+              "efecto": -1,
+              "va": "luz"
+            }
+          ]
+        },
+        "luz": {
+          "texto": "¿Y qué le va a exigir a la distribuidora para que no vuelva a pasar?",
+          "respuestas": [
+            {
+              "texto": "Una denuncia ante el ente regulador, y que les paguen los daños a los vecinos.",
+              "efecto": 2,
+              "reaccion": "Lo vamos a seguir."
+            },
+            {
+              "texto": "Le voy a sacar la concesión.",
+              "efecto": -2,
+              "reaccion": "La concesión no la da el municipio, intendente."
+            },
+            {
+              "texto": "Nada: no depende de nosotros.",
+              "efecto": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "incendio",
+      "nombre": "Incendio",
+      "disparadores": [
+        "catastrofe-incendio"
+      ],
+      "dias": [
+        2,
+        5
+      ],
+      "sobre": "el incendio en {{barrio}}",
+      "zocalo": "Fuego en {{barrio}}",
+      "textos": {
+        "mientras": "se quemaba un descampado de {{barrio}}",
+        "paraQue": "prevenir incendios",
+        "conLoQuePasa": "Con el barrio todavía oliendo a humo…"
+      },
+      "emergencia": {
+        "bien": [
+          "apoyo",
+          "desmalezar"
+        ],
+        "floja": {
+          "bomberos": "el fuego lo apagaron los bomberos voluntarios, solos"
+        }
+      },
+      "inicio": [
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "El fuego de un descampado llegó hasta las casas de {{barrio}}. ¿Qué hizo el municipio?",
+          "respuestas": [
+            {
+              "texto": "Apoyamos a los bomberos y evacuamos las casas cercanas.",
+              "efecto": [
+                {
+                  "si": "emergenciaBien",
+                  "efecto": 2
+                },
+                {
+                  "si": "emergenciaSinAtender",
+                  "efecto": -2
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "emergenciaBien",
+                  "texto": "Es cierto, los vecinos lo vieron."
+                },
+                {
+                  "si": "emergenciaSinAtender",
+                  "texto": "Mmm… tengo otra información."
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "texto": "¿Apoyaron? Ya vamos a eso."
+                },
+                {
+                  "texto": "Vamos a ver."
+                }
+              ],
+              "va": [
+                {
+                  "si": "emergenciaSinAtender",
+                  "pregunta": "nadie"
+                },
+                {
+                  "si": "emergenciaFloja",
+                  "pregunta": "floja"
+                },
+                {
+                  "pregunta": "terreno"
+                }
+              ]
+            },
+            {
+              "texto": "Fue un incendio intencional.",
+              "efecto": -1,
+              "reaccion": "¿Tiene pruebas? Los bomberos hablan de pasto seco.",
+              "va": "terreno"
+            },
+            {
+              "texto": "Los bomberos voluntarios hicieron un trabajo enorme.",
+              "efecto": [
+                {
+                  "si": "emergenciaFloja",
+                  "efecto": 0
+                },
+                {
+                  "efecto": 1
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "emergenciaFloja",
+                  "texto": "Los bomberos sí. ¿Y el municipio?"
+                },
+                {
+                  "texto": "Coincidimos."
+                }
+              ],
+              "va": [
+                {
+                  "si": "emergenciaFloja",
+                  "pregunta": "floja"
+                },
+                {
+                  "pregunta": "terreno"
+                }
+              ]
+            }
+          ]
+        },
+        "nadie": {
+          "texto": "Los vecinos de {{barrio}} dicen que no pasó nadie del municipio. El reclamo {{estadoEmergencia}}. ¿Dónde estaban?",
+          "respuestas": [
+            {
+              "texto": "Tienen razón. Hoy mismo mando un equipo al barrio.",
+              "efecto": 1,
+              "marca": "reconocio",
+              "reaccion": "Le tomo la palabra: mañana llamamos a los vecinos.",
+              "va": "terreno"
+            },
+            {
+              "texto": "Estábamos atendiendo otras urgencias del distrito.",
+              "efecto": -1,
+              "reaccion": "¿Más urgente que esto?",
+              "va": "terreno"
+            },
+            {
+              "texto": "No es así: estuvimos.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Tenemos los audios de los vecinos, intendente.",
+              "va": "terreno"
+            }
+          ]
+        },
+        "floja": {
+          "texto": "Según los vecinos, {{floja}}. ¿Dónde estaba el municipio?",
+          "respuestas": [
+            {
+              "texto": "Tienen razón: tendríamos que haber puesto más.",
+              "efecto": 1,
+              "va": "terreno"
+            },
+            {
+              "texto": "Los bomberos son parte del sistema de emergencias.",
+              "efecto": -1,
+              "reaccion": "Los bomberos voluntarios se bancan con las cuotas de los vecinos.",
+              "va": "terreno"
+            },
+            {
+              "texto": "No es momento de buscar culpables.",
+              "efecto": -2,
+              "reaccion": "Nadie busca culpables: le pregunto qué hizo el municipio.",
+              "va": "terreno"
+            }
+          ]
+        },
+        "terreno": {
+          "texto": "Ese descampado era un pastizal con basura desde hace años. ¿Por qué el municipio no lo limpió antes?",
+          "respuestas": [
+            {
+              "texto": "Ya lo estamos limpiando y cercando.",
+              "efecto": [
+                {
+                  "si": "op_desmalezar",
+                  "efecto": 2
+                },
+                {
+                  "efecto": -2
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "op_desmalezar",
+                  "texto": "Es cierto, ya se ve a la cuadrilla."
+                },
+                {
+                  "texto": "Fuimos esta mañana: el terreno sigue igual."
+                }
+              ]
+            },
+            {
+              "texto": "Tienen razón: esta semana lo limpiamos y le cobramos al dueño.",
+              "efecto": 1
+            },
+            {
+              "texto": "Es un terreno privado: es problema del dueño.",
+              "efecto": -1,
+              "reaccion": "El municipio puede intimarlo y limpiarlo, intendente."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "acusaciones",
+      "nombre": "Acusaciones",
+      "sinBarrio": true,
+      "disparadores": [
+        "oposicion-denuncia",
+        "medio-ataca"
+      ],
+      "dias": [
+        1,
+        3
+      ],
+      "sobre": "las acusaciones contra el municipio",
+      "zocalo": "Acusaciones contra el municipio",
+      "textos": {
+        "mientras": "llovían acusaciones contra el municipio",
+        "paraQue": "transparentar las cuentas",
+        "conLoQuePasa": "Con todas estas acusaciones…"
+      },
+      "inicio": [
+        {
+          "si": "op_pauta",
+          "pregunta": "pauta"
+        },
+        {
+          "pregunta": "p1"
+        }
+      ],
+      "preguntas": {
+        "p1": {
+          "texto": "{{opositor}} dice que el municipio «es una cueva» y pide auditorías. ¿Tiene algo que esconder?",
+          "respuestas": [
+            {
+              "texto": "Nada. Que audite quien quiera: abro las cuentas.",
+              "efecto": [
+                {
+                  "si": "corrupto",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 2
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "corrupto",
+                  "texto": "Abrir las cuentas… vamos a ver qué aparece."
+                },
+                {
+                  "texto": "Lo tomamos como compromiso."
+                }
+              ],
+              "va": "papeles"
+            },
+            {
+              "texto": "Es una operación política de la oposición.",
+              "efecto": [
+                {
+                  "si": "oposicionFuerte",
+                  "efecto": -1
+                },
+                {
+                  "efecto": 0
+                }
+              ],
+              "reaccion": "Puede ser. Pero las preguntas siguen ahí.",
+              "va": "papeles"
+            },
+            {
+              "texto": "No le contesto a {{opositor}}.",
+              "efecto": -1,
+              "va": "papeles"
+            }
+          ]
+        },
+        "pauta": {
+          "texto": "Un canal preparaba un informe sobre los gastos del municipio y nunca salió. Dicen que usted habló con el dueño y le dio publicidad oficial. ¿Es así?",
+          "respuestas": [
+            {
+              "texto": "Es falso.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Tenemos la orden de publicidad, intendente.",
+              "va": "papeles"
+            },
+            {
+              "texto": "La publicidad oficial se reparte entre todos los medios.",
+              "efecto": -1,
+              "reaccion": "¿Justo esa semana?",
+              "va": "papeles"
+            },
+            {
+              "texto": "Sí, hablé con el dueño. Fue un error.",
+              "efecto": 1,
+              "reaccion": "Le reconozco la sinceridad. Es grave igual.",
+              "va": "papeles"
+            }
+          ]
+        },
+        "papeles": {
+          "ruta": [
+            {
+              "si": "corrupto",
+              "pregunta": "rumor"
+            },
+            {
+              "pregunta": "fin"
+            }
+          ]
+        },
+        "rumor": {
+          "texto": "En el distrito se dice que hay empresarios que «saben agradecer» los favores del municipio. ¿Sabe algo de eso?",
+          "respuestas": [
+            {
+              "texto": "No sé de qué me habla.",
+              "efecto": -1,
+              "reaccion": "Vamos a seguir investigando."
+            },
+            {
+              "texto": "Si alguien tiene pruebas, que vaya a la Justicia.",
+              "efecto": 0
+            },
+            {
+              "texto": "Es mentira: en mi gestión no pasa eso.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Ojo con lo que afirma al aire, intendente."
+            }
+          ]
+        },
+        "fin": {
+          "texto": "¿Va a publicar los gastos del municipio en internet, como piden?",
+          "respuestas": [
+            {
+              "texto": "Sí, todos, este mes.",
+              "efecto": 2
+            },
+            {
+              "texto": "Ya están publicados.",
+              "efecto": -1,
+              "reaccion": "Solo un resumen, y de hace un año."
+            },
+            {
+              "texto": "Eso es burocracia.",
+              "efecto": -2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "debate",
+      "nombre": "Debate de candidatos",
+      "sinBarrio": true,
+      "medio": "tv",
+      "disparadores": [],
+      "dias": [
+        1,
+        1
+      ],
+      "sobre": "el debate de candidatos a {{T.intendente}}",
+      "zocalo": "Debate de candidatos · {{municipio}} elige",
+      "textos": {
+        "mientras": "la campaña está al rojo vivo",
+        "paraQue": "la campaña",
+        "conLoQuePasa": "Con la elección encima…"
+      },
+      "inicio": [
+        {
+          "pregunta": "apertura"
+        }
+      ],
+      "preguntas": {
+        "apertura": {
+          "texto": "Buenas noches y bienvenidos al debate. {{opositor}} abrió diciendo que su gestión fue \"puro anuncio\". ¿Qué le contesta?",
+          "respuestas": [
+            {
+              "texto": "Que salga a la calle: las obras están a la vista.",
+              "efecto": [
+                {
+                  "si": "promesasCumplidas",
+                  "efecto": 2
+                },
+                {
+                  "efecto": -1
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "promesasCumplidas",
+                  "texto": "Algo para mostrar tiene, es cierto."
+                },
+                {
+                  "texto": "{{opositor}} sonríe y dice que él no ve ninguna."
+                }
+              ],
+              "va": "promesas"
+            },
+            {
+              "texto": "No vine a pelear: vine a hablar de {{municipio}}.",
+              "efecto": 1,
+              "reaccion": "Un tono distinto. Veremos si le alcanza.",
+              "va": "promesas"
+            },
+            {
+              "texto": "Que él no hizo nada cuando tuvo la oportunidad.",
+              "efecto": -1,
+              "reaccion": "Chicanas… la gente quiere propuestas.",
+              "va": "promesas"
+            }
+          ]
+        },
+        "promesas": {
+          "ruta": [
+            {
+              "si": "cumplioTodas",
+              "pregunta": "todas"
+            },
+            {
+              "si": "promesaRota",
+              "pregunta": "rota"
+            },
+            {
+              "pregunta": "amenaza"
+            }
+          ]
+        },
+        "todas": {
+          "texto": "Cumplió todo lo que prometió en la campaña pasada. {{opositor}} dice que prometió poco a propósito. ¿Por qué tendrían que creerle ahora?",
+          "respuestas": [
+            {
+              "texto": "Porque prometí lo que se podía cumplir, y lo cumplí.",
+              "efecto": 3,
+              "reaccion": "Es un argumento difícil de discutir.",
+              "va": "amenaza"
+            },
+            {
+              "texto": "Porque esta vez voy a prometer el doble.",
+              "efecto": -1,
+              "reaccion": "Cuidado con el entusiasmo…",
+              "va": "amenaza"
+            },
+            {
+              "texto": "Que lo juzguen los vecinos, no él.",
+              "efecto": 1,
+              "va": "amenaza"
+            }
+          ]
+        },
+        "rota": {
+          "texto": "Usted prometió {{promesaRota}} y no lo cumplió. {{opositor}} lo tiene impreso en un cartel. ¿Qué le dice a la gente que le creyó?",
+          "respuestas": [
+            {
+              "texto": "Tienen razón: no llegamos. Lo vamos a terminar.",
+              "efecto": 1,
+              "reaccion": "Por lo menos lo reconoce.",
+              "va": "amenaza"
+            },
+            {
+              "texto": "Las circunstancias cambiaron.",
+              "efecto": -1,
+              "reaccion": "Las circunstancias siempre cambian, {{T.intendente}}.",
+              "va": "amenaza"
+            },
+            {
+              "texto": "Eso no es cierto, lo cumplimos.",
+              "efecto": -3,
+              "reaccion": "Los números dicen otra cosa, y los tenemos acá.",
+              "va": "amenaza"
+            }
+          ]
+        },
+        "amenaza": {
+          "ruta": [
+            {
+              "si": "amenaza_superada",
+              "pregunta": "amenazaBien"
+            },
+            {
+              "si": "amenaza_desastre",
+              "pregunta": "amenazaMal"
+            },
+            {
+              "si": "amenaza_media",
+              "pregunta": "amenazaMedia"
+            },
+            {
+              "pregunta": "caja"
+            }
+          ]
+        },
+        "amenazaBien": {
+          "texto": "Muchos decían que {{amenaza}} iba a ser el gran problema de este mandato, y no explotó. ¿Mérito suyo o suerte?",
+          "respuestas": [
+            {
+              "texto": "Fue trabajo de mucha gente, empezando por los vecinos.",
+              "efecto": 2,
+              "reaccion": "Generoso. Eso suma.",
+              "va": "caja"
+            },
+            {
+              "texto": "Mérito nuestro, sin ninguna duda.",
+              "efecto": 1,
+              "va": "caja"
+            },
+            {
+              "texto": "{{opositor}} lo hubiera dejado explotar.",
+              "efecto": 0,
+              "reaccion": "Eso no lo sabemos, {{T.intendente}}.",
+              "va": "caja"
+            }
+          ]
+        },
+        "amenazaMal": {
+          "texto": "Con {{amenaza}}, {{municipio}} vivió los peores días que se recuerden. {{opositor}} dice que se avisó con tiempo y usted no hizo nada. ¿Qué responde?",
+          "respuestas": [
+            {
+              "texto": "Me equivoqué y lo asumo. Aprendí.",
+              "efecto": 1,
+              "reaccion": "No es común escuchar eso en un debate.",
+              "va": "caja"
+            },
+            {
+              "texto": "Nadie podía preverlo.",
+              "efecto": -2,
+              "reaccion": "Se avisó, {{T.intendente}}. Está en los diarios.",
+              "va": "caja"
+            },
+            {
+              "texto": "La culpa es de {{T.laProvincia}}, que no mandó los fondos.",
+              "efecto": -1,
+              "reaccion": "Siempre hay otro a quien culpar.",
+              "va": "caja"
+            }
+          ]
+        },
+        "amenazaMedia": {
+          "texto": "Con {{amenaza}} no hubo desastre, pero tampoco solución. {{opositor}} dice que usted \"administró el problema\". ¿Alcanza con eso?",
+          "respuestas": [
+            {
+              "texto": "No alcanza. Es lo primero que vamos a terminar de resolver.",
+              "efecto": 1,
+              "va": "caja"
+            },
+            {
+              "texto": "Evitamos lo peor, y eso no es poco.",
+              "efecto": 0,
+              "va": "caja"
+            },
+            {
+              "texto": "Fue un éxito total.",
+              "efecto": -2,
+              "reaccion": "Los vecinos que la pasaron mal no piensan lo mismo.",
+              "va": "caja"
+            }
+          ]
+        },
+        "caja": {
+          "ruta": [
+            {
+              "si": "cajaRoja",
+              "pregunta": "cajaRoja"
+            },
+            {
+              "pregunta": "tasa"
+            }
+          ]
+        },
+        "cajaRoja": {
+          "texto": "Deja la caja en rojo. {{opositor}} dice que el que venga va a tener que pagar sus cuentas. ¿Con qué piensa gobernar otro mandato?",
+          "respuestas": [
+            {
+              "texto": "Ordenando el gasto desde el primer día. Ya sé dónde recortar.",
+              "efecto": 1,
+              "va": "turbio"
+            },
+            {
+              "texto": "La caja en rojo es inversión: las obras quedan.",
+              "efecto": -1,
+              "reaccion": "Las obras quedan, las deudas también.",
+              "va": "turbio"
+            },
+            {
+              "texto": "Eso es mentira.",
+              "efecto": -3,
+              "reaccion": "Los balances son públicos, {{T.intendente}}.",
+              "va": "turbio"
+            }
+          ]
+        },
+        "tasa": {
+          "texto": "{{opositor}} promete bajar la tasa municipal un 20 % si gana. ¿Usted qué promete?",
+          "respuestas": [
+            {
+              "texto": "No voy a prometer lo que no se puede cumplir sin cortar servicios.",
+              "efecto": 2,
+              "reaccion": "Una respuesta responsable. Veremos si da votos.",
+              "va": "turbio"
+            },
+            {
+              "texto": "Yo la bajo un 30 %.",
+              "efecto": -2,
+              "reaccion": "Una subasta de promesas… eso no lo cree nadie.",
+              "va": "turbio"
+            },
+            {
+              "texto": "Que los servicios funcionen. Eso es lo que pagan.",
+              "efecto": 1,
+              "va": "turbio"
+            }
+          ]
+        },
+        "turbio": {
+          "ruta": [
+            {
+              "si": "corrupto",
+              "pregunta": "corrupcion"
+            },
+            {
+              "si": "relacionPeriodistaMala",
+              "pregunta": "prensa"
+            }
+          ]
+        },
+        "corrupcion": {
+          "texto": "Una última, y es incómoda: hay versiones sobre negocios turbios en su gestión. ¿Pone las manos en el fuego por todo lo que se firmó?",
+          "respuestas": [
+            {
+              "texto": "Sí, por todo.",
+              "efecto": -3,
+              "reaccion": "Cuidado con las manos, {{T.intendente}}. Hay papeles."
+            },
+            {
+              "texto": "Si alguien se equivocó, que lo investigue la Justicia. Yo voy a colaborar.",
+              "efecto": 1,
+              "reaccion": "Lo anotamos."
+            },
+            {
+              "texto": "Es una operación de la oposición.",
+              "efecto": -1,
+              "reaccion": "{{opositor}} niega con la cabeza."
+            }
+          ]
+        },
+        "prensa": {
+          "texto": "Usted casi no atiende a la prensa local. {{periodistaLocal}} dice que en todo el mandato le contestó tres llamados. ¿Por qué?",
+          "respuestas": [
+            {
+              "texto": "Tiene razón. Voy a dar más la cara.",
+              "efecto": 1
+            },
+            {
+              "texto": "Prefiero hablar con los vecinos directo, sin intermediarios.",
+              "efecto": 0,
+              "reaccion": "Los vecinos también escuchan la radio."
+            },
+            {
+              "texto": "Algunos medios no buscan informar, buscan operar.",
+              "efecto": -2,
+              "reaccion": "Eso no le va a sumar con la prensa, {{T.intendente}}."
+            }
+          ]
+        }
+      },
+      "sinSorpresas": true,
+      "final": {
+        "id": "debate-final",
+        "intro": "Llegamos al cierre del debate.",
+        "inicio": [
+          {
+            "pregunta": "minuto"
+          }
+        ],
+        "preguntas": {
+          "minuto": {
+            "texto": "Tiene un minuto para hablarle a los vecinos de {{municipio}}. Mire a cámara.",
+            "respuestas": [
+              {
+                "texto": "Les pido que me juzguen por lo que hice, no por lo que prometo.",
+                "efecto": [
+                  {
+                    "si": "promesasCumplidas",
+                    "efecto": 2
+                  },
+                  {
+                    "efecto": 0
+                  }
+                ],
+                "reaccion": "Gracias. Ahora la palabra la tienen los vecinos."
+              },
+              {
+                "texto": "Lo mejor está por venir: denme otro mandato.",
+                "efecto": 0,
+                "reaccion": "Gracias. Ahora la palabra la tienen los vecinos."
+              },
+              {
+                "texto": "Si gana {{opositor}}, {{municipio}} vuelve para atrás.",
+                "efecto": -1,
+                "reaccion": "Un cierre duro. La palabra la tienen los vecinos."
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "llamado": {
+    "id": "llamado",
+    "chance": 0.75,
+    "intro": "Tenemos al teléfono a {{referente}}, referente de {{barrio}}. Adelante, {{referenteNombre}}.",
+    "inicio": [
+      {
+        "si": "referenteEnojado",
+        "pregunta": "enojado"
+      },
+      {
+        "si": "referenteLeal&!emergenciaSinAtender&!emergenciaFloja",
+        "pregunta": "leal"
+      },
+      {
+        "pregunta": "neutro"
+      }
+    ],
+    "preguntas": {
+      "enojado": {
+        "habla": "referente",
+        "texto": "Intendente, acá en {{barrio}} hace meses que nadie del municipio nos atiende el teléfono. Hoy usted habla {{enElMedio}}, pero al barrio no viene. ¿Cuándo va a venir?",
+        "respuestas": [
+          {
+            "texto": "Mañana mismo estoy en el barrio, con el equipo.",
+            "efecto": 2,
+            "reaccion": "{{referente}}: «Lo vamos a estar esperando. Todo el barrio escuchó.»"
+          },
+          {
+            "texto": "Con usted no hablo: usted hace política con esto.",
+            "efecto": -3,
+            "reaccion": "Uy… eso no le va a caer bien a {{losVecinos}}."
+          },
+          {
+            "texto": "Mi equipo está en contacto permanente con el barrio.",
+            "efecto": [
+              {
+                "si": "reclamosVencidosAca",
+                "efecto": -2
+              },
+              {
+                "efecto": 0
+              }
+            ],
+            "reaccion": [
+              {
+                "si": "reclamosVencidosAca",
+                "texto": "{{referente}}: «¿En contacto? Tenemos {{vencidosAca}} reclamos vencidos sin respuesta.»"
+              },
+              {
+                "texto": "{{referente}}: «Bueno… vamos a ver.»"
+              }
+            ]
+          }
+        ]
+      },
+      "leal": {
+        "habla": "referente",
+        "texto": "Intendente, quiero decir que el municipio estuvo. Pero los vecinos quieren saber qué se hace para que no vuelva a pasar.",
+        "respuestas": [
+          {
+            "texto": "Gracias. Vamos a trabajar en prevención, barrio por barrio.",
+            "efecto": 1,
+            "reaccion": "{{referente}}: «Así me gusta, que nos hablen claro.»"
+          },
+          {
+            "texto": "No va a volver a pasar, quédese tranquilo.",
+            "efecto": -1,
+            "reaccion": "¿Puede garantizar eso, intendente?"
+          },
+          {
+            "texto": "Eso depende de Provincia.",
+            "efecto": -1,
+            "reaccion": "{{referente}}: «Uh… yo esperaba otra respuesta.»"
+          }
+        ]
+      },
+      "neutro": {
+        "habla": "referente",
+        "texto": "Intendente, ¿qué hacemos con los vecinos que la están pasando peor? ¿A quién recurren?",
+        "respuestas": [
+          {
+            "texto": "Desde hoy, Desarrollo Social atiende en el barrio.",
+            "efecto": 2,
+            "reaccion": "{{referente}}: «Ojalá. Lo vamos a estar esperando en la sociedad de fomento.»"
+          },
+          {
+            "texto": "Que se acerquen al municipio a hacer el trámite.",
+            "efecto": -2,
+            "reaccion": "{{referente}}: «¿Con todo lo que pasó, encima trámites?»"
+          },
+          {
+            "texto": "Estamos evaluando la situación.",
+            "efecto": -1,
+            "reaccion": "{{referente}}: «Evalúen rápido.»"
+          }
+        ]
+      }
+    }
+  },
+  "sorpresas": [
+    {
+      "id": "pauta",
+      "si": "pautaReciente&!op_pauta",
+      "prioridad": 4,
+      "inicio": [
+        {
+          "si": "dijoNoHayPlata",
+          "pregunta": "contradiccion"
+        },
+        {
+          "pregunta": "normal"
+        }
+      ],
+      "preguntas": {
+        "contradiccion": {
+          "texto": "Hace un rato dijo que no hay plata para {{paraQue}}. Pero hace poco el municipio pagó una campaña de publicidad en los medios. ¿Para eso sí hay?",
+          "respuestas": [
+            {
+              "texto": "Es comunicación de gestión: los vecinos tienen que saber qué hacemos.",
+              "efecto": -2,
+              "reaccion": "{{losVecinos}} saben bien lo que pasa."
+            },
+            {
+              "texto": "Tiene razón. Suspendo la campaña y esa plata va al barrio.",
+              "efecto": 2,
+              "reaccion": "Eso es noticia. Lo vamos a seguir."
+            },
+            {
+              "texto": "Son partidas distintas, no se pueden mezclar.",
+              "efecto": -1,
+              "reaccion": "Para el vecino es la misma plata."
+            }
+          ]
+        },
+        "normal": {
+          "texto": "Cambiando de tema: mientras {{mientras}}, el municipio pagaba avisos en los medios. ¿Le parece el momento?",
+          "respuestas": [
+            {
+              "texto": "La campaña estaba contratada de antes.",
+              "efecto": 0,
+              "reaccion": "Se podía suspender."
+            },
+            {
+              "texto": "No era el momento. La suspendemos.",
+              "efecto": 1
+            },
+            {
+              "texto": "Los medios también son trabajo, y ustedes viven de eso.",
+              "efecto": -3,
+              "reaccion": "Uy… ¿me está diciendo que nos compra, intendente?"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "promesaRota",
+      "si": "barrioPromesaRota",
+      "prioridad": 3,
+      "inicio": [
+        {
+          "pregunta": "p"
+        }
+      ],
+      "preguntas": {
+        "p": {
+          "texto": "Cambiando de tema: en {{barrioPromesaRota}} les prometieron {{promesaRota}} y nunca llegó. ¿Por qué le vamos a creer lo de hoy?",
+          "respuestas": [
+            {
+              "texto": "Porque esta vez hay fecha y presupuesto.",
+              "efecto": [
+                {
+                  "si": "prometio",
+                  "efecto": 0
+                },
+                {
+                  "efecto": -1
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "prometio",
+                  "texto": "Fecha y presupuesto… ya veremos."
+                },
+                {
+                  "texto": "¿Fecha y presupuesto de qué? Hoy no prometió nada."
+                }
+              ]
+            },
+            {
+              "texto": "Lo de {{barrioPromesaRota}} se demoró, pero va a llegar.",
+              "efecto": -1,
+              "reaccion": "Eso mismo dijeron la otra vez."
+            },
+            {
+              "texto": "Fallamos ahí. Por eso hoy no prometo lo que no puedo cumplir.",
+              "efecto": [
+                {
+                  "si": "prometio",
+                  "efecto": -2
+                },
+                {
+                  "efecto": 1
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "prometio",
+                  "texto": "Pero si recién prometió {{loPrometido}}…"
+                },
+                {
+                  "texto": "Es una forma honesta de verlo."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caja",
+      "si": "cajaRoja",
+      "prioridad": 3,
+      "inicio": [
+        {
+          "si": "prometio",
+          "pregunta": "conPromesa"
+        },
+        {
+          "pregunta": "sueldos"
+        }
+      ],
+      "preguntas": {
+        "conPromesa": {
+          "texto": "Recién prometió {{loPrometido}}. Pero la caja del municipio está en rojo. ¿Con qué plata?",
+          "respuestas": [
+            {
+              "texto": "Con fondos de Provincia y Nación: ya los pedimos.",
+              "efecto": 0,
+              "reaccion": "¿Y si no llegan?"
+            },
+            {
+              "texto": "Vamos a reordenar el gasto: primero lo urgente.",
+              "efecto": 1
+            },
+            {
+              "texto": "No sé todavía, pero la vamos a conseguir.",
+              "efecto": -2,
+              "reaccion": "«No sé todavía». Anotado."
+            }
+          ]
+        },
+        "sueldos": {
+          "texto": "Cambiando de tema: las cuentas del municipio están en rojo. ¿Va a poder pagar los sueldos?",
+          "respuestas": [
+            {
+              "texto": "Los sueldos están garantizados.",
+              "efecto": 0,
+              "reaccion": "Lo vamos a chequear a fin de mes."
+            },
+            {
+              "texto": "Estamos en una situación difícil, pero la vamos a ordenar.",
+              "efecto": 1
+            },
+            {
+              "texto": "Es la herencia de la gestión anterior.",
+              "efecto": [
+                {
+                  "si": "primerAnio",
+                  "efecto": 0
+                },
+                {
+                  "efecto": -2
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "primerAnio",
+                  "texto": "Bueno, recién asume… le damos el beneficio de la duda."
+                },
+                {
+                  "texto": "¿Herencia? Ya lleva {{mesesGestion}} meses de gestión, intendente."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "abandonado",
+      "si": "barrioAbandonado",
+      "prioridad": 2,
+      "inicio": [
+        {
+          "pregunta": "p"
+        }
+      ],
+      "preguntas": {
+        "p": {
+          "texto": "Cambiando de tema: en {{barrioAbandonado}} hay {{vencidosAbandonado}} reclamos vencidos, sin respuesta. ¿Se olvidó de ese barrio?",
+          "respuestas": [
+            {
+              "texto": "Esta semana mando al equipo a ponerse al día.",
+              "efecto": 1,
+              "reaccion": "Los vecinos de {{barrioAbandonado}} lo van a estar esperando."
+            },
+            {
+              "texto": "Son reclamos menores.",
+              "efecto": -2,
+              "reaccion": "Para el vecino que espera, no hay reclamo menor."
+            },
+            {
+              "texto": "No tengo ese dato acá.",
+              "efecto": -1,
+              "reaccion": "Nosotros sí."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "obraFrenada",
+      "si": "obraFrenada",
+      "prioridad": 2,
+      "inicio": [
+        {
+          "pregunta": "p"
+        }
+      ],
+      "preguntas": {
+        "p": {
+          "texto": "Cambiando de tema: la obra de {{obraFrenadaNombre}} en {{obraFrenadaBarrio}} está parada. ¿Qué pasó?",
+          "respuestas": [
+            {
+              "texto": "Problemas con la empresa: ya lo estamos resolviendo.",
+              "efecto": 0,
+              "reaccion": "Siempre es la empresa…"
+            },
+            {
+              "texto": "Faltaron fondos. La retomamos en cuanto podamos.",
+              "efecto": [
+                {
+                  "si": "cajaRoja",
+                  "efecto": 1
+                },
+                {
+                  "efecto": -1
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "cajaRoja",
+                  "texto": "Con la caja en rojo, se entiende."
+                },
+                {
+                  "texto": "¿Faltaron fondos? La caja no está en rojo, intendente."
+                }
+              ]
+            },
+            {
+              "texto": "No está parada, va a otro ritmo.",
+              "efecto": -2,
+              "reaccion": "Fuimos esta mañana: no había un obrero."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "oposicion",
+      "si": "oposicionFuerte",
+      "prioridad": 1,
+      "inicio": [
+        {
+          "pregunta": "p"
+        }
+      ],
+      "preguntas": {
+        "p": {
+          "texto": "Cambiando de tema: {{opositor}} dice que usted es el peor intendente que tuvo {{municipio}}. ¿Qué le contesta?",
+          "respuestas": [
+            {
+              "texto": "No le contesto: prefiero dedicarme a trabajar.",
+              "efecto": 1
+            },
+            {
+              "texto": "Que diga qué hizo cuando le tocó.",
+              "efecto": -1,
+              "reaccion": "Ya va a aparecer la respuesta…"
+            },
+            {
+              "texto": "{{opositor}} es un mentiroso.",
+              "efecto": -2,
+              "reaccion": "Fuerte. Seguro le va a responder."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "electoral",
+      "si": "anioElectoral",
+      "prioridad": 1,
+      "inicio": [
+        {
+          "pregunta": "p"
+        }
+      ],
+      "preguntas": {
+        "p": {
+          "texto": "Es año electoral. ¿Todo esto que dice hoy no es campaña?",
+          "respuestas": [
+            {
+              "texto": "Gobierno igual en año electoral que en cualquier otro.",
+              "efecto": 0
+            },
+            {
+              "texto": "Los vecinos van a juzgar en las urnas lo que hicimos.",
+              "efecto": 1
+            },
+            {
+              "texto": "Toda la política es campaña.",
+              "efecto": -2,
+              "reaccion": "Al menos es sincero…"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rumor",
+      "si": "corrupto&!tema_coima&!tema_acusaciones&!tema_sobreprecios",
+      "prioridad": 2,
+      "inicio": [
+        {
+          "pregunta": "p"
+        }
+      ],
+      "preguntas": {
+        "p": {
+          "texto": "Cambiando de tema: en el distrito se habla de favores a empresarios amigos del municipio. ¿Qué hay de cierto?",
+          "respuestas": [
+            {
+              "texto": "Nada. Mi gestión es transparente.",
+              "efecto": -2,
+              "marca": "mintio",
+              "reaccion": "Ojo con lo que afirma: hay gente que dice tener pruebas."
+            },
+            {
+              "texto": "Si alguien tiene pruebas, que vaya a la Justicia.",
+              "efecto": 0,
+              "reaccion": "Puede que vayan."
+            },
+            {
+              "texto": "No voy a responder a rumores.",
+              "efecto": -1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "general",
+      "prioridad": 0,
+      "inicio": [
+        {
+          "si": "d1",
+          "pregunta": "p2"
+        },
+        {
+          "si": "d2",
+          "pregunta": "p3"
+        },
+        {
+          "pregunta": "p"
+        }
+      ],
+      "preguntas": {
+        "p": {
+          "texto": "Cambiando de tema: ¿qué es lo que más le preocupa hoy del distrito?",
+          "respuestas": [
+            {
+              "texto": "Que los vecinos esperan demasiado una respuesta a sus reclamos.",
+              "efecto": 1
+            },
+            {
+              "texto": "La inseguridad.",
+              "efecto": -1,
+              "reaccion": "La seguridad es de la Provincia, intendente. Le pregunto por lo suyo."
+            },
+            {
+              "texto": "Nada en particular: el distrito está bien.",
+              "efecto": [
+                {
+                  "si": "barrioEnojado|reclamosVencidosAca",
+                  "efecto": -3
+                },
+                {
+                  "efecto": -1
+                }
+              ],
+              "reaccion": [
+                {
+                  "si": "barrioEnojado|reclamosVencidosAca",
+                  "texto": "¿Bien? Pregúntele a {{losVecinos}}."
+                },
+                {
+                  "texto": "{{conLoQuePasa}}"
+                }
+              ]
+            }
+          ]
+        },
+        "p2": {
+          "texto": "Le hago una que nos mandan mucho los oyentes: ¿qué es lo primero que va a cambiar este año?",
+          "respuestas": [
+            {
+              "texto": "Que los reclamos se contesten en días, no en meses.",
+              "efecto": 1
+            },
+            {
+              "texto": "Vamos a hacer muchas obras.",
+              "efecto": 0,
+              "reaccion": "¿Cuáles? ¿Dónde? Los oyentes quieren nombres de calles."
+            },
+            {
+              "texto": "Prefiero no adelantar nada.",
+              "efecto": -1,
+              "reaccion": "Así es difícil saber hacia dónde va la gestión."
+            }
+          ]
+        },
+        "p3": {
+          "texto": "Una más: ¿quién de su gabinete le da más dolores de cabeza?",
+          "respuestas": [
+            {
+              "texto": "Ninguno: es un equipo que trabaja.",
+              "efecto": 0,
+              "reaccion": "Siempre dicen lo mismo."
+            },
+            {
+              "texto": "Los dolores de cabeza son míos: yo los elegí.",
+              "efecto": 1,
+              "reaccion": "Se hace cargo. No es tan común."
+            },
+            {
+              "texto": "Eso pregúntenselo a ellos.",
+              "efecto": -1,
+              "reaccion": "Lo vamos a hacer, no se preocupe."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "final": {
+    "id": "final",
+    "inicio": [
+      {
+        "si": "prometio",
+        "pregunta": "firma"
+      },
+      {
+        "si": "d1",
+        "pregunta": "mensaje2"
+      },
+      {
+        "si": "d2",
+        "pregunta": "mensaje3"
+      },
+      {
+        "pregunta": "mensaje"
+      }
+    ],
+    "preguntas": {
+      "mensaje": {
+        "texto": "Último minuto, intendente. ¿Qué les dice a {{losVecinos}}?",
+        "respuestas": [
+          {
+            "texto": "Que voy a seguir dando la cara, como hoy.",
+            "efecto": [
+              {
+                "si": "mintio",
+                "efecto": 0
+              },
+              {
+                "efecto": 1
+              }
+            ],
+            "reaccion": [
+              {
+                "si": "mintio",
+                "texto": "Dar la cara también es decir la verdad, intendente."
+              },
+              {
+                "texto": "Lo vamos a volver a invitar."
+              }
+            ]
+          },
+          {
+            "texto": "Que hagan su reclamo por los canales oficiales.",
+            "efecto": -1,
+            "reaccion": "Los canales oficiales… ya vimos cómo funcionan."
+          },
+          {
+            "texto": "Que se queden tranquilos: lo peor ya pasó.",
+            "efecto": [
+              {
+                "si": "sinResolver",
+                "efecto": -2
+              },
+              {
+                "efecto": 0
+              }
+            ],
+            "reaccion": [
+              {
+                "si": "sinResolver",
+                "texto": "¿Pasó? Si el tema sigue sin resolver en el municipio."
+              },
+              {
+                "texto": "Ojalá tenga razón."
+              }
+            ]
+          }
+        ]
+      },
+      "firma": {
+        "texto": "Último minuto. Hoy prometió {{loPrometido}}. ¿Pone la firma acá, al aire?",
+        "respuestas": [
+          {
+            "texto": "Pongo la firma.",
+            "efecto": 1,
+            "reaccion": "Queda grabado."
+          },
+          {
+            "texto": "Si las condiciones lo permiten, sí.",
+            "efecto": -2,
+            "reaccion": "O sea que no."
+          },
+          {
+            "texto": "Ya dije lo que tenía que decir.",
+            "efecto": 0
+          }
+        ]
+      },
+      "mensaje2": {
+        "texto": "Nos quedamos sin tiempo. En una frase: ¿por qué {{losVecinos}} tendrían que confiar en usted?",
+        "respuestas": [
+          {
+            "texto": "Porque lo que digo acá después lo pueden ir a ver.",
+            "efecto": [
+              {
+                "si": "mintio",
+                "efecto": -1
+              },
+              {
+                "efecto": 1
+              }
+            ],
+            "reaccion": [
+              {
+                "si": "mintio",
+                "texto": "Después de lo de hoy, no sé si es la mejor frase."
+              },
+              {
+                "texto": "Vamos a ir a ver, entonces."
+              }
+            ]
+          },
+          {
+            "texto": "Porque soy de acá y conozco cada barrio.",
+            "efecto": 0,
+            "reaccion": "Conocer no alcanza: hay que resolver."
+          },
+          {
+            "texto": "No tienen que confiar: tienen que juzgar los resultados.",
+            "efecto": 1,
+            "reaccion": "Buena respuesta. Los resultados los vamos a contar nosotros."
+          }
+        ]
+      },
+      "mensaje3": {
+        "texto": "Antes de despedirlo: si hoy hubiera elecciones, ¿lo votarían?",
+        "respuestas": [
+          {
+            "texto": "Creo que sí: estamos haciendo lo que prometimos.",
+            "efecto": [
+              {
+                "si": "barrioEnojado|reclamosVencidosAca|promesaRota",
+                "efecto": -2
+              },
+              {
+                "efecto": 1
+              }
+            ],
+            "reaccion": [
+              {
+                "si": "barrioEnojado|reclamosVencidosAca|promesaRota",
+                "texto": "Con lo que dicen los mensajes de hoy, no estaría tan seguro."
+              },
+              {
+                "texto": "Lo veremos en las urnas."
+              }
+            ]
+          },
+          {
+            "texto": "Hoy no sé. Por eso estoy acá, dando explicaciones.",
+            "efecto": 1,
+            "reaccion": "Honesto, por lo menos."
+          },
+          {
+            "texto": "Las encuestas no me importan.",
+            "efecto": -1,
+            "reaccion": "A los vecinos sí les importa que les importe."
+          }
+        ]
+      }
+    }
+  },
+  "mentiraPlata": {
+    "id": "mentiraPlata",
+    "inicio": [
+      {
+        "pregunta": "p"
+      }
+    ],
+    "preguntas": {
+      "p": {
+        "texto": "Pero según el último balance, el municipio tiene {{cajaSaldo}} en la caja. ¿Entonces no hay plata, o no es una prioridad?",
+        "respuestas": [
+          {
+            "texto": "Tiene razón: esa plata está para esto. Hoy mismo lo destrabamos.",
+            "efecto": 1,
+            "reaccion": "Bueno, eso es otra cosa. Lo vamos a anotar."
+          },
+          {
+            "texto": "Esa plata ya está comprometida en otras obras.",
+            "efecto": [
+              {
+                "si": "obrasEnCurso",
+                "efecto": 0
+              },
+              {
+                "efecto": -2
+              }
+            ],
+            "reaccion": [
+              {
+                "si": "obrasEnCurso",
+                "texto": "Puede ser. Vamos a pedir el detalle."
+              },
+              {
+                "texto": "¿Qué obras? Porque no se ve ninguna en marcha."
+              }
+            ]
+          },
+          {
+            "texto": "No voy a discutir números al aire.",
+            "efecto": -2,
+            "marca": "mintio",
+            "reaccion": "Los números son públicos, intendente. Los discutimos igual."
+          }
+        ]
+      }
+    }
+  }
+}

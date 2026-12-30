@@ -1,0 +1,67 @@
+{
+  "candidatosPorTerna": 3,
+  "gestion": {
+    "pesos": {
+      "capacidad": 0.35,
+      "eficiencia": 0.35,
+      "velocidad": 0.15,
+      "resiliencia": 0.15
+    },
+    "suavizado": 0.3,
+    "ruido": 10
+  },
+  "pesoPolitico": {
+    "conexiones": 1,
+    "territorialidad": 1,
+    "lealtad": 1
+  },
+  "financiamiento": {
+    "escalaPositiva": 40,
+    "escalaNegativa": 50,
+    "maximo": 20,
+    "atributoRendimiento": "capacidad"
+  },
+  "percepcion": {
+    "errorMaximo": 35,
+    "maxRasgos": 4,
+    "umbralAlto": 70,
+    "umbralBajo": 30,
+    "conocimientoBase": 0.2,
+    "conocimientoPorMes": 0.0556,
+    "conocimientoPorAtributo": {
+      "visibilidadMediatica": 0.002
+    }
+  },
+  "derivaMensual": [
+    {
+      "condiciones": [
+        {
+          "path": "attr.lealtad",
+          "op": "<",
+          "value": 40
+        },
+        {
+          "path": "attr.ambicion",
+          "op": ">",
+          "value": 55
+        }
+      ],
+      "atributo": "ambicion",
+      "delta": 0.5
+    }
+  ],
+  "costoSalida": {
+    "control": {
+      "conexiones": 0.05,
+      "territorialidad": 0.05
+    },
+    "aprobacion": {
+      "visibilidadMediatica": 0.025
+    },
+    "atributoLealtad": "lealtad"
+  },
+  "atributosVisibles": {
+    "min": 2,
+    "max": 3
+  }
+}

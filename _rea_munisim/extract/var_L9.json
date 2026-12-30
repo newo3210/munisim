@@ -1,0 +1,34 @@
+{
+  "pesos": {
+    "aprobacion": 0.5,
+    "control": 0.3,
+    "presupuesto": 0.2
+  },
+  "presupuesto": {
+    "mesesDeIngresoParaSano": 2
+  },
+  "porPuntoIndice": 0.9,
+  "porPuntoFuerzaOposicion": 0.2,
+  "categorias": [
+    {
+      "desde": 15,
+      "nombre": "Paliza",
+      "texto": "Ganaste por paliza. {{T.ElDistrito}} habla de vos."
+    },
+    {
+      "desde": 6,
+      "nombre": "Triunfo cómodo",
+      "texto": "Ganaste cómodo. Cuatro años más."
+    },
+    {
+      "desde": 0,
+      "nombre": "Ajustado",
+      "texto": "Ganaste voto a voto, con el escrutinio hasta la madrugada."
+    },
+    {
+      "desde": -100,
+      "nombre": "Derrota",
+      "texto": "Perdiste la elección. La oposición asume el gobierno."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "lealtadInicial": [
+    38,
+    72
+  ],
+  "derivaMensual": -3,
+  "movilizaDesde": 70,
+  "aprobacionMovilizacion": 1.2,
+  "pasaOposicionDebajo": 25,
+  "probabilidadPase": 0.4,
+  "vuelveDesde": 60,
+  "castigoOpositor": -1.2,
+  "fuerzaPorPase": 4,
+  "atenciones": [
+    {
+      "id": "visita",
+      "icono": "🚶",
+      "nombre": "Ir a tomar mate con él",
+      "descripcion": "Gratis. Lo escuchás y te sacás una foto.",
+      "costo": 0,
+      "lealtad": 6,
+      "cooldownDias": 15
+    },
+    {
+      "id": "plata",
+      "icono": "💵",
+      "nombre": "Plata para su comedor",
+      "descripcion": "Mercadería y garrafas para el barrio.",
+      "costo": 25000000,
+      "lealtad": 14,
+      "aprobacionZona": 1,
+      "cooldownDias": 15
+    },
+    {
+      "id": "puestos",
+      "icono": "🪪",
+      "nombre": "Puestos en {{T.elMunicipio}}",
+      "descripcion": "Contratos para su gente. Mucha lealtad, poca prolijidad.",
+      "costo": 15000000,
+      "lealtad": 22,
+      "control": 1,
+      "cooldownDias": 30,
+      "deuda": {
+        "acreedor": "Referente",
+        "motivo": "Le diste contratos a su gente",
+        "cobro": "referente-cobra"
+      }
+    }
+  ]
+}

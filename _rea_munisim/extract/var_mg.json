@@ -1,0 +1,7 @@
+{
+  "aprobacionPorPuntoTasa": 0.25,
+  "aprobacionPorPuntoBajaTasa": 0.125,
+  "controlPorPuntoTasa": 0.1,
+  "aprobacionPorPuntoRecorte": 0.2,
+  "controlPorPuntoGasto": 0.1
+}

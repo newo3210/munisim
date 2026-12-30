@@ -1,0 +1,1 @@
+{juego:ug,presupuesto:pg,costoPolitico:mg,aprobacion:hg,npc:bg,eventos:fg,ritmo:gg,pistas:yg,pendientes:vg,onboarding:xg,delegacion:Mg,escala:Ag,complejidad:zg,servicios:jg,calles:Cg,alumbrado:Sg,promesas:Pg}

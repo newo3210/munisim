@@ -1,0 +1,13 @@
+const fs = require("fs");
+const s = fs.readFileSync("assets/jugar-Dfv5aqPm.js", "utf8");
+const m = [...s.matchAll(/[A-Za-z0-9_./-]+\.(?:ts|json)/g)].map((x) => x[0]);
+const u = [...new Set(m)].sort();
+console.log(u.join("\n"));
+console.log("---");
+console.log("jugar bytes", s.length);
+const ph = fs.readFileSync("assets/phaser-CaWnzXme.js", "utf8");
+const v = ph.match(/VERSION:"[0-9.]+"/);
+console.log(v && v[0]);
+const uso = fs.readFileSync("assets/uso-Bc4yHDQV.js", "utf8");
+const ver = uso.match(/0\.1\.[0-9]+/);
+console.log("uso version", ver && ver[0]);

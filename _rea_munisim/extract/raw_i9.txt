@@ -1,0 +1,1 @@
+{_nota:Uf,cantidad:Wf,votosPorCumplida:Qf,votosPorRota:Kf,mesesCampana:Jf,avisoMesesAntes:Zf,debate:Yf,promesas:Xf,_promesasReelecto:e9,multiplicadorRotaReelecto:o9,promesasReelecto:a9,_epilogos:t9,epilogos:n9}

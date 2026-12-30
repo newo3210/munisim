@@ -1,0 +1,13 @@
+{
+  "_nota": "Por mes, según (relación − 50) / 50 (de −1 a 1). vecina: aprobación en su barrio; periodista: aprobación en todo el distrito; jefe: control político; opositor: fuerza de la oposición (en contra: si te odia, crece). delegado y empresario: por debajo de 'enojadoDebajo', con esa probabilidad por mes, disparan su reclamo.",
+  "vecina": 0.8,
+  "periodista": 0.4,
+  "jefe": 0.4,
+  "opositor": 0.6,
+  "enojadoDebajo": 25,
+  "probabilidadEnojo": 0.25,
+  "reclamoEnojo": {
+    "delegado": "paro-recoleccion",
+    "empresario": "medio-ataca"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "inicial": 50,
+  "controlInicial": 50,
+  "_deriva": "Ajuste de juego (dic 2026, simulado en los 5 partidos): cada mes la aprobación y el control se acercan esta fracción a su nivel de fondo. Con 0,06 un jugador al azar quedaba casi igual que uno bueno (65 contra 75 %); con 0,12, bueno ~69 % y al azar ~55 %.",
+  "deriva": 0.12,
+  "pesoGabinete": 0.8,
+  "castigoDeficit": 6,
+  "_humoDecaimiento": "Ajuste de juego: de la aprobación que sale de publicidad y actos, cada mes se pierde el 40 % de lo que queda (a los 3 meses queda ~20 %). La que sale de gobernar se mueve con la deriva normal.",
+  "humoDecaimiento": 0.4,
+  "_rindeDesde": "Ajuste de juego: arriba de este nivel, cada suba de aprobación rinde (100 − nivel) / (100 − rindeDesde): a 80 % la mitad, a 90 % un cuarto. Las bajas pegan igual. Ningún intendente real sostiene 90 %.",
+  "rindeDesde": 60,
+  "_rindeDecisiones": "Ajuste de juego: las subas de aprobación de las decisiones rinden esta fracción (las bajas pegan entero). Con todo bien resuelto se sumaban 10 a 20 puntos por mes y se llegaba a 90 % en medio año.",
+  "rindeDecisiones": 0.5,
+  "_topeObras": "Ajuste de juego (dic 2026): lo que las obras terminadas suben el nivel de fondo de un barrio se satura hacia este tope. Sin tope, un jugador que hacía obras sin parar terminaba el mandato con 90 % y ganaba siempre por paliza.",
+  "topeObras": 12
+}

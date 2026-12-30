@@ -1,0 +1,146 @@
+[
+  {
+    "id": "capacidad",
+    "nombre": "Capacidad",
+    "alto": {
+      "texto": "Mucha capacidad",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Poca preparación",
+      "tono": "negativo"
+    }
+  },
+  {
+    "id": "honestidad",
+    "nombre": "Honestidad",
+    "alto": {
+      "texto": "Intachable",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Fama de turbio",
+      "tono": "negativo"
+    }
+  },
+  {
+    "id": "lealtad",
+    "nombre": "Lealtad",
+    "alto": {
+      "texto": "Leal",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Juega para sí",
+      "tono": "negativo"
+    }
+  },
+  {
+    "id": "ambicion",
+    "nombre": "Ambición",
+    "alto": {
+      "texto": "Ambición política",
+      "tono": "neutro"
+    },
+    "bajo": {
+      "texto": "Sin aspiraciones",
+      "tono": "neutro"
+    }
+  },
+  {
+    "id": "carisma",
+    "nombre": "Carisma",
+    "alto": {
+      "texto": "Carisma",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Sin carisma",
+      "tono": "negativo"
+    }
+  },
+  {
+    "id": "conexiones",
+    "nombre": "Conexiones",
+    "alto": {
+      "texto": "Buenos contactos",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Sin contactos",
+      "tono": "negativo"
+    }
+  },
+  {
+    "id": "eficiencia",
+    "nombre": "Eficiencia",
+    "alto": {
+      "texto": "Eficiente",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Desorden",
+      "tono": "negativo"
+    }
+  },
+  {
+    "id": "velocidad",
+    "nombre": "Velocidad",
+    "alto": {
+      "texto": "Capacidad ejecutiva",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Lentitud",
+      "tono": "negativo"
+    }
+  },
+  {
+    "id": "resiliencia",
+    "nombre": "Resiliencia",
+    "alto": {
+      "texto": "Aguanta la presión",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Se quiebra fácil",
+      "tono": "negativo"
+    }
+  },
+  {
+    "id": "ideologia",
+    "nombre": "Ideología",
+    "alto": {
+      "texto": "De derecha",
+      "tono": "neutro"
+    },
+    "bajo": {
+      "texto": "De izquierda",
+      "tono": "neutro"
+    }
+  },
+  {
+    "id": "territorialidad",
+    "nombre": "Territorialidad",
+    "alto": {
+      "texto": "Peso territorial",
+      "tono": "positivo"
+    },
+    "bajo": {
+      "texto": "Sin territorio",
+      "tono": "neutro"
+    }
+  },
+  {
+    "id": "visibilidadMediatica",
+    "nombre": "Visibilidad mediática",
+    "alto": {
+      "texto": "Exposición mediática",
+      "tono": "neutro"
+    },
+    "bajo": {
+      "texto": "Perfil bajo",
+      "tono": "neutro"
+    }
+  }
+]

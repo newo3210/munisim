@@ -1,0 +1,223 @@
+{
+  "_doc": "Tapa del diario local al cerrar cada mes. 'medios': nombres FICTICIOS del diario ({{municipio}}); se elige uno por partida. 'titulares': por tipo de hecho del mes (ver cronica/Cronica.ts → onMonthClosed): el de más prioridad (más su magnitud) va de titular con su bajada; los siguientes, de secundarios. Variables: {{zona}}, {{n}}, {{obra}}, {{area}}, {{nombre}}, {{promesa}}, {{referente}}, {{titulo}}, {{opcion}}, {{historia}}, más {{municipio}}, {{intendente}}, {{opositor}}, {{medio}}, {{periodista}}, {{delegado}}.",
+  "medios": [
+    "El Farol de {{municipio}}",
+    "El Mirador de {{municipio}}",
+    "Nuevo Rumbo de {{municipio}}",
+    "El Despertar de {{municipio}}"
+  ],
+  "secundarios": 2,
+  "titulares": {
+    "catastrofe": {
+      "prioridad": 10,
+      "titulares": [
+        "{{titulo}}"
+      ],
+      "bajadas": [
+        "Los vecinos cuentan cómo respondió el municipio y qué falta todavía.",
+        "{{periodista}} recorrió la zona: daños, bronca y preguntas para {{intendente}}."
+      ]
+    },
+    "promesaRota": {
+      "prioridad": 9,
+      "titulares": [
+        "«Nos mintieron»: en {{zona}} esperan todavía {{promesa}}",
+        "Promesa incumplida en {{zona}}: {{promesa}} nunca llegó"
+      ],
+      "bajadas": [
+        "{{referente}} juntó a los vecinos y no ahorró palabras contra {{intendente}}.",
+        "La oposición ya usa el caso para hablar de «la gestión del chamuyo»."
+      ]
+    },
+    "escandalo": {
+      "prioridad": 8,
+      "titulares": [
+        "Escándalo en el municipio: {{titulo}}",
+        "Ruido en el gabinete: {{titulo}}"
+      ],
+      "bajadas": [
+        "{{opositor}} pidió explicaciones y amenaza con un pedido de informes en el Concejo.",
+        "En los pasillos del municipio nadie quiere hablar."
+      ]
+    },
+    "zonaCae": {
+      "prioridad": 6,
+      "titulares": [
+        "{{zona}}, harta: la imagen del intendente cayó {{n}} puntos en el barrio",
+        "Malestar en {{zona}}: los vecinos le bajan el pulgar a la gestión"
+      ],
+      "bajadas": [
+        "Reclamos sin respuesta y una sensación de abandono que se repite en cada esquina.",
+        "«Acá no viene nadie», resumió una vecina en la puerta de la sociedad de fomento."
+      ]
+    },
+    "obraTerminada": {
+      "prioridad": 6,
+      "titulares": [
+        "Terminó la obra de {{obra}} en {{zona}}",
+        "{{zona}} estrena {{obra}}"
+      ],
+      "bajadas": [
+        "Los vecinos ya la usan; falta el corte de cinta oficial.",
+        "Una obra esperada por años en el barrio."
+      ]
+    },
+    "obraInsignia": {
+      "prioridad": 12,
+      "titulares": [
+        "{{municipio}} ya tiene su {{obra}}",
+        "Terminó la obra más grande de la gestión: {{obra}} en {{zona}}"
+      ],
+      "bajadas": [
+        "La obra más grande de la gestión, después de años de trámites, licitaciones y demoras.",
+        "Del anuncio al corte de cinta: la obra que va a quedar cuando cambie el gobierno."
+      ]
+    },
+    "promesaCumplida": {
+      "prioridad": 5,
+      "titulares": [
+        "Palabra cumplida en {{zona}}: arrancó lo prometido",
+        "En {{zona}} reconocen: «Dijo que venía y vino»"
+      ],
+      "bajadas": [
+        "Los vecinos que habían reclamado celebran: {{promesa}} ya está en marcha."
+      ]
+    },
+    "historia": {
+      "prioridad": 5,
+      "titulares": [
+        "{{historia}}: el municipio eligió «{{opcion}}»",
+        "Nuevo capítulo en {{zona}}: {{historia}}"
+      ],
+      "bajadas": [
+        "El caso sigue abierto y los vecinos miran de cerca cada paso.",
+        "Una historia de barrio que ya es tema de conversación en todo {{municipio}}."
+      ]
+    },
+    "vencidos": {
+      "prioridad": 5,
+      "titulares": [
+        "{{n}} reclamos quedaron sin respuesta; {{zona}}, el barrio más castigado",
+        "Reclamos olvidados: {{n}} pedidos vecinales vencieron sin solución"
+      ],
+      "bajadas": [
+        "Los vecinos dicen que llamaron, mandaron fotos y esperaron. No vino nadie."
+      ]
+    },
+    "rutinaMal": {
+      "prioridad": 4,
+      "titulares": [
+        "Quejas contra {{area}}: trabajos mal hechos en {{zona}}",
+        "«Vinieron, rompieron y se fueron»: críticas a {{area}}"
+      ],
+      "bajadas": [
+        "El área suma {{n}} reclamos mal resueltos este mes. ¿Quién controla a los secretarios?"
+      ]
+    },
+    "votacionAprobada": {
+      "prioridad": 4,
+      "titulares": [
+        "El Concejo aprobó: {{nombre}}",
+        "Luz verde en el recinto para {{nombre}}"
+      ]
+    },
+    "votacionRechazada": {
+      "prioridad": 4,
+      "titulares": [
+        "Revés en el Concejo: rechazaron {{nombre}}",
+        "El Concejo le dijo que no al intendente: {{nombre}}"
+      ]
+    },
+    "zonaSube": {
+      "prioridad": 3,
+      "titulares": [
+        "En {{zona}} mejora el humor: la gestión suma {{n}} puntos en el barrio",
+        "{{zona}} le da una mano al intendente"
+      ]
+    },
+    "aprobacionBaja": {
+      "prioridad": 3,
+      "titulares": [
+        "Encuesta: la imagen de {{intendente}} cae {{n}} puntos",
+        "Mal mes para {{intendente}} en las encuestas"
+      ]
+    },
+    "aprobacionSube": {
+      "prioridad": 3,
+      "titulares": [
+        "Encuesta: {{intendente}} sube {{n}} puntos",
+        "Buen mes para {{intendente}}, según las encuestas"
+      ]
+    },
+    "entrevistaMal": {
+      "prioridad": 7,
+      "titulares": [
+        "Mala tarde al aire: {{intendente}} no supo qué contestar sobre {{sobre}}",
+        "Entrevista para el olvido: {{intendente}} quedó en offside en {{emisora}}"
+      ],
+      "bajadas": [
+        "Las respuestas sobre {{sobre}} circularon por los grupos de vecinos toda la semana.",
+        "{{opositor}} ya recorta los peores momentos de la entrevista."
+      ]
+    },
+    "entrevistaRechazada": {
+      "prioridad": 6,
+      "titulares": [
+        "«El intendente no quiso hablar»: {{emisora}} lo esperó al aire",
+        "Silencio oficial: {{intendente}} esquivó la entrevista sobre {{sobre}}"
+      ],
+      "bajadas": [
+        "Los vecinos lo leyeron como un portazo."
+      ]
+    },
+    "entrevistaBien": {
+      "prioridad": 5,
+      "titulares": [
+        "{{intendente}} dio la cara en {{emisora}} y habló de {{sobre}}",
+        "Al aire y sin vueltas: el intendente respondió por {{sobre}}"
+      ],
+      "bajadas": [
+        "Los vecinos toman nota de lo que dijo."
+      ]
+    },
+    "cajaRoja": {
+      "prioridad": 3,
+      "titulares": [
+        "Números en rojo: el municipio no llega a fin de mes",
+        "Alerta en Hacienda: la caja está en rojo"
+      ]
+    },
+    "oposicionFuerte": {
+      "prioridad": 3,
+      "titulares": [
+        "{{opositor}} se agranda y ya se anota para la próxima elección",
+        "La oposición, con {{opositor}} a la cabeza, junta fuerza para la próxima elección"
+      ]
+    },
+    "rutinaBien": {
+      "prioridad": 2,
+      "titulares": [
+        "{{area}} cumple: los reclamos de todos los días se resuelven rápido"
+      ]
+    },
+    "superavit": {
+      "prioridad": 1,
+      "titulares": [
+        "Las cuentas cierran: el municipio terminó el mes con superávit"
+      ]
+    },
+    "decision": {
+      "prioridad": 1,
+      "titulares": [
+        "{{titulo}}: el intendente eligió «{{opcion}}»"
+      ]
+    },
+    "mesTranquilo": {
+      "prioridad": 0,
+      "titulares": [
+        "Un mes tranquilo en {{municipio}}",
+        "Sin sobresaltos: {{municipio}} vivió un mes en calma"
+      ]
+    }
+  }
+}

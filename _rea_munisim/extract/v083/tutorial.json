@@ -1,0 +1,122 @@
+{
+  "_nota": "Asistente de la primera partida: habla tu jefe de gabinete. 'recorrido' se muestra al asumir, paso a paso; cada 'consejo' aparece una sola vez, la primera vez que pasa lo suyo (ver tutorial.consejo en MainScene). 'espera' (decision | acciones) = el paso espera que el jugador lo haga y deja tocar lo señalado; 'boton' = el texto del botón mientras espera. Los textos admiten renglones (\\n) y rótulos en negrita al principio del renglón (**Rótulo:** explicación). 'ancla' = la parte de la pantalla que señala (numeros = los tres juntos, aprobacion, presupuesto, control, mandato, cerrarMes, menu, pendientes, acciones, rosca, gabinete, presupuestoBtn, dock) o null para un globo centrado. Los textos admiten {{T.clave}} (términos del distrito).",
+  "recorrido": [
+    {
+      "id": "numeros",
+      "ancla": "numeros",
+      "titulo": "Tus tres números",
+      "texto": "{{T.Intendente}}, te acompaño en los primeros pasos. Arriba tenés:\n**Aprobación:** lo que piensan los vecinos.\n**Presupuesto:** la plata {{T.delMunicipio}}.\n**Control político:** tu fuerza en {{T.elConcejo}}.\nSi la aprobación o el control se hunden, o la caja queda en rojo tres meses, se termina el mandato. Tocá cualquiera para ver el detalle."
+    },
+    {
+      "id": "meta",
+      "ancla": "mandato",
+      "titulo": "Tu meta",
+      "texto": "Tenés 48 meses hasta la elección. Cada año hay una meta, y arriba del mapa te digo qué hay que lograr este trimestre. Si llegás con buenos números, te podés presentar."
+    },
+    {
+      "id": "reclamo",
+      "ancla": "dock",
+      "espera": "decision",
+      "boton": "Elegí una opción ↓",
+      "titulo": "Decidí tu primer reclamo",
+      "texto": "Acá llegan los problemas de los vecinos. Tocá una de las opciones: las etiquetas te dicen qué mueve cada una (caja, aprobación, control). Yo espero acá."
+    },
+    {
+      "id": "cambio",
+      "ancla": "numeros",
+      "titulo": "Mirá lo que cambió",
+      "texto": "Tu decisión ya movió los números y pasaron unos días. Así es todo el mandato: cada cosa tiene costo y premio. Si un reclamo te supera, abajo de las opciones está «Delegar»: se lo pasás a alguien de tu equipo."
+    },
+    {
+      "id": "acciones",
+      "ancla": "acciones",
+      "espera": "acciones",
+      "boton": "Abrí Acciones ↓",
+      "titulo": "Obras y acciones",
+      "texto": "Lo que arrancás vos: obras, actos, campañas y cambios en tu equipo. Nada de esto te consume días. Abrí Acciones y mirá lo que podés lanzar: las obras se ven crecer en el mapa."
+    },
+    {
+      "id": "cerrarMes",
+      "ancla": "cerrarMes",
+      "titulo": "Cerrar el mes",
+      "texto": "El mes cierra solo cuando no queda nada abierto, o cuando lo cerrás vos. Lo pendiente pasa al siguiente y sigue esperando. Lo demás te lo voy contando en el momento justo."
+    }
+  ],
+  "consejos": {
+    "plazos": {
+      "ancla": "pendientes",
+      "titulo": "Se pone amarillo",
+      "texto": "Los vecinos esperan, pero no siempre. En verde y amarillo no pasa nada; en rojo, cada día te resta aprobación. Y desde amarillo un reclamo puede escalar."
+    },
+    "escalo": {
+      "ancla": "pendientes",
+      "titulo": "Esto escaló",
+      "texto": "Lo que no atendimos volvió peor: un bache termina en protesta y la protesta, en el diario. Mirá los pendientes."
+    },
+    "gastoFijo": {
+      "ancla": "dock",
+      "titulo": "Ojo con el gasto fijo",
+      "texto": "Una de estas opciones dice «Gasto fijo»: no se paga una vez, suma gasto todos los meses, para siempre. Es lo que más funde a un municipio. Pensalo dos veces."
+    },
+    "dilema": {
+      "ancla": "dock",
+      "titulo": "Decisión del trimestre",
+      "texto": "Esta es grande. Los dos caminos tienen costo, y no hay forma de dejar contentos a todos."
+    },
+    "resumen": {
+      "ancla": null,
+      "titulo": "Cierre de mes",
+      "texto": "Te armé el resumen: qué cambió, qué decidiste y qué quedó abierto. Cuando quieras, «Seguir gobernando»."
+    },
+    "acciones": {
+      "ancla": null,
+      "titulo": "Gobernar",
+      "texto": "Lo que arrancás vos: obras, actos, campañas, proyectos para {{T.elConcejo}} y cambios de gabinete. Nada de esto te consume días."
+    },
+    "obraTerminada": {
+      "ancla": "obras",
+      "titulo": "Obra terminada",
+      "texto": "Terminamos una obra. Inaugurala desde el botón Obras: suma aprobación en la zona y control. Y acordate: desde ahora mantenerla cuesta todos los meses."
+    },
+    "obras": {
+      "ancla": null,
+      "titulo": "Tus obras",
+      "texto": "Acá están las obras que lanzaste: cuánto les falta y cuáles están listas para inaugurar. Inaugurarlas suma aprobación en la zona, pero desde ese día mantenerlas cuesta todos los meses."
+    },
+    "insignia": {
+      "ancla": "acciones",
+      "titulo": "La obra de tu gestión",
+      "texto": "Ya está el proyecto: podés lanzar una obra insignia, como un hospital municipal. Es cara y lenta, no ocupa cupo, y es lo que va a quedar cuando te vayas."
+    },
+    "legislativas": {
+      "ancla": "mandato",
+      "titulo": "Se vienen las legislativas",
+      "texto": "En pocos meses se renueva la mitad {{T.delConcejo}}. Las bancas se reparten según la misma encuesta que la elección: llegá bien parado."
+    },
+    "rosca": {
+      "ancla": null,
+      "titulo": "La rosca",
+      "texto": "Sin votos no sale nada: ni obras grandes ni cambios en {{T.tasaCorta}}. Acá se negocia con {{T.concejales}}, referentes y la oposición."
+    },
+    "gabinete": {
+      "ancla": null,
+      "titulo": "Tu gabinete",
+      "texto": "De cada secretario sabés poco al principio. Lo vas a ir conociendo delegándole cosas o con una auditoría."
+    },
+    "tasas": {
+      "ancla": null,
+      "titulo": "Lo que entra",
+      "texto": "Acá ves todo lo que recauda el municipio. Lo que más depende de vos es {{T.tasaCorta}}: la inflación le va comiendo valor y, si no se actualiza, cada mes recaudás menos. Subir {{T.tasaCorta}} cuesta aprobación y tiene que votarlo {{T.elConcejo}}, así que contá los votos antes. Abajo están los proyectos para recaudar más, como las fotomultas."
+    },
+    "presupuesto": {
+      "ancla": null,
+      "titulo": "Presupuesto",
+      "texto": "La inflación sube los gastos sola, pero {{T.tasaCorta}} solo se actualiza si lo vota {{T.elConcejo}}. Probá los cambios antes de aplicarlos."
+    },
+    "riesgo": {
+      "ancla": "mandato",
+      "titulo": "Cuidado",
+      "texto": "Estamos cerca de perder el cargo. Tocá acá para ver qué indicador está en riesgo."
+    }
+  }
+}

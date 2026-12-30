@@ -1,0 +1,708 @@
+{
+  "events": 160,
+  "followUps": [
+    {
+      "from": "nota-diario",
+      "option": "pauta",
+      "to": "escandalo-pauta",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-pauta",
+        "inMonths": 3,
+        "chance": 0.3,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "puntero-favor",
+      "option": "dar",
+      "to": "escandalo-planes",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-planes",
+        "inMonths": 3,
+        "chance": 0.45,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "medio-ataca",
+      "option": "pauta",
+      "to": "escandalo-pauta",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-pauta",
+        "inMonths": 2,
+        "chance": 0.4,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "pedido-coima",
+      "option": "aceptar",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 2,
+        "chance": 0.5,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "empresario-licitacion",
+      "option": "darsela",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 4,
+        "chance": 0.5,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "vereda-raices",
+      "option": "frentista",
+      "to": "vereda-raices",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "vereda-raices",
+        "inMonths": 3,
+        "chance": 0.4
+      }
+    },
+    {
+      "from": "cuidacoches",
+      "option": "operativo",
+      "to": "cuidacoches",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "cuidacoches",
+        "inMonths": 2,
+        "chance": 0.6
+      }
+    },
+    {
+      "from": "fabrica-olores",
+      "option": "inspeccion",
+      "to": "fabrica-olores",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "fabrica-olores",
+        "inMonths": 3,
+        "chance": 0.4
+      }
+    },
+    {
+      "from": "pibes-plaza",
+      "option": "guardia",
+      "to": "pibes-plaza",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "pibes-plaza",
+        "inMonths": 2,
+        "chance": 0.5
+      }
+    },
+    {
+      "from": "centro-jubilados",
+      "option": "pagar",
+      "to": "centro-jubilados",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "centro-jubilados",
+        "inMonths": 3,
+        "chance": 0.5
+      }
+    },
+    {
+      "from": "denuncia-acoso",
+      "option": "mover",
+      "to": "medio-ataca",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "medio-ataca",
+        "inMonths": 2,
+        "chance": 0.7
+      }
+    },
+    {
+      "from": "dilema-paritaria",
+      "option": "bono",
+      "to": "dilema-paro-municipal",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "dilema-paro-municipal",
+        "inMonths": 2,
+        "chance": 0.6
+      }
+    },
+    {
+      "from": "dilema-fondo-provincial",
+      "option": "caps",
+      "to": "reclamo-escuela",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "reclamo-escuela",
+        "inMonths": 2,
+        "chance": 0.7
+      }
+    },
+    {
+      "from": "dilema-fondo-provincial",
+      "option": "escuela",
+      "to": "guardia-colapsada",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "guardia-colapsada",
+        "inMonths": 2,
+        "chance": 0.7
+      }
+    },
+    {
+      "from": "dilema-recorte-transferencias",
+      "option": "obras",
+      "to": "bache-avenida",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "bache-avenida",
+        "inMonths": 2,
+        "chance": 0.8
+      }
+    },
+    {
+      "from": "dilema-recorte-transferencias",
+      "option": "social",
+      "to": "comedor-fondos",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "comedor-fondos",
+        "inMonths": 1,
+        "chance": 0.8
+      }
+    },
+    {
+      "from": "dilema-guardia-o-comedores",
+      "option": "salud",
+      "to": "comedor-fondos",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "comedor-fondos",
+        "inMonths": 1,
+        "chance": 0.8
+      }
+    },
+    {
+      "from": "dilema-guardia-o-comedores",
+      "option": "comedores",
+      "to": "guardia-colapsada",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "guardia-colapsada",
+        "inMonths": 2,
+        "chance": 0.8
+      }
+    },
+    {
+      "from": "dilema-hipermercado",
+      "option": "habilitar",
+      "to": "dilema-comercios-cierran",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "dilema-comercios-cierran",
+        "inMonths": 4,
+        "chance": 0.75
+      }
+    },
+    {
+      "from": "dilema-relleno-sanitario",
+      "option": "separar",
+      "to": "microbasural",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "microbasural",
+        "inMonths": 1,
+        "chance": 0.5
+      }
+    },
+    {
+      "from": "dilema-linea-colectivo",
+      "option": "recortar",
+      "to": "asamblea-vecinos",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "asamblea-vecinos",
+        "inMonths": 1,
+        "chance": 0.6
+      }
+    },
+    {
+      "from": "local-concejal",
+      "option": "plazo",
+      "to": "medio-ataca",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "medio-ataca",
+        "inMonths": 2,
+        "chance": 0.3
+      }
+    },
+    {
+      "from": "local-concejal",
+      "option": "archivar",
+      "to": "medio-ataca",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "medio-ataca",
+        "inMonths": 2,
+        "chance": 0.6
+      }
+    },
+    {
+      "from": "mesas-vereda",
+      "option": "dejar",
+      "to": "rampas-esquinas",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "rampas-esquinas",
+        "inMonths": 2,
+        "chance": 0.4
+      }
+    },
+    {
+      "from": "loteo-irregular",
+      "option": "mirar",
+      "to": "inundacion",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "inundacion",
+        "inMonths": 4,
+        "chance": 0.4
+      }
+    },
+    {
+      "from": "catastrofe-marcha-jubilados",
+      "option": "policia",
+      "to": "represion-video",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "represion-video",
+        "inMonths": 1,
+        "chance": 0.6
+      }
+    },
+    {
+      "from": "catastrofe-piquete",
+      "option": "dejar",
+      "to": "catastrofe-piquete-vuelve",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "catastrofe-piquete-vuelve",
+        "inMonths": 1,
+        "chance": 0.45
+      }
+    },
+    {
+      "from": "catastrofe-piquete",
+      "option": "policia",
+      "to": "represion-video",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "represion-video",
+        "inMonths": 1,
+        "chance": 0.3
+      }
+    },
+    {
+      "from": "catastrofe-marcha-estudiantes",
+      "option": "policia",
+      "to": "represion-video",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "represion-video",
+        "inMonths": 1,
+        "chance": 0.7
+      }
+    },
+    {
+      "from": "catastrofe-piquete-vuelve",
+      "option": "policia",
+      "to": "represion-video",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "represion-video",
+        "inMonths": 1,
+        "chance": 0.5
+      }
+    },
+    {
+      "from": "catastrofe-marcha-sigue",
+      "option": "policia",
+      "to": "represion-video",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "represion-video",
+        "inMonths": 1,
+        "chance": 0.5
+      }
+    },
+    {
+      "from": "barrio-cerrado-faltas",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 3,
+        "chance": 0.4,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "boliche-sobrecupo",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 2,
+        "chance": 0.5,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "boliche-sobrecupo",
+      "option": "intimar",
+      "to": "boliche-sobrecupo",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "boliche-sobrecupo",
+        "inMonths": 3,
+        "chance": 0.4
+      }
+    },
+    {
+      "from": "zanja-empresa-servicios",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 3,
+        "chance": 0.35,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "bromatologia-supermercado",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 2,
+        "chance": 0.45,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "oferta-regularizacion",
+      "option": "si",
+      "to": "obra-sin-permiso",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "obra-sin-permiso",
+        "inMonths": 4,
+        "chance": 0.3
+      }
+    },
+    {
+      "from": "edificio-pisos-de-mas",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 3,
+        "chance": 0.4,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "edificio-pisos-de-mas",
+      "option": "arreglar",
+      "to": "edificio-grietas",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "edificio-grietas",
+        "inMonths": 8,
+        "chance": 0.3
+      }
+    },
+    {
+      "from": "casona-demolida",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 3,
+        "chance": 0.45,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "option": "arreglar",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 2,
+        "chance": 0.35,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "option": "arreglar",
+      "to": "galpon-incendio",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "galpon-incendio",
+        "inMonths": 5,
+        "chance": 0.35
+      }
+    },
+    {
+      "from": "galpon-salon-eventos",
+      "option": "plazo",
+      "to": "galpon-salon-eventos",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "galpon-salon-eventos",
+        "inMonths": 3,
+        "chance": 0.4
+      }
+    },
+    {
+      "from": "inspector-coimero",
+      "option": "cubrir",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 2,
+        "chance": 0.4,
+        "latente": 0.03
+      }
+    },
+    {
+      "from": "inspector-coimero",
+      "option": "compartir",
+      "to": "escandalo-coima",
+      "raw": {
+        "kind": "followUp",
+        "templateId": "escandalo-coima",
+        "inMonths": 2,
+        "chance": 0.55,
+        "latente": 0.03
+      }
+    }
+  ],
+  "historias": [
+    {
+      "id": "historia-inunda-1",
+      "title": "Una calle de {{zone.nombre}} se inunda con cada lluvia",
+      "secretaria": "obras"
+    },
+    {
+      "id": "historia-inunda-2",
+      "title": "Otra vez bajo el agua en {{zone.nombre}}",
+      "secretaria": "obras"
+    },
+    {
+      "id": "historia-inunda-3",
+      "title": "Corte en {{zone.nombre}}: «¡Queremos los pluviales!»",
+      "secretaria": "obras"
+    },
+    {
+      "id": "historia-plaza-1",
+      "title": "La plaza de {{zone.nombre}} quedó a oscuras",
+      "secretaria": "obras"
+    },
+    {
+      "id": "historia-plaza-2",
+      "title": "En {{zone.nombre}} piden la plaza entera",
+      "secretaria": "obras"
+    },
+    {
+      "id": "historia-plaza-3",
+      "title": "Los vecinos de {{zone.nombre}} quieren cuidar su plaza",
+      "secretaria": "obras"
+    },
+    {
+      "id": "historia-club-1",
+      "title": "El club de barrio de {{zone.nombre}} está por cerrar",
+      "secretaria": "desarrolloSocial"
+    },
+    {
+      "id": "historia-club-2",
+      "title": "El club de {{zone.nombre}} te invita a su torneo",
+      "secretaria": "desarrolloSocial"
+    },
+    {
+      "id": "historia-club-cierra",
+      "title": "Cerró el club de {{zone.nombre}}",
+      "secretaria": "desarrolloSocial"
+    }
+  ],
+  "consecuencias": {
+    "tasas": 3,
+    "approval": 348,
+    "politicalControl": 157,
+    "ignorar:politicalControl": 10,
+    "budget": 204,
+    "allocation": 35,
+    "ignorar:approval": 89,
+    "followUp": 45,
+    "pagoDiferido": 5,
+    "obra": 8,
+    "prevenir": 22,
+    "dismiss": 3,
+    "npcAttribute": 8,
+    "ignorar:npcAttribute": 3,
+    "ignorar:dismiss": 1,
+    "pausarObra": 4,
+    "ignorar:pausarObra": 4,
+    "concejo": 20,
+    "oposicion": 26,
+    "referente": 46,
+    "deuda": 4,
+    "ignorar:referente": 2,
+    "secuela": 11,
+    "ignorar:oposicion": 9,
+    "ignorar:secuela": 7,
+    "basural": 3,
+    "gremio": 6,
+    "ignorar:budget": 1,
+    "ledQuemadas": 1,
+    "ignorar:allocation": 1,
+    "ignorar:concejo": 4,
+    "ignorar:followUp": 1,
+    "amenaza": 24
+  },
+  "hits": {
+    "munisim.partida": {
+      "count": 2,
+      "idxs": [
+        1371204,
+        1371226
+      ]
+    },
+    "JSON.stringify": {
+      "count": 16,
+      "idxs": [
+        29176,
+        1163875,
+        1233319,
+        1372611,
+        1373250,
+        1373600,
+        1373880,
+        1374207
+      ]
+    },
+    "cerrarMes": {
+      "count": 5,
+      "idxs": [
+        1120081,
+        1121716,
+        1121734,
+        1125081,
+        2131572
+      ]
+    },
+    "Cerrar mes": {
+      "count": 3,
+      "idxs": [
+        2105935,
+        2215592,
+        2215607
+      ]
+    },
+    "followUp": {
+      "count": 61,
+      "idxs": [
+        927091,
+        947632,
+        950099,
+        950989,
+        962167,
+        1011295,
+        1012660,
+        1014984
+      ]
+    },
+    "guardarPartida": {
+      "count": 0,
+      "idxs": []
+    },
+    "serializ": {
+      "count": 0,
+      "idxs": []
+    },
+    "indexedDB": {
+      "count": 0,
+      "idxs": []
+    },
+    "localStorage.setItem": {
+      "count": 11,
+      "idxs": [
+        29152,
+        36572,
+        1163536,
+        1163851,
+        1375721,
+        1377453,
+        1950801,
+        1964873
+      ]
+    },
+    "nube": {
+      "count": 19,
+      "idxs": [
+        834711,
+        1373678,
+        1375564,
+        1376815,
+        1381779,
+        1382050,
+        1382339,
+        1382596
+      ]
+    }
+  },
+  "slices": {
+    "munisim.partida": [
+      "ombre?!1:(!t.asumio||t.asumio===l.setup.localidad)&&!!n&&n.year===o.year&&n.month===o.month&&n.day===1})}const Hd=2,Fd=\"munisim.partida.\",is=\"munisim.partida\",Zt=l=>Fd+l,ia=l=>l.sala?`sala-${l.sala.codigo}`:l.desafio?`desafio-${l.desafio}`:(l.municipio??\"sin-distrito\")+(l.localidad&&l.delegado?`.${l.localidad}`:l.asumio?`.intendente-${l.asumio}`:\"\");let Li=null;function ix(l){Li=l}const Ud=\"munisim.logros\";function Wd(l){return{engine:l.engine,budget:l.budget,npcs:l.npcs,events:l.events,approval:l.approval,works:l.",
+      ".asumio===l.setup.localidad)&&!!n&&n.year===o.year&&n.month===o.month&&n.day===1})}const Hd=2,Fd=\"munisim.partida.\",is=\"munisim.partida\",Zt=l=>Fd+l,ia=l=>l.sala?`sala-${l.sala.codigo}`:l.desafio?`desafio-${l.desafio}`:(l.municipio??\"sin-distrito\")+(l.localidad&&l.delegado?`.${l.localidad}`:l.asumio?`.intendente-${l.asumio}`:\"\");let Li=null;function ix(l){Li=l}const Ud=\"munisim.logros\";function Wd(l){return{engine:l.engine,budget:l.budget,npcs:l.npcs,events:l.events,approval:l.approval,works:l.works,clock:l.clock,ac"
+    ],
+    "cerrarMes": [
+      "n). 'ancla' = la parte de la pantalla que señala (numeros = los tres juntos, aprobacion, presupuesto, control, mandato, cerrarMes, menu, pendientes, acciones, rosca, gabinete, presupuestoBtn, dock) o null para un globo centrado. Los textos admiten {{T.clave}} (términos del distrito).\",ty=[{id:\"numeros\",ancla:\"numeros\",titulo:\"Tus tres números\",texto:`{{T.Intendente}}, te acompaño en los primeros pasos. Arriba tenés:\n**Aprobación:** lo que piensan los vecinos.\n**Presupuesto:** la plata {{T.delMunicipio}}.\n**Control ",
+      "ipo. Nada de esto te consume días. Abrí Acciones y mirá lo que podés lanzar: las obras se ven crecer en el mapa.\"},{id:\"cerrarMes\",ancla:\"cerrarMes\",titulo:\"Cerrar el mes\",texto:\"El mes cierra solo cuando no queda nada abierto, o cuando lo cerrás vos. Lo pendiente pasa al siguiente y sigue esperando. Lo demás te lo voy contando en el momento justo.\"}],ny={plazos:{ancla:\"pendientes\",titulo:\"Se pone amarillo\",texto:\"Los vecinos esperan, pero no siempre. En verde y amarillo no pasa nada; en rojo, cada día te resta apr",
+      "te consume días. Abrí Acciones y mirá lo que podés lanzar: las obras se ven crecer en el mapa.\"},{id:\"cerrarMes\",ancla:\"cerrarMes\",titulo:\"Cerrar el mes\",texto:\"El mes cierra solo cuando no queda nada abierto, o cuando lo cerrás vos. Lo pendiente pasa al siguiente y sigue esperando. Lo demás te lo voy contando en el momento justo.\"}],ny={plazos:{ancla:\"pendientes\",titulo:\"Se pone amarillo\",texto:\"Los vecinos esperan, pero no siempre. En verde y amarillo no pasa nada; en rojo, cada día te resta aprobación. Y desde a"
+    ],
+    "followUp": [
+      "a:1}]},{id:\"pauta\",label:\"Poner pauta en el diario\",description:\"La próxima nota será más amable.\",consequences:[{kind:\"followUp\",templateId:\"escandalo-pauta\",inMonths:3,chance:.3,latente:.03},{kind:\"budget\",amount:{indexed:-55e6},reason:\"Pauta oficial\"},{kind:\"approval\",delta:1}]}],ignorar:[{kind:\"approval\",delta:-4}]},{id:\"bache-reclamo\",escena:\"bache\",demanda:\"calles\",secretaria:\"obras\",icono:\"🚧\",sonido:\"obra\",ilustracion:\"bache\",weight:0,zone:\"byPopulation\",title:\"El bache sigue ahí\",description:\"La licitación",
+      "tions:[{id:\"dar\",label:\"Darle los planes\",description:\"Territorio asegurado. Plata que no vuelve.\",consequences:[{kind:\"followUp\",templateId:\"escandalo-planes\",inMonths:3,chance:.45,latente:.03},{kind:\"budget\",amount:{indexed:-3e7},reason:\"Planes de empleo\",secretaria:\"desarrolloSocial\"},{kind:\"politicalControl\",delta:4},{kind:\"approval\",delta:1,zone:\"$zone\"}]},{id:\"mitad\",label:\"Darle la mitad\",description:\"Ni tanto ni tan poco.\",consequences:[{kind:\"budget\",amount:{indexed:-15e6},reason:\"Planes de empleo\",secreta",
+      "-1}]},{id:\"pauta\",label:\"Hablar con el dueño (pauta)\",description:\"El informe no sale. Por ahora.\",consequences:[{kind:\"followUp\",templateId:\"escandalo-pauta\",inMonths:2,chance:.4,latente:.03},{kind:\"budget\",amount:{indexed:-7e7},reason:\"Pauta oficial\"},{kind:\"politicalControl\",delta:2}]}],ignorar:[{kind:\"approval\",delta:-3}]},{id:\"pedido-coima\",secretaria:\"hacienda\",icono:\"💼\",sonido:\"cuchicheo\",ilustracion:\"sobre\",weight:2,cooldownMonths:4,conditions:[{path:\"elapsedMonths\",op:\">=\",value:1}],title:\"Una propuesta p"
+    ],
+    "localStorage.setItem": [
+      "no\",\"Excelente\"];function _t(){try{return JSON.parse(localStorage.getItem(Ad)??\"{}\")}catch{return{}}}function Ni(l){try{localStorage.setItem(Ad,JSON.stringify(l))}catch{}}let Sn=!1;function S0(l,e){if(Sn)return null;const o=_t();if(o.hecha)return null;if(o.volver)return l>=(o.volver.partida===e?o.volver.mes:ji)?\"luego\":null;if(l<ji)return null;const a=o.cerradas??0;return a===0?\"mes6\":a===1?\"recordatorio\":null}function P0(){return!Sn&&!_t().hecha}const no={hoja:\"#222c40\",borde:\"#3b4a68\",texto:\"#f2f5fa\",suave:\"#9aa8",
+      ".parse(l.cierre)>Date.now()}catch{return!0}}function w0(l){return!gi&&l>=2&&!q0()}function k0(l){if(gi)return;gi=!0;try{localStorage.setItem(zd,String(Date.now()))}catch{}Jo({tipo:\"decision\",detalle:\"voto-ver\",extra:l});let e=!1;const o=document.createElement(\"div\");Object.assign(o.style,{position:\"fixed\",inset:\"0\",zIndex:\"30\",display:\"flex\",alignItems:\"center\",justifyContent:\"center\",padding:\"14px\",boxSizing:\"border-box\",background:\"rgba(8,14,26,0)\",transition:\"background .25s ease\",font:\"400 16px/1.45 system-ui, ",
+      "nnect(i).connect(this.sfx),n.start(a,r),n.stop(a+c+.05),o.con&&this.play(o.con)}toggleMute(){this.muted=!this.muted;try{localStorage.setItem(Rd,this.muted?\"1\":\"0\")}catch{}return this.ctx&&this.master.gain.setTargetAtTime(this.muted?0:this.cfg.volumen.maestro,this.ctx.currentTime,.05),this.muted}nivel(e){return this.niveles[e]}setNivel(e,o){const a=Math.round(Math.max(0,Math.min(1,o))*10)/10;this.niveles={...this.niveles,[e]:a};try{localStorage.setItem(Id,JSON.stringify(this.niveles))}catch{}this.muted&&a>0&&this.to"
+    ]
+  }
+}

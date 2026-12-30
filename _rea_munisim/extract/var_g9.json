@@ -1,0 +1,8 @@
+{
+  "pauta": {
+    "costo": 70000000,
+    "aprobacion": 2,
+    "fuerzaOposicion": -2,
+    "cooldownDias": 15
+  }
+}

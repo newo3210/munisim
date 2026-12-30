@@ -1,0 +1,161 @@
+income now 12801 end 26112 votes per 1000M end 0.17 cap 52225
+                                                  36      24      12       6       3       1
+ap +1 real                                         0    0.02    0.10    0.21    0.31    0.40
+ap -1 real                                         0   -0.02   -0.10   -0.21   -0.31   -0.40
+ct +1 real                                         0    0.01    0.06    0.13    0.18    0.24
+decision ap +2 (level<=60)                         0    0.02    0.19    0.42    0.61    0.79
+decision ap -2                                 -0.01   -0.04   -0.39   -0.84   -1.23   -1.58
+decision ct +2                                  0.01    0.03    0.23    0.50    0.74    0.95
+smoke ap +1                                        0       0       0    0.01    0.07    0.24
+floor ap +1                                     0.45    0.43    0.35    0.24    0.14    0.05
+floor ct +1                                     0.27    0.26    0.21    0.14    0.09    0.03
+stream ap +1/month                              3.27    3.15    2.59    1.77    1.05    0.40
+cash 1000M nominal                              0.17    0.17    0.17    0.17    0.17    0.17
+cash 1000M ref                                  0.22    0.28    0.35    0.40    0.42    0.44
+fixed 100M/month ref                           -1.14   -0.84   -0.47   -0.25   -0.13   -0.04
+level 60
+  inaug Norte: ap 2.45 (smoke 0) ct 1.00 op 0 cash -25 net 68 floor 0/0
+inaug Norte                                     0.02    0.09    0.43    0.93    1.37    1.78
+inaug Norte (free cash)                         0.02    0.09    0.44    0.94    1.38    1.79
+  pauta: ap 2.00 (smoke 0) ct 0 op -2.00 cash -89 net 38 floor 0/0
+pauta                                           0.39    0.42    0.76    1.21    1.60    1.95
+pauta (free cash)                               0.41    0.44    0.79    1.24    1.63    1.98
+  nego: ap 0 (smoke 0) ct 0 op 0 cash 0 net 0 floor 0/0
+nego                                               0       0       0       0       0       0
+nego (free cash)                                   0       0       0       0       0       0
+  rally: ap 2.91 (smoke 2.91) ct 1.00 op 0 cash -89 net 77 floor 0/0
+rally                                          -0.01   -0.01    0.03    0.13    0.35    0.90
+rally (free cash)                                  0    0.01    0.06    0.15    0.38    0.93
+  ads redes: ap 2.64 (smoke 2.64) ct 0 op 0 cash -317 net 51 floor 0/0
+ads redes                                      -0.05   -0.07   -0.09   -0.07    0.07    0.52
+ads redes (free cash)                              0       0       0    0.03    0.17    0.63
+  ads via: ap 5.28 (smoke 5.28) ct 0.88 op 0 cash -761 net 120 floor 0/0
+ads via                                        -0.13   -0.16   -0.16   -0.08    0.26    1.20
+ads via (free cash)                                0    0.01    0.05    0.16    0.51    1.46
+  ads tv: ap 10.56 (smoke 10.56) ct 1.76 op 0 cash -1902 net 240 floor 0/0
+ads tv                                         -0.32   -0.39   -0.42   -0.27    0.39    2.27
+ads tv (free cash)                                 0    0.02    0.10    0.32    1.02    2.93
+  meet: ap 0 (smoke 0) ct 0 op 0 cash 0 net 0 floor 0/2.13
+meet                                            0.57    0.55    0.45    0.31    0.18    0.07
+meet (free cash)                                0.57    0.55    0.45    0.31    0.18    0.07
+level 75
+  inaug Norte: ap 1.53 (smoke 0) ct 1.00 op 0 cash -25 net 51 floor 0/0
+inaug Norte                                     0.01    0.06    0.29    0.63    0.92    1.20
+inaug Norte (free cash)                         0.01    0.06    0.30    0.64    0.93    1.20
+  pauta: ap 1.25 (smoke 0) ct 0 op -2.00 cash -89 net 24 floor 0/0
+pauta                                           0.39    0.41    0.62    0.89    1.14    1.36
+pauta (free cash)                               0.41    0.43    0.64    0.92    1.17    1.39
+  nego: ap 0 (smoke 0) ct 0 op 0 cash 0 net 0 floor 0/0
+nego                                               0       0       0       0       0       0
+nego (free cash)                                   0       0       0       0       0       0
+  rally: ap 1.82 (smoke 1.82) ct 1.00 op 0 cash -89 net 56 floor 0/0
+rally                                          -0.01   -0.01    0.03    0.12    0.27    0.64
+rally (free cash)                                  0    0.01    0.06    0.14    0.30    0.67
+  ads redes: ap 1.65 (smoke 1.65) ct 0 op 0 cash -317 net 32 floor 0/0
+ads redes                                      -0.05   -0.07   -0.09   -0.08       0    0.28
+ads redes (free cash)                              0       0       0    0.02    0.11    0.39
+  ads via: ap 3.30 (smoke 3.30) ct 0.88 op 0 cash -761 net 82 floor 0/0
+ads via                                        -0.13   -0.16   -0.16   -0.10    0.13    0.73
+ads via (free cash)                                0    0.01    0.05    0.14    0.38    0.99
+  ads tv: ap 6.60 (smoke 6.60) ct 1.76 op 0 cash -1902 net 164 floor 0/0
+ads tv                                         -0.32   -0.39   -0.42   -0.31    0.13    1.33
+ads tv (free cash)                                 0    0.02    0.10    0.29    0.76    1.99
+  meet: ap 0 (smoke 0) ct 0 op 0 cash 0 net 0 floor 0/2.13
+meet                                            0.57    0.55    0.45    0.31    0.18    0.07
+meet (free cash)                                0.57    0.55    0.45    0.31    0.18    0.07
+  obras 10: floor 0.70 net -378 ap 0 ct 1.00 ratio 0.96
+obras 10                                       -3.07   -2.20   -1.10   -0.45   -0.10    0.15
+obras 10 free cash                              0.32    0.31    0.31    0.29    0.28    0.28
+  hacienda 10: floor 0.19 net -116 ap 0 ct 1.00 ratio 1.05
+hacienda 10                                    -0.95   -0.68   -0.30   -0.06    0.09    0.21
+hacienda 10 free cash                           0.09    0.09    0.13    0.17    0.21    0.25
+  seguridad 10: floor 0.64 net -172 ap 0 ct 1.00 ratio 1.00
+seguridad 10                                   -1.25   -0.86   -0.36   -0.06    0.10    0.21
+seguridad 10 free cash                          0.29    0.29    0.28    0.28    0.28    0.27
+  desarrolloSocial 10: floor 0.79 net -182 ap 0 ct 1.00 ratio 0.99
+desarrolloSocial 10                            -1.28   -0.86   -0.34   -0.04    0.11    0.22
+desarrolloSocial 10 free cash                   0.35    0.35    0.34    0.32    0.30    0.28
+  saludEducacion 10: floor 0.83 net -300 ap 0 ct 1.00 ratio 1.02
+saludEducacion 10                              -2.32   -1.63   -0.77   -0.27       0    0.18
+saludEducacion 10 free cash                     0.37    0.37    0.35    0.32    0.30    0.28
+  obras -10: floor -0.88 net 378 ap -2.00 ct -1.00 ratio 0.96
+obras -10                                       2.98    2.08    0.84   -0.01   -0.54   -0.95
+obras -10 free cash                            -0.40   -0.43   -0.56   -0.75   -0.92   -1.08
+  hacienda -10: floor -0.24 net 116 ap -0.60 ct -1.00 ratio 1.05
+hacienda -10                                    0.92    0.64    0.23   -0.08   -0.29   -0.45
+hacienda -10 free cash                         -0.11   -0.13   -0.20   -0.31   -0.40   -0.49
+  seguridad -10: floor -0.88 net 172 ap -2.00 ct -1.00 ratio 1.00
+seguridad -10                                   1.14    0.71    0.08   -0.42   -0.75   -1.02
+seguridad -10 free cash                        -0.40   -0.43   -0.56   -0.75   -0.92   -1.08
+  desarrolloSocial -10: floor -1.05 net 182 ap -2.40 ct -1.00 ratio 0.99
+desarrolloSocial -10                            1.15    0.70    0.01   -0.52   -0.89   -1.18
+desarrolloSocial -10 free cash                 -0.48   -0.51   -0.66   -0.88   -1.07   -1.24
+  saludEducacion -10: floor -1.10 net 300 ap -2.60 ct -1.00 ratio 1.02
+saludEducacion -10                              2.18    1.45    0.41   -0.34   -0.84   -1.22
+saludEducacion -10 free cash                   -0.51   -0.54   -0.70   -0.94   -1.14   -1.33
+  tax 10: net 332 ap -2.50 ct -1.00
+tax 10                                          2.05    1.68    0.80   -0.03   -0.62   -1.11
+  tax -10: net -332 ap 1.25 ct 0
+tax -10                                        -2.06   -1.73   -1.03   -0.46   -0.09    0.19
+  tax -20: net -664 ap 2.50 ct 0
+tax -20                                        -4.11   -3.45   -2.06   -0.92   -0.18    0.38
+cabinet +10 gestion salud 0.98 all +10 3.60
+  asfalto x10 cost 1110 days 45 upkeep 0 floor 0.73
+asfalto                                         0.15    0.16    0.39    0.78    1.13     NaN
+asfalto free                                    0.35    0.41    0.70    1.13    1.50     NaN
+  bacheo x15 cost 301 days 14 upkeep 0 floor 0
+bacheo                                         -0.04       0    0.24    0.61    0.93    1.23
+bacheo free                                     0.02    0.07    0.33    0.71    1.04    1.34
+  repavimentacion x5 cost 698 days 38 upkeep 0 floor 0.26
+repavimentacion                                 0.01    0.04    0.30    0.72    1.09     NaN
+repavimentacion free                            0.14    0.20    0.50    0.95    1.33     NaN
+  plaza x1 cost 108 days 25 upkeep 3 floor 0.51
+plaza                                           0.20    0.25    0.49    0.86    1.17    1.46
+plaza free                                      0.24    0.30    0.54    0.90    1.22    1.51
+  alumbrado x10 cost 95 days 15 upkeep 0 floor 0.26
+alumbrado                                       0.10    0.11    0.14    0.18    0.23    0.27
+alumbrado free                                  0.12    0.13    0.16    0.21    0.26    0.30
+  postes x10 cost 241 days 30 upkeep 0 floor 0.51
+postes                                          0.19    0.19    0.22    0.27    0.32    0.37
+postes free                                     0.23    0.24    0.28    0.35    0.40    0.46
+  caps x1 cost 482 days 70 upkeep 29 floor 0.93
+caps                                            0.18    0.26    0.64    1.18    1.64     NaN
+caps free                                       0.44    0.52    0.86    1.37    1.82     NaN
+  pluviales x1 cost 533 days 75 upkeep 5 floor 0.93
+pluviales                                       0.31    0.36    0.65    1.10    1.49     NaN
+pluviales free                                  0.44    0.51    0.82    1.28    1.68     NaN
+  polideportivo x1 cost 380 days 60 upkeep 19 floor 0.73
+polideportivo                                   0.17    0.24    0.59    1.09    1.52     NaN
+polideportivo free                              0.35    0.42    0.75    1.24    1.67     NaN
+  camaras x1 cost 165 days 20 upkeep 6 floor 0.26
+camaras                                         0.06    0.11    0.35    0.70    1.01    1.29
+camaras free                                    0.13    0.18    0.42    0.77    1.08    1.35
+  monitoreo x1 cost 279 days 35 upkeep 16 floor 0.51
+monitoreo                                       0.09    0.16    0.49    0.96    1.37     NaN
+monitoreo free                                  0.25    0.31    0.62    1.08    1.48     NaN
+  ciclovia x10 cost 89 days 20 upkeep 0 floor 0.51
+ciclovia                                        0.22    0.26    0.48    0.79    1.07    1.33
+ciclovia free                                   0.24    0.29    0.51    0.83    1.11    1.37
+  veredas x10 cost 76 days 15 upkeep 0 floor 0.26
+veredas                                         0.12    0.17    0.43    0.81    1.15    1.46
+veredas free                                    0.13    0.19    0.46    0.85    1.19    1.50
+  mejorar-salud x1 cost 228 days 50 upkeep 5 floor 0.51
+mejorar-salud                                   0.17    0.23    0.54    1.00    1.39     NaN
+mejorar-salud free                              0.25    0.31    0.62    1.08    1.48     NaN
+  mejorar-escuela x1 cost 178 days 45 upkeep 4 floor 0.51
+mejorar-escuela                                 0.19    0.25    0.56    1.01    1.41     NaN
+mejorar-escuela free                            0.25    0.31    0.62    1.08    1.48     NaN
+  mejorar-plaza x1 cost 63 days 20 upkeep 2 floor 0.51
+mejorar-plaza                                   0.22    0.27    0.51    0.87    1.19    1.48
+mejorar-plaza free                              0.24    0.30    0.54    0.90    1.22    1.51
+  hospital-municipal x1 cost 4058 days 420 upkeep 241 floor 1.30
+hospital-municipal                             -0.91   -0.26     NaN     NaN     NaN     NaN
+hospital-municipal free                         0.71    1.16     NaN     NaN     NaN     NaN
+  planta-reciclaje x1 cost 2283 days 270 upkeep -57 floor 0.73
+planta-reciclaje                                0.25    0.26    0.88     NaN     NaN     NaN
+planta-reciclaje free                           0.38    0.58    1.47     NaN     NaN     NaN
+  parque-industrial x1 cost 3044 days 360 upkeep 38 floor 0.93
+parque-industrial                              -0.19   -0.01     NaN     NaN     NaN     NaN
+parque-industrial free                          0.49    0.76     NaN     NaN     NaN     NaN
+light cost now 37446
+avenues 1056 5919

@@ -1,0 +1,9 @@
+const fs = require("fs");
+const s = fs.readFileSync("assets/jugar-Dfv5aqPm.js", "utf8");
+let i = 0, n = 0;
+while ((i = s.indexOf("Da(", i)) !== -1 && n < 12) {
+  console.log("\n====", i, "====");
+  console.log(s.slice(Math.max(0, i - 180), i + 80));
+  i += 3;
+  n++;
+}

@@ -1,0 +1,7 @@
+{
+  "minDias": 20,
+  "probabilidadDiaria": 0.025,
+  "umbralAprobacion": 40,
+  "factorAprobacionBaja": 2.5,
+  "factorAnioElectoral": 2
+}

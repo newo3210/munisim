@@ -1,0 +1,14 @@
+const fs = require("fs");
+const s = fs.readFileSync("assets/jugar-Dfv5aqPm.js", "utf8");
+const i = s.indexOf(".followUps");
+console.log(s.slice(i - 700, i + 200));
+console.log("\n==== onMonth full ====");
+const j = s.indexOf("onMonth(e){this.ctx=e");
+console.log(s.slice(j, j + 2200));
+console.log("\n==== tickDay ====");
+const k = s.indexOf("tickDay(){");
+console.log(s.slice(k, k + 900));
+console.log("\n==== rindeDecisiones apply ====");
+const m = s.indexOf("rindeDecisiones");
+console.log("count", s.split("rindeDecisiones").length - 1, "first", m);
+console.log(s.slice(m - 200, m + 500));

@@ -1,0 +1,20 @@
+class Zx{constructor(e){this.d=e}id="basurales";events=new pa;baldios=[];activos=[];rebrotes=[];proximo=null;ultimoDibujo="";setBaldios(e){this.baldios=e,this.avisar(!0)}
+ocupado(e){return this.activos.some(o=>Math.abs(o.x-e.x)<2&&Math.abs(o.y-e.y)<2)||this.rebrotes.some(o=>Math.abs(o.x-e.x)<2&&Math.abs(o.y-e.y)<2)}
+libres(e){return this.baldios.filter(o=>(!e||o.zone===e)&&!this.ocupado(o))}
+vars(){return{baldiosLibres:this.libres().length}}
+valoresZona(e){return{baldios:this.libres(e).length}}
+abrir(e,o){let a=this.proximo&&this.proximo.zone===o?this.proximo:null;this.proximo=null;const n=a&&this.activos.find(t=>!t.evento&&t.x===a.x&&t.y===a.y);if(n)return n.evento=e,{x:n.x,y:n.y};if(!a){const t=this.libres(o);if(!t.length)return null;a=t[Math.floor(this.d.random()*t.length)]}return this.activos.push({evento:e,x:a.x,y:a.y,zone:a.zone,tiles:a.tiles,desde:this.d.hoy()}),this.avisar(),{x:a.x,y:a.y}}
+resolver(e,o){const a=this.activos.findIndex(t=>t.evento===e);if(a<0)return;const n=this.activos[a];if(!o){n.evento="",this.rebrotes.push({x:n.x,y:n.y,zone:n.zone,tiles:n.tiles,dia:this.d.hoy()+30+Math.floor(this.d.random()*31)});return}
+if(o.limpia>0?n.limpiaEl=this.d.hoy()+o.limpia:this.activos.splice(a,1),o.vuelve&&this.d.random()<o.vuelve){const[t,i]=o.vuelveEnDias??[60,120];this.rebrotes.push({x:n.x,y:n.y,zone:n.zone,tiles:n.tiles,dia:this.d.hoy()+Math.max(0,o.limpia)+t+Math.floor(this.d.random()*(i-t+1))})}this.avisar()}
+quitarEn(e){const o=new Set(e),a=t=>t.tiles.some(i=>o.has(i)),n=this.activos.length+this.rebrotes.length;this.activos=this.activos.filter(t=>!a(t)),this.rebrotes=this.rebrotes.filter(t=>!a(t)),this.activos.length+this.rebrotes.length!==n&&this.avisar()}
+onDay(){const e=this.d.hoy(),o=this.activos.length;this.activos=this.activos.filter(n=>n.limpiaEl===void 0||n.limpiaEl>e);const a=this.rebrotes.filter(n=>n.dia<=e);if(a.length){this.rebrotes=this.rebrotes.filter(n=>n.dia>e);for(const n of a){this.proximo={x:n.x,y:n.y,zone:n.zone,tiles:n.tiles};const t=this.d.disparar(n.zone);this.proximo=null,!t&&this.activos.some(i=>!i.evento&&i.x===n.x&&i.y===n.y)&&this.rebrotes.push({...n,dia:e+30})}}this.avisar(this.activos.length!==o)}
+lista(){return this.activos}
+etapa(e){const o=this.d.hoy()-e.desde;return o<bl[0]?1:o<bl[1]?2:3}
+avisar(e=!1){const o=this.activos.map(n=>({x:n.x,y:n.y,etapa:this.etapa(n)})),a=o.map(n=>`${n.x},${n.y},${n.etapa}`).join(";");!e&&a===this.ultimoDibujo||(this.ultimoDibujo=a,this.events.emit("cambios",o))}
+saveState(){return{activos:this.activos,rebrotes:this.rebrotes}}
+loadState(e){const o=e;this.activos=Array.isArray(o?.activos)?o.activos:[],this.rebrotes=Array.isArray(o?.rebrotes)?o.rebrotes:[],this.avisar(!0)}}class Yx{constructor(e,o){this.cfg=e,this.d=o}events=new pa;activos=[];hechos=[];cobros=[];nextId=1;tipo(e){return this.cfg.tipos.find(o=>o.id===e)}get inspectores(){const e=this.cfg.inspectores;return Math.min(e.maximo,e.base+Math.floor(this.d.poblacion()/e.porHabitantes))}get ocupados(){return this.activos.reduce((e,o)=>e+(this.tipo(o.tipo)?.inspectores??1),0)}get libres(){return Math.max(0,this.inspectores-this.ocupados)}
+enCurso(){return this.activos}
+recientes(e){const o=this.d.hoy()-this.cfg.saturacion.ventanaDias;return[...this.hechos,...this.activos].filter(a=>a.desde>=o&&(!e||a.tipo===e))}
+saturacion(e,o,a){const n=this.cfg.saturacion,t=this.cfg.radio*n.distancia,i=this.recientes(e).filter(s=>Math.hypot(s.x-o,s.y-a)<t).length;return n.factor**i}
+proponer(e,o,a,n){const t=this.tipo(e),i={rinde:0,saturacion:1,plata:0,aprobacionZona:0,aprobacionDistrito:0,porque:""};if(!t)return{ok:!1,motivo:"Control desconocido",...i};const s=n[t.mide];if(s<t.minimo)return{ok:!1,motivo:t.requiere,...i};const r=Math.min(this.cfg.rindeMaximo,s/t.referencia),c=this.saturacion(t.id,o,a),d=r*c,u=.7+.3*Math.min(1,r);return{ok:!0,rinde:d,saturacion:c,plata:Math.round(this.d.costo(t.recaudacion.indexed)*d),aprobacionZona:t.aprobacionZona*u,aprobacionDistrito:t.aprobacionDistrito*u,porque:Xx(t.mide,r)}}
+lanzar(e,o,a,n,t){co

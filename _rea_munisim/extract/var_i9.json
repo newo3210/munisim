@@ -1,0 +1,33 @@
+{
+  "_nota": "Reelecciones sin límite: ganar la elección empieza otro mandato con el mismo distrito, gabinete y estado. Cada mandato nuevo es más exigente. Todos los números son ajuste de juego.",
+  "objetivoExtraPorMandato": {
+    "vars.aprobacion": 3,
+    "vars.obrasGrandesAnio": 1,
+    "vars.obrasTerminadasTrimestre": 1
+  },
+  "objetivoMaximo": {
+    "vars.aprobacion": 65,
+    "vars.obrasGrandesAnio": 5,
+    "vars.obrasTerminadasTrimestre": 3
+  },
+  "exigenciaPorMandato": 0.25,
+  "desgastePorMandato": 2,
+  "alReelegir": [
+    {
+      "kind": "oposicion",
+      "fuerza": 10
+    },
+    {
+      "kind": "concejo",
+      "delta": -4
+    }
+  ],
+  "hitos": [
+    "Primera reelección",
+    "Segunda reelección",
+    "Tercera reelección",
+    "Cuarta reelección",
+    "Quinta reelección"
+  ],
+  "hitoGenerico": "Reelección número {n}"
+}

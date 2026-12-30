@@ -1,0 +1,16 @@
+{
+  "_nota": "eventosPorMes: reclamos que llegan a tu mesa (dilemas). rutinaPorMes: reclamos de todos los días (los marcados \"rutina\" en events.json) que resuelve solo el secretario del área; el resultado sale en el resumen del mes. Ambos escalan con el distrito.",
+  "eventosPorMesMin": 3,
+  "eventosPorMesMax": 5,
+  "rutinaPorMesMin": 4,
+  "rutinaPorMesMax": 6,
+  "diasPorDecision": {
+    "min": 1,
+    "max": 4
+  },
+  "_arranque": "Los primeros meses de la partida llega una fracción de los reclamos de tu mesa, para entrar en ritmo. Valor de juego.",
+  "arranque": {
+    "meses": 2,
+    "factor": 0.6
+  }
+}

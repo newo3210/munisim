@@ -1,0 +1,260 @@
+{
+  "_nota": "La amenaza del mandato (game/Amenaza.ts): al asumir (y en cada mandato nuevo) te toca una crisis que se ve venir y crece mes a mes. Un medidor de 0 a 100 siempre a la vista; tus decisiones la frenan o la empeoran. En dos momentos del mandato llega un aviso (etapas) y en el 'límite' (fracción del mandato) se ve cómo llegaste: por debajo de 'superada' la pasaste bien, desde 'desastre' explota (su evento de colapso). Lo que se gana o se pierde también cuenta en la elección (votos). Todo son VALORES DE JUEGO. Solo crisis que le tocan al municipio.",
+  "inicial": 25,
+  "etapas": [
+    0.12,
+    0.42
+  ],
+  "limite": 0.7,
+  "umbrales": {
+    "superada": 40,
+    "desastre": 70
+  },
+  "resultados": {
+    "superada": {
+      "aprobacion": 4,
+      "control": 3,
+      "votos": 3
+    },
+    "media": {
+      "aprobacion": -3,
+      "control": 0,
+      "votos": -1
+    },
+    "desastre": {
+      "aprobacion": -6,
+      "control": -3,
+      "votos": -5
+    }
+  },
+  "amenazas": [
+    {
+      "id": "relleno",
+      "icono": "🗑️",
+      "nombre": "El relleno sanitario se llena",
+      "corto": "Relleno",
+      "descripcion": "El relleno donde se entierra la basura de {{municipio}} está llegando al tope. Si no mandás menos basura, en un par de años no va a haber dónde tirarla.",
+      "prevencion": {
+        "icono": "♻️",
+        "nombre": "Campaña de separación en origen",
+        "descripcion": "Puntos verdes en los barrios, bolsas diferenciadas y promotores ambientales casa por casa.",
+        "costo": 120000000,
+        "baja": 7,
+        "cadaMeses": 3
+      },
+      "comoBajar": "Separación en origen, la planta de reciclaje, compostaje y puntos verdes.",
+      "crecimiento": 1.9,
+      "modificadores": [
+        {
+          "si": [
+            {
+              "path": "vars.falta_basura",
+              "op": ">",
+              "value": 0.3
+            }
+          ],
+          "suma": 0.4
+        }
+      ],
+      "opciones": {
+        "dilema-relleno-sanitario_separar": -20,
+        "dilema-relleno-sanitario_pagar": -4,
+        "basural-baldio_limpiar": -2
+      },
+      "obras": {
+        "planta-reciclaje": {
+          "lanzada": -10,
+          "terminada": -40
+        }
+      },
+      "etapas": [
+        "amenaza-relleno-1",
+        "amenaza-relleno-2"
+      ],
+      "colapso": "amenaza-relleno-colapso",
+      "textos": {
+        "superada": "El relleno no colapsó: {{municipio}} entierra menos basura que cuando asumiste.",
+        "media": "El relleno aguantó, pero con camiones haciendo cola y una tarifa por las nubes.",
+        "desastre": "El relleno cerró las puertas y la basura se queda en {{municipio}}."
+      }
+    },
+    {
+      "id": "cuenca",
+      "icono": "🌊",
+      "nombre": "Los barrios que se inundan",
+      "corto": "Inundaciones",
+      "descripcion": "Cada lluvia fuerte deja más cuadras bajo agua: los sumideros tapados, los desagües viejos y cada vez más cemento. Los meteorólogos anuncian años muy lluviosos.",
+      "prevencion": {
+        "icono": "🧹",
+        "nombre": "Limpieza de sumideros y zanjas",
+        "descripcion": "Cuadrillas destapando sumideros y limpiando zanjas y arroyos antes de las lluvias.",
+        "costo": 110000000,
+        "baja": 8,
+        "cadaMeses": 3
+      },
+      "comoBajar": "Desagües pluviales, limpieza de sumideros y un plan de emergencia preparado.",
+      "crecimiento": 1.7,
+      "modificadores": [
+        {
+          "si": [
+            {
+              "path": "month",
+              "op": "in",
+              "value": [
+                12,
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "suma": 0.9
+        }
+      ],
+      "opciones": {
+        "catastrofe-temporal_operativo": -4,
+        "historia-inunda-1_sumideros": -6,
+        "historia-inunda-1_obra": -4,
+        "inundacion_asistencia": -2
+      },
+      "obras": {
+        "pluviales": {
+          "lanzada": -4,
+          "terminada": -15
+        }
+      },
+      "etapas": [
+        "amenaza-cuenca-1",
+        "amenaza-cuenca-2"
+      ],
+      "colapso": "amenaza-cuenca-colapso",
+      "textos": {
+        "superada": "Llovió fuerte y el agua bajó rápido: los barrios que siempre se inundaban esta vez no.",
+        "media": "Hubo calles bajo agua, pero nada que no se haya visto antes.",
+        "desastre": "La lluvia más fuerte en años dejó barrios enteros bajo agua."
+      }
+    },
+    {
+      "id": "deuda",
+      "icono": "💸",
+      "nombre": "La deuda heredada",
+      "corto": "Deuda",
+      "descripcion": "La gestión anterior dejó cuotas atrasadas y proveedores sin cobrar. Si la caja no se ordena, en algún momento no va a alcanzar para pagar.",
+      "comoBajar": "Terminar meses con superávit, no endeudarse más y ordenar los pagos.",
+      "inicial": 35,
+      "crecimiento": 1.2,
+      "modificadores": [
+        {
+          "si": [
+            {
+              "path": "vars.cajaVsInicial",
+              "op": "<",
+              "value": 0
+            }
+          ],
+          "suma": 1.5
+        },
+        {
+          "si": [
+            {
+              "path": "vars.cajaVsInicial",
+              "op": ">",
+              "value": 60
+            }
+          ],
+          "suma": -1.8
+        }
+      ],
+      "opciones": {
+        "dilema-deuda-provincia_tomar": 12,
+        "dilema-deuda-provincia_no": -6,
+        "dilema-paritaria_aumento": 6,
+        "dilema-paritaria_bono": -3,
+        "sueldos-atrasados_adelanto": 6
+      },
+      "obras": {},
+      "etapas": [
+        "amenaza-deuda-1",
+        "amenaza-deuda-2"
+      ],
+      "colapso": "amenaza-deuda-colapso",
+      "textos": {
+        "superada": "La deuda heredada quedó saldada: {{municipio}} paga en fecha.",
+        "media": "La deuda sigue ahí, pero se paga. Nadie festeja, nadie se asusta.",
+        "desastre": "{{municipio}} no puede pagar: proveedores cortados y sueldos en duda."
+      }
+    },
+    {
+      "id": "dengue",
+      "icono": "🦟",
+      "nombre": "Viene un verano de dengue",
+      "corto": "Dengue",
+      "descripcion": "Los especialistas avisan que el próximo brote de dengue puede ser el peor que se vio. Lo que no se prevenga ahora, va a llegar a las guardias.",
+      "prevencion": {
+        "icono": "🏠",
+        "nombre": "Campaña de descacharrado",
+        "descripcion": "Cuadrillas casa por casa sacando cacharros, larvicida en sumideros y folletería en las escuelas.",
+        "costo": 90000000,
+        "baja": 8,
+        "cadaMeses": 3
+      },
+      "comoBajar": "Descacharrado casa por casa, salitas preparadas y campañas antes del calor.",
+      "crecimiento": 1.3,
+      "modificadores": [
+        {
+          "si": [
+            {
+              "path": "month",
+              "op": "in",
+              "value": [
+                11,
+                12,
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ],
+          "suma": 1.1
+        },
+        {
+          "si": [
+            {
+              "path": "vars.falta_salud",
+              "op": ">",
+              "value": 0.3
+            }
+          ],
+          "suma": 0.4
+        }
+      ],
+      "opciones": {
+        "catastrofe-dengue_descacharrado": -15,
+        "catastrofe-dengue_fumigar": -5,
+        "dilema-guardia-o-comedores_salud": -8
+      },
+      "obras": {
+        "caps": {
+          "terminada": -10
+        },
+        "mejorar-salud": {
+          "terminada": -6
+        },
+        "hospital-municipal": {
+          "terminada": -25
+        }
+      },
+      "etapas": [
+        "amenaza-dengue-1",
+        "amenaza-dengue-2"
+      ],
+      "colapso": "amenaza-dengue-colapso",
+      "textos": {
+        "superada": "El brote llegó flojo a {{municipio}}: la prevención funcionó.",
+        "media": "Hubo brote y guardias llenas, pero el sistema aguantó.",
+        "desastre": "Epidemia de dengue: las guardias de {{municipio}} colapsaron."
+      }
+    }
+  ]
+}

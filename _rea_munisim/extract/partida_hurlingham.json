@@ -1,0 +1,33 @@
+{
+  "fuente": "partida observada y localStorage al cierre de diciembre",
+  "setup": {
+    "nombre": "Ana",
+    "municipio": "hurlingham",
+    "sesgo": "radical",
+    "inicio": "2026-12-01",
+    "duracionMeses": 48
+  },
+  "hud": [
+    { "fecha": "2026-12-01", "aprobacion": 54.0, "cajaM": 6628, "control": 48.0, "nota": "arranque" },
+    { "fecha": "2026-12-04", "aprobacion": 54.1, "cajaM": 6597, "control": 48.0, "nota": "despues de sumideros" },
+    { "fecha": "2027-01-01", "aprobacion": 55.5, "cajaM": 6386, "control": 49.4, "nota": "cierre de diciembre" },
+    { "fecha": "2027-01-03", "aprobacion": 55.8, "cajaM": 6159, "control": 49.4, "nota": "despues de cuadrillas por tormenta" },
+    { "fecha": "2027-01-06", "aprobacion": 58.0, "cajaM": 5579, "control": 49.4, "nota": "despues de lanzar pluviales" },
+    { "fecha": "2027-01-08", "aprobacion": 58.2, "cajaM": 5575, "control": 49.4, "nota": "aparece historia-club-2" },
+    { "fecha": "2027-01-11", "aprobacion": 58.6, "cajaM": 5575, "control": 49.4, "nota": "club cerrado; protesta de agua abierta" }
+  ],
+  "cadenasObservadas": [
+    "historia-inunda-1/sumideros -> historia-inunda-2",
+    "historia-inunda-2/obra -> pluviales en William C. Morris, 8/75 dias al 11 ene",
+    "historia-club-1/convenio -> historia-club-2 el 8 ene",
+    "corte-agua pendiente -> protesta-agua"
+  ],
+  "guardadoDiciembre": {
+    "clave": "munisim.partida.hurlingham",
+    "bytes": 68422,
+    "version": 2,
+    "guardado": "2026-12-29T15:07:34.951Z",
+    "pendientes": ["catastrofe-tormenta", "historia-inunda-2"],
+    "derived": [{ "templateId": "historia-club-2", "dueDay": 38 }]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_nota": "Puntaje de gestión (ranking de cada distrito). Valores de juego. La caja se cuenta en meses de gasto (en rojo, resta) con tope; obras, reclamos, promesas y escándalos se cuentan en toda la partida; los reclamos resueltos son los de tu mesa (no la rutina).",
+  "porMes": 100,
+  "porAprobacion": 40,
+  "porControl": 20,
+  "porMesDeCaja": 300,
+  "mesesDeCajaMax": 6,
+  "porObra": 200,
+  "porObraGrande": 500,
+  "porObraInsignia": 2500,
+  "porReclamoResuelto": 20,
+  "porReclamoVencido": 40,
+  "porPromesaCumplida": 150,
+  "porPromesaRota": 150,
+  "porEscandalo": 300,
+  "porObjetivo": 400,
+  "porReeleccion": 5000
+}

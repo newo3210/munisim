@@ -1,0 +1,6 @@
+{
+  "_nota": "Ajuste de juego: con reclamos vencidos (en rojo) sin atender, la publicidad y los actos rinden menos: la gente no le cree a quien no le resuelve. Cada vencido resta esta fracción (en todo el distrito para la publicidad; en el barrio para un acto), hasta el mínimo.",
+  "porReclamoVencido": 0.12,
+  "porReclamoVencidoZona": 0.25,
+  "minimo": 0.2
+}

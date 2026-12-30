@@ -1,0 +1,47 @@
+{
+  "_nota": "Campañas publicitarias: suben la aprobación de todo el distrito (y algo de control) a cambio de mucha plata. Una por mes como máximo (cooldownDias). Si se repiten, la gente se satura: cada campaña de los últimos 'ventanaSaturacionDias' multiplica el efecto por 'saturacion'. Montos a valores de Ituzaingó al empezar (escalan con el distrito y la inflación). Valores de juego.",
+  "cooldownDias": 30,
+  "ventanaSaturacionDias": 180,
+  "saturacion": 0.7,
+  "tipos": [
+    {
+      "id": "redes",
+      "icono": "📱",
+      "nombre": "Campaña en redes",
+      "descripcion": "Videos, influencers y posteos pagos.",
+      "costo": 250000000,
+      "aprobacion": 3,
+      "control": 0,
+      "ilustracion": {
+        "tipo": "tv",
+        "texto": "TENDENCIA"
+      }
+    },
+    {
+      "id": "via-publica",
+      "icono": "🪧",
+      "nombre": "Carteles y vía pública",
+      "descripcion": "Gigantografías, colectivos ploteados y paradas.",
+      "costo": 600000000,
+      "aprobacion": 6,
+      "control": 1,
+      "ilustracion": {
+        "tipo": "tv",
+        "texto": "#GESTIÓN"
+      }
+    },
+    {
+      "id": "tv",
+      "icono": "📺",
+      "nombre": "Campaña en TV y radio",
+      "descripcion": "Spots en horario central y entrevistas amigas.",
+      "costo": 1500000000,
+      "aprobacion": 12,
+      "control": 2,
+      "ilustracion": {
+        "tipo": "tv",
+        "texto": "OBRAS QUE SE VEN"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1145 @@
+{
+ "snap": {
+  "d": {
+   "year": 2027,
+   "month": 12,
+   "day": 1
+  },
+  "day": 365,
+  "ap": 68.68,
+  "ct": 55.32,
+  "caja": 6208,
+  "ing": 12801,
+  "gas": 11476,
+  "net": 1325,
+  "cob": 0.692,
+  "enc": 59.2,
+  "ele": 50.2,
+  "opo": 64.2,
+  "deuda": 20.599999999999987,
+  "tgt": {
+   "aprobacion": 52.62020620496729,
+   "control": 57.14666666666667
+  }
+ },
+ "salud": 62.124519334255275,
+ "enc": {
+  "votos": 59.2,
+  "rival": 40.8,
+  "indice": 63.358295795793666
+ },
+ "prom": [
+  {
+   "id": "calles",
+   "icono": "🛣️",
+   "titulo": "Calles sin pozos",
+   "detalle": "Llegar a la elección con menos del 4 % de las calles asfaltadas rotas.",
+   "cumple": false,
+   "progreso": "48,1 % rotas"
+  },
+  {
+   "id": "basurales",
+   "icono": "🧹",
+   "titulo": "Ni un basural",
+   "detalle": "Que el día de la elección no haya ni un basural en los baldíos del distrito.",
+   "cumple": false,
+   "progreso": "1 basurales"
+  },
+  {
+   "id": "luz",
+   "icono": "💡",
+   "titulo": "Luz en todas las cuadras",
+   "detalle": "Menos del 1 % de las cuadras a oscuras el día de la elección.",
+   "cumple": false,
+   "progreso": "21,1 % a oscuras"
+  }
+ ],
+ "h": [
+  {
+   "date": {
+    "year": 2027,
+    "month": 10
+   },
+   "income": {
+    "tasas": 3263,
+    "coparticipacion": 6704,
+    "transferencias": 1388,
+    "propios": 171
+   },
+   "ing": 11526,
+   "gas": 10876,
+   "adj": -1062,
+   "net": -412,
+   "caja": 4369,
+   "adjustments": [
+    [
+     "Acto de inauguración",
+     -24
+    ],
+    [
+     "Una obra en su barrio (Concejal Patricia Bustos)",
+     -108
+    ],
+    [
+     "Una obra en su barrio (Concejal Javier Giménez)",
+     -108
+    ],
+    [
+     "Puestos en el municipio (Referente Daniel Cáceres)",
+     -18
+    ],
+    [
+     "Plata para su comedor (Referente Sergio Arias)",
+     -30
+    ],
+    [
+     "Plata para su comedor (Referente Graciela Ponce)",
+     -30
+    ],
+    [
+     "Obra: Bacheo",
+     -283
+    ],
+    [
+     "Postes de luz nuevos",
+     -227
+    ],
+    [
+     "Obra: Plaza",
+     -102
+    ],
+    [
+     "Licitación de bacheo",
+     -48
+    ],
+    [
+     "Poda del arbolado público",
+     -4
+    ],
+    [
+     "Reparación de vereda",
+     -22
+    ],
+    [
+     "Refugio",
+     -78
+    ],
+    [
+     "Reparación de semáforo",
+     -7
+    ],
+    [
+     "Multa de obra",
+     24
+    ]
+   ]
+  },
+  {
+   "date": {
+    "year": 2027,
+    "month": 11
+   },
+   "income": {
+    "tasas": 3291,
+    "coparticipacion": 6839,
+    "transferencias": 1369,
+    "propios": 671
+   },
+   "ing": 12170,
+   "gas": 11045,
+   "adj": -637,
+   "net": 488,
+   "caja": 4857,
+   "adjustments": [
+    [
+     "Acto de inauguración",
+     -24
+    ],
+    [
+     "Acto de inauguración",
+     -24
+    ],
+    [
+     "Acto de inauguración",
+     -24
+    ],
+    [
+     "Plata para su comedor (Referente Daniel Cáceres)",
+     -30
+    ],
+    [
+     "Plata para su comedor (Referente Sergio Arias)",
+     -30
+    ],
+    [
+     "Plata para su comedor (Referente Graciela Ponce)",
+     -30
+    ],
+    [
+     "Adelanto de obra",
+     -84
+    ],
+    [
+     "Planes de empleo",
+     -18
+    ],
+    [
+     "Recambio LED",
+     -171
+    ],
+    [
+     "Juegos de plaza",
+     -37
+    ],
+    [
+     "Extracción de árbol",
+     -15
+    ],
+    [
+     "Contraprestación urbanística",
+     305
+    ],
+    [
+     "Plata para su comedor (Referente Graciela Ponce)",
+     -30
+    ],
+    [
+     "Plata para su comedor (Referente Sergio Arias)",
+     -30
+    ],
+    [
+     "Erradicación de microbasural",
+     -27
+    ],
+    [
+     "Cámaras de fotomultas",
+     -366
+    ]
+   ]
+  },
+  {
+   "date": {
+    "year": 2027,
+    "month": 12
+   },
+   "income": {
+    "tasas": 3336,
+    "coparticipacion": 6975,
+    "transferencias": 1430,
+    "propios": 812
+   },
+   "ing": 12553,
+   "gas": 11262,
+   "adj": 61,
+   "net": 1352,
+   "caja": 6208,
+   "adjustments": [
+    [
+     "Limpieza de basural",
+     -37
+    ],
+    [
+     "Plata para su comedor (Referente Graciela Ponce)",
+     -31
+    ],
+    [
+     "Obra: Cámaras en las cuadras",
+     -162
+    ],
+    [
+     "Subsidio a comedor",
+     -68
+    ],
+    [
+     "Contribución por mayor edificabilidad",
+     50
+    ],
+    [
+     "Pauta publicitaria",
+     -87
+    ],
+    [
+     "Parquímetros",
+     -124
+    ],
+    [
+     "ATN por cumplir: Cerrar el año",
+     521
+    ]
+   ]
+  }
+ ],
+ "proj": {
+  "income": {
+   "tasas": 3321693509,
+   "coparticipacion": 7114826604,
+   "transferencias": 1536424560,
+   "propios": 827908243
+  },
+  "spending": {
+   "obras": 3780669111,
+   "hacienda": 1157539369,
+   "seguridad": 1717979120,
+   "desarrolloSocial": 1820030450,
+   "saludEducacion": 2999410185
+  },
+  "cobrabilidad": 0.6920204405738628,
+  "deuda": 0,
+  "net": 1325224681,
+  "priceIndex": 1.2936066304537963
+ },
+ "fijos": [
+  {
+   "id": "alquiler-predios",
+   "nombre": "Alquiler de predios",
+   "monto": 76094507
+  },
+  {
+   "id": "publicidad-via-publica",
+   "nombre": "Concesión de publicidad",
+   "monto": 101459343
+  },
+  {
+   "id": "fotomultas",
+   "nombre": "Fotomultas",
+   "monto": 190236269
+  },
+  {
+   "id": "seguridad-higiene",
+   "nombre": "Seguridad e Higiene (grandes superficies)",
+   "monto": 317060449
+  },
+  {
+   "id": "estacionamiento-medido",
+   "nombre": "Estacionamiento medido",
+   "monto": 126824180
+  }
+ ],
+ "votes": [
+  {
+   "id": "alquiler-predios",
+   "nombre": "Alquiler de predios y espacios municipales",
+   "aprobada": true,
+   "aFavor": 12,
+   "mayoria": 11,
+   "ingresoMensual": 71705554,
+   "day": 289,
+   "ct": 52.27322472528627
+  },
+  {
+   "id": "publicidad-via-publica",
+   "nombre": "Concesión de publicidad en la vía pública",
+   "aprobada": true,
+   "aFavor": 12,
+   "mayoria": 11,
+   "ingresoMensual": 95607405,
+   "day": 289,
+   "ct": 52.27322472528627
+  },
+  {
+   "id": "fotomultas",
+   "nombre": "Fotomultas y control de tránsito",
+   "aprobada": true,
+   "aFavor": 12,
+   "mayoria": 11,
+   "ingresoMensual": 182849163,
+   "day": 324,
+   "ct": 51.97360846591544
+  },
+  {
+   "id": "seguridad-higiene",
+   "nombre": "Seguridad e Higiene a comercios grandes",
+   "aprobada": true,
+   "aFavor": 12,
+   "mayoria": 11,
+   "ingresoMensual": 304748605,
+   "day": 329,
+   "ct": 49.97360846591544
+  },
+  {
+   "id": "ordenanza-arbolado",
+   "nombre": "Ordenanza de arbolado urbano",
+   "aprobada": true,
+   "aFavor": 12,
+   "mayoria": 11,
+   "day": 350,
+   "ct": 51.64784762228594
+  },
+  {
+   "id": "estacionamiento-medido",
+   "nombre": "Estacionamiento medido en el centro",
+   "aprobada": true,
+   "aFavor": 12,
+   "mayoria": 11,
+   "ingresoMensual": 124337431,
+   "day": 355,
+   "ct": 51.64784762228594
+  }
+ ],
+ "dec": [
+  {
+   "id": "historia-plaza-1",
+   "t": "La plaza de Ituzaingó Norte quedó a oscuras",
+   "o": "Puesta en valor completa",
+   "d": "9/1",
+   "ap": 0,
+   "ct": 0,
+   "caja": -102,
+   "done": true
+  },
+  {
+   "id": "barrio-cerrado-faltas",
+   "t": "Un barrio cerrado se adueñó de una calle",
+   "o": "Dejarlo pasar",
+   "d": "9/3",
+   "ap": -3.63,
+   "ct": 1,
+   "caja": -51,
+   "done": true
+  },
+  {
+   "id": "vereda-raices",
+   "t": "Una jubilada se cayó en una vereda rota de Villa Gobernador Udaondo",
+   "o": "Arreglar la vereda y tratar las raíces",
+   "d": "9/5",
+   "ap": 1.26,
+   "ct": 0,
+   "caja": -107,
+   "done": true
+  },
+  {
+   "id": "incendio-terreno",
+   "t": "Incendio en un terreno baldío",
+   "o": "Que lo apaguen los bomberos y multar al dueño",
+   "d": "9/8",
+   "ap": -0.58,
+   "ct": 1,
+   "caja": 0,
+   "done": true
+  },
+  {
+   "id": "obra-sin-permiso",
+   "t": "Se derrumbó una medianera en una obra sin permiso",
+   "o": "Clausurar esa obra y multar al dueño",
+   "d": "9/10",
+   "ap": 0.26,
+   "ct": 0,
+   "caja": 24,
+   "done": true
+  },
+  {
+   "id": "dilema-linea-colectivo",
+   "t": "La línea del barrio deja de pasar",
+   "o": "Que recorte",
+   "d": "9/13",
+   "ap": -2.33,
+   "ct": 0,
+   "caja": 0,
+   "done": true
+  },
+  {
+   "id": "bache-reclamo",
+   "t": "El bache sigue ahí",
+   "o": "Adelantar la obra",
+   "d": "10/1",
+   "ap": 0.43,
+   "ct": 0,
+   "caja": -83,
+   "done": true
+  },
+  {
+   "id": "asamblea-vecinos",
+   "t": "Asamblea de vecinos en Ituzaingó Norte: «Nadie nos escucha»",
+   "o": "Ir en persona y comprometer fechas",
+   "d": "10/3",
+   "ap": -0.16,
+   "ct": 0,
+   "caja": 0,
+   "done": true
+  },
+  {
+   "id": "puntero-favor",
+   "t": "Un puntero pide un favor",
+   "o": "Darle la mitad",
+   "d": "10/7",
+   "ap": 0,
+   "ct": 1,
+   "caja": -18,
+   "done": true
+  },
+  {
+   "id": "luminarias-apagadas",
+   "t": "Cuadras enteras sin luz",
+   "o": "Cambiar todo a LED",
+   "d": "10/8",
+   "ap": 0.19,
+   "ct": 0,
+   "caja": -171,
+   "done": true
+  },
+  {
+   "id": "juegos-plaza",
+   "t": "Juegos rotos en una plaza de Ituzaingó Norte",
+   "o": "Reponer los juegos",
+   "d": "10/12",
+   "ap": 0.42,
+   "ct": 0,
+   "caja": -37,
+   "done": true
+  },
+  {
+   "id": "arbol-riesgo",
+   "t": "Árbol con riesgo de caída en Ituzaingó Norte",
+   "o": "Extraerlo y plantar uno nuevo",
+   "d": "10/15",
+   "ap": 0.14,
+   "ct": 0,
+   "caja": -14,
+   "done": true
+  },
+  {
+   "id": "torre-excepcion",
+   "t": "Una torre de doce pisos en una cuadra de casas bajas",
+   "o": "Dar la excepción y cobrar la contraprestación",
+   "d": "10/17",
+   "ap": -1.78,
+   "ct": 1,
+   "caja": 304,
+   "done": true
+  },
+  {
+   "id": "microbasural",
+   "t": "Microbasural en una esquina de Ituzaingó Norte",
+   "o": "Limpiar, poner contenedores y un cartel con la multa",
+   "d": "10/19",
+   "ap": 0.45,
+   "ct": 0,
+   "caja": -26,
+   "done": true
+  },
+  {
+   "id": "basural-baldio",
+   "t": "Basural en un baldío de Villa Gobernador Udaondo",
+   "o": "Mandar camiones y una máquina a limpiarlo",
+   "d": "11/1",
+   "ap": 0.28,
+   "ct": 0,
+   "caja": -38,
+   "done": true
+  },
+  {
+   "id": "robos-barrio",
+   "t": "Ola de robos en un barrio",
+   "o": "Cámaras en las cuadras",
+   "d": "11/4",
+   "ap": 0.13,
+   "ct": 0,
+   "caja": -161,
+   "done": true
+  },
+  {
+   "id": "comedor-fondos",
+   "t": "Comedor comunitario sin fondos",
+   "o": "Subsidio mensual",
+   "d": "11/8",
+   "ap": 0.21,
+   "ct": 3,
+   "caja": -69,
+   "done": true
+  },
+  {
+   "id": "edificio-pisos-de-mas",
+   "t": "Un edificio de Ituzaingó Sur con tres pisos de más",
+   "o": "Cobrarle la contribución por construir de más",
+   "d": "11/9",
+   "ap": -0.24,
+   "ct": 1,
+   "caja": 50,
+   "done": true
+  },
+  {
+   "id": "medio-ataca",
+   "t": "Un canal te apunta",
+   "o": "Desmentir punto por punto",
+   "d": "11/12",
+   "ap": 0.37,
+   "ct": -1,
+   "caja": 0,
+   "done": true
+  }
+ ],
+ "log": [
+  "274 Arrancó la obra de bacheo en 15 cuadras (14 días).",
+  "274 Arrancó la obra de plaza (25 días).",
+  "287 Terminó la obra de escuela. Ya la podés inaugurar.",
+  "288 Terminó la obra de bacheo. Ya la podés inaugurar.",
+  "289 El Concejo Deliberante aprobó \"Alquiler de predios y espacios municipales\" (12 a 8).",
+  "289 El Concejo Deliberante aprobó \"Concesión de publicidad en la vía pública\" (12 a 8).",
+  "299 Terminó la obra de plaza. Ya la podés inaugurar. Desde ahora, mantenerla suma gasto todos los meses.",
+  "308 «Juegos rotos en una plaza de Ituzaingó Norte» volvió a tu escritorio: quien lo tenía ya no está.",
+  "308 «Cuadras enteras sin luz» volvió a tu escritorio: quien lo tenía ya no está.",
+  "308 «Árbol con riesgo de caída en Ituzaingó Norte» volvió a tu escritorio: quien lo tenía ya no está.",
+  "308 «Microbasural en una esquina de Ituzaingó Norte» volvió a tu escritorio: quien lo tenía ya no está.",
+  "322 Graciela Ponce volvió a trabajar con vos en su barrio.",
+  "324 El Concejo Deliberante aprobó \"Fotomultas y control de tránsito\" (12 a 8).",
+  "329 El Concejo Deliberante aprobó \"Seguridad e Higiene a comercios grandes\" (12 a 8).",
+  "338 Arrancó la obra de cámaras en las cuadras (20 días).",
+  "350 El Concejo Deliberante aprobó \"Ordenanza de arbolado urbano\" (12 a 8).",
+  "355 El Concejo Deliberante aprobó \"Estacionamiento medido en el centro\" (12 a 8).",
+  "358 Terminó la obra de cámaras en las cuadras. Ya la podés inaugurar. Desde ahora, mantenerla suma gasto todos los meses.",
+  "364 🎯 Cumpliste la meta del trimestre: Cerrar el año.",
+  "364 📅 Empieza el año 2: Obras grandes. El año de las obras grandes: centros de salud, desagües, polideportivos, y gestionar cloacas, agua corriente y escuelas."
+ ],
+ "gab": [
+  {
+   "n": "Claudia Benítez",
+   "g": 67.1,
+   "p": 61,
+   "h": 59,
+   "sec": "obras",
+   "gestion": 56.3,
+   "lealtad": 78
+  },
+  {
+   "n": "Pablo Ledesma",
+   "g": 63.9,
+   "p": 64.7,
+   "h": 45,
+   "sec": "hacienda",
+   "gestion": 67.3,
+   "lealtad": 80
+  },
+  {
+   "n": "Pablo Ramírez",
+   "g": 53.8,
+   "p": 45.3,
+   "h": 61,
+   "sec": "seguridad",
+   "gestion": 52.9,
+   "lealtad": 74
+  },
+  {
+   "n": "Gustavo Toledo",
+   "g": 45.8,
+   "p": 50.3,
+   "h": 77,
+   "sec": "desarrolloSocial",
+   "gestion": 42.3,
+   "lealtad": 56
+  },
+  {
+   "n": "Florencia Díaz",
+   "g": 59.4,
+   "p": 73.3,
+   "h": 49,
+   "sec": "saludEducacion",
+   "gestion": 58.1,
+   "lealtad": 91
+  }
+ ],
+ "pol": {
+  "concejales": [
+   {
+    "id": "c1",
+    "nombre": "Carolina Paz",
+    "bloque": "oficialismo",
+    "lealtad": 81.9566220181504,
+    "base": 84
+   },
+   {
+    "id": "c2",
+    "nombre": "Carolina Castro",
+    "bloque": "oficialismo",
+    "lealtad": 64.9566220181504,
+    "base": 67
+   },
+   {
+    "id": "c3",
+    "nombre": "Mariana Martínez",
+    "bloque": "oficialismo",
+    "lealtad": 76.9566220181504,
+    "base": 79
+   },
+   {
+    "id": "c4",
+    "nombre": "Gustavo Ayala",
+    "bloque": "oficialismo",
+    "lealtad": 73.9566220181504,
+    "base": 76
+   },
+   {
+    "id": "c5",
+    "nombre": "Esteban Domínguez",
+    "bloque": "oficialismo",
+    "lealtad": 79.9566220181504,
+    "base": 82
+   },
+   {
+    "id": "c6",
+    "nombre": "Valeria Iglesias",
+    "bloque": "oficialismo",
+    "lealtad": 72.9566220181504,
+    "base": 75
+   },
+   {
+    "id": "c7",
+    "nombre": "Carolina Pérez",
+    "bloque": "oficialismo",
+    "lealtad": 63.956622018150405,
+    "base": 66
+   },
+   {
+    "id": "c8",
+    "nombre": "Javier Morales",
+    "bloque": "oficialismo",
+    "lealtad": 77.9566220181504,
+    "base": 80
+   },
+   {
+    "id": "c9",
+    "nombre": "Alejandro Figueroa",
+    "bloque": "aliados",
+    "lealtad": 61.956622018150405,
+    "base": 64
+   },
+   {
+    "id": "c10",
+    "nombre": "Javier Giménez",
+    "bloque": "aliados",
+    "lealtad": 71.9490060181504,
+    "base": 59,
+    "ultimaNegociacion": 274
+   },
+   {
+    "id": "c11",
+    "nombre": "Romina Flores",
+    "bloque": "aliados",
+    "lealtad": 59.956622018150405,
+    "base": 62
+   },
+   {
+    "id": "c12",
+    "nombre": "Florencia Fernández",
+    "bloque": "independientes",
+    "lealtad": 32.956622018150405,
+    "base": 35
+   },
+   {
+    "id": "c13",
+    "nombre": "Patricia Bustos",
+    "bloque": "independientes",
+    "lealtad": 58.949006018150406,
+    "base": 46,
+    "ultimaNegociacion": 274
+   },
+   {
+    "id": "c14",
+    "nombre": "Graciela Coronel",
+    "bloque": "oposicion",
+    "lealtad": 10.9566220181504,
+    "base": 13
+   },
+   {
+    "id": "c15",
+    "nombre": "Patricia Toledo",
+    "bloque": "oposicion",
+    "lealtad": 17.9566220181504,
+    "base": 20
+   },
+   {
+    "id": "c16",
+    "nombre": "Marcela Molina",
+    "bloque": "oposicion",
+    "lealtad": 7.956622018150401,
+    "base": 10
+   },
+   {
+    "id": "c17",
+    "nombre": "Diego Aguirre",
+    "bloque": "oposicion",
+    "lealtad": 12.9566220181504,
+    "base": 15
+   },
+   {
+    "id": "c18",
+    "nombre": "Daniel Ledesma",
+    "bloque": "oposicion",
+    "lealtad": 15.9566220181504,
+    "base": 18
+   },
+   {
+    "id": "c19",
+    "nombre": "Valeria Cabrera",
+    "bloque": "oposicion",
+    "lealtad": 13.9566220181504,
+    "base": 16
+   },
+   {
+    "id": "c20",
+    "nombre": "Lorena Suárez",
+    "bloque": "oposicion",
+    "lealtad": 6.956622018150401,
+    "base": 9
+   }
+  ],
+  "referentes": [
+   {
+    "zona": "0641001001",
+    "nombre": "Daniel Cáceres",
+    "lealtad": 96,
+    "opositor": false,
+    "ultimaAtencion": 338
+   },
+   {
+    "zona": "0641001002",
+    "nombre": "Graciela Ponce",
+    "lealtad": 71,
+    "opositor": false,
+    "ultimaAtencion": 338
+   },
+   {
+    "zona": "0641001003",
+    "nombre": "Sergio Arias",
+    "lealtad": 78,
+    "opositor": false,
+    "ultimaAtencion": 338
+   }
+  ],
+  "oposicion": {
+   "lider": "Florencia Gómez",
+   "estrategia": "mediatica",
+   "fuerza": 64.19999999999996,
+   "ultimaConfrontacion": 304,
+   "ultimaNegociacion": 346
+  },
+  "deudas": [
+   {
+    "id": "d1",
+    "acreedor": "Referente Daniel Cáceres",
+    "motivo": "Le diste contratos a su gente",
+    "cobro": "referente-cobra",
+    "desde": 274,
+    "zona": "0641001001"
+   }
+  ],
+  "ultimaPauta": 346,
+  "nextId": 2,
+  "gobiernos": {
+   "nacion": "peronista",
+   "provincia": "peronista"
+  },
+  "renovaciones": 0
+ },
+ "mand": {
+  "rachas": {
+   "revuelta": 0,
+   "quiebra": 0,
+   "intervencion": 0,
+   "destitucion": 0
+  },
+  "obrasGrandesAnio": 0,
+  "trim": {
+   "obrasTerminadas": 0,
+   "obrasLanzadas": 0,
+   "vencidos": 0
+  },
+  "cumplidos": [
+   {
+    "anio": 1,
+    "trimestre": 1,
+    "ok": true
+   },
+   {
+    "anio": 1,
+    "trimestre": 2,
+    "ok": true
+   },
+   {
+    "anio": 1,
+    "trimestre": 3,
+    "ok": true
+   },
+   {
+    "anio": 1,
+    "trimestre": 4,
+    "ok": true
+   }
+  ],
+  "resultado": null,
+  "mandato": 1,
+  "inicioMandato": 0,
+  "cuenta": {
+   "obras": 5,
+   "obrasGrandes": 3,
+   "resueltos": 63,
+   "vencidos": 0,
+   "promesasCumplidas": 1,
+   "promesasRotas": 2,
+   "escandalos": 0,
+   "insignias": []
+  }
+ },
+ "calles": {
+  "total": 5919,
+  "pctBueno": 15.762797769893563,
+  "pctRegular": 36.120966379455986,
+  "pctMalo": 48.11623585065045,
+  "malas": 2848,
+  "near": 263,
+  "av": 1056,
+  "in39": 5846,
+  "zones": [
+   {
+    "z": "Ituzaingó Norte",
+    "total": 3845,
+    "malas": 1964,
+    "regulares": 1337,
+    "pctMalas": 51.07932379713914,
+    "cast": -4.329518855656697,
+    "bonus": 6.331601367107824,
+    "ap": 69.77263303654385,
+    "luz": {
+     "total": 4315,
+     "encendidas": 3675,
+     "quemadas": 158,
+     "oscuras": 482
+    }
+   },
+   {
+    "z": "Ituzaingó Sur",
+    "total": 837,
+    "malas": 284,
+    "regulares": 319,
+    "pctMalas": 33.930704898446834,
+    "cast": -2.27168458781362,
+    "bonus": 4.089112437594675,
+    "ap": 68.0121080241843,
+    "luz": {
+     "total": 876,
+     "encendidas": 836,
+     "quemadas": 10,
+     "oscuras": 30
+    }
+   },
+   {
+    "z": "Villa Gobernador Udaondo",
+    "total": 1237,
+    "malas": 600,
+    "regulares": 482,
+    "pctMalas": 48.504446240905416,
+    "cast": -4.02053354890865,
+    "bonus": 4.089112437594675,
+    "ap": 66.80868050170034,
+    "luz": {
+     "total": 2536,
+     "encendidas": 1322,
+     "quemadas": 97,
+     "oscuras": 1117
+    }
+   }
+  ]
+ },
+ "luz": {
+  "total": 7727,
+  "encendidas": 5833,
+  "quemadas": 265,
+  "oscuras": 1629,
+  "oscT": 1581
+ },
+ "bas": {
+  "activos": [
+   {
+    "evento": "ev106",
+    "x": 229,
+    "y": 106,
+    "zone": "0641001003",
+    "tiles": [
+     51363,
+     51364,
+     51850,
+     51851
+    ],
+    "desde": 348
+   }
+  ],
+  "rebrotes": []
+ },
+ "pend": [
+  "basural-baldio",
+  "oposicion-denuncia"
+ ],
+ "rut": [
+  "basural-baldio:limpiar",
+  "robos-barrio:camaras",
+  "comedor-fondos:subsidio",
+  "edificio-pisos-de-mas:contribucion",
+  "medio-ataca:desmentir"
+ ],
+ "am": {
+  "superada": {
+   "aprobacion": 4,
+   "control": 3,
+   "votos": 3
+  },
+  "media": {
+   "aprobacion": -3,
+   "control": 0,
+   "votos": -1
+  },
+  "desastre": {
+   "aprobacion": -6,
+   "control": -3,
+   "votos": -5
+  }
+ },
+ "umb": {
+  "superada": 40,
+  "desastre": 70
+ },
+ "y2": {
+  "anio": 2,
+  "nombre": "Obras grandes",
+  "descripcion": "El año de las obras grandes: centros de salud, desagües, polideportivos, y gestionar cloacas, agua corriente y escuelas.",
+  "trimestres": [
+   {
+    "nombre": "Proyectar",
+    "descripcion": "Lanzá al menos {{obj.vars.obrasLanzadasTrimestre}} obras en el trimestre.",
+    "objetivo": [
+     {
+      "path": "vars.obrasLanzadasTrimestre",
+      "op": ">=",
+      "value": 2
+     }
+    ],
+    "aporte": {
+     "de": "provincia",
+     "monto": 600000000
+    },
+    "castigo": [
+     {
+      "kind": "politicalControl",
+      "delta": -2
+     }
+    ]
+   },
+   {
+    "nombre": "La primera grande",
+    "descripcion": "Lanzá al menos {{obj.vars.obrasGrandesAnio}} obra grande en el año.",
+    "objetivo": [
+     {
+      "path": "vars.obrasGrandesAnio",
+      "op": ">=",
+      "value": 1
+     }
+    ],
+    "aporte": {
+     "de": "nacion",
+     "monto": 700000000
+    },
+    "castigo": [
+     {
+      "kind": "politicalControl",
+      "delta": -2
+     }
+    ]
+   },
+   {
+    "nombre": "Inaugurar",
+    "descripcion": "Terminá al menos {{obj.vars.obrasTerminadasTrimestre}} obras en el trimestre.",
+    "objetivo": [
+     {
+      "path": "vars.obrasTerminadasTrimestre",
+      "op": ">=",
+      "value": 2
+     }
+    ],
+    "aporte": {
+     "de": "provincia",
+     "monto": 700000000
+    },
+    "castigo": [
+     {
+      "kind": "approval",
+      "delta": -2
+     }
+    ]
+   },
+   {
+    "nombre": "Plan de obras",
+    "descripcion": "Cerrá el año con al menos {{obj.vars.obrasGrandesAnio}} obras grandes lanzadas y la caja en verde.",
+    "objetivo": [
+     {
+      "path": "vars.obrasGrandesAnio",
+      "op": ">=",
+      "value": 2
+     },
+     {
+      "path": "vars.balance",
+      "op": ">=",
+      "value": 0
+     }
+    ],
+    "aporte": {
+     "de": "nacion",
+     "monto": 900000000
+    },
+    "castigo": [
+     {
+      "kind": "approval",
+      "delta": -3
+     }
+    ],
+    "premio": [
+     {
+      "kind": "approval",
+      "delta": 3
+     }
+    ]
+   }
+  ]
+ },
+ "leg": {
+  "_nota": "Elección de medio término. Dato real: en la provincia de Buenos Aires, en Santa Fe y en la Ciudad de Buenos Aires los concejales (legisladores en CABA) duran 4 años y el cuerpo se renueva por mitades cada 2. Juego: se vota con la misma encuesta que la elección de intendente y las bancas en juego se reparten en proporción a ese voto (sin D'Hondt ni listas).",
+  "mes": 24
+ },
+ "ele": {
+  "pesos": {
+   "aprobacion": 0.5,
+   "control": 0.3,
+   "presupuesto": 0.2
+  },
+  "presupuesto": {
+   "mesesDeIngresoParaSano": 2
+  },
+  "porPuntoIndice": 0.9,
+  "porPuntoFuerzaOposicion": 0.2,
+  "categorias": [
+   {
+    "desde": 15,
+    "nombre": "Paliza",
+    "texto": "Ganaste por paliza. Todo el partido habla de vos."
+   },
+   {
+    "desde": 6,
+    "nombre": "Triunfo cómodo",
+    "texto": "Ganaste cómodo. Cuatro años más."
+   },
+   {
+    "desde": 0,
+    "nombre": "Ajustado",
+    "texto": "Ganaste voto a voto, con el escrutinio hasta la madrugada."
+   },
+   {
+    "desde": -100,
+    "nombre": "Derrota",
+    "texto": "Perdiste la elección. La oposición asume el gobierno."
+   }
+  ]
+ },
+ "gremio": {
+  "bronca": 0,
+  "asamblea": false,
+  "paro": false
+ },
+ "fu": []
+}

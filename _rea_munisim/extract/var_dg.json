@@ -1,0 +1,425 @@
+[
+  {
+    "id": 0,
+    "genero": null,
+    "piel": "#f1c7a3",
+    "pelo": "corto",
+    "colorPelo": "#3b2a20",
+    "ropa": "#2f5d9b",
+    "fondo": "#4fb3ff",
+    "accesorio": null
+  },
+  {
+    "id": 1,
+    "genero": "f",
+    "piel": "#e0a67c",
+    "pelo": "largo",
+    "colorPelo": "#1d1612",
+    "ropa": "#9b2f4c",
+    "fondo": "#f2c14e",
+    "accesorio": null
+  },
+  {
+    "id": 2,
+    "genero": null,
+    "piel": "#c98c63",
+    "pelo": "rulos",
+    "colorPelo": "#2a1c14",
+    "ropa": "#2f8b5d",
+    "fondo": "#ff7a6b",
+    "accesorio": "anteojos",
+    "oculto": true
+  },
+  {
+    "id": 3,
+    "genero": "m",
+    "piel": "#f5d2b5",
+    "pelo": "pelado",
+    "colorPelo": "#8a8a8a",
+    "ropa": "#3a3a4a",
+    "fondo": "#5fd38d",
+    "accesorio": "barba"
+  },
+  {
+    "id": 4,
+    "genero": "f",
+    "piel": "#a8714c",
+    "pelo": "rodete",
+    "colorPelo": "#20160f",
+    "ropa": "#d9822b",
+    "fondo": "#b38bff",
+    "accesorio": null,
+    "oculto": true
+  },
+  {
+    "id": 5,
+    "genero": null,
+    "piel": "#f1c7a3",
+    "pelo": "flequillo",
+    "colorPelo": "#c48a3f",
+    "ropa": "#5a4bb0",
+    "fondo": "#4fd1c5",
+    "accesorio": "anteojos",
+    "oculto": true
+  },
+  {
+    "id": 6,
+    "genero": "m",
+    "piel": "#d9a07a",
+    "pelo": "corto",
+    "colorPelo": "#6b4a2f",
+    "ropa": "#1f6f78",
+    "fondo": "#f2c14e",
+    "accesorio": "bigote",
+    "oculto": true
+  },
+  {
+    "id": 7,
+    "genero": null,
+    "piel": "#8e5a3b",
+    "pelo": "rulos",
+    "colorPelo": "#0f0b08",
+    "ropa": "#b0392f",
+    "fondo": "#4fb3ff",
+    "accesorio": null,
+    "oculto": true
+  },
+  {
+    "id": 8,
+    "genero": "f",
+    "piel": "#f5d2b5",
+    "pelo": "largo",
+    "colorPelo": "#d9b25a",
+    "ropa": "#2f9b8a",
+    "fondo": "#ff7a6b",
+    "accesorio": null
+  },
+  {
+    "id": 9,
+    "genero": null,
+    "piel": "#c98c63",
+    "pelo": "corto",
+    "colorPelo": "#bdbdbd",
+    "ropa": "#4a4a5a",
+    "fondo": "#5fd38d",
+    "accesorio": "anteojos",
+    "oculto": true
+  },
+  {
+    "id": 10,
+    "genero": "f",
+    "piel": "#e0a67c",
+    "pelo": "rodete",
+    "colorPelo": "#8a3b1d",
+    "ropa": "#3b6ec4",
+    "fondo": "#b38bff",
+    "accesorio": "anteojos",
+    "oculto": true
+  },
+  {
+    "id": 11,
+    "genero": "m",
+    "piel": "#a8714c",
+    "pelo": "pelado",
+    "colorPelo": "#1d1612",
+    "ropa": "#7a5c2f",
+    "fondo": "#4fd1c5",
+    "accesorio": "barba",
+    "oculto": true
+  },
+  {
+    "id": 12,
+    "genero": "f",
+    "piel": "#f1c7a3",
+    "pelo": "melena",
+    "colorPelo": "#2a1c14",
+    "ropa": "#c4423b",
+    "fondo": "#4fd1c5",
+    "accesorio": "aros"
+  },
+  {
+    "id": 13,
+    "genero": "f",
+    "piel": "#c98c63",
+    "pelo": "cola",
+    "colorPelo": "#0f0b08",
+    "ropa": "#2f6fb0",
+    "fondo": "#f2c14e",
+    "accesorio": null,
+    "oculto": true
+  },
+  {
+    "id": 14,
+    "genero": "f",
+    "piel": "#f5d2b5",
+    "pelo": "melena",
+    "colorPelo": "#bdbdbd",
+    "ropa": "#5a4bb0",
+    "fondo": "#ff7a6b",
+    "accesorio": "anteojos",
+    "oculto": true
+  },
+  {
+    "id": 15,
+    "genero": "f",
+    "piel": "#c98c63",
+    "pelo": "rulos",
+    "colorPelo": "#5a2e1a",
+    "ropa": "#d9822b",
+    "fondo": "#4fb3ff",
+    "accesorio": "aros",
+    "oculto": true
+  },
+  {
+    "id": 16,
+    "genero": "f",
+    "piel": "#a8714c",
+    "pelo": "largo",
+    "colorPelo": "#3b2a20",
+    "ropa": "#2f8b5d",
+    "fondo": "#b38bff",
+    "accesorio": null,
+    "oculto": true
+  },
+  {
+    "id": 17,
+    "genero": "f",
+    "piel": "#e0a67c",
+    "pelo": "cola",
+    "colorPelo": "#c48a3f",
+    "ropa": "#9b2f4c",
+    "fondo": "#5fd38d",
+    "accesorio": null,
+    "oculto": true
+  },
+  {
+    "id": 18,
+    "genero": "m",
+    "piel": "#f1c7a3",
+    "pelo": "raya",
+    "colorPelo": "#20160f",
+    "ropa": "#1f3f6f",
+    "fondo": "#ff7a6b",
+    "accesorio": null,
+    "oculto": true
+  },
+  {
+    "id": 19,
+    "genero": "m",
+    "piel": "#a8714c",
+    "pelo": "rapado",
+    "colorPelo": "#0f0b08",
+    "ropa": "#3a7a3a",
+    "fondo": "#f2c14e",
+    "accesorio": "barbita"
+  },
+  {
+    "id": 20,
+    "genero": "m",
+    "piel": "#f5d2b5",
+    "pelo": "raya",
+    "colorPelo": "#d0d0d0",
+    "ropa": "#4a4a5a",
+    "fondo": "#4fb3ff",
+    "accesorio": "anteojos",
+    "oculto": true
+  },
+  {
+    "id": 21,
+    "genero": "m",
+    "piel": "#c98c63",
+    "pelo": "rapado",
+    "colorPelo": "#2a1c14",
+    "ropa": "#b0392f",
+    "fondo": "#4fd1c5",
+    "accesorio": null,
+    "oculto": true
+  },
+  {
+    "id": 22,
+    "genero": "m",
+    "piel": "#e0a67c",
+    "pelo": "corto",
+    "colorPelo": "#8a3b1d",
+    "ropa": "#2f9b8a",
+    "fondo": "#b38bff",
+    "accesorio": "barba",
+    "oculto": true
+  },
+  {
+    "id": 23,
+    "genero": "m",
+    "piel": "#a8714c",
+    "pelo": "raya",
+    "colorPelo": "#3b2a20",
+    "ropa": "#7a5c2f",
+    "fondo": "#5fd38d",
+    "accesorio": "bigote",
+    "oculto": true
+  },
+  {
+    "id": 24,
+    "genero": "m",
+    "piel": "#e0a67c",
+    "pelo": "pelado",
+    "colorPelo": "#3b2a20",
+    "ropa": "#5a4bb0",
+    "fondo": "#f2c14e",
+    "accesorio": "bigote",
+    "extras": [
+      "picaro",
+      "cadena"
+    ],
+    "oculto": true
+  },
+  {
+    "id": 25,
+    "genero": "f",
+    "piel": "#f1c7a3",
+    "pelo": "batido",
+    "colorPelo": "#c48a3f",
+    "ropa": "#9b2f4c",
+    "fondo": "#b38bff",
+    "accesorio": null,
+    "extras": [
+      "labios",
+      "picaro"
+    ]
+  },
+  {
+    "id": 26,
+    "genero": "f",
+    "piel": "#c98c63",
+    "pelo": "cola",
+    "colorPelo": "#1d1612",
+    "ropa": "#d9822b",
+    "fondo": "#4fd1c5",
+    "accesorio": null,
+    "extras": [
+      "argollas"
+    ]
+  },
+  {
+    "id": 27,
+    "genero": "m",
+    "piel": "#f0d2b0",
+    "pelo": "raya",
+    "colorPelo": "#0f0b08",
+    "ropa": "#2f9b8a",
+    "fondo": "#f2c14e",
+    "accesorio": "anteojos",
+    "extras": [
+      "rasgado"
+    ]
+  },
+  {
+    "id": 28,
+    "genero": "m",
+    "piel": "#efc09b",
+    "pelo": "corto",
+    "colorPelo": "#6d625b",
+    "ropa": "#27324f",
+    "fondo": "#f5c84c",
+    "accesorio": null,
+    "dibujo": "canosoBarba",
+    "soloJugador": true
+  },
+  {
+    "id": 29,
+    "genero": "m",
+    "piel": "#e3aa80",
+    "pelo": "rulos",
+    "colorPelo": "#2a1d18",
+    "ropa": "#1f2430",
+    "fondo": "#5aa9f5",
+    "accesorio": null,
+    "dibujo": "rulosCorbata",
+    "soloJugador": true
+  },
+  {
+    "id": 30,
+    "genero": "m",
+    "piel": "#f0bf9d",
+    "pelo": "pelado",
+    "colorPelo": "#8b8580",
+    "ropa": "#9cc4ea",
+    "fondo": "#5fd08f",
+    "accesorio": null,
+    "dibujo": "peladoSonriente",
+    "soloJugador": true
+  },
+  {
+    "id": 31,
+    "genero": "f",
+    "piel": "#f1c6a6",
+    "pelo": "melena",
+    "colorPelo": "#d9ac5e",
+    "ropa": "#c9332f",
+    "fondo": "#b184f5",
+    "accesorio": null,
+    "dibujo": "rubiaRojo",
+    "soloJugador": true
+  },
+  {
+    "id": 32,
+    "genero": "m",
+    "piel": "#ecba98",
+    "pelo": "corto",
+    "colorPelo": "#2b2523",
+    "ropa": "#a3a6a4",
+    "fondo": "#8fb8de",
+    "accesorio": null,
+    "dibujo": "barbaRemera",
+    "soloJugador": true,
+    "posicion": -1
+  },
+  {
+    "id": 33,
+    "genero": "f",
+    "piel": "#f2c7aa",
+    "pelo": "largo",
+    "colorPelo": "#3b2420",
+    "ropa": "#e58fb2",
+    "fondo": "#7fb6f0",
+    "accesorio": null,
+    "dibujo": "morochaPerlas",
+    "posicion": 4
+  },
+  {
+    "id": 34,
+    "genero": "m",
+    "piel": "#e7b08e",
+    "pelo": "corto",
+    "colorPelo": "#2c2522",
+    "ropa": "#253148",
+    "fondo": "#8fb8de",
+    "accesorio": null,
+    "dibujo": "serioTraje",
+    "posicion": 14
+  },
+  {
+    "id": 35,
+    "genero": "m",
+    "piel": "#eab996",
+    "pelo": "pelado",
+    "colorPelo": "#9a9590",
+    "ropa": "#1e1f23",
+    "fondo": "#f5c84c",
+    "accesorio": "anteojos",
+    "dibujo": "peladoAnteojos",
+    "posicion": 20
+  },
+  {
+    "id": 36,
+    "genero": "m",
+    "piel": "#ecb995",
+    "pelo": "corto",
+    "colorPelo": "#443c3a",
+    "ropa": "#f1f0ec",
+    "fondo": "#cfdbe8",
+    "accesorio": null,
+    "dibujo": "canosoAnteojosCabeza",
+    "soloJugador": true,
+    "posicion": 24
+  }
+]

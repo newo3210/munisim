@@ -1,0 +1,152 @@
+{
+  "inspectores": {
+    "base": 2,
+    "porHabitantes": 120000,
+    "maximo": 6
+  },
+  "inspectoresDelegado": {
+    "base": 1,
+    "porHabitantes": 120000,
+    "maximo": 2
+  },
+  "radio": 12,
+  "saturacion": {
+    "ventanaDias": 120,
+    "factor": 0.5,
+    "distancia": 1.5
+  },
+  "rindeMaximo": 1.3,
+  "escandalo": {
+    "chance": 0.08,
+    "aprobacion": -3,
+    "texto": "Un video muestra a un inspector pidiendo coima en el operativo. Se viralizó."
+  },
+  "tipos": [
+    {
+      "id": "transito",
+      "animacion": "transito",
+      "icono": "🚦",
+      "nombre": "Tránsito",
+      "descripcion": "Alcoholemia, papeles y motos sin casco",
+      "mide": "avenida",
+      "referencia": 9,
+      "minimo": 5,
+      "dias": 7,
+      "inspectores": 1,
+      "recaudacion": {
+        "indexed": 60000000
+      },
+      "cuotas": 3,
+      "actas": 300,
+      "aprobacionZona": -6,
+      "aprobacionDistrito": -1.5,
+      "requiere": "Ahí no: el control de tránsito va en una avenida o calle con movimiento.",
+      "efecto": "Menos motos sin casco y menos choques en la zona, por un tiempo."
+    },
+    {
+      "id": "grua",
+      "animacion": "acarreo",
+      "icono": "🚗",
+      "nombre": "Grúa y acarreo",
+      "descripcion": "Autos mal estacionados al corralón",
+      "mide": "avenida",
+      "referencia": 9,
+      "minimo": 5,
+      "dias": 5,
+      "inspectores": 1,
+      "recaudacion": {
+        "indexed": 45000000
+      },
+      "cuotas": 2,
+      "actas": 140,
+      "aprobacionZona": -8,
+      "aprobacionDistrito": -2,
+      "requiere": "Ahí no: la grúa trabaja en avenidas y calles con movimiento.",
+      "efecto": "La avenida quedó despejada y el tránsito circula mejor."
+    },
+    {
+      "id": "comercios",
+      "animacion": "clausura",
+      "icono": "🏪",
+      "nombre": "Comercios",
+      "descripcion": "Habilitaciones y Seguridad e Higiene",
+      "mide": "comercios",
+      "referencia": 40,
+      "minimo": 6,
+      "dias": 14,
+      "inspectores": 2,
+      "recaudacion": {
+        "indexed": 30000000
+      },
+      "cuotas": 6,
+      "actas": 60,
+      "aprobacionZona": -5,
+      "aprobacionDistrito": -1.5,
+      "requiere": "Ahí no: hay muy pocos comercios cerca.",
+      "efecto": "Algunos comercios se regularizan y otros bajan la persiana."
+    },
+    {
+      "id": "bromatologia",
+      "animacion": "inspeccion",
+      "icono": "🍖",
+      "nombre": "Bromatología",
+      "descripcion": "Comercios de comida",
+      "mide": "comercios",
+      "referencia": 40,
+      "minimo": 6,
+      "dias": 7,
+      "inspectores": 1,
+      "recaudacion": {
+        "indexed": 10000000
+      },
+      "cuotas": 3,
+      "actas": 35,
+      "aprobacionZona": -2,
+      "aprobacionDistrito": -0.5,
+      "requiere": "Ahí no: hay muy pocos comercios cerca.",
+      "efecto": "Mercadería vencida decomisada."
+    },
+    {
+      "id": "obras",
+      "animacion": "inspeccion",
+      "icono": "🏗️",
+      "nombre": "Obras sin permiso",
+      "descripcion": "Construcciones sin planos aprobados",
+      "mide": "casas",
+      "referencia": 250,
+      "minimo": 40,
+      "dias": 21,
+      "inspectores": 2,
+      "recaudacion": {
+        "indexed": 70000000
+      },
+      "cuotas": 6,
+      "actas": 45,
+      "aprobacionZona": -5,
+      "aprobacionDistrito": -1.5,
+      "requiere": "Ahí no: hay muy pocas casas cerca.",
+      "efecto": "Varios vecinos tienen que presentar planos y pagar los derechos de construcción."
+    },
+    {
+      "id": "baldios",
+      "animacion": "inspeccion",
+      "icono": "🌿",
+      "nombre": "Baldíos abandonados",
+      "descripcion": "Intimar a los dueños a limpiar",
+      "mide": "baldios",
+      "referencia": 6,
+      "minimo": 1,
+      "dias": 10,
+      "inspectores": 2,
+      "recaudacion": {
+        "indexed": 20000000
+      },
+      "cuotas": 3,
+      "actas": 15,
+      "aprobacionZona": -2,
+      "aprobacionDistrito": -0.5,
+      "requiere": "Ahí no: no hay terrenos baldíos cerca.",
+      "efecto": "Los dueños quedaron intimados a limpiar y cercar."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "obras",
+    "nombre": "Obras y Servicios",
+    "asignacionInicial": 3040000000,
+    "sensibilidad": 1
+  },
+  {
+    "id": "hacienda",
+    "nombre": "Hacienda",
+    "asignacionInicial": 855000000,
+    "sensibilidad": 0.3
+  },
+  {
+    "id": "seguridad",
+    "nombre": "Seguridad",
+    "asignacionInicial": 1330000000,
+    "sensibilidad": 1
+  },
+  {
+    "id": "desarrolloSocial",
+    "nombre": "Desarrollo Social",
+    "asignacionInicial": 1425000000,
+    "sensibilidad": 1.2
+  },
+  {
+    "id": "saludEducacion",
+    "nombre": "Salud y Educación",
+    "asignacionInicial": 2280000000,
+    "sensibilidad": 1.3
+  }
+]

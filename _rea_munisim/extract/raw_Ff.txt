@@ -1,0 +1,1 @@
+{_nota:Of,inicial:Bf,etapas:Vf,limite:Nf,umbrales:_f,resultados:Gf,amenazas:Hf}

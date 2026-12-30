@@ -1,0 +1,903 @@
+{
+  "maxEnCurso": 4,
+  "insigniaDesdeDias": 180,
+  "_rubros": "Cómo se agrupan las obras en «Lanzar obra», en este orden. Cada tipo dice su rubro.",
+  "rubros": [
+    {
+      "id": "salud",
+      "nombre": "Salud",
+      "icono": "🏥"
+    },
+    {
+      "id": "educacion",
+      "nombre": "Educación",
+      "icono": "🏫"
+    },
+    {
+      "id": "calles",
+      "nombre": "Calles",
+      "icono": "🛣️"
+    },
+    {
+      "id": "agua",
+      "nombre": "Agua y desagües",
+      "icono": "💧"
+    },
+    {
+      "id": "plazas",
+      "nombre": "Plazas y deporte",
+      "icono": "🌳"
+    },
+    {
+      "id": "vivienda",
+      "nombre": "Vivienda",
+      "icono": "🏠"
+    },
+    {
+      "id": "seguridad",
+      "nombre": "Seguridad",
+      "icono": "🚓"
+    },
+    {
+      "id": "gestiones",
+      "nombre": "Pedir a Provincia y Nación",
+      "icono": "🤝"
+    },
+    {
+      "id": "ambiente",
+      "nombre": "Ambiente",
+      "icono": "♻️"
+    },
+    {
+      "id": "produccion",
+      "nombre": "Producción",
+      "icono": "🏭"
+    },
+    {
+      "id": "grandes",
+      "nombre": "Grandes proyectos",
+      "icono": "🏗️"
+    }
+  ],
+  "tipos": [
+    {
+      "id": "asfalto",
+      "rubro": "calles",
+      "cuadras": {
+        "costo": 87500000,
+        "dias": 4,
+        "diasBase": 5,
+        "max": 20,
+        "referencia": 10,
+        "trazo": "asfalto",
+        "soloTierra": true
+      },
+      "nombre": "Asfalto",
+      "icono": "🛣️",
+      "secretaria": "obras",
+      "costo": 245000000,
+      "dias": 45,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 3,
+      "descripcion": "Pavimentar calles de tierra: elegís las cuadras en el mapa."
+    },
+    {
+      "id": "bacheo",
+      "rubro": "calles",
+      "cuadras": {
+        "costo": 15800000,
+        "dias": 0.8,
+        "diasBase": 2,
+        "max": 30,
+        "referencia": 15,
+        "trazo": "bacheo",
+        "soloGastadas": true,
+        "masivo": {
+          "min": 10,
+          "max": 200,
+          "paso": 10,
+          "inicial": 60
+        }
+      },
+      "nombre": "Bacheo",
+      "icono": "🕳️",
+      "secretaria": "obras",
+      "costo": 158000000,
+      "dias": 12,
+      "aprobacionAlTerminar": 1,
+      "aprobacionPermanente": 0,
+      "descripcion": "Tapar baches y fisuras: rápido y barato, pero el parche dura poco."
+    },
+    {
+      "id": "repavimentacion",
+      "rubro": "calles",
+      "cuadras": {
+        "costo": 110000000,
+        "dias": 6,
+        "diasBase": 8,
+        "max": 10,
+        "referencia": 5,
+        "trazo": "repavimento",
+        "soloGastadas": true
+      },
+      "nombre": "Repavimentación",
+      "icono": "🚧",
+      "secretaria": "obras",
+      "costo": 550000000,
+      "dias": 38,
+      "aprobacionAlTerminar": 2,
+      "aprobacionPermanente": 1,
+      "descripcion": "Calzada nueva de punta a punta: cara y lenta, pero queda como nueva."
+    },
+    {
+      "id": "plaza",
+      "rubro": "plazas",
+      "lugar": {
+        "w": 4,
+        "h": 4,
+        "resultado": "plaza"
+      },
+      "nombre": "Plaza",
+      "icono": "🌳",
+      "secretaria": "obras",
+      "costo": 85000000,
+      "dias": 25,
+      "mantenimiento": 2500000,
+      "aprobacionAlTerminar": 2,
+      "aprobacionPermanente": 2,
+      "descripcion": "Juegos, bancos, árboles y luces."
+    },
+    {
+      "id": "cloacas",
+      "rubro": "agua",
+      "nombre": "Cloacas",
+      "icono": "🚰",
+      "secretaria": "obras",
+      "costo": 455000000,
+      "dias": 80,
+      "mantenimiento": 4500000,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 5,
+      "descripcion": "Red cloacal: cara y lenta, pero cambia el barrio.",
+      "gestion": {
+        "ante": "Agua y Saneamientos del Plata",
+        "porDistrito": {
+          "general-pueyrredon": null,
+          "rosario": "Agua y Saneamientos del Litoral"
+        },
+        "contraparte": 0.3,
+        "dias": 60
+      },
+      "grande": true,
+      "dificultadConcejo": 0
+    },
+    {
+      "id": "led-distrito",
+      "rubro": "calles",
+      "soloDecision": true,
+      "nombre": "Recambio a LED en todo el distrito",
+      "icono": "💡",
+      "secretaria": "obras",
+      "costo": 0,
+      "dias": 90,
+      "cuadras": {
+        "costo": 7500000,
+        "dias": 0,
+        "diasBase": 90,
+        "max": 100000,
+        "referencia": 10,
+        "trazo": "led"
+      },
+      "aprobacionAlTerminar": 2,
+      "aprobacionPermanente": 1,
+      "alTerminar": [
+        {
+          "kind": "allocation",
+          "secretaria": "obras",
+          "percent": -2
+        },
+        {
+          "kind": "prevenir",
+          "eventos": [
+            "luminarias-apagadas",
+            "robos-barrio"
+          ],
+          "dias": 365,
+          "factor": 0.6
+        }
+      ],
+      "descripcion": "LED en todas las cuadras con luces quemadas del distrito: las calles se van prendiendo a medida que avanza."
+    },
+    {
+      "id": "alumbrado",
+      "rubro": "calles",
+      "cuadras": {
+        "costo": 7500000,
+        "dias": 1.2,
+        "diasBase": 3,
+        "max": 30,
+        "referencia": 10,
+        "trazo": "led",
+        "soloLuz": "quemada",
+        "inmediata": true
+      },
+      "nombre": "Recambio a LED",
+      "icono": "💡",
+      "secretaria": "obras",
+      "costo": 75000000,
+      "dias": 15,
+      "aprobacionAlTerminar": 2,
+      "aprobacionPermanente": 1,
+      "descripcion": "Luminarias LED en los postes que tienen las luces quemadas: barato y duran mucho más. De noche elegís las cuadras."
+    },
+    {
+      "id": "postes",
+      "rubro": "calles",
+      "cuadras": {
+        "costo": 19000000,
+        "dias": 2.5,
+        "diasBase": 5,
+        "max": 30,
+        "referencia": 10,
+        "trazo": "alumbrado",
+        "soloLuz": "oscura",
+        "inmediata": true
+      },
+      "nombre": "Postes de luz nuevos",
+      "icono": "🏮",
+      "secretaria": "obras",
+      "costo": 190000000,
+      "dias": 30,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 2,
+      "descripcion": "Postes y luminarias LED donde no hay alumbrado: más caro, y es donde más se nota en seguridad. De noche elegís las cuadras a oscuras."
+    },
+    {
+      "id": "escuela",
+      "rubro": "educacion",
+      "lugar": {
+        "w": 3,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "school",
+        "pisos": 2
+      },
+      "nombre": "Escuela",
+      "icono": "🏫",
+      "secretaria": "saludEducacion",
+      "costo": 560000000,
+      "dias": 90,
+      "mantenimiento": 11000000,
+      "aprobacionAlTerminar": 5,
+      "aprobacionPermanente": 4,
+      "descripcion": "Un edificio escolar nuevo para la localidad.",
+      "gestion": {
+        "ante": "{{T.laProvincia}}",
+        "porJurisdiccion": {
+          "ciudad": null
+        },
+        "contraparte": 0.25,
+        "dias": 75
+      },
+      "grande": true,
+      "dificultadConcejo": 0
+    },
+    {
+      "id": "caps",
+      "rubro": "salud",
+      "lugar": {
+        "w": 2,
+        "h": 2,
+        "resultado": "edificio",
+        "edificio": "hospital",
+        "pisos": 1
+      },
+      "nombre": "Centro de salud (CAPS)",
+      "icono": "🏥",
+      "secretaria": "saludEducacion",
+      "costo": 380000000,
+      "dias": 70,
+      "mantenimiento": 23000000,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 4,
+      "descripcion": "Atención primaria en el barrio: menos colas en la guardia.",
+      "grande": true,
+      "dificultadConcejo": 0
+    },
+    {
+      "id": "pluviales",
+      "rubro": "agua",
+      "nombre": "Desagües pluviales",
+      "icono": "🌧️",
+      "secretaria": "obras",
+      "costo": 420000000,
+      "dias": 75,
+      "mantenimiento": 4000000,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 4,
+      "descripcion": "Entubar zanjas y agrandar sumideros: que no se inunde con cada tormenta.",
+      "grande": true,
+      "dificultadConcejo": 0
+    },
+    {
+      "id": "agua",
+      "rubro": "agua",
+      "nombre": "Red de agua corriente",
+      "icono": "🚿",
+      "secretaria": "obras",
+      "costo": 400000000,
+      "dias": 70,
+      "mantenimiento": 4000000,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 5,
+      "descripcion": "Agua de red para las casas que todavía dependen del pozo.",
+      "gestion": {
+        "ante": "Agua y Saneamientos del Plata",
+        "porDistrito": {
+          "general-pueyrredon": null,
+          "rosario": "Agua y Saneamientos del Litoral"
+        },
+        "contraparte": 0.3,
+        "dias": 60
+      },
+      "grande": true,
+      "dificultadConcejo": 0,
+      "noEn": [
+        "ciudad"
+      ]
+    },
+    {
+      "id": "polideportivo",
+      "rubro": "plazas",
+      "lugar": {
+        "w": 3,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "civic",
+        "pisos": 2,
+        "patio": "deporte"
+      },
+      "nombre": "Polideportivo",
+      "icono": "🏟️",
+      "secretaria": "desarrolloSocial",
+      "costo": 300000000,
+      "dias": 60,
+      "mantenimiento": 15000000,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 3,
+      "descripcion": "Canchas, pileta y talleres para chicos y jubilados."
+    },
+    {
+      "id": "viviendas",
+      "rubro": "vivienda",
+      "lugar": {
+        "w": 2,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "apartments",
+        "pisos": 4,
+        "bloques": 2
+      },
+      "nombre": "Viviendas sociales",
+      "icono": "🏘️",
+      "secretaria": "desarrolloSocial",
+      "costo": 650000000,
+      "dias": 120,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 3,
+      "capacidad": 96,
+      "aprobacionVilla": 3,
+      "descripcion": "Un monoblock de vivienda popular. Se puede hacer en un terreno libre o en una villa: ahí no se compra nada, las familias de las casas que se demuelen se mudan al edificio nuevo.",
+      "gestion": {
+        "ante": "Nación y {{T.laProvincia}}",
+        "porJurisdiccion": {
+          "ciudad": null
+        },
+        "contraparte": 0.35,
+        "dias": 90
+      },
+      "grande": true,
+      "dificultadConcejo": 0
+    },
+    {
+      "id": "camaras",
+      "rubro": "seguridad",
+      "nombre": "Cámaras en las cuadras",
+      "icono": "📹",
+      "secretaria": "seguridad",
+      "costo": 130000000,
+      "dias": 20,
+      "mantenimiento": 5000000,
+      "aprobacionAlTerminar": 1,
+      "aprobacionPermanente": 1,
+      "descripcion": "Cámaras en las esquinas del barrio: más chico que un centro de monitoreo, se instala en unas semanas."
+    },
+    {
+      "id": "monitoreo",
+      "rubro": "seguridad",
+      "lugar": {
+        "w": 2,
+        "h": 2,
+        "resultado": "edificio",
+        "edificio": "civic",
+        "pisos": 3
+      },
+      "nombre": "Centro de monitoreo y cámaras",
+      "icono": "📹",
+      "secretaria": "seguridad",
+      "costo": 220000000,
+      "dias": 35,
+      "mantenimiento": 13000000,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 2,
+      "descripcion": "Cámaras en las esquinas y una sala que las mira las 24 horas."
+    },
+    {
+      "id": "ciclovia",
+      "rubro": "calles",
+      "cuadras": {
+        "costo": 7000000,
+        "dias": 1.6,
+        "diasBase": 4,
+        "max": 30,
+        "referencia": 10,
+        "trazo": "ciclovia"
+      },
+      "nombre": "Ciclovía",
+      "icono": "🚲",
+      "secretaria": "obras",
+      "costo": 70000000,
+      "dias": 20,
+      "aprobacionAlTerminar": 1,
+      "aprobacionPermanente": 2,
+      "descripcion": "Carril protegido para bicis: elegís las cuadras en el mapa."
+    },
+    {
+      "id": "veredas",
+      "rubro": "calles",
+      "cuadras": {
+        "costo": 6000000,
+        "dias": 1.2,
+        "diasBase": 3,
+        "max": 30,
+        "referencia": 10,
+        "trazo": "veredas"
+      },
+      "nombre": "Veredas y rampas accesibles",
+      "icono": "♿",
+      "secretaria": "obras",
+      "costo": 60000000,
+      "dias": 15,
+      "aprobacionAlTerminar": 2,
+      "aprobacionPermanente": 1,
+      "descripcion": "Veredas parejas y rampas en las esquinas: elegís las cuadras."
+    },
+    {
+      "id": "mejorar-salud",
+      "rubro": "salud",
+      "nombre": "Ampliar un centro de salud",
+      "icono": "🏥",
+      "secretaria": "saludEducacion",
+      "costo": 180000000,
+      "dias": 50,
+      "mantenimiento": 4000000,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 2,
+      "descripcion": "Un piso más con consultorios en una sala, unidad sanitaria o centro de salud público.",
+      "mejora": {
+        "objetivo": "edificio",
+        "tipos": [
+          "hospital"
+        ],
+        "incluye": "unidad sanitaria|unidad de salud|sala de primeros auxilios|primeros auxilios|centro de salud|caps|salita|atenci[oó]n primaria|centro sanitario|hospital municipal",
+        "excluye": "sanatorio|cl[ií]nica|an[aá]lisis|laboratorio|hogar|odonto|privad|geri[aá]tric",
+        "pisos": 1,
+        "elegir": "centros de salud públicos"
+      }
+    },
+    {
+      "id": "mejorar-escuela",
+      "rubro": "educacion",
+      "nombre": "Renovar una escuela",
+      "icono": "🏫",
+      "secretaria": "saludEducacion",
+      "costo": 140000000,
+      "dias": 45,
+      "mantenimiento": 3000000,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 2,
+      "descripcion": "Aulas nuevas y patio arreglado en una escuela pública, con el Fondo Educativo.",
+      "mejora": {
+        "objetivo": "edificio",
+        "tipos": [
+          "school"
+        ],
+        "incluye": "escuela|jard[ií]n|primaria|secundaria|t[eé]cnica|bachillerato|n[°º]",
+        "excluye": "instituto|colegio|privad|universidad",
+        "pisos": 1,
+        "patio": true,
+        "elegir": "escuelas públicas"
+      }
+    },
+    {
+      "id": "mejorar-plaza",
+      "rubro": "plazas",
+      "nombre": "Poner en valor una plaza",
+      "icono": "🌳",
+      "secretaria": "obras",
+      "costo": 50000000,
+      "dias": 20,
+      "mantenimiento": 1500000,
+      "aprobacionAlTerminar": 2,
+      "aprobacionPermanente": 2,
+      "descripcion": "Senderos, fuente, bancos, juegos y luces en una plaza que ya existe.",
+      "mejora": {
+        "objetivo": "plaza",
+        "elegir": "plazas"
+      }
+    },
+    {
+      "id": "hospital-municipal",
+      "rubro": "salud",
+      "insignia": true,
+      "lugar": {
+        "w": 3,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "hospital",
+        "pisos": 4
+      },
+      "nombre": "Hospital municipal",
+      "icono": "🏥",
+      "secretaria": "saludEducacion",
+      "costo": 3200000000,
+      "dias": 420,
+      "mantenimiento": 190000000,
+      "aprobacionAlTerminar": 8,
+      "aprobacionPermanente": 6,
+      "descripcion": "Internación, guardia y especialistas sin viajar a otro distrito. Baja mucho los reclamos de salud.",
+      "grande": true,
+      "dificultadConcejo": -0.05,
+      "alTerminar": [
+        {
+          "kind": "approval",
+          "delta": 3
+        },
+        {
+          "kind": "prevenir",
+          "eventos": [
+            "guardia-colapsada",
+            "salita-sin-remedios",
+            "intoxicacion-local",
+            "dengue"
+          ],
+          "dias": 3650,
+          "factor": 0.5
+        }
+      ]
+    },
+    {
+      "id": "planta-reciclaje",
+      "rubro": "ambiente",
+      "insignia": true,
+      "lugar": {
+        "w": 3,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "industrial",
+        "pisos": 1
+      },
+      "nombre": "Planta de separación y reciclaje",
+      "icono": "♻️",
+      "secretaria": "obras",
+      "costo": 1800000000,
+      "dias": 270,
+      "mantenimiento": -45000000,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 3,
+      "descripcion": "Lo reciclable no se entierra: se paga menos al relleno sanitario y hay menos basurales.",
+      "grande": true,
+      "dificultadConcejo": 0,
+      "alTerminar": [
+        {
+          "kind": "approval",
+          "delta": 2
+        },
+        {
+          "kind": "prevenir",
+          "eventos": [
+            "basura-acumulada",
+            "microbasural",
+            "basural-baldio",
+            "paro-recoleccion"
+          ],
+          "dias": 3650,
+          "factor": 0.5
+        }
+      ]
+    },
+    {
+      "id": "parque-industrial",
+      "rubro": "produccion",
+      "insignia": true,
+      "noEn": [
+        "ciudad"
+      ],
+      "lugar": {
+        "w": 4,
+        "h": 4,
+        "resultado": "edificio",
+        "edificio": "industrial",
+        "pisos": 1
+      },
+      "nombre": "Parque industrial municipal",
+      "icono": "🏭",
+      "secretaria": "obras",
+      "costo": 2400000000,
+      "dias": 360,
+      "mantenimiento": 30000000,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 4,
+      "descripcion": "Lotes con servicios para que se instalen fábricas: empleo en el distrito y más tasas todos los meses.",
+      "grande": true,
+      "dificultadConcejo": -0.1,
+      "alTerminar": [
+        {
+          "kind": "approval",
+          "delta": 2
+        },
+        {
+          "kind": "ingresoFijo",
+          "id": "parque-industrial",
+          "nombre": "Tasas del parque industrial",
+          "monto": {
+            "indexed": 110000000
+          }
+        }
+      ]
+    },
+    {
+      "id": "urbanizacion",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "lugar": {
+        "w": 4,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "apartments",
+        "pisos": 4,
+        "bloques": 2
+      },
+      "nombre": "Urbanizar un barrio",
+      "icono": "🏘️",
+      "secretaria": "desarrolloSocial",
+      "costo": 5000000000,
+      "dias": 300,
+      "mantenimiento": 40000000,
+      "aprobacionAlTerminar": 6,
+      "aprobacionPermanente": 5,
+      "capacidad": 300,
+      "aprobacionVilla": 8,
+      "descripcion": "Viviendas, cloacas, agua y calles para todo un barrio: en una villa (las familias se mudan a las casas nuevas) o en un terreno libre, como barrio nuevo.",
+      "grande": true,
+      "dificultadConcejo": -0.05
+    },
+    {
+      "id": "polo-gastronomico",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "lugar": {
+        "w": 8,
+        "h": 7,
+        "resultado": "edificio",
+        "edificio": "commercial",
+        "pisos": 4
+      },
+      "nombre": "Polo gastronómico",
+      "icono": "🍽️",
+      "secretaria": "obras",
+      "costo": 2500000000,
+      "dias": 240,
+      "mantenimiento": 10000000,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 3,
+      "descripcion": "Un predio con restaurantes, un galpón reciclado con patio de comidas, food trucks y mesas afuera bajo guirnaldas de luces: trae gente de otros distritos y más tasas.",
+      "grande": true,
+      "dificultadConcejo": 0,
+      "alTerminar": [
+        {
+          "kind": "ingresoFijo",
+          "id": "polo-gastronomico",
+          "nombre": "Tasas del polo gastronómico",
+          "monto": {
+            "indexed": 45000000
+          }
+        }
+      ]
+    },
+    {
+      "id": "centro-universitario",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "lugar": {
+        "w": 4,
+        "h": 4,
+        "resultado": "edificio",
+        "edificio": "school",
+        "pisos": 5
+      },
+      "nombre": "Centro universitario municipal",
+      "icono": "🎓",
+      "secretaria": "saludEducacion",
+      "costo": 4000000000,
+      "dias": 330,
+      "mantenimiento": 60000000,
+      "aprobacionAlTerminar": 7,
+      "aprobacionPermanente": 5,
+      "descripcion": "Edificio propio con carreras de universidades nacionales en convenio, para que los chicos no tengan que viajar.",
+      "grande": true,
+      "dificultadConcejo": -0.05
+    },
+    {
+      "id": "polo-tecnologico",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "lugar": {
+        "w": 3,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "commercial",
+        "pisos": 9
+      },
+      "nombre": "Polo tecnológico",
+      "icono": "💻",
+      "secretaria": "obras",
+      "costo": 2500000000,
+      "dias": 240,
+      "mantenimiento": 15000000,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 3,
+      "descripcion": "Incubadora y oficinas para emprendedores y empresas de software: trabajo calificado en el distrito y más tasas todos los meses.",
+      "grande": true,
+      "dificultadConcejo": -0.05,
+      "alTerminar": [
+        {
+          "kind": "ingresoFijo",
+          "id": "polo-tecnologico",
+          "nombre": "Tasas del polo tecnológico",
+          "monto": {
+            "indexed": 60000000
+          }
+        }
+      ]
+    },
+    {
+      "id": "arbolado",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "cuadras": {
+        "costo": 25000000,
+        "dias": 2,
+        "diasBase": 10,
+        "max": 30,
+        "referencia": 30,
+        "trazo": "arbolado"
+      },
+      "nombre": "Arbolado urbano",
+      "icono": "🌳",
+      "secretaria": "obras",
+      "costo": 750000000,
+      "dias": 60,
+      "mantenimiento": 4000000,
+      "aprobacionAlTerminar": 3,
+      "aprobacionPermanente": 3,
+      "descripcion": "Árboles nuevos en las veredas de las cuadras que elijas: sombra, menos calor y barrios más lindos."
+    },
+    {
+      "id": "mercado-municipal",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "lugar": {
+        "w": 5,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "civic",
+        "pisos": 3
+      },
+      "nombre": "Mercado municipal",
+      "icono": "🧺",
+      "secretaria": "obras",
+      "costo": 2000000000,
+      "dias": 240,
+      "mantenimiento": 12000000,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 3,
+      "descripcion": "Mercado cubierto con puestos de productores locales, verdulería, carnicería y patio de comidas: precios más bajos y un paseo para el barrio.",
+      "grande": true,
+      "dificultadConcejo": 0,
+      "alTerminar": [
+        {
+          "kind": "ingresoFijo",
+          "id": "mercado-municipal",
+          "nombre": "Canon de los puestos del mercado",
+          "monto": {
+            "indexed": 25000000
+          }
+        }
+      ]
+    },
+    {
+      "id": "centro-cultural",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "lugar": {
+        "w": 4,
+        "h": 4,
+        "resultado": "edificio",
+        "edificio": "civic",
+        "pisos": 5
+      },
+      "nombre": "Centro cultural municipal",
+      "icono": "🎭",
+      "secretaria": "saludEducacion",
+      "costo": 2500000000,
+      "dias": 270,
+      "mantenimiento": 35000000,
+      "aprobacionAlTerminar": 5,
+      "aprobacionPermanente": 4,
+      "descripcion": "Sala de teatro, talleres gratuitos, espacio para muestras y ensayos de bandas del distrito.",
+      "grande": true,
+      "dificultadConcejo": -0.05
+    },
+    {
+      "id": "escuela-oficios",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "lugar": {
+        "w": 4,
+        "h": 3,
+        "resultado": "edificio",
+        "edificio": "school",
+        "pisos": 4
+      },
+      "nombre": "Escuela municipal de oficios",
+      "icono": "🛠️",
+      "secretaria": "saludEducacion",
+      "costo": 1500000000,
+      "dias": 210,
+      "mantenimiento": 30000000,
+      "aprobacionAlTerminar": 4,
+      "aprobacionPermanente": 4,
+      "descripcion": "Cursos gratuitos de electricidad, plomería, construcción, gastronomía y programación, con talleres equipados: salida laboral para los vecinos.",
+      "grande": true,
+      "dificultadConcejo": 0
+    },
+    {
+      "id": "complejo-deportivo",
+      "rubro": "grandes",
+      "desdeMandato": 2,
+      "lugar": {
+        "w": 10,
+        "h": 12,
+        "resultado": "edificio",
+        "edificio": "civic",
+        "pisos": 2,
+        "patio": "deporte"
+      },
+      "nombre": "Complejo deportivo municipal",
+      "icono": "🏟️",
+      "secretaria": "desarrolloSocial",
+      "costo": 3500000000,
+      "dias": 300,
+      "mantenimiento": 50000000,
+      "aprobacionAlTerminar": 6,
+      "aprobacionPermanente": 5,
+      "descripcion": "Pista de atletismo, pileta olímpica, estadio chico y canchas de varios deportes en un predio grande.",
+      "grande": true,
+      "dificultadConcejo": -0.05
+    }
+  ],
+  "_mantenimiento": "Gasto mensual (a valores de inicio) que suma a la secretaría cuando la obra termina: personal, insumos y conservación. Montos de juego, no datos reales.",
+  "_grandes": "Grandes proyectos (desdeMandato 2): solo aparecen desde el segundo mandato; son las promesas del mandato (campana.json promesasReelecto). Costos y plazos son valores de juego.",
+  "_insignia": "Obras insignia: una en marcha por vez, fuera del cupo de maxEnCurso, una sola de cada tipo; alTerminar son consecuencias extra. Costos, plazos, mantenimiento (negativo = ahorro neto) e ingresos son valores de juego, no datos reales. insigniaDesdeDias: no se pueden lanzar antes (tiempo del proyecto ejecutivo)."
+}

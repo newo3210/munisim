@@ -1,0 +1,159 @@
+{
+  "entrevistas": {
+    "ok": true,
+    "docName": "tf",
+    "aggName": "jf",
+    "keys": [
+      "_doc",
+      "mesesEntre",
+      "segundosPorPregunta",
+      "factorAprobacion",
+      "topeImagen",
+      "rechazar",
+      "silencio",
+      "chanceOyente",
+      "maxSorpresas",
+      "medios",
+      "reacciones",
+      "oyentes"
+    ],
+    "bytes": 69326
+  },
+  "elenco": {
+    "ok": true,
+    "docName": "Cf",
+    "aggName": "Of",
+    "keys": [
+      "_nota",
+      "personajes",
+      "deltas",
+      "_deriva",
+      "deriva",
+      "efectos",
+      "_dichos",
+      "dichos",
+      "_previo",
+      "previo",
+      "consejos",
+      "_reacciones"
+    ],
+    "bytes": 15314
+  },
+  "amenaza": {
+    "ok": true,
+    "docName": "Bf",
+    "aggName": "Uf",
+    "keys": [
+      "_nota",
+      "inicial",
+      "etapas",
+      "limite",
+      "umbrales",
+      "resultados",
+      "amenazas"
+    ],
+    "bytes": 5502
+  },
+  "catastrofes": {
+    "ok": true,
+    "docName": "Q8",
+    "aggName": "af",
+    "keys": [
+      "_doc",
+      "_fuentes",
+      "probabilidadMensual",
+      "mesesEntre",
+      "dia",
+      "_alivioPluviales",
+      "alivioPluviales",
+      "catastrofes"
+    ],
+    "bytes": 3283
+  },
+  "vecinos": {
+    "ok": true,
+    "docName": "v9",
+    "aggName": "z9",
+    "keys": [
+      "_doc",
+      "cantidad",
+      "aprobacion",
+      "frases"
+    ],
+    "bytes": 2537
+  },
+  "diario": {
+    "ok": true,
+    "docName": "G8",
+    "aggName": "W8",
+    "keys": [
+      "_doc",
+      "medios",
+      "secundarios",
+      "titulares"
+    ],
+    "bytes": 5821
+  },
+  "tutorial": {
+    "ok": true,
+    "docName": "ty",
+    "aggName": "sy",
+    "keys": [
+      "_nota",
+      "recorrido",
+      "consejos"
+    ],
+    "bytes": 5686
+  },
+  "campana": {
+    "ok": true,
+    "docName": "Wf",
+    "aggName": "s9",
+    "keys": [
+      "_nota",
+      "cantidad",
+      "votosPorCumplida",
+      "votosPorRota",
+      "mesesCampana",
+      "avisoMesesAntes",
+      "debate",
+      "promesas",
+      "_promesasReelecto",
+      "multiplicadorRotaReelecto",
+      "promesasReelecto",
+      "_epilogos"
+    ],
+    "bytes": 8040
+  },
+  "delegado": {
+    "ok": true,
+    "docName": "r9",
+    "aggName": "y9",
+    "keys": [
+      "_nota",
+      "cargo",
+      "intendente",
+      "pedidos",
+      "municipio",
+      "evaluacion",
+      "candidatura",
+      "derrotas",
+      "epilogoIntendente",
+      "reunion",
+      "ciudad"
+    ],
+    "bytes": 9877
+  },
+  "nombres": {
+    "ok": true,
+    "docName": "Jg",
+    "aggName": "ey",
+    "keys": [
+      "_nota",
+      "mujeres",
+      "varones",
+      "apellidos"
+    ],
+    "bytes": 1028
+  }
+}

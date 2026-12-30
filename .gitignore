@@ -1,0 +1,18 @@
+# Original game client and raw analysis dump
+_rea_munisim/app/
+_rea_munisim/assets/
+_rea_munisim/jugar/
+_rea_munisim/v083/
+_rea_munisim/v0109/
+_rea_munisim/partidos/
+_rea_munisim/home.html
+_rea_munisim/mudanza.js
+_rea_munisim/evidence-bundle.json
+_rea_munisim/sim/engine.gen.cjs
+
+# One-off helpers tied to local files
+_rea_munisim/find_*.ps1
+_rea_munisim/save_t4.cjs
+_rea_munisim/sim/distbot.cjs
+_rea_munisim/sim/distprobe.cjs
+_rea_munisim/sim/diststrat.cjs

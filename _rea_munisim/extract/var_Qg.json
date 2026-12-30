@@ -1,0 +1,13 @@
+[
+  {
+    "id": "normal",
+    "nombre": "Normal",
+    "descripcion": "La caja, la inflación y los vecinos de siempre.",
+    "_nota": "Único nivel: el balance del juego está pensado para este. Tranquilo y Exigente se sacaron en dic 2026; las partidas guardadas con ellos siguen en Normal.",
+    "resumen": [
+      "Sin ayudas ni castigos extra"
+    ],
+    "severidad": 1,
+    "modificadores": []
+  }
+]

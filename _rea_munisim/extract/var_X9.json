@@ -1,0 +1,252 @@
+[
+  {
+    "id": "presupuesto-participativo",
+    "nombre": "Presupuesto participativo",
+    "descripcion": "Los vecinos votan en qué se gasta una parte del presupuesto de obras.",
+    "dias": 20,
+    "dificultad": 0,
+    "aprobado": [
+      {
+        "kind": "approval",
+        "delta": 3
+      },
+      {
+        "kind": "politicalControl",
+        "delta": -1
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -2
+      }
+    ]
+  },
+  {
+    "id": "endeudamiento",
+    "nombre": "Autorización de endeudamiento",
+    "descripcion": "Pedir un préstamo para obras: entra la plata ahora y se devuelve en 24 cuotas con interés. {{T.ElConcejo}} la mira con desconfianza.",
+    "dias": 25,
+    "dificultad": -0.2,
+    "aprobado": [
+      {
+        "kind": "prestamo",
+        "nombre": "Préstamo para obras",
+        "monto": {
+          "indexed": 2500000000
+        }
+      },
+      {
+        "kind": "politicalControl",
+        "delta": -1
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -4
+      }
+    ]
+  },
+  {
+    "id": "tasa-seguridad",
+    "nombre": "Tasa de seguridad",
+    "descripcion": "Un recargo en la boleta para financiar patrulleros y cámaras.",
+    "dias": 20,
+    "dificultad": -0.1,
+    "aprobado": [
+      {
+        "kind": "tasas",
+        "percent": 8
+      },
+      {
+        "kind": "approval",
+        "delta": -2
+      },
+      {
+        "kind": "allocation",
+        "secretaria": "seguridad",
+        "percent": 10
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -3
+      }
+    ]
+  },
+  {
+    "id": "ordenanza-arbolado",
+    "nombre": "{{T.Ordenanza}} de arbolado urbano",
+    "descripcion": "Plan de plantación y poda. Consensuada, casi no tiene oposición.",
+    "dias": 15,
+    "dificultad": 0.25,
+    "aprobado": [
+      {
+        "kind": "approval",
+        "delta": 1
+      },
+      {
+        "kind": "politicalControl",
+        "delta": 1
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -1
+      }
+    ]
+  },
+  {
+    "id": "fotomultas",
+    "nombre": "Fotomultas y control de tránsito",
+    "descripcion": "Cámaras en las avenidas. Inversión inicial y vecinos enojados.",
+    "dias": 20,
+    "dificultad": -0.05,
+    "unaVez": true,
+    "aprobado": [
+      {
+        "kind": "ingresoFijo",
+        "id": "fotomultas",
+        "nombre": "Fotomultas",
+        "monto": {
+          "indexed": 150000000
+        }
+      },
+      {
+        "kind": "budget",
+        "amount": {
+          "indexed": -300000000
+        },
+        "reason": "Cámaras de fotomultas"
+      },
+      {
+        "kind": "approval",
+        "delta": -2
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -1
+      }
+    ]
+  },
+  {
+    "id": "estacionamiento-medido",
+    "nombre": "Estacionamiento medido en el centro",
+    "descripcion": "Parquímetros y app. Los comerciantes se quejan.",
+    "dias": 20,
+    "dificultad": 0,
+    "unaVez": true,
+    "aprobado": [
+      {
+        "kind": "ingresoFijo",
+        "id": "estacionamiento-medido",
+        "nombre": "Estacionamiento medido",
+        "monto": {
+          "indexed": 100000000
+        }
+      },
+      {
+        "kind": "budget",
+        "amount": {
+          "indexed": -100000000
+        },
+        "reason": "Parquímetros"
+      },
+      {
+        "kind": "approval",
+        "delta": -2
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -1
+      }
+    ]
+  },
+  {
+    "id": "seguridad-higiene",
+    "nombre": "Seguridad e Higiene a comercios grandes",
+    "descripcion": "Actualizar la tasa a supermercados y grandes superficies. Las cámaras empresarias presionan.",
+    "dias": 25,
+    "dificultad": -0.15,
+    "unaVez": true,
+    "aprobado": [
+      {
+        "kind": "ingresoFijo",
+        "id": "seguridad-higiene",
+        "nombre": "Seguridad e Higiene (grandes superficies)",
+        "monto": {
+          "indexed": 250000000
+        }
+      },
+      {
+        "kind": "politicalControl",
+        "delta": -2
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -2
+      }
+    ]
+  },
+  {
+    "id": "publicidad-via-publica",
+    "nombre": "Concesión de publicidad en la vía pública",
+    "descripcion": "Licitar carteles y pantallas en espacios públicos.",
+    "dias": 15,
+    "dificultad": 0.1,
+    "unaVez": true,
+    "aprobado": [
+      {
+        "kind": "ingresoFijo",
+        "id": "publicidad-via-publica",
+        "nombre": "Concesión de publicidad",
+        "monto": {
+          "indexed": 80000000
+        }
+      },
+      {
+        "kind": "approval",
+        "delta": -1
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -1
+      }
+    ]
+  },
+  {
+    "id": "alquiler-predios",
+    "nombre": "Alquiler de predios y espacios municipales",
+    "descripcion": "Ferias, eventos y canchas en terrenos propios.",
+    "dias": 15,
+    "dificultad": 0.15,
+    "unaVez": true,
+    "aprobado": [
+      {
+        "kind": "ingresoFijo",
+        "id": "alquiler-predios",
+        "nombre": "Alquiler de predios",
+        "monto": {
+          "indexed": 60000000
+        }
+      }
+    ],
+    "rechazado": [
+      {
+        "kind": "politicalControl",
+        "delta": -1
+      }
+    ]
+  }
+]

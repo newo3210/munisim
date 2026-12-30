@@ -1,0 +1,14 @@
+const fs = require("fs");
+const s = fs.readFileSync("assets/jugar-Dfv5aqPm.js", "utf8");
+const i = s.indexOf("catastrofes:ef");
+console.log("ef assign", s.indexOf("ef=["));
+const j = s.indexOf("ef=[");
+console.log(s.slice(j, j + 900));
+console.log("\n==== medios G9 ====");
+console.log(s.slice(s.indexOf("G9="), s.indexOf("G9=") + 200));
+console.log("\n==== amenazas inicial Bf ====");
+const k = s.indexOf("Bf=");
+console.log(s.slice(k, k + 250));
+console.log("\n==== google ====");
+const g = s.indexOf("accounts.google.com");
+console.log(s.slice(g - 80, g + 80));

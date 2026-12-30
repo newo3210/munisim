@@ -1,0 +1,10 @@
+{
+  "maxEnTramite": 2,
+  "probabilidad": {
+    "base": 0.5,
+    "porPunto": 0.012,
+    "min": 0.2,
+    "max": 0.85
+  },
+  "devolucion": 0.5
+}

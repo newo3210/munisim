@@ -1,0 +1,407 @@
+[
+  {
+    "anio": 1,
+    "nombre": "Estabilizar {{T.elMunicipio}}",
+    "descripcion": "Ordená la casa: caja en verde, reclamos bajo control y algo que se vea en los barrios.",
+    "trimestres": [
+      {
+        "nombre": "Ordenar la casa",
+        "descripcion": "Terminá el trimestre con la caja en verde y como mucho {{obj.vars.vencidosTrimestre}} reclamos vencidos.",
+        "objetivo": [
+          {
+            "path": "vars.balance",
+            "op": ">=",
+            "value": 0
+          },
+          {
+            "path": "vars.vencidosTrimestre",
+            "op": "<=",
+            "value": 3
+          }
+        ],
+        "aporte": {
+          "de": "provincia",
+          "monto": 500000000
+        },
+        "castigo": [
+          {
+            "kind": "politicalControl",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Que se note",
+        "descripcion": "Llegá al fin del trimestre con al menos {{obj.vars.aprobacion}} % de aprobación.",
+        "objetivo": [
+          {
+            "path": "vars.aprobacion",
+            "op": ">=",
+            "value": 40
+          }
+        ],
+        "aporte": {
+          "de": "nacion",
+          "monto": 500000000
+        },
+        "castigo": [
+          {
+            "kind": "approval",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Primera obra",
+        "descripcion": "Terminá al menos {{obj.vars.obrasTerminadasTrimestre}} obra en el trimestre.",
+        "objetivo": [
+          {
+            "path": "vars.obrasTerminadasTrimestre",
+            "op": ">=",
+            "value": 1
+          }
+        ],
+        "aporte": {
+          "de": "provincia",
+          "monto": 600000000
+        },
+        "castigo": [
+          {
+            "kind": "approval",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Cerrar el año",
+        "descripcion": "Cerrá el año con la caja en verde y al menos {{obj.vars.aprobacion}} % de aprobación.",
+        "objetivo": [
+          {
+            "path": "vars.balance",
+            "op": ">=",
+            "value": 0
+          },
+          {
+            "path": "vars.aprobacion",
+            "op": ">=",
+            "value": 45
+          }
+        ],
+        "aporte": {
+          "de": "nacion",
+          "monto": 800000000
+        },
+        "castigo": [
+          {
+            "kind": "politicalControl",
+            "delta": -3
+          }
+        ],
+        "premio": [
+          {
+            "kind": "politicalControl",
+            "delta": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "anio": 2,
+    "nombre": "Obras grandes",
+    "descripcion": "El año de las obras grandes: centros de salud, desagües, polideportivos, y gestionar cloacas, agua corriente y escuelas.",
+    "trimestres": [
+      {
+        "nombre": "Proyectar",
+        "descripcion": "Lanzá al menos {{obj.vars.obrasLanzadasTrimestre}} obras en el trimestre.",
+        "objetivo": [
+          {
+            "path": "vars.obrasLanzadasTrimestre",
+            "op": ">=",
+            "value": 2
+          }
+        ],
+        "aporte": {
+          "de": "provincia",
+          "monto": 600000000
+        },
+        "castigo": [
+          {
+            "kind": "politicalControl",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "La primera grande",
+        "descripcion": "Lanzá al menos {{obj.vars.obrasGrandesAnio}} obra grande en el año.",
+        "objetivo": [
+          {
+            "path": "vars.obrasGrandesAnio",
+            "op": ">=",
+            "value": 1
+          }
+        ],
+        "aporte": {
+          "de": "nacion",
+          "monto": 700000000
+        },
+        "castigo": [
+          {
+            "kind": "politicalControl",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Inaugurar",
+        "descripcion": "Terminá al menos {{obj.vars.obrasTerminadasTrimestre}} obras en el trimestre.",
+        "objetivo": [
+          {
+            "path": "vars.obrasTerminadasTrimestre",
+            "op": ">=",
+            "value": 2
+          }
+        ],
+        "aporte": {
+          "de": "provincia",
+          "monto": 700000000
+        },
+        "castigo": [
+          {
+            "kind": "approval",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Plan de obras",
+        "descripcion": "Cerrá el año con al menos {{obj.vars.obrasGrandesAnio}} obras grandes lanzadas y la caja en verde.",
+        "objetivo": [
+          {
+            "path": "vars.obrasGrandesAnio",
+            "op": ">=",
+            "value": 2
+          },
+          {
+            "path": "vars.balance",
+            "op": ">=",
+            "value": 0
+          }
+        ],
+        "aporte": {
+          "de": "nacion",
+          "monto": 900000000
+        },
+        "castigo": [
+          {
+            "kind": "approval",
+            "delta": -3
+          }
+        ],
+        "premio": [
+          {
+            "kind": "approval",
+            "delta": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "anio": 3,
+    "nombre": "Sobrevivir la campaña mediática",
+    "descripcion": "La oposición sale con todo a los medios: aguantá la imagen y cuidá la rosca.",
+    "alEmpezar": [
+      {
+        "kind": "oposicion",
+        "fuerza": 15,
+        "estrategia": "mediatica"
+      }
+    ],
+    "trimestres": [
+      {
+        "nombre": "Aguantar",
+        "descripcion": "Que la aprobación no baje de {{obj.vars.aprobacion}} % con la campaña en contra.",
+        "objetivo": [
+          {
+            "path": "vars.aprobacion",
+            "op": ">=",
+            "value": 38
+          }
+        ],
+        "aporte": {
+          "de": "nacion",
+          "monto": 600000000
+        },
+        "castigo": [
+          {
+            "kind": "approval",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Ganar la calle",
+        "descripcion": "Que no haya más de {{obj.vars.referentesOpositores}} referente barrial jugando para la oposición.",
+        "objetivo": [
+          {
+            "path": "vars.referentesOpositores",
+            "op": "<=",
+            "value": 1
+          }
+        ],
+        "aporte": {
+          "de": "provincia",
+          "monto": 600000000
+        },
+        "castigo": [
+          {
+            "kind": "politicalControl",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Mayoría propia",
+        "descripcion": "Terminá el trimestre con mayoría en {{T.elConcejo}}.",
+        "objetivo": [
+          {
+            "path": "vars.concejoMayoria",
+            "op": ">=",
+            "value": 1
+          }
+        ],
+        "aporte": {
+          "de": "provincia",
+          "monto": 700000000
+        },
+        "castigo": [
+          {
+            "kind": "politicalControl",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Llegar con imagen",
+        "descripcion": "Cerrá el año con al menos {{obj.vars.aprobacion}} % de aprobación.",
+        "objetivo": [
+          {
+            "path": "vars.aprobacion",
+            "op": ">=",
+            "value": 40
+          }
+        ],
+        "aporte": {
+          "de": "nacion",
+          "monto": 900000000
+        },
+        "castigo": [
+          {
+            "kind": "oposicion",
+            "fuerza": 10
+          }
+        ],
+        "premio": [
+          {
+            "kind": "oposicion",
+            "fuerza": -15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "anio": 4,
+    "nombre": "Año electoral",
+    "descripcion": "Todo lo que hacés pesa el doble: lo bueno y lo malo. Cuando termina el año, se vota.",
+    "multiplicadorImpacto": 2,
+    "trimestres": [
+      {
+        "nombre": "Caja para la campaña",
+        "descripcion": "Terminá el trimestre con la caja en verde.",
+        "objetivo": [
+          {
+            "path": "vars.balance",
+            "op": ">=",
+            "value": 0
+          }
+        ],
+        "aporte": {
+          "de": "provincia",
+          "monto": 700000000
+        },
+        "castigo": [
+          {
+            "kind": "politicalControl",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Obras para mostrar",
+        "descripcion": "Terminá al menos {{obj.vars.obrasTerminadasTrimestre}} obra en el trimestre.",
+        "objetivo": [
+          {
+            "path": "vars.obrasTerminadasTrimestre",
+            "op": ">=",
+            "value": 1
+          }
+        ],
+        "aporte": {
+          "de": "nacion",
+          "monto": 700000000
+        },
+        "castigo": [
+          {
+            "kind": "approval",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Sin frentes abiertos",
+        "descripcion": "Como mucho {{obj.vars.vencidosTrimestre}} reclamos vencidos en el trimestre.",
+        "objetivo": [
+          {
+            "path": "vars.vencidosTrimestre",
+            "op": "<=",
+            "value": 2
+          }
+        ],
+        "aporte": {
+          "de": "provincia",
+          "monto": 700000000
+        },
+        "castigo": [
+          {
+            "kind": "approval",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "nombre": "Recta final",
+        "descripcion": "Llegá a la elección con al menos {{obj.vars.aprobacion}} % de aprobación.",
+        "objetivo": [
+          {
+            "path": "vars.aprobacion",
+            "op": ">=",
+            "value": 45
+          }
+        ],
+        "aporte": {
+          "de": "nacion",
+          "monto": 900000000
+        },
+        "castigo": [
+          {
+            "kind": "approval",
+            "delta": -2
+          }
+        ]
+      }
+    ]
+  }
+]

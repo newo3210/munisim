@@ -1,0 +1,36 @@
+{
+  "_nota": "Cumplir la meta de un trimestre trae plata de la Nación o de la Provincia (en CABA, siempre de la Nación). Nombres reales: ATN (Aportes del Tesoro Nacional) y Fondo de Fortalecimiento Fiscal Municipal (PBA, Ley 15.480). Los montos son de juego (a valores de Ituzaingó al empezar; escalan con el distrito y la inflación). Cada gobierno tiene un signo político ficticio sorteado al empezar: el monto se multiplica según la afinidad con el tuyo y, un poco, por tu control político.",
+  "afinidad": [
+    {
+      "id": "mismo",
+      "nombre": "afín",
+      "multiplicador": 1.5
+    },
+    {
+      "id": "cercano",
+      "nombre": "neutral",
+      "multiplicador": 1
+    },
+    {
+      "id": "opuesto",
+      "nombre": "opositor",
+      "multiplicador": 0.5
+    }
+  ],
+  "distanciaOpuesto": 2,
+  "porControl": 0.5,
+  "fondos": {
+    "nacion": {
+      "nombre": "ATN (Aportes del Tesoro Nacional)",
+      "corto": "ATN",
+      "gobierno": "Gobierno nacional",
+      "de": "la Nación"
+    },
+    "provincia": {
+      "nombre": "Fondo de Fortalecimiento Fiscal Municipal",
+      "corto": "Fondo de Fortalecimiento",
+      "gobierno": "Gobierno provincial",
+      "de": "la Provincia"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "jefe",
+    "rol": "Jefatura de Gabinete",
+    "relacion": 65,
+    "presentacion": "Tu mano derecha. Conoce cada oficina del palacio y te va a decir lo que no querés escuchar. Cuida la caja y la gobernabilidad."
+  },
+  {
+    "id": "vecina",
+    "rol": "Sociedad de Fomento de {{barrio}}",
+    "relacion": 50,
+    "presentacion": "La conoce todo {{barrio}}. Organiza la olla, junta firmas y sabe antes que nadie qué le pasa al barrio. Si la escuchás, te banca; si no, te escracha."
+  },
+  {
+    "id": "delegado",
+    "rol": "Sindicato de trabajadores {{T.municipales}}",
+    "relacion": 45,
+    "presentacion": "Representa a los trabajadores {{T.municipales}}: recolectores, administrativos, enfermeras de las salitas. Si está con vos hay paz; si no, hay paro."
+  },
+  {
+    "id": "empresario",
+    "rol": "Cámara Empresaria de {{municipio}}",
+    "relacion": 50,
+    "presentacion": "Habla por los comercios, las constructoras y las fábricas de {{municipio}}. Siempre tiene una propuesta, y siempre se acuerda de quién le dijo que no."
+  },
+  {
+    "id": "periodista",
+    "rol": "Periodista de {{medio}}",
+    "relacion": 45,
+    "presentacion": "Hace el programa que escucha todo {{municipio}} a la mañana. No te quiere ni te odia: quiere la nota. En su programa, lo que hagas sale al aire."
+  },
+  {
+    "id": "opositor",
+    "rol": "Líder de la oposición",
+    "relacion": 25,
+    "presentacion": "Perdió la elección por poco y quiere tu sillón. Cada decisión tuya la va a usar: o para pegarte, o para sacarse la foto."
+  }
+]

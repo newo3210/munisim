@@ -1,0 +1,844 @@
+﻿{
+  "obrasCount": 33,
+  "rubros": [
+    {
+      "id": "salud",
+      "nombre": "Salud",
+      "icono": "🏥"
+    },
+    {
+      "id": "educacion",
+      "nombre": "Educación",
+      "icono": "🏫"
+    },
+    {
+      "id": "calles",
+      "nombre": "Calles",
+      "icono": "🛣️"
+    },
+    {
+      "id": "agua",
+      "nombre": "Agua y desagües",
+      "icono": "💧"
+    },
+    {
+      "id": "plazas",
+      "nombre": "Plazas y deporte",
+      "icono": "🌳"
+    },
+    {
+      "id": "vivienda",
+      "nombre": "Vivienda",
+      "icono": "🏠"
+    },
+    {
+      "id": "seguridad",
+      "nombre": "Seguridad",
+      "icono": "🚓"
+    },
+    {
+      "id": "gestiones",
+      "nombre": "Pedir a Provincia y Nación",
+      "icono": "🤝"
+    },
+    {
+      "id": "ambiente",
+      "nombre": "Ambiente",
+      "icono": "♻️"
+    },
+    {
+      "id": "produccion",
+      "nombre": "Producción",
+      "icono": "🏭"
+    },
+    {
+      "id": "grandes",
+      "nombre": "Grandes proyectos",
+      "icono": "🏗️"
+    }
+  ],
+  "byRubro": {
+    "calles": [
+      "Asfalto",
+      "Bacheo",
+      "Repavimentación",
+      "Recambio a LED en todo el distrito",
+      "Recambio a LED",
+      "Postes de luz nuevos",
+      "Ciclovía",
+      "Veredas y rampas accesibles"
+    ],
+    "plazas": [
+      "Plaza",
+      "Polideportivo",
+      "Poner en valor una plaza"
+    ],
+    "agua": [
+      "Cloacas",
+      "Desagües pluviales",
+      "Red de agua corriente"
+    ],
+    "educacion": [
+      "Escuela",
+      "Renovar una escuela"
+    ],
+    "salud": [
+      "Centro de salud (CAPS)",
+      "Ampliar un centro de salud",
+      "Hospital municipal"
+    ],
+    "vivienda": [
+      "Viviendas sociales"
+    ],
+    "seguridad": [
+      "Cámaras en las cuadras",
+      "Centro de monitoreo y cámaras"
+    ],
+    "ambiente": [
+      "Planta de separación y reciclaje"
+    ],
+    "produccion": [
+      "Parque industrial municipal"
+    ],
+    "grandes": [
+      "Urbanizar un barrio",
+      "Polo gastronómico",
+      "Centro universitario municipal",
+      "Polo tecnológico",
+      "Arbolado urbano",
+      "Mercado municipal",
+      "Centro cultural municipal",
+      "Escuela municipal de oficios",
+      "Complejo deportivo municipal"
+    ]
+  },
+  "obras": [
+    {
+      "id": "asfalto",
+      "rubro": "calles",
+      "nombre": "Asfalto",
+      "secretaria": "obras",
+      "costo": 245000000,
+      "dias": 45,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": null
+    },
+    {
+      "id": "bacheo",
+      "rubro": "calles",
+      "nombre": "Bacheo",
+      "secretaria": "obras",
+      "costo": 158000000,
+      "dias": 12,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": null
+    },
+    {
+      "id": "repavimentacion",
+      "rubro": "calles",
+      "nombre": "Repavimentación",
+      "secretaria": "obras",
+      "costo": 550000000,
+      "dias": 38,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": null
+    },
+    {
+      "id": "plaza",
+      "rubro": "plazas",
+      "nombre": "Plaza",
+      "secretaria": "obras",
+      "costo": 85000000,
+      "dias": 25,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": 2500000
+    },
+    {
+      "id": "cloacas",
+      "rubro": "agua",
+      "nombre": "Cloacas",
+      "secretaria": "obras",
+      "costo": 455000000,
+      "dias": 80,
+      "gestion": "Agua y Saneamientos del Plata",
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 4500000
+    },
+    {
+      "id": "led-distrito",
+      "rubro": "calles",
+      "nombre": "Recambio a LED en todo el distrito",
+      "secretaria": "obras",
+      "costo": 0,
+      "dias": 90,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": true,
+      "mantenimiento": null
+    },
+    {
+      "id": "alumbrado",
+      "rubro": "calles",
+      "nombre": "Recambio a LED",
+      "secretaria": "obras",
+      "costo": 75000000,
+      "dias": 15,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": null
+    },
+    {
+      "id": "postes",
+      "rubro": "calles",
+      "nombre": "Postes de luz nuevos",
+      "secretaria": "obras",
+      "costo": 190000000,
+      "dias": 30,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": null
+    },
+    {
+      "id": "escuela",
+      "rubro": "educacion",
+      "nombre": "Escuela",
+      "secretaria": "saludEducacion",
+      "costo": 560000000,
+      "dias": 90,
+      "gestion": "{{T.laProvincia}}",
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 11000000
+    },
+    {
+      "id": "caps",
+      "rubro": "salud",
+      "nombre": "Centro de salud (CAPS)",
+      "secretaria": "saludEducacion",
+      "costo": 380000000,
+      "dias": 70,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 23000000
+    },
+    {
+      "id": "pluviales",
+      "rubro": "agua",
+      "nombre": "Desagües pluviales",
+      "secretaria": "obras",
+      "costo": 420000000,
+      "dias": 75,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 4000000
+    },
+    {
+      "id": "agua",
+      "rubro": "agua",
+      "nombre": "Red de agua corriente",
+      "secretaria": "obras",
+      "costo": 400000000,
+      "dias": 70,
+      "gestion": "Agua y Saneamientos del Plata",
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 4000000
+    },
+    {
+      "id": "polideportivo",
+      "rubro": "plazas",
+      "nombre": "Polideportivo",
+      "secretaria": "desarrolloSocial",
+      "costo": 300000000,
+      "dias": 60,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": 15000000
+    },
+    {
+      "id": "viviendas",
+      "rubro": "vivienda",
+      "nombre": "Viviendas sociales",
+      "secretaria": "desarrolloSocial",
+      "costo": 650000000,
+      "dias": 120,
+      "gestion": "Nación y {{T.laProvincia}}",
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": null
+    },
+    {
+      "id": "camaras",
+      "rubro": "seguridad",
+      "nombre": "Cámaras en las cuadras",
+      "secretaria": "seguridad",
+      "costo": 130000000,
+      "dias": 20,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": 5000000
+    },
+    {
+      "id": "monitoreo",
+      "rubro": "seguridad",
+      "nombre": "Centro de monitoreo y cámaras",
+      "secretaria": "seguridad",
+      "costo": 220000000,
+      "dias": 35,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": 13000000
+    },
+    {
+      "id": "ciclovia",
+      "rubro": "calles",
+      "nombre": "Ciclovía",
+      "secretaria": "obras",
+      "costo": 70000000,
+      "dias": 20,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": null
+    },
+    {
+      "id": "veredas",
+      "rubro": "calles",
+      "nombre": "Veredas y rampas accesibles",
+      "secretaria": "obras",
+      "costo": 60000000,
+      "dias": 15,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": null
+    },
+    {
+      "id": "mejorar-salud",
+      "rubro": "salud",
+      "nombre": "Ampliar un centro de salud",
+      "secretaria": "saludEducacion",
+      "costo": 180000000,
+      "dias": 50,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": 4000000
+    },
+    {
+      "id": "mejorar-escuela",
+      "rubro": "educacion",
+      "nombre": "Renovar una escuela",
+      "secretaria": "saludEducacion",
+      "costo": 140000000,
+      "dias": 45,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": 3000000
+    },
+    {
+      "id": "mejorar-plaza",
+      "rubro": "plazas",
+      "nombre": "Poner en valor una plaza",
+      "secretaria": "obras",
+      "costo": 50000000,
+      "dias": 20,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": 1500000
+    },
+    {
+      "id": "hospital-municipal",
+      "rubro": "salud",
+      "nombre": "Hospital municipal",
+      "secretaria": "saludEducacion",
+      "costo": 3200000000,
+      "dias": 420,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 190000000
+    },
+    {
+      "id": "planta-reciclaje",
+      "rubro": "ambiente",
+      "nombre": "Planta de separación y reciclaje",
+      "secretaria": "obras",
+      "costo": 1800000000,
+      "dias": 270,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": -45000000
+    },
+    {
+      "id": "parque-industrial",
+      "rubro": "produccion",
+      "nombre": "Parque industrial municipal",
+      "secretaria": "obras",
+      "costo": 2400000000,
+      "dias": 360,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 30000000
+    },
+    {
+      "id": "urbanizacion",
+      "rubro": "grandes",
+      "nombre": "Urbanizar un barrio",
+      "secretaria": "desarrolloSocial",
+      "costo": 5000000000,
+      "dias": 300,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 40000000
+    },
+    {
+      "id": "polo-gastronomico",
+      "rubro": "grandes",
+      "nombre": "Polo gastronómico",
+      "secretaria": "obras",
+      "costo": 2500000000,
+      "dias": 240,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 10000000
+    },
+    {
+      "id": "centro-universitario",
+      "rubro": "grandes",
+      "nombre": "Centro universitario municipal",
+      "secretaria": "saludEducacion",
+      "costo": 4000000000,
+      "dias": 330,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 60000000
+    },
+    {
+      "id": "polo-tecnologico",
+      "rubro": "grandes",
+      "nombre": "Polo tecnológico",
+      "secretaria": "obras",
+      "costo": 2500000000,
+      "dias": 240,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 15000000
+    },
+    {
+      "id": "arbolado",
+      "rubro": "grandes",
+      "nombre": "Arbolado urbano",
+      "secretaria": "obras",
+      "costo": 750000000,
+      "dias": 60,
+      "gestion": null,
+      "grande": false,
+      "soloDecision": false,
+      "mantenimiento": 4000000
+    },
+    {
+      "id": "mercado-municipal",
+      "rubro": "grandes",
+      "nombre": "Mercado municipal",
+      "secretaria": "obras",
+      "costo": 2000000000,
+      "dias": 240,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 12000000
+    },
+    {
+      "id": "centro-cultural",
+      "rubro": "grandes",
+      "nombre": "Centro cultural municipal",
+      "secretaria": "saludEducacion",
+      "costo": 2500000000,
+      "dias": 270,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 35000000
+    },
+    {
+      "id": "escuela-oficios",
+      "rubro": "grandes",
+      "nombre": "Escuela municipal de oficios",
+      "secretaria": "saludEducacion",
+      "costo": 1500000000,
+      "dias": 210,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 30000000
+    },
+    {
+      "id": "complejo-deportivo",
+      "rubro": "grandes",
+      "nombre": "Complejo deportivo municipal",
+      "secretaria": "desarrolloSocial",
+      "costo": 3500000000,
+      "dias": 300,
+      "gestion": null,
+      "grande": true,
+      "soloDecision": false,
+      "mantenimiento": 50000000
+    }
+  ],
+  "proyectos": null,
+  "accionesKeys": [
+    "maxEnCurso",
+    "insigniaDesdeDias",
+    "_rubros",
+    "rubros",
+    "tipos",
+    "_mantenimiento",
+    "_grandes",
+    "_insignia"
+  ],
+  "eventsCount": 160,
+  "eventKeyCount": {
+    "id": 160,
+    "secretaria": 152,
+    "icono": 160,
+    "sonido": 148,
+    "ilustracion": 160,
+    "weight": 160,
+    "cooldownMonths": 99,
+    "conditions": 51,
+    "title": 160,
+    "description": 160,
+    "options": 160,
+    "ignorar": 108,
+    "derivados": 26,
+    "escena": 20,
+    "demanda": 20,
+    "rutina": 10,
+    "zone": 97,
+    "weightModifiers": 10,
+    "enElDistrito": 1,
+    "pasado": 7,
+    "subject": 5,
+    "historia": 9,
+    "mezclarOpciones": 16,
+    "_nota": 1,
+    "dilema": 10,
+    "expiresInMonths": 12,
+    "defaultOptionId": 12
+  },
+  "bySec": {
+    "hacienda": {
+      "n": 34,
+      "ids": [
+        "actualizacion-tasas",
+        "deficit-proveedores",
+        "corte-servicios",
+        "pedido-coima",
+        "escandalo-coima",
+        "cargo-escandalo",
+        "empresario-campana",
+        "habilitacion-demorada",
+        "sueldos-atrasados",
+        "fabrica-olores",
+        "denuncia-acoso",
+        "dilema-paritaria",
+        "gremio-asamblea",
+        "gremio-paro-recortes",
+        "dilema-paro-municipal",
+        "dilema-recorte-transferencias",
+        "dilema-hipermercado",
+        "dilema-comercios-cierran",
+        "dilema-deuda-provincia",
+        "insignia-redeterminacion",
+        "oposicion-video-redes",
+        "oposicion-diario-grande",
+        "oposicion-pedido-informes",
+        "oposicion-interpelacion",
+        "oposicion-traba-ordenanza",
+        "oposicion-denuncia-penal",
+        "amenaza-deuda-1",
+        "amenaza-deuda-2",
+        "amenaza-deuda-colapso",
+        "escandalo-pauta",
+        "oferta-moratoria",
+        "oferta-venta-terreno",
+        "oferta-concesion",
+        "inspector-coimero"
+      ]
+    },
+    "obras": {
+      "n": 53,
+      "ids": [
+        "bache-avenida",
+        "protesta-bache",
+        "nota-diario",
+        "bache-reclamo",
+        "paro-recoleccion",
+        "basura-acumulada",
+        "corte-agua",
+        "protesta-agua",
+        "luminarias-apagadas",
+        "arbol-caido",
+        "inundacion",
+        "concejal-traba-obra",
+        "concejal-cobra-favor",
+        "promesa-incumplida",
+        "empresario-licitacion",
+        "historia-inunda-1",
+        "historia-inunda-2",
+        "historia-inunda-3",
+        "historia-plaza-1",
+        "historia-plaza-2",
+        "historia-plaza-3",
+        "catastrofe-tormenta",
+        "arbol-riesgo",
+        "pedido-poda",
+        "microbasural",
+        "basural-baldio",
+        "juegos-plaza",
+        "rampas-esquinas",
+        "ranking-calles",
+        "vereda-raices",
+        "torre-excepcion",
+        "obra-sin-permiso",
+        "dilema-fondo-provincial",
+        "dilema-relleno-sanitario",
+        "dilema-linea-colectivo",
+        "insignia-impugnada",
+        "insignia-concejal",
+        "oposicion-asamblea",
+        "mesas-vereda",
+        "antena-celular",
+        "loteo-irregular",
+        "amenaza-relleno-1",
+        "amenaza-relleno-2",
+        "amenaza-relleno-colapso",
+        "amenaza-cuenca-1",
+        "amenaza-cuenca-2",
+        "barrio-cerrado-faltas",
+        "zanja-empresa-servicios",
+        "oferta-regularizacion",
+        "oferta-padrinazgo",
+        "edificio-pisos-de-mas",
+        "edificio-grietas",
+        "casona-demolida"
+      ]
+    },
+    "seguridad": {
+      "n": 27,
+      "ids": [
+        "robos-barrio",
+        "marcha-inseguridad",
+        "incendio-terreno",
+        "oposicion-protesta",
+        "catastrofe-temporal",
+        "catastrofe-sudestada",
+        "catastrofe-incendio",
+        "semaforo-apagado",
+        "autos-abandonados",
+        "ruidos-boliche",
+        "manteros-estacion",
+        "lomo-de-burro",
+        "cuidacoches",
+        "transito-escuela",
+        "dilema-patrulleros-o-luces",
+        "local-concejal",
+        "amenaza-cuenca-colapso",
+        "catastrofe-marcha-jubilados",
+        "catastrofe-piquete",
+        "catastrofe-marcha-estudiantes",
+        "catastrofe-piquete-vuelve",
+        "represion-video",
+        "catastrofe-marcha-sigue",
+        "boliche-sobrecupo",
+        "oferta-remate-corralon",
+        "galpon-salon-eventos",
+        "galpon-incendio"
+      ]
+    },
+    "desarrolloSocial": {
+      "n": 19,
+      "ids": [
+        "comedor-fondos",
+        "corte-ruta-organizaciones",
+        "puntero-favor",
+        "referente-cobra",
+        "referente-pide",
+        "historia-club-1",
+        "historia-club-2",
+        "historia-club-cierra",
+        "catastrofe-sudestada-pico",
+        "corsos",
+        "pibes-plaza",
+        "centro-jubilados",
+        "colonia-vacaciones",
+        "dilema-predio-club",
+        "oposicion-ollas",
+        "oposicion-tienta-referente",
+        "aniversario-localidad",
+        "abandono-emergencia",
+        "escandalo-planes"
+      ]
+    },
+    "saludEducacion": {
+      "n": 14,
+      "ids": [
+        "dengue",
+        "reclamo-escuela",
+        "guardia-colapsada",
+        "perros-sueltos",
+        "catastrofe-calor",
+        "catastrofe-dengue",
+        "plaga-basural",
+        "intoxicacion-local",
+        "salita-sin-remedios",
+        "dilema-guardia-o-comedores",
+        "amenaza-dengue-1",
+        "amenaza-dengue-2",
+        "amenaza-dengue-colapso",
+        "bromatologia-supermercado"
+      ]
+    },
+    "$subject": {
+      "n": 5,
+      "ids": [
+        "denuncia-corrupcion",
+        "queja-secretario",
+        "amenaza-renuncia",
+        "pedido-fondos",
+        "secretario-candidato"
+      ]
+    },
+    "(sin secretaria)": {
+      "n": 8,
+      "ids": [
+        "medio-ataca",
+        "entrevista-radio",
+        "oposicion-denuncia",
+        "oposicion-concejo",
+        "promesa-rota",
+        "asamblea-vecinos",
+        "pintadas",
+        "pedido-informes"
+      ]
+    }
+  },
+  "consequenceKinds": {
+    "tasas": 3,
+    "approval": 332,
+    "politicalControl": 155,
+    "budget": 195,
+    "allocation": 35,
+    "followUp": 45,
+    "pagoDiferido": 5,
+    "obra": 8,
+    "prevenir": 21,
+    "dismiss": 3,
+    "npcAttribute": 8,
+    "pausarObra": 4,
+    "concejo": 20,
+    "oposicion": 25,
+    "referente": 44,
+    "deuda": 4,
+    "secuela": 8,
+    "basural": 3,
+    "gremio": 6,
+    "ledQuemadas": 1,
+    "amenaza": 24
+  },
+  "sampleEvent": {
+    "id": "actualizacion-tasas",
+    "secretaria": "hacienda",
+    "icono": "💰",
+    "sonido": "monedas",
+    "ilustracion": "plata",
+    "weight": 3,
+    "cooldownMonths": 2,
+    "conditions": [
+      {
+        "path": "vars.tasasAtraso",
+        "op": ">=",
+        "value": 0.12
+      },
+      {
+        "path": "vars.puedeActualizarTasas",
+        "op": "==",
+        "value": 1
+      }
+    ],
+    "title": "Actualización de {{T.tasaCorta}}",
+    "description": "Hacienda advierte que {{T.tasaCorta}} acumula {{vars.tasasAtraso|pct}} de atraso contra la inflación. Hay que mandar {{T.unaOrdenanza}} {{T.alConcejo}}.",
+    "options": [
+      {
+        "id": "completa",
+        "label": "Actualizar por inflación",
+        "description": "Suba de {{vars.tasasCatchUpPercent|round}} % en la boleta.",
+        "consequences": [
+          {
+            "kind": "tasas",
+            "percent": {
+              "var": "vars.tasasCatchUpPercent"
+            }
+          },
+          {
+            "kind": "approval",
+            "delta": -4
+          },
+          {
+            "kind": "politicalControl",
+            "delta": -2
+          }
+        ]
+      },
+      {
+        "id": "mitad",
+        "label": "Actualizar a la mitad",
+        "description": "Suba de {{vars.tasasCatchUpPercent|half|round}} %. No conforma a nadie.",
+        "consequences": [
+          {
+            "kind": "tasas",
+            "percent": {
+              "var": "vars.tasasCatchUpPercent",
+              "mul": 0.5
+            }
+          },
+          {
+            "kind": "approval",
+            "delta": -2
+          }
+        ]
+      }
+    ],
+    "ignorar": [
+      {
+        "kind": "politicalControl",
+        "delta": -1
+      }
+    ]
+  }
+}

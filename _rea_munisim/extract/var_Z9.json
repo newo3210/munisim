@@ -1,0 +1,9 @@
+{
+  "costo": 70000000,
+  "aprobacionZona": 5,
+  "control": 1,
+  "cooldownDias": 12,
+  "_saturacion": "Ajuste de juego: cada acto de los últimos ventanaDias (en cualquier barrio) multiplica el efecto del próximo por saturacion. Tres actos el mismo día ya no rinden lo mismo.",
+  "ventanaDias": 30,
+  "saturacion": 0.6
+}
