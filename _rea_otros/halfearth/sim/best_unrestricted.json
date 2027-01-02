@@ -1,0 +1,135 @@
+{
+  "name": "fuerte_sin_limites",
+  "projects": [
+    "Utopian Curriculum",
+    "(Mostly) Full Automation",
+    "Fanonist Curriculum",
+    "Ecofeminist Curriculum",
+    "Sewage Treatment Plants",
+    "Animal Liberationist Curriculum",
+    "Cloud Brightening",
+    "Cellular Meat",
+    "Universal Family Planning",
+    "Feminist Science and Technology Studies",
+    "Vegan Mandate",
+    "Reconcile Town and Country",
+    "Compost",
+    "Expand Recycling",
+    "High-Density Batteries",
+    "Continental Smart Grid",
+    "Biochar",
+    "Mass Electrification",
+    "Food Waste Campaign",
+    "Green Hydrogen",
+    "Electric-Arc Furnaces",
+    "Agricultural Robotics",
+    "Soil Fertility AI",
+    "Expand Public Transit",
+    "Pedestrian and Bike-Friendly Cities",
+    "Direct Air Capture",
+    "Indigenous Sovereignty",
+    "Reintroduce Apex Predators",
+    "Ban High-Seas Fishing",
+    "Phase Out Commercial Fishing",
+    "Battery Storage Network",
+    "Marine Protected Areas",
+    "Remediate and Protect Ecosystems",
+    "Wooden Skyscrapers",
+    "Passive Building Mandate & Retrofit",
+    "'Green' Container Ships",
+    "Biosphere 3",
+    "Ecosocialist Video Game",
+    "Global Demilitarization"
+  ],
+  "mix": [
+    [
+      [
+        "Green Hydrogen",
+        20
+      ],
+      [
+        "Petroleum",
+        12
+      ],
+      [
+        "Natural Gas",
+        20
+      ]
+    ],
+    [
+      [
+        "Terrestrial Wind Power",
+        20
+      ]
+    ],
+    [
+      [
+        "Vertical Farming",
+        20
+      ],
+      [
+        "Smallholder Farms",
+        20
+      ],
+      [
+        "Organic Crop Ag",
+        20
+      ]
+    ],
+    [
+      [
+        "Cellular Meat",
+        20
+      ]
+    ]
+  ],
+  "points": 1,
+  "fast_points": 6,
+  "fast": [
+    "Cellular Meat",
+    "High-Density Batteries",
+    "Reconcile Town and Country",
+    "Biochar",
+    "Compost",
+    "Food Waste Campaign",
+    "(Mostly) Full Automation",
+    "Agricultural Robotics",
+    "Soil Fertility AI",
+    "Expand Public Transit",
+    "Pedestrian and Bike-Friendly Cities",
+    "Direct Air Capture",
+    "Phase Out Commercial Fishing"
+  ],
+  "reserve": 10,
+  "save_for_top": false,
+  "start": 0,
+  "mix_start": 0,
+  "slots": 5,
+  "srm": true,
+  "srm_target": 0.95,
+  "srm_start": 0,
+  "dac": 20,
+  "dac_start": 0,
+  "remediate": 3,
+  "ally": "Utopian",
+  "mood": true,
+  "mood_floor": 22.0,
+  "coalition": false,
+  "top_up": true,
+  "disabled": [],
+  "inject": [],
+  "sector_start": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "headroom": 1.0,
+  "grid_gate": 150.0,
+  "gate_elec": true,
+  "srm_max": 1,
+  "land_cap": 0.9,
+  "use_rp": true,
+  "smart": true,
+  "srm_ext": 45.0
+}

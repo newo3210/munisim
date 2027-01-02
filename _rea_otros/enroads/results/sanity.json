@@ -1,0 +1,59 @@
+{
+ "version": "26.12.0",
+ "inputs": 307,
+ "outputs": 459,
+ "graphs": 202,
+ "assumptionInputs": 128,
+ "deterministic": true,
+ "coal1990": [
+  92.9,
+  92.9
+ ],
+ "oil1990": [
+  135.4,
+  135.4
+ ],
+ "gas1990": [
+  69.6,
+  69.61
+ ],
+ "coal2024": [
+  172.7,
+  179.1
+ ],
+ "temp2025": [
+  1.471,
+  1.473,
+  1.405
+ ],
+ "ghgExclBio2024": [
+  56.77,
+  56.29
+ ],
+ "ghg2024": 59.51,
+ "budget15": 2790,
+ "budget20": 3540,
+ "cumco2_2025": 2482,
+ "cross15": 2027,
+ "cross20": 2047,
+ "cross30": 2088,
+ "budget15Year": 2032,
+ "budget20Year": 2049,
+ "popPeak": {
+  "year": 2084,
+  "value": 10.29
+ },
+ "ndc2030": 51,
+ "coalTrough": {
+  "year": 2046,
+  "value": 145.2
+ },
+ "graphKinds": {
+  "line": 140,
+  "slr-map": 6,
+  "h-bar": 6,
+  "stacked-line": 49,
+  "table": 1
+ },
+ "graphsWithBaseline": 132
+}

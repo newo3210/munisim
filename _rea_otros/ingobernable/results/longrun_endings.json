@@ -1,0 +1,59 @@
+{
+ "peron|ordenado": {
+  "PERDIO_ELECCIONES": 2,
+  "COLAPSO_SOCIAL": 8,
+  "ESTALLIDO_SOCIAL": 1,
+  "REELECTO": 1
+ },
+ "peron|mejor": {
+  "REELECTO": 7,
+  "ESTALLIDO_SOCIAL": 4,
+  "COLAPSO_SOCIAL": 1
+ },
+ "peron|campaña moderada": {
+  "REELECTO": 4,
+  "COLAPSO_SOCIAL": 6,
+  "PERDIO_ELECCIONES": 2
+ },
+ "nestor|ordenado": {
+  "COLAPSO_SOCIAL": 11,
+  "COLAPSO_ECONOMICO": 1
+ },
+ "nestor|mejor": {
+  "REELECTO": 10,
+  "PERDIO_ELECCIONES": 2
+ },
+ "nestor|campaña moderada": {
+  "COLAPSO_SOCIAL": 12
+ },
+ "milanga|ordenado": {
+  "COLAPSO_SOCIAL": 11,
+  "GOLPE_MILITAR": 1
+ },
+ "milanga|mejor": {
+  "REELECTO": 5,
+  "COLAPSO_SOCIAL": 6,
+  "COLAPSO_ECONOMICO": 1
+ },
+ "milanga|campaña moderada": {
+  "COLAPSO_SOCIAL": 11,
+  "GOLPE_MILITAR": 1
+ },
+ "cefelina|ordenado": {
+  "COLAPSO_SOCIAL": 8,
+  "ESTALLIDO_SOCIAL": 2,
+  "PERDIO_ELECCIONES": 1,
+  "REELECTO": 1
+ },
+ "cefelina|mejor": {
+  "PERDIO_ELECCIONES": 3,
+  "ESTALLIDO_SOCIAL": 3,
+  "REELECTO": 5,
+  "COLAPSO_SOCIAL": 1
+ },
+ "cefelina|campaña moderada": {
+  "COLAPSO_SOCIAL": 7,
+  "REELECTO": 4,
+  "PERDIO_ELECCIONES": 1
+ }
+}

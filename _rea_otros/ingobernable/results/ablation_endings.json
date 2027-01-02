@@ -1,0 +1,289 @@
+{
+ "base": {
+  "REELECTO": 40,
+  "COLAPSO_SOCIAL": 7,
+  "GOLPE_MILITAR": 1
+ },
+ "eventos al azar": {
+  "REELECTO": 34,
+  "COLAPSO_SOCIAL": 13,
+  "GOLPE_MILITAR": 1
+ },
+ "mitad de eventos al azar": {
+  "REELECTO": 41,
+  "ESTALLIDO_SOCIAL": 2,
+  "COLAPSO_SOCIAL": 5
+ },
+ "sin obras": {
+  "REELECTO": 26,
+  "COLAPSO_ECONOMICO": 5,
+  "COLAPSO_SOCIAL": 9,
+  "ESTALLIDO_SOCIAL": 5,
+  "PERDIO_ELECCIONES": 2,
+  "DEFAULT_DEUDA": 1
+ },
+ "obras desde el mes 15": {
+  "REELECTO": 35,
+  "COLAPSO_SOCIAL": 6,
+  "ESTALLIDO_SOCIAL": 4,
+  "COLAPSO_ECONOMICO": 2,
+  "PERDIO_ELECCIONES": 1
+ },
+ "obras: solo industria": {
+  "COLAPSO_ECONOMICO": 11,
+  "COLAPSO_SOCIAL": 31,
+  "DEFAULT_DEUDA": 2,
+  "PERDIO_ELECCIONES": 2,
+  "REELECTO": 1,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "obras: solo agro": {
+  "REELECTO": 40,
+  "ESTALLIDO_SOCIAL": 1,
+  "PERDIO_ELECCIONES": 1,
+  "COLAPSO_SOCIAL": 6
+ },
+ "obras: solo turismo": {
+  "REELECTO": 42,
+  "COLAPSO_SOCIAL": 5,
+  "GOLPE_MILITAR": 1
+ },
+ "obras: petroleo y mineria": {
+  "REELECTO": 23,
+  "COLAPSO_SOCIAL": 18,
+  "PERDIO_ELECCIONES": 1,
+  "COLAPSO_ECONOMICO": 2,
+  "ESTALLIDO_SOCIAL": 3,
+  "DEFAULT_DEUDA": 1
+ },
+ "obras: doble ritmo": {
+  "REELECTO": 44,
+  "COLAPSO_SOCIAL": 4
+ },
+ "presupuesto congelado": {
+  "REELECTO": 39,
+  "COLAPSO_SOCIAL": 5,
+  "ESTALLIDO_SOCIAL": 2,
+  "PERDIO_ELECCIONES": 2
+ },
+ "gasto social +10": {
+  "REELECTO": 40,
+  "COLAPSO_SOCIAL": 7,
+  "GOLPE_MILITAR": 1
+ },
+ "trabajo +10 desde el inicio": {
+  "REELECTO": 41,
+  "COLAPSO_SOCIAL": 5,
+  "PERDIO_ELECCIONES": 1,
+  "GOLPE_MILITAR": 1
+ },
+ "salud +10": {
+  "REELECTO": 41,
+  "COLAPSO_SOCIAL": 5,
+  "GOLPE_MILITAR": 1,
+  "PERDIO_ELECCIONES": 1
+ },
+ "educacion +10": {
+  "REELECTO": 41,
+  "COLAPSO_SOCIAL": 5,
+  "PERDIO_ELECCIONES": 2
+ },
+ "seguridad +10": {
+  "REELECTO": 38,
+  "COLAPSO_SOCIAL": 8,
+  "GOLPE_MILITAR": 1,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "importaciones +10": {
+  "REELECTO": 41,
+  "COLAPSO_SOCIAL": 6,
+  "GOLPE_MILITAR": 1
+ },
+ "recorte parejo (-5 en 4 rubros)": {
+  "REELECTO": 43,
+  "GOLPE_MILITAR": 2,
+  "ESTALLIDO_SOCIAL": 1,
+  "COLAPSO_SOCIAL": 2
+ },
+ "impuestos fijos 25": {
+  "REELECTO": 39,
+  "ESTALLIDO_SOCIAL": 2,
+  "COLAPSO_SOCIAL": 5,
+  "GOLPE_MILITAR": 1,
+  "PERDIO_ELECCIONES": 1
+ },
+ "impuestos fijos 35": {
+  "REELECTO": 46,
+  "COLAPSO_SOCIAL": 1,
+  "GOLPE_MILITAR": 1
+ },
+ "impuestos fijos 18": {
+  "REELECTO": 28,
+  "COLAPSO_SOCIAL": 19,
+  "PERDIO_ELECCIONES": 1
+ },
+ "retenciones agro 30": {
+  "REELECTO": 42,
+  "ESTALLIDO_SOCIAL": 5,
+  "COLAPSO_SOCIAL": 1
+ },
+ "retenciones agro 0": {
+  "REELECTO": 13,
+  "ESTALLIDO_SOCIAL": 10,
+  "COLAPSO_SOCIAL": 23,
+  "PERDIO_ELECCIONES": 2
+ },
+ "coparticipacion -5": {
+  "REELECTO": 32,
+  "COLAPSO_SOCIAL": 5,
+  "ESTALLIDO_SOCIAL": 1,
+  "CRISIS_FEDERAL": 9,
+  "PERDIO_ELECCIONES": 1
+ },
+ "coparticipacion +8": {
+  "REELECTO": 39,
+  "COLAPSO_SOCIAL": 8,
+  "GOLPE_MILITAR": 1
+ },
+ "coparticipacion sin tocar": {
+  "REELECTO": 40,
+  "COLAPSO_SOCIAL": 7,
+  "PERDIO_ELECCIONES": 1
+ },
+ "aceptar todos los pedidos": {
+  "REELECTO": 40,
+  "COLAPSO_SOCIAL": 7,
+  "GOLPE_MILITAR": 1
+ },
+ "rechazar todos los pedidos": {
+  "REELECTO": 38,
+  "COLAPSO_SOCIAL": 9,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "emitir siempre": {
+  "COLAPSO_SOCIAL": 28,
+  "ESTALLIDO_SOCIAL": 17,
+  "PERDIO_ELECCIONES": 1,
+  "GOLPE_MILITAR": 2
+ },
+ "cepo permanente": {
+  "REELECTO": 19,
+  "COLAPSO_SOCIAL": 24,
+  "ESTALLIDO_SOCIAL": 4,
+  "PERDIO_ELECCIONES": 1
+ },
+ "nunca cepo": {
+  "REELECTO": 40,
+  "COLAPSO_SOCIAL": 7,
+  "GOLPE_MILITAR": 1
+ },
+ "devaluar con brecha > 25": {
+  "REELECTO": 40,
+  "COLAPSO_SOCIAL": 5,
+  "ESTALLIDO_SOCIAL": 2,
+  "GOLPE_MILITAR": 1
+ },
+ "no devaluar por brecha": {
+  "REELECTO": 40,
+  "COLAPSO_SOCIAL": 7,
+  "GOLPE_MILITAR": 1
+ },
+ "deuda grande al inicio": {
+  "REELECTO": 20,
+  "COLAPSO_SOCIAL": 22,
+  "ESTALLIDO_SOCIAL": 5,
+  "GOLPE_MILITAR": 1
+ },
+ "vender todas las empresas": {
+  "REELECTO": 33,
+  "COLAPSO_SOCIAL": 14,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "sin rescates de emergencia": {
+  "REELECTO": 40,
+  "PERDIO_ELECCIONES": 1,
+  "ESTALLIDO_SOCIAL": 1,
+  "COLAPSO_SOCIAL": 5,
+  "GOLPE_MILITAR": 1
+ },
+ "ignorar metas del FMI": {
+  "REELECTO": 38,
+  "COLAPSO_SOCIAL": 8,
+  "ESTALLIDO_SOCIAL": 1,
+  "PERDIO_ELECCIONES": 1
+ },
+ "sin auditorias": {
+  "REELECTO": 38,
+  "COLAPSO_SOCIAL": 8,
+  "GOLPE_MILITAR": 1,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "auditar desde 30": {
+  "REELECTO": 43,
+  "PERDIO_ELECCIONES": 2,
+  "ESTALLIDO_SOCIAL": 1,
+  "COLAPSO_SOCIAL": 2
+ },
+ "sin mesa de dialogo": {
+  "REELECTO": 40,
+  "COLAPSO_SOCIAL": 7,
+  "GOLPE_MILITAR": 1
+ },
+ "sin leyes": {
+  "REELECTO": 42,
+  "COLAPSO_SOCIAL": 5,
+  "GOLPE_MILITAR": 1
+ },
+ "las tres leyes": {
+  "REELECTO": 44,
+  "ESTALLIDO_SOCIAL": 2,
+  "COLAPSO_SOCIAL": 2
+ },
+ "negociar votos": {
+  "REELECTO": 35,
+  "COLAPSO_SOCIAL": 7,
+  "GOLPE_MILITAR": 2,
+  "PERDIO_ELECCIONES": 4
+ },
+ "congelar precios": {
+  "REELECTO": 42,
+  "COLAPSO_SOCIAL": 5,
+  "DEFAULT_DEUDA": 1
+ },
+ "juego sucio": {
+  "JUICIO_POLITICO": 6,
+  "COLAPSO_SOCIAL": 36,
+  "REELECTO": 5,
+  "GOLPE_MILITAR": 1
+ },
+ "sin adaptacion al presidente": {
+  "REELECTO": 34,
+  "COLAPSO_SOCIAL": 11,
+  "GOLPE_MILITAR": 1,
+  "ESTALLIDO_SOCIAL": 2
+ },
+ "sin campaña": {
+  "REELECTO": 33,
+  "PERDIO_ELECCIONES": 7,
+  "COLAPSO_SOCIAL": 7,
+  "GOLPE_MILITAR": 1
+ },
+ "campaña: solo actos": {
+  "REELECTO": 39,
+  "COLAPSO_SOCIAL": 7,
+  "PERDIO_ELECCIONES": 1,
+  "GOLPE_MILITAR": 1
+ },
+ "campaña: solo promesas y gasto": {
+  "REELECTO": 38,
+  "COLAPSO_SOCIAL": 7,
+  "PERDIO_ELECCIONES": 2,
+  "GOLPE_MILITAR": 1
+ },
+ "campaña: actos solo en la mayor": {
+  "REELECTO": 37,
+  "COLAPSO_SOCIAL": 7,
+  "PERDIO_ELECCIONES": 3,
+  "GOLPE_MILITAR": 1
+ }
+}

@@ -1,0 +1,73 @@
+tipo,anio,numero,fecha,fecha_inferida,tema,resumen,monto,jxc_favor,jxc_contra,jxc_abstencion,jxc_ausente,arriba_favor,arriba_contra,arriba_abstencion,arriba_ausente,ptp_favor,ptp_contra,ptp_abstencion,ptp_ausente
+ordenanza,2026,1388,2026-01-12,0,emergencias,Declara la catástrofe por el incendio hasta el 30 de junio,,3,0,0,1,2,0,0,0,1,0,0,0
+resolucion,2026,1,2026-01-12,0,emergencias,Declara sesión y comisión permanente por el incendio,,3,0,0,1,2,0,0,0,1,0,0,0
+ordenanza,2026,1389,2026-01-16,0,tierras,Acepta la donación de un terreno para una estación transformadora,,4,0,0,0,1,0,0,1,1,0,0,0
+resolucion,2026,2,2026-01-16,0,emergencias,Reorienta el Encuentro Provincial de Artesanos como evento solidario,,4,0,0,0,0,0,1,1,1,0,0,0
+resolucion,2026,3,2026-02-18,0,institucional,Designa autoridades del Concejo,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,4,2026-02-18,0,institucional,Fija días y horarios de sesiones y comisiones,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,5,2026-02-18,0,institucional,Abre un procedimiento de juzgamiento institucional y crea una comisión investigadora,,4,0,0,0,0,0,2,0,1,0,0,0
+ordenanza,2026,1390,2026-03-04,0,convenios,Adhiere a la ley provincial de partidos políticos,,4,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1391,2026-03-04,0,tributos,Extiende hasta el 15 de abril el descuento por pago anual,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,6,2026-03-04,0,institucional,Designa representantes del Concejo,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,7,2026-03-04,0,produccion,Pide informes a la Provincia sobre el Encuentro de Artesanos,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,8,2026-03-04,0,institucional,Modifica la integración de la comisión investigadora,,3,0,1,0,2,0,0,0,1,0,0,0
+declaracion,2026,1,2026-03-18,0,social,Declara de interés un taller de escritura,,4,0,0,0,2,0,0,0,1,0,0,0
+declaracion,2026,2,2026-03-18,0,ambiente,Rechaza la reforma de la ley de glaciares,,4,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1392,2026-04-01,0,tributos,Exime de tributos a damnificados por incendios y a prestadores turísticos,,3,0,1,0,1,0,1,0,1,0,0,0
+ordenanza,2026,1393,2026-04-01,0,convenios,Ratifica el convenio de control de tránsito con la Provincia,,4,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1394,2026-04-15,0,tierras,Adjudicación en venta de un lote,,4,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1395,2026-04-15,0,tierras,Adjudicación en venta de un lote,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,9,2026-04-15,0,institucional,Designa asesor legal,,3,0,1,0,1,0,1,0,1,0,0,0
+ordenanza,2026,1396,2026-05-06,0,produccion,Ratifica el convenio del programa Raíces Chubut,,3,0,1,0,2,0,0,0,1,0,0,0
+resolucion,2026,10,2026-05-20,0,institucional,Acepta la renuncia de una concejala,,2,0,0,2,2,0,0,0,0,0,1,0
+resolucion,2026,11,2026-05-20,0,institucional,Acepta la renuncia de un concejal,,2,0,1,1,2,0,0,0,0,0,1,0
+resolucion,2026,12,2026-05-20,0,institucional,Designa nuevas autoridades del Concejo,,3,0,0,1,2,0,0,0,0,0,1,0
+comunicacion,2026,1,2026-06-03,0,social,Pide cloración del agua en las escuelas,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,13,2026-06-03,0,institucional,Reemplaza la asesoría legal,,4,0,0,0,1,0,1,0,0,0,1,0
+resolucion,2026,14,2026-06-03,0,institucional,Incorpora concejales titulares,,4,0,0,0,2,0,0,0,0,0,1,0
+resolucion,2026,15,2026-06-03,0,institucional,Reemplaza representantes del Concejo,,4,0,0,0,2,0,0,0,0,0,1,0
+ordenanza,2026,1397,2026-06-17,0,presupuesto,Corrige el anexo de gastos 2026 (derogada por la 1406),,3,0,0,1,1,0,0,1,1,0,0,0
+ordenanza,2026,1398,2026-06-17,0,presupuesto,Incorpora un subsidio por desequilibrio financiero para personal,100000000,3,0,0,1,1,0,0,1,1,0,0,0
+ordenanza,2026,1399,2026-06-17,0,emergencias,Incorpora fondos provinciales para el fondo posincendio,485000000,3,0,0,1,1,0,0,1,1,0,0,0
+ordenanza,2026,1400,2026-06-17,0,tributos,Agrega tasas por certificados catastrales,,3,0,0,1,1,0,0,1,1,0,0,0
+ordenanza,2026,1401,2026-06-17,0,emergencias,Incorpora un aporte para un emprendimiento afectado por el incendio,9000000,3,0,0,1,1,0,0,1,0,0,1,0
+ordenanza,2026,1402,2026-06-17,0,emergencias,Incorpora un aporte para logística de asistencia a productores,15000000,3,0,0,1,1,0,0,1,1,0,0,0
+ordenanza,2026,1403,2026-06-17,0,tierras,Transferencia y adjudicación en venta de un lote,,3,0,0,1,1,0,0,1,1,0,0,0
+resolucion,2026,16,2026-06-17,0,institucional,Constituye la comisión de receso de julio,,3,0,0,1,1,0,0,1,1,0,0,0
+declaracion,2026,3,2026-08-05,0,social,Reconoce a un deportista local,,4,0,0,0,2,0,0,0,0,0,0,1
+ordenanza,2026,1404,2026-08-05,0,institucional,Modifica el régimen de la Banca del Vecino,,4,0,0,0,2,0,0,0,0,0,0,1
+ordenanza,2026,1405,2026-08-05,0,institucional,Fija los medios digitales oficiales del Concejo,,4,0,0,0,2,0,0,0,0,0,0,1
+ordenanza,2026,1406,2026-08-19,1,presupuesto,Reemplaza los anexos del presupuesto 2026,3571845667.11,3,0,0,1,2,0,0,0,1,0,0,0
+ordenanza,2026,1407,2026-08-19,0,social,Da nombre a una plaza,,3,0,0,1,2,0,0,0,1,0,0,0
+resolucion,2026,17,2026-08-19,0,institucional,Constituye el Tribunal Electoral Municipal,,3,0,0,1,2,0,0,0,1,0,0,0
+comunicacion,2026,2,2026-09-02,0,social,Reclama por el estado de la escuela de El Coihue,,4,0,0,0,2,0,0,0,1,0,0,0
+comunicacion,2026,3,2026-09-02,0,social,Reclama por la falta de energía eléctrica en El Coihue,,4,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1408,2026-09-02,0,tierras,Transferencia y adjudicación en venta de un lote,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,18,2026-09-02,0,tierras,Pide cubrir el cargo de director de Tierras y Catastro,,4,0,0,0,2,0,0,0,1,0,0,0
+declaracion,2026,4,2026-09-16,0,produccion,Declara de interés una jornada turística,,3,0,0,1,2,0,0,0,1,0,0,0
+ordenanza,2026,1409,2026-09-16,1,social,Crea becas para la biblioteca popular,,3,0,0,1,2,0,0,0,1,0,0,0
+ordenanza,2026,1410,2026-09-16,0,ambiente,Regula el manejo y la erradicación de árboles exóticos,,2,0,1,1,2,0,0,0,1,0,0,0
+declaracion,2026,5,2026-09-30,0,social,Declara de interés un encuentro de escritores,,4,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1411,2026-10-14,0,tierras,Recibe y da nombre a una calle,,3,0,0,1,1,0,0,1,1,0,0,0
+ordenanza,2026,1412,2026-10-14,0,ambiente,Reglamenta el uso del Parque Municipal Puerto Bonito,,3,0,0,1,1,0,0,1,1,0,0,0
+ordenanza,2026,1413,2026-10-14,0,institucional,Incorpora una impresora donada al Concejo,,3,0,0,1,1,0,0,1,1,0,0,0
+resolucion,2026,19,2026-10-14,0,institucional,Habilita sesiones en los parajes,,3,0,0,1,1,0,0,1,1,0,0,0
+ordenanza,2026,1414,2026-10-28,0,institucional,Reglamenta la administración de la web del Concejo,,4,0,0,0,2,0,0,0,1,0,0,0
+resolucion,2026,20,2026-10-28,0,obras,Pide un diagnóstico sobre el estacionamiento de camiones en el acceso,,3,0,1,0,2,0,0,0,1,0,0,0
+resolucion,2026,21,2026-10-28,0,presupuesto,Prorroga hasta el 6 de noviembre la presentación del presupuesto,,4,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1415,2026-11-11,0,convenios,Ratifica el convenio con el sistema nacional de infracciones,1000000,3,0,0,1,2,0,0,0,1,0,0,0
+ordenanza,2026,1416,2026-11-11,0,obras,Ratifica un convenio de 2025 con Vialidad Provincial,4000000,3,0,0,1,2,0,0,0,1,0,0,0
+ordenanza,2026,1417,2026-11-25,0,tributos,Ordenanza tarifaria e impositiva 2027,,3,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1418,2026-11-25,0,institucional,Destina el edificio del Juzgado de Paz a sede del Concejo,,3,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1419,2026-11-25,0,presupuesto,Presupuesto 2027,5181277036.37,3,0,0,0,2,0,0,0,1,0,0,0
+ordenanza,2026,1420,2026-12-09,0,presupuesto,Autoriza subcuentas bancarias por área de recaudación,,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1421,2026-12-09,0,tributos,Crea el registro de domicilios y notificaciones electrónicas,,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1422,2026-12-09,0,tributos,Moratoria de deudas tributarias 2027,167833595.93,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1423,2026-12-09,0,produccion,Ratifica un convenio de capacitación con la Secretaría de Trabajo,7906735.46,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1424,2026-12-09,0,obras,"Acepta el aporte para captación de agua, etapa 1",238523428.85,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1425,2026-12-09,0,obras,"Acepta el aporte para captación de agua, etapa 2",221393771.37,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1426,2026-12-09,0,obras,"Acepta el aporte para captación de agua, etapa 3",219831378.44,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1427,2026-12-09,0,obras,Acepta el aporte para reacondicionar el cementerio,36000000,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1428,2026-12-09,0,obras,Acepta el aporte para la calefacción del gimnasio,26500000,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1429,2026-12-09,0,obras,Acepta el aporte para la sala de ventas del molino harinero,26000000,3,0,0,0,1,0,0,1,1,0,0,0
+ordenanza,2026,1430,2026-12-09,0,obras,Acepta el aporte para terminar el centro cultural de Puerto Bonito,25056340.98,3,0,0,0,1,0,0,1,1,0,0,0

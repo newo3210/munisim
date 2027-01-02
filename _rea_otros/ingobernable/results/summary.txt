@@ -1,0 +1,807 @@
+Ingobernable 1.3.8+e255fbd - 13234 simulaciones
+lab 1350, presidents 1328, ablation 2400, sweeps 1080, search 3030, hard 2432, longrun 144, components 1470
+
+== Sondas ==
+inicio: pesos 12000, usd 15, es 85, ap 80, inf 25, br 0, fin 45, leg 22, camp 39, desgaste 4
+determinista: true
+laffer: 10 10, 20 20, 25 25, 30 30, 35 35, 40 37.6, 45 39.6, 50 41
+EMITIR: pesos 5000, estabilidad -4, aprobacion 3, inflacion 6, MILITARES -1.6, CAMPO -1.6, MEDIOS -3, IZQUIERDA 6.4, DERECHA -6.2
+DEVALUAR: usd 10.4, estabilidad -8, aprobacion -8, inflacion 13.6, brecha -30, MILITARES 1.2, CAMPO 6.2, IZQUIERDA -5, DERECHA 2.4
+CEPO: aprobacion 2, MILITARES -2, CAMPO -6, MEDIOS -4, IZQUIERDA 10.6, DERECHA -9
+AUDITAR: pesos -6793.47, estabilidad -2, corrupcion -9, MILITARES -0.8, CAMPO -0.8, INDUSTRIA -5, MEDIOS 5, IZQUIERDA 2, DERECHA -1.6, ECOLOGISTAS 4
+MESA_DIALOGO: pesos -8491.83, estabilidad 12, inflacion -3, MILITARES -2, CAMPO -2, INDUSTRIA 5, IZQUIERDA 5, DERECHA -4, ECOLOGISTAS -4
+TOMAR_DEUDA:3: usd 45, estabilidad -10, corrupcion 8
+VENDER_EMPRESA:correo: usd 8.4, estabilidad -4, MILITARES 2.4, CAMPO 2.4, INDUSTRIA 5, MEDIOS -5, IZQUIERDA -10.8, DERECHA 10.8, ECOLOGISTAS -4
+IMPUESTOS:35: MILITARES -0.6, CAMPO -2.1, IZQUIERDA 4.5, DERECHA -4.2
+RETENCIONES:AGRO:30: CAMPO -5, IZQUIERDA 2
+INVERTIR:noa:TURISMO: pesos -300, INDUSTRIA -2.4, IZQUIERDA -1.6, DERECHA 2, ECOLOGISTAS 3
+INVERTIR:noa:PETROLEO: pesos -1750, usd -5, corrupcion 2, MILITARES 3, INDUSTRIA 9.8, IZQUIERDA -1.2, ECOLOGISTAS -10
+antagonismo MILITARES: MILITARES 10, IZQUIERDA -4
+antagonismo CAMPO: CAMPO 10, IZQUIERDA -4
+antagonismo INDUSTRIA: INDUSTRIA 10, ECOLOGISTAS -8
+antagonismo MEDIOS: MEDIOS 10
+antagonismo IZQUIERDA: MILITARES -4, CAMPO -4, IZQUIERDA 10, DERECHA -8
+antagonismo DERECHA: IZQUIERDA -8, DERECHA 10
+antagonismo ECOLOGISTAS: INDUSTRIA -8, ECOLOGISTAS 10
+aprobacion +25, dificultad 0: m0=25 m1=25 m2=25 m3=25 m6=24.9 m9=24.7 m12=24.6 m18=24.2
+aprobacion +25, dificultad 1: m0=25 m1=18.5 m2=13.6 m3=10.1 m6=4.1 m9=1.7 m12=1 m18=0.9
+aprobacion +25, dificultad 2: m0=25 m1=24.3 m2=23.6 m3=22.8 m6=20.7 m9=19 m12=17.7 m18=17.1
+inaccion [mes, exp inactivo, exp activo, ap inactivo, ap activo]: [[0,47.5,47.5,54.2,54.2],[6,52.4,50.5,52.2,52.3],[12,61.8,53.4,48.7,50.2],[18,71.4,56.4,43.9,48.8]]
+presidente  ap  es  inf  br  usd  ex  co  sat   dev  vote  pbi   gasto  bal    social  deuda  fmi
+peron       80  85  25   0   15   45  25  56.2  50   65.5  5190  73.29  1.97   45      0      false
+menem       55  60  20   0   70   55  40  60.5  50   55.1  3685  90.39  -0.81  45      0      true
+cefelina    55  70  36   0   55   50  38  47.8  55   48.8  4959  49.74  5.24   42      0      false
+nestor      30  54  24   15  18   32  32  50.7  35   37.7  2622  58.85  3.52   45      0      true
+alfonsin    70  50  80   35  8    68  30  20.7  45   42.7  2697  89.56  -0.41  45      25     true
+duhalde     55  58  28   25  8    40  45  47.1  35   48.4  2117  57.67  1.01   45      0      true
+milanga     70  65  40   15  10   50  35  43.9  40   54.3  2611  60.88  1.76   45      25     true
+de-la-rua   25  32  15   25  5    64  55  51.7  30   35.7  1593  95.57  -2.54  45      100    true
+
+== Impulsos (diferencia contra la gemela sin tocar; voto a 0/1/3/6/12/18 meses) ==
+caso                       v0   v1     v3     v6     v12     v18     ap12    es12    inf12  br12   usd12   sat12   es18    inf18   br18   usd18
+aprobacion +10             5    3.7    2.02   0.87   0.58    0.62    1.18    0.3     0      0      0       0       0.27    0       0      0
+aprobacion -10             -5   -4.72  -4.37  -4.2   -4.18   -4.17   -8.4    -0.18   0      0      0       0       -0.28   0       0      0
+estabilidad -15            0    -0.07  -0.4   -1.1   -3.53   -7.27   -3.65   -16.7   8.5    1.47   -0.13   -3.38   -18.92  12.93   4.72   -0.45
+estabilidad +15            0    0.08   0.13   0.27   0.35    0.47    0.15    15      0      0      0       0.6     15      0       0      0
+inflacion +15              0    -1.2   -3.12  -5.68  -11.07  -17     -13.62  -6.27   16.82  9.63   -1.6    -8.48   -11.93  18.77   15.35  -3.1
+inflacion -15              0    0.83   2      3.17   4.98    7.3     3.12    1.03    -15    -0.2   0.02    6.9     2.37    -15.08  -1.22  0.08
+brecha +30                 0    -0.95  -2.8   -6.07  -13.93  -22.82  -17.2   -7.9    13.23  38.9   -12.23  -10.58  -16.8   18.93   43.82  -16.6
+corrupcion +15             0    -0.03  -0.18  -0.53  -2.18   -4.97   -2.25   -14.95  3.9    4.12   -8.42   -2.07   -33.1   8.83    5.62   -14.9
+expectativas +10           0    -0.2   -0.48  -0.83  -1.7    -2.25   -3.35   -0.1    0      0      0       0       -0.13   0       0      0
+educacion +10              0    0      0      0      -0.28   -0.82   -0.63   2.67    0.67   0.75   -2.22   0.08    3.12    0.75    0.8    -6.1
+reservas +40               0    0.03   0.23   0.68   1.58    2.77    1.8     0.83    -1.72  -5.47  41.08   1.38    1.5     -2.43   -5.83  41.35
+reservas -20               0    0      0      0      0       0       0       0       0      0      -20     0       0       0       0      -16.67
+deuda interna +30          0    0      -0.18  -0.6   -2.37   -5.17   -2.53   -4.32   6.62   1      -0.07   -2.22   -7.22   9.6     3.3    -0.3
+medios -20                 0    0      0      -0.02  -1.52   -3.28   -2.62   -19.05  0.8    0.03   -16.72  -0.35   -34.23  5.02    0.88   -22.17
+militares -20              0    0      0      0      0       0       0       0       0      0      0       0       0       0       0      0
+EMITIR                     1.5  0.6    -0.88  -2.37  -5.8    -9.93   -6.48   -8.73   8.45   11.13  -8.65   -5.08   -19.72  11.33   14.17  -11.8
+DEVALUAR                   -4   -4.43  -5.3   -6.35  -8.37   -10.32  -12.7   -10.85  9.13   -3.63  10.52   -4.02   -11.62  9.15    -0.97  17.13
+CEPO                       1    0.7    0.17   -0.27  -3.47   -9.98   -4.87   -29.98  1.22   21.07  11.27   -2.05   -49.98  5.3     28.58  9.12
+AUDITAR                    0    0      0.05   0.52   1.38    2.35    1.65    -0.15   -2.2   -2.45  -1.65   1.1     1.37    -2.55   -3.18  1.53
+MESA_DIALOGO               0    0.28   0.6    0.95   1.62    2.37    1.38    11.07   -2.98  -0.2   -6.65   1.85    9.53    -3.02   -0.75  -9.4
+DEUDA 2                    0    0      -0.08  -0.08  -0.13   -0.05   -0.02   0       0      0      -15     -0.2    0.28    0       0      -11.57
+DEUDA 3                    0    -0.1   -0.7   -2.5   -8.48   -15.67  -9.23   -41.03  16.48  10.75  -4.25   -7.68   -73.28  23.02   17.13  -25.53
+VENDER correo              0    0      -0.08  -0.07  -0.1    -0.27   -0.02   -6.43   0      0      8.4     -0.18   -14.9   0.68    0.02   7.47
+CARTELIZAR trabajo         0    -0.02  -0.03  -0.13  -0.55   -1.52   -0.43   -9.58   1.18   1.35   -4.88   -0.63   -22.57  3.23    1.68   -10.72
+DNU precios congelados     1    1.3    2.05   1.3    2.42    3.57    1.37    0.08    -7.08  0.8    -3.88   3.47    -1.85   -7.05   -0.22  3.95
+LEY presupuesto            0    0      0      0      0.02    0.13    0       4       0      0      0       0.08    6       0       0      0
+LEY blanqueo               0    0      0      0      0       0       0       -0.27   0      0      19.88   0       -0.15   0       0      35.43
+trabajo +10                0    1.08   2.22   3.43   5.17    6       4.08    -2.65   1.02   0.77   -10.65  6.3     -17.42  4.25    1.25   -20.52
+salud +10                  0    0.15   -0.08  -0.17  0.52    0.75    2.83    0.18    0.38   0.02   -9.85   -1.8    -13.13  3.68    0.47   -19.65
+educacion presupuesto +10  0    0.15   -0.08  -0.17  0.45    0.67    2.82    -1.97   0.37   0.02   -9.95   -1.85   -16.13  3.73    0.45   -19.78
+seguridad +10              0    0.48   1.13   1.82   2.55    3.05    0.93    1.8     0      0      0       4.23    2.47    0.42    0.05   0
+infraestructura +10        0    0      0      0      -0.22   -0.57   -0.18   -0.47   0.67   0.75   -0.75   -0.25   -1.13   1.18    0.85   -1.48
+importaciones +10          0    0.03   0.2    0.85   2.6     5.2     2.57    2.75    -6.68  -3.45  4.28    2.63    4.57    -8.48   -4.47  6.42
+impuestos 35               0    -0.25  -0.68  -1.03  -1.53   -1.8    -0.57   -1.57   0      0      -6.67   -2.42   -3.57   0       0      -9.43
+impuestos 15               0    0.28   0.63   0.98   0.85    -0.38   -0.08   -1.48   2.55   0.28   -0.02   1.83    -4.33   6.22    1.43   -0.1
+retenciones agro 30        0    -0.1   -0.57  -1.6   -4.73   -9.3    -5.12   -17.28  7.88   7.83   -35.2   -4.38   -25.07  13.3    10.88  -28.07
+coparticipacion 28         0    1.58   1.85   2.12   3.05    3.43    2.55    1.53    -1.42  -1.63  3       0.57    2.78    -1.22   -2.05  5.82
+coparticipacion 14         0    -0.05  -0.27  -0.37  -1.17   -2.78   -2.02   -0.95   0.67   0.75   -2.32   -0.25   -2      0.75    0.8    -5.55
+obra agro                  0    0      0.02   0.18   1.55    5.58    1.67    3.8     -4.42  -5.42  12.58   1.48    10.98   -11.33  -14.9  30.1
+obra turismo               0    0      0.02   0.08   0.8     2.22    0.77    3.67    -2.4   -2.85  6.53    0.88    5.77    -3.02   -3.63  10.85
+obra industria             0    0      0.02   0.02   -0.18   -0.6    -0.1    -4.15   0.77   0.75   -24.92  -0.17   -9.33   1.42    0.85   -24.2
+obra petroleo              0    0      0      0      -0.25   -0.48   -0.18   -1.28   0.67   0.75   -5.83   -0.25   -1.97   0.75    0.8    -5.32
+obra mineria               0    0      0.02   0      -0.22   -0.48   -0.18   -1.28   0.67   0.75   -3.83   -0.25   -2      0.75    0.8    -3.65
+
+== Momento de la decision, FACIL (puntos de voto final) ==
+caso                    6      12     18     24     30     36     40     43
+aprobacion +10          2.82   2.79   2.85   2.87   2.51   3.06   2.05   2.19
+inflacion -10           11.04  9.95   10.08  8.01   6.16   2.93   1.3    0.36
+trabajo +10             6.7    6.5    8.24   6.39   6.24   3.48   1.72   0.53
+seguridad +10           2.11   1.62   1.38   1.49   1.83   1.41   0.71   0.24
+impuestos 20            -5.08  -2.68  -2.73  -1.4   -0.09  0.41   0.18   0.05
+DEVALUAR                -4.86  -5.84  -4.44  -3.33  -0.94  -1.05  -1.34  -1.32
+EMITIR                  -3.87  -4.83  -5.56  -4.62  0.04   -0.72  -0.34  0.33
+DNU precios congelados  8.36   9.19   8.84   7.83   6.08   2.64   1.3    0.74
+DNU indec               -0.08  1.04   1.33   1.28   0.41   -0.88  0.08   0.47
+obra turismo            0      0      0      0      0      0      0      0
+
+== Momento de la decision, MEDIO (puntos de voto final) ==
+caso                    6      12     18     24     30     36     40     43
+aprobacion +10          0.15   0.36   0.5    1.77   3.17   3.86   3.33   3.32
+inflacion -10           9.75   9.71   10.05  9.06   6.77   3.8    1.96   0.56
+trabajo +10             4.72   2.83   2.57   4.65   6.54   3.86   2.41   0.76
+seguridad +10           -2.56  -2.88  -1.14  -0.51  2.64   1.56   0.96   0.32
+impuestos 20            -3.25  -3.27  -3.27  -2.31  1.52   0.47   0.32   0.07
+DEVALUAR                -6.52  -6.97  -5.5   -4.54  -2.83  -2.08  -1.42  -2.15
+EMITIR                  -3.99  -5.44  -6.43  -6.24  -4.1   -2.12  -0.45  0.64
+DNU precios congelados  5.83   6.48   5.19   6.6    5.41   2.75   1.39   1.2
+DNU indec               -1.36  0.34   -3.18  -2.48  -0.16  -0.32  0.78   0.84
+obra turismo            6.51   2.26   1.79   1.8    1.68   0.1    0.01   0
+
+== Presidentes y estilos ==
+dificultad  presidente  estilo                      n   reelecto  completo  meses  legislativas  voto_pre  voto  inflacion  reservas  estabilidad  satisfaccion  desarrollo  corrupcion
+FACIL       peron       inactivo (eventos al azar)  12  0         25        37.2   59.9          37.5      29.8  40         8.9       47.4         48.4          71.5        38.4
+FACIL       peron       ordenado                    12  100       100       45     76.7          83.6      85.2  2.8        305       99.5         77.1          86.3        28.4
+FACIL       peron       ordenado sin campaña        12  100       100       45     76.7          83.6      85.2  2.8        305       99.2         77.1          86.3        28.2
+FACIL       cefelina    inactivo (eventos al azar)  12  0         0         17.4   27.6                          55.1       36.3      0            38.9          63.8        65.9
+FACIL       cefelina    ordenado                    12  83.3      83.3      42.8   51.5          58.5      82    23.5       313.2     72.2         65.9          85.8        41.1
+FACIL       cefelina    ordenado sin campaña        12  83.3      83.3      42.8   51.5          58.5      68.2  23         311.2     72.5         66            85.8        40.5
+FACIL       menem       inactivo (eventos al azar)  12  0         0         26.1   27.1                          74.1       25.5      0            33.4          53          54.5
+FACIL       menem       ordenado                    12  50        50        39.8   55.6          55.4      76    59.8       142.8     19.3         48.3          69          47.8
+FACIL       menem       ordenado sin campaña        12  50        50        39.7   55.6          55.4      66.4  59.3       140.5     20.3         48.5          69.2        47.8
+FACIL       nestor      inactivo (eventos al azar)  12  0         0         27.4   28                            33.7       117.4     21.6         48.4          42.6        48.2
+FACIL       nestor      ordenado                    12  100       100       45     46.9          55.7      82.9  9.7        268.3     70.1         72.3          59.8        52.2
+FACIL       nestor      ordenado sin campaña        12  91.7      100       45     46.9          55.7      65.8  8.9        268.3     71.9         71.6          59.7        51.7
+FACIL       alfonsin    inactivo (eventos al azar)  12  0         0         12.3                                 82.7       20.2      12.1         18.3          48.5        39.3
+FACIL       alfonsin    ordenado                    12  0         0         19.4   32.3                          44.7       49.7      5.2          47.8          54.1        44.1
+FACIL       alfonsin    ordenado sin campaña        12  0         0         19.4   32.3                          44.7       49.7      5.2          47.8          54.1        44.1
+FACIL       duhalde     inactivo (eventos al azar)  12  0         0         19.8   32.8                          60.5       43.3      16.2         33.9          37.5        62.1
+FACIL       duhalde     ordenado                    12  100       100       45     45.1          51.8      79.4  10.4       228.1     93.6         71.5          54.5        49.6
+FACIL       duhalde     ordenado sin campaña        12  91.7      100       45     45.1          51.8      61    8.1        230.2     96.4         70.7          54.4        50.1
+FACIL       milanga     inactivo (eventos al azar)  12  0         0         22.2   32.4                          47.8       39        21.5         38.4          42.7        48.7
+FACIL       milanga     ordenado                    12  100       100       45     54.4          62.8      83.4  5.7        225.2     56.8         73.8          58.3        49
+FACIL       milanga     ordenado sin campaña        12  100       100       45     54.4          62.8      71.5  6.6        226.1     58.6         73.2          57.6        47.2
+FACIL       de-la-rua   inactivo (eventos al azar)  12  0         0         5.2                                  26.2       2.8       5.6          49.1          30.4        57.4
+FACIL       de-la-rua   ordenado                    12  0         0         21.5   30.9                          48.9       73.9      5.8          52.2          36.8        60.6
+FACIL       de-la-rua   ordenado sin campaña        12  0         0         21.5   30.9                          48.9       73.9      5.8          52.2          36.8        60.6
+MEDIO       peron       inactivo (eventos al azar)  20  0         55        41     45.2          30.1      25.6  39.6       24.7      43           48.7          72          31.6
+MEDIO       peron       solo eventos bien elegidos  20  0         90        43     47.6          33.4      31.3  37.5       33.7      76.5         50.1          78.5        21.3
+MEDIO       peron       solo campaña                20  65        90        43     47.6          33.4      57.5  36.9       35.6      79.7         50.6          77.9        21.7
+MEDIO       peron       ordenado                    20  100       100       45     59            62.2      84.6  5.4        287.8     94           76.5          85.8        31.2
+MEDIO       peron       ordenado sin campaña        20  100       100       45     59            62.2      71.1  4.6        287.9     94.3         76.5          85.8        30.8
+MEDIO       cefelina    inactivo (eventos al azar)  20  0         0         19.2   21.4                          48.7       76.7      0.2          40.9          62.2        67.6
+MEDIO       cefelina    solo eventos bien elegidos  20  0         0         24.3   26.5                          47.5       81.8      1.4          40.5          66.2        65.7
+MEDIO       cefelina    solo campaña                20  0         0         24.3   26.5                          47.5       81.8      1.4          40.5          66.2        65.7
+MEDIO       cefelina    ordenado                    20  85        85        43.7   47.7          46.5      75.7  32.5       211.2     54.5         61.4          86.3        41.8
+MEDIO       cefelina    ordenado sin campaña        20  60        85        43.7   47.7          46.5      55.2  32.1       210.8     55.2         61.3          86.6        42.4
+MEDIO       menem       inactivo (eventos al azar)  20  0         0         24.7   27.1                          59         26.7      7            40.8          51.5        54.3
+MEDIO       menem       solo eventos bien elegidos  20  0         0         27     29.4                          66.3       39.6      4.2          37            53.5        52.3
+MEDIO       menem       solo campaña                20  0         0         27     29.4                          66.3       39.6      4.2          37            53.5        52.3
+MEDIO       menem       ordenado                    20  70        70        41.7   51.5          46.5      71.1  48.6       157.5     21           54.3          65.8        47.5
+MEDIO       menem       ordenado sin campaña        20  40        65        41.6   51.5          46.5      51.3  48.8       157.4     20           54.1          65.9        45.7
+MEDIO       nestor      inactivo (eventos al azar)  20  0         0         26     27.9                          30.7       161.2     36.7         50.9          41.7        44.5
+MEDIO       nestor      solo eventos bien elegidos  20  0         20        34.4   33.2          30.8      29.5  20.4       166.2     49.5         56.6          49.9        40
+MEDIO       nestor      solo campaña                20  20        20        34.4   33.2          30.8      56.1  19.7       168.4     51.6         56.7          49.7        40.3
+MEDIO       nestor      ordenado                    20  100       100       45     45.2          50.7      80.3  5.2        277.7     84.9         73.4          58.3        43.3
+MEDIO       nestor      ordenado sin campaña        20  90        100       45     45.2          50.7      60.9  5.2        279.1     86           72.6          58.2        43.3
+MEDIO       alfonsin    inactivo (eventos al azar)  20  0         0         10.6                                 80.4       7.5       21.8         19.3          48          38.6
+MEDIO       alfonsin    solo eventos bien elegidos  20  0         0         15.8   16                            51.6       23.5      22.6         32.1          49.8        40.7
+MEDIO       alfonsin    solo campaña                20  0         0         15.8   16                            51.6       23.5      22.6         32.1          49.8        40.7
+MEDIO       alfonsin    ordenado                    20  0         0         16.5   32.2                          51.5       39        14.6         41.9          51.7        41
+MEDIO       alfonsin    ordenado sin campaña        20  0         0         16.5   32.2                          51.5       39        14.6         41.9          51.7        41
+MEDIO       duhalde     inactivo (eventos al azar)  20  0         0         18.4   20.4                          52.9       57.2      0.4          34.7          36.2        56.5
+MEDIO       duhalde     solo eventos bien elegidos  20  0         0         20.3   18.4                          57.6       51.5      8            33.6          38.7        50.8
+MEDIO       duhalde     solo campaña                20  0         0         20.3   18.4                          57.6       51.5      8            33.6          38.7        50.8
+MEDIO       duhalde     ordenado                    20  100       100       45     46.4          51.7      78.6  12.9       280.6     89.6         69.4          50.9        50.5
+MEDIO       duhalde     ordenado sin campaña        20  90        100       45     46.4          51.7      60.1  10.6       278.8     91.2         68.1          51.1        50.7
+MEDIO       milanga     inactivo (eventos al azar)  20  0         0         22.8   29.6          30.1            39.8       51.5      23.6         42.5          42.9        45.9
+MEDIO       milanga     solo eventos bien elegidos  20  0         0         25.7   31.4          29.1            37.2       47.3      42.2         43.7          44.8        41.3
+MEDIO       milanga     solo campaña                20  5         5         25.8   31.4          29.1      54.4  37.3       46.9      42.2         43.7          44.8        41.3
+MEDIO       milanga     ordenado                    20  70        70        42.1   42.6          49.6      77    15.7       202.8     38.8         65.9          50.5        55
+MEDIO       milanga     ordenado sin campaña        20  55        65        41.7   42.6          49.6      59    14.5       202.1     38.8         65.7          51          53.1
+MEDIO       de-la-rua   inactivo (eventos al azar)  20  0         0         5.5                                  23.3       1.8       4.1          49.2          30.4        58.1
+MEDIO       de-la-rua   solo eventos bien elegidos  20  0         0         5.5                                  24.6       14.3      7.5          49.1          30.5        60.6
+MEDIO       de-la-rua   solo campaña                20  0         0         5.5                                  24.6       14.3      7.5          49.1          30.5        60.6
+MEDIO       de-la-rua   ordenado                    20  0         0         22.9   29.1                          44.3       107.4     7.6          52.6          38.4        57.2
+MEDIO       de-la-rua   ordenado sin campaña        20  0         0         22.9   29.1                          44.3       107.4     7.6          52.6          38.4        57.2
+REALISTA    peron       inactivo (eventos al azar)  10  0         0         35     46.1          16.7            58.1       10.8      35.3         38.9          65.8        30.7
+REALISTA    peron       ordenado                    10  100       100       45     62.6          62.6      78.4  12.7       273.3     97.7         69.3          82.1        37.7
+REALISTA    peron       ordenado sin campaña        10  100       100       45     62.6          62.6      71.3  12.3       273.6     98.3         69.3          82.1        37
+REALISTA    cefelina    inactivo (eventos al azar)  10  0         0         18.4   21.3                          57.2       36.6      0            40.5          62.3        68.4
+REALISTA    cefelina    ordenado                    10  20        20        33.6   35.9          33.3      58.7  62.5       72.3      27.8         42.2          71          46.3
+REALISTA    cefelina    ordenado sin campaña        10  0         20        33.6   35.9          33.3      38.1  62.4       74.3      27.5         42.1          71.2        45.9
+REALISTA    menem       inactivo (eventos al azar)  10  0         0         22.9   23                            56.5       13.8      1.5          39.8          49.7        56.9
+REALISTA    menem       ordenado                    10  0         10        31.2   41.2          31.9      45    67.1       101.6     0.9          44.9          59.1        49.1
+REALISTA    menem       ordenado sin campaña        10  0         10        31.1   41.2          31.9      24    66.8       101.9     0.7          45.1          59          49.1
+REALISTA    nestor      inactivo (eventos al azar)  10  0         0         24.1   25.7                          42.9       130.2     33.4         44.9          40.3        45.3
+REALISTA    nestor      ordenado                    10  80        80        43.7   38.5          38.1      66.8  21.3       296.3     79.9         59.6          54          44
+REALISTA    nestor      ordenado sin campaña        10  30        80        43.7   38.5          38.1      45.7  21.2       300.6     79.2         58.2          54.1        42.1
+REALISTA    alfonsin    inactivo (eventos al azar)  10  0         0         9.5                                  84.6       7.9       17.9         22.3          47.5        35.3
+REALISTA    alfonsin    ordenado                    10  0         0         14.2                                 58.8       38        3            44.5          49.6        44.6
+REALISTA    alfonsin    ordenado sin campaña        10  0         0         14.2                                 58.8       38        3            44.5          49.6        44.6
+REALISTA    duhalde     inactivo (eventos al azar)  10  0         0         15.8                                 58.5       25.8      0            38.3          36.3        57.9
+REALISTA    duhalde     ordenado                    10  100       100       45     42.4          46.4      74.7  4.3        272.7     97.5         68.3          47.8        52.2
+REALISTA    duhalde     ordenado sin campaña        10  90        100       45     42.4          46.4      55.9  4.2        274.7     97.8         65.2          47.6        50.4
+REALISTA    milanga     inactivo (eventos al azar)  10  0         0         20.7   21.3                          59.1       36.7      13.7         37            40.9        48.7
+REALISTA    milanga     ordenado                    10  70        70        40.8   42.3          49.5      73.5  22.1       179.2     51.9         61.6          49.5        49.2
+REALISTA    milanga     ordenado sin campaña        10  60        70        40.8   42.3          49.5      56.9  21.8       184.7     52.7         60.9          48.6        46.5
+REALISTA    de-la-rua   inactivo (eventos al azar)  10  0         0         5.3                                  22         5.2       5.2          54.3          30.3        57.6
+REALISTA    de-la-rua   ordenado                    10  0         0         22     29.2                          50         90.7      2            55.3          37.5        64.6
+REALISTA    de-la-rua   ordenado sin campaña        10  0         0         22     29.2                          50         90.7      2            55.3          37.5        64.6
+
+== Finales por estilo (MEDIO) ==
+inactivo (eventos al azar): COLAPSO_SOCIAL 63, ESTALLIDO_SOCIAL 51, COLAPSO_ECONOMICO 21, PERDIO_ELECCIONES 11, DEFAULT_DEUDA 11, GOLPE_MILITAR 3
+ordenado: REELECTO 105, COLAPSO_SOCIAL 27, ESTALLIDO_SOCIAL 27, GOLPE_MILITAR 1
+ordenado sin campaña: REELECTO 87, COLAPSO_SOCIAL 29, ESTALLIDO_SOCIAL 27, PERDIO_ELECCIONES 16, GOLPE_MILITAR 1
+solo eventos bien elegidos: ESTALLIDO_SOCIAL 62, COLAPSO_SOCIAL 43, PERDIO_ELECCIONES 22, DEFAULT_DEUDA 20, COLAPSO_ECONOMICO 13
+solo campaña: ESTALLIDO_SOCIAL 62, COLAPSO_SOCIAL 42, DEFAULT_DEUDA 20, REELECTO 18, COLAPSO_ECONOMICO 13, PERDIO_ELECCIONES 5
+todos: REELECTO 401, COLAPSO_SOCIAL 379, ESTALLIDO_SOCIAL 317, COLAPSO_ECONOMICO 77, DEFAULT_DEUDA 71, PERDIO_ELECCIONES 70, GOLPE_MILITAR 11, CRISIS_FEDERAL 2
+
+== Finales por caso ==
+FACIL|peron|inactivo (eventos al azar): COLAPSO_SOCIAL 3, COLAPSO_ECONOMICO 6, PERDIO_ELECCIONES 3
+FACIL|peron|ordenado: REELECTO 12
+FACIL|peron|ordenado sin campaña: REELECTO 12
+FACIL|cefelina|inactivo (eventos al azar): COLAPSO_SOCIAL 12
+FACIL|cefelina|ordenado: REELECTO 10, ESTALLIDO_SOCIAL 1, COLAPSO_SOCIAL 1
+FACIL|cefelina|ordenado sin campaña: REELECTO 10, ESTALLIDO_SOCIAL 1, COLAPSO_SOCIAL 1
+FACIL|menem|inactivo (eventos al azar): COLAPSO_SOCIAL 12
+FACIL|menem|ordenado: COLAPSO_SOCIAL 6, REELECTO 6
+FACIL|menem|ordenado sin campaña: COLAPSO_SOCIAL 6, REELECTO 6
+FACIL|nestor|inactivo (eventos al azar): ESTALLIDO_SOCIAL 9, COLAPSO_SOCIAL 3
+FACIL|nestor|ordenado: REELECTO 12
+FACIL|nestor|ordenado sin campaña: REELECTO 11, PERDIO_ELECCIONES 1
+FACIL|alfonsin|inactivo (eventos al azar): ESTALLIDO_SOCIAL 6, DEFAULT_DEUDA 2, COLAPSO_SOCIAL 2, COLAPSO_ECONOMICO 2
+FACIL|alfonsin|ordenado: COLAPSO_SOCIAL 5, ESTALLIDO_SOCIAL 7
+FACIL|alfonsin|ordenado sin campaña: COLAPSO_SOCIAL 5, ESTALLIDO_SOCIAL 7
+FACIL|duhalde|inactivo (eventos al azar): DEFAULT_DEUDA 7, COLAPSO_ECONOMICO 1, COLAPSO_SOCIAL 2, ESTALLIDO_SOCIAL 2
+FACIL|duhalde|ordenado: REELECTO 12
+FACIL|duhalde|ordenado sin campaña: PERDIO_ELECCIONES 1, REELECTO 11
+FACIL|milanga|inactivo (eventos al azar): ESTALLIDO_SOCIAL 3, COLAPSO_SOCIAL 2, DEFAULT_DEUDA 5, COLAPSO_ECONOMICO 2
+FACIL|milanga|ordenado: REELECTO 12
+FACIL|milanga|ordenado sin campaña: REELECTO 12
+FACIL|de-la-rua|inactivo (eventos al azar): COLAPSO_ECONOMICO 8, COLAPSO_SOCIAL 4
+FACIL|de-la-rua|ordenado: COLAPSO_SOCIAL 9, ESTALLIDO_SOCIAL 3
+FACIL|de-la-rua|ordenado sin campaña: COLAPSO_SOCIAL 9, ESTALLIDO_SOCIAL 3
+MEDIO|peron|inactivo (eventos al azar): ESTALLIDO_SOCIAL 5, PERDIO_ELECCIONES 11, COLAPSO_ECONOMICO 1, COLAPSO_SOCIAL 3
+MEDIO|peron|solo eventos bien elegidos: PERDIO_ELECCIONES 18, ESTALLIDO_SOCIAL 1, COLAPSO_ECONOMICO 1
+MEDIO|peron|solo campaña: REELECTO 13, ESTALLIDO_SOCIAL 1, PERDIO_ELECCIONES 5, COLAPSO_ECONOMICO 1
+MEDIO|peron|ordenado: REELECTO 20
+MEDIO|peron|ordenado sin campaña: REELECTO 20
+MEDIO|cefelina|inactivo (eventos al azar): COLAPSO_SOCIAL 19, ESTALLIDO_SOCIAL 1
+MEDIO|cefelina|solo eventos bien elegidos: COLAPSO_SOCIAL 18, ESTALLIDO_SOCIAL 2
+MEDIO|cefelina|solo campaña: COLAPSO_SOCIAL 18, ESTALLIDO_SOCIAL 2
+MEDIO|cefelina|ordenado: REELECTO 17, COLAPSO_SOCIAL 3
+MEDIO|cefelina|ordenado sin campaña: PERDIO_ELECCIONES 5, REELECTO 12, COLAPSO_SOCIAL 3
+MEDIO|menem|inactivo (eventos al azar): ESTALLIDO_SOCIAL 7, COLAPSO_SOCIAL 10, COLAPSO_ECONOMICO 3
+MEDIO|menem|solo eventos bien elegidos: COLAPSO_SOCIAL 11, ESTALLIDO_SOCIAL 9
+MEDIO|menem|solo campaña: COLAPSO_SOCIAL 11, ESTALLIDO_SOCIAL 9
+MEDIO|menem|ordenado: REELECTO 14, COLAPSO_SOCIAL 6
+MEDIO|menem|ordenado sin campaña: REELECTO 8, PERDIO_ELECCIONES 5, COLAPSO_SOCIAL 7
+MEDIO|nestor|inactivo (eventos al azar): ESTALLIDO_SOCIAL 20
+MEDIO|nestor|solo eventos bien elegidos: ESTALLIDO_SOCIAL 15, PERDIO_ELECCIONES 4, DEFAULT_DEUDA 1
+MEDIO|nestor|solo campaña: ESTALLIDO_SOCIAL 15, REELECTO 4, DEFAULT_DEUDA 1
+MEDIO|nestor|ordenado: REELECTO 20
+MEDIO|nestor|ordenado sin campaña: REELECTO 18, PERDIO_ELECCIONES 2
+MEDIO|alfonsin|inactivo (eventos al azar): ESTALLIDO_SOCIAL 10, COLAPSO_ECONOMICO 5, GOLPE_MILITAR 3, COLAPSO_SOCIAL 2
+MEDIO|alfonsin|solo eventos bien elegidos: ESTALLIDO_SOCIAL 18, DEFAULT_DEUDA 2
+MEDIO|alfonsin|solo campaña: ESTALLIDO_SOCIAL 18, DEFAULT_DEUDA 2
+MEDIO|alfonsin|ordenado: ESTALLIDO_SOCIAL 15, COLAPSO_SOCIAL 5
+MEDIO|alfonsin|ordenado sin campaña: ESTALLIDO_SOCIAL 15, COLAPSO_SOCIAL 5
+MEDIO|duhalde|inactivo (eventos al azar): COLAPSO_SOCIAL 16, ESTALLIDO_SOCIAL 3, DEFAULT_DEUDA 1
+MEDIO|duhalde|solo eventos bien elegidos: ESTALLIDO_SOCIAL 9, COLAPSO_SOCIAL 4, DEFAULT_DEUDA 6, COLAPSO_ECONOMICO 1
+MEDIO|duhalde|solo campaña: ESTALLIDO_SOCIAL 9, COLAPSO_SOCIAL 4, DEFAULT_DEUDA 6, COLAPSO_ECONOMICO 1
+MEDIO|duhalde|ordenado: REELECTO 20
+MEDIO|duhalde|ordenado sin campaña: PERDIO_ELECCIONES 2, REELECTO 18
+MEDIO|milanga|inactivo (eventos al azar): ESTALLIDO_SOCIAL 5, DEFAULT_DEUDA 10, COLAPSO_SOCIAL 4, COLAPSO_ECONOMICO 1
+MEDIO|milanga|solo eventos bien elegidos: ESTALLIDO_SOCIAL 8, DEFAULT_DEUDA 11, COLAPSO_SOCIAL 1
+MEDIO|milanga|solo campaña: ESTALLIDO_SOCIAL 8, DEFAULT_DEUDA 11, REELECTO 1
+MEDIO|milanga|ordenado: COLAPSO_SOCIAL 5, REELECTO 14, GOLPE_MILITAR 1
+MEDIO|milanga|ordenado sin campaña: COLAPSO_SOCIAL 6, PERDIO_ELECCIONES 2, GOLPE_MILITAR 1, REELECTO 11
+MEDIO|de-la-rua|inactivo (eventos al azar): COLAPSO_SOCIAL 9, COLAPSO_ECONOMICO 11
+MEDIO|de-la-rua|solo eventos bien elegidos: COLAPSO_SOCIAL 9, COLAPSO_ECONOMICO 11
+MEDIO|de-la-rua|solo campaña: COLAPSO_SOCIAL 9, COLAPSO_ECONOMICO 11
+MEDIO|de-la-rua|ordenado: ESTALLIDO_SOCIAL 12, COLAPSO_SOCIAL 8
+MEDIO|de-la-rua|ordenado sin campaña: ESTALLIDO_SOCIAL 12, COLAPSO_SOCIAL 8
+REALISTA|peron|inactivo (eventos al azar): COLAPSO_ECONOMICO 2, ESTALLIDO_SOCIAL 6, COLAPSO_SOCIAL 2
+REALISTA|peron|ordenado: REELECTO 10
+REALISTA|peron|ordenado sin campaña: REELECTO 10
+REALISTA|cefelina|inactivo (eventos al azar): COLAPSO_SOCIAL 10
+REALISTA|cefelina|ordenado: REELECTO 2, ESTALLIDO_SOCIAL 4, COLAPSO_SOCIAL 3, GOLPE_MILITAR 1
+REALISTA|cefelina|ordenado sin campaña: PERDIO_ELECCIONES 2, ESTALLIDO_SOCIAL 4, COLAPSO_SOCIAL 3, GOLPE_MILITAR 1
+REALISTA|menem|inactivo (eventos al azar): COLAPSO_SOCIAL 9, ESTALLIDO_SOCIAL 1
+REALISTA|menem|ordenado: PERDIO_ELECCIONES 1, COLAPSO_SOCIAL 8, ESTALLIDO_SOCIAL 1
+REALISTA|menem|ordenado sin campaña: PERDIO_ELECCIONES 1, COLAPSO_SOCIAL 8, ESTALLIDO_SOCIAL 1
+REALISTA|nestor|inactivo (eventos al azar): ESTALLIDO_SOCIAL 10
+REALISTA|nestor|ordenado: REELECTO 8, COLAPSO_SOCIAL 1, CRISIS_FEDERAL 1
+REALISTA|nestor|ordenado sin campaña: PERDIO_ELECCIONES 5, REELECTO 3, COLAPSO_SOCIAL 1, CRISIS_FEDERAL 1
+REALISTA|alfonsin|inactivo (eventos al azar): COLAPSO_ECONOMICO 4, GOLPE_MILITAR 2, ESTALLIDO_SOCIAL 2, COLAPSO_SOCIAL 2
+REALISTA|alfonsin|ordenado: ESTALLIDO_SOCIAL 4, COLAPSO_SOCIAL 6
+REALISTA|alfonsin|ordenado sin campaña: ESTALLIDO_SOCIAL 4, COLAPSO_SOCIAL 6
+REALISTA|duhalde|inactivo (eventos al azar): COLAPSO_SOCIAL 10
+REALISTA|duhalde|ordenado: REELECTO 10
+REALISTA|duhalde|ordenado sin campaña: REELECTO 9, PERDIO_ELECCIONES 1
+REALISTA|milanga|inactivo (eventos al azar): ESTALLIDO_SOCIAL 3, DEFAULT_DEUDA 6, COLAPSO_SOCIAL 1
+REALISTA|milanga|ordenado: REELECTO 7, ESTALLIDO_SOCIAL 1, COLAPSO_SOCIAL 1, GOLPE_MILITAR 1
+REALISTA|milanga|ordenado sin campaña: REELECTO 6, ESTALLIDO_SOCIAL 1, PERDIO_ELECCIONES 1, COLAPSO_SOCIAL 1, GOLPE_MILITAR 1
+REALISTA|de-la-rua|inactivo (eventos al azar): COLAPSO_ECONOMICO 5, COLAPSO_SOCIAL 5
+REALISTA|de-la-rua|ordenado: COLAPSO_SOCIAL 8, ESTALLIDO_SOCIAL 2
+REALISTA|de-la-rua|ordenado sin campaña: COLAPSO_SOCIAL 8, ESTALLIDO_SOCIAL 2
+
+== Acciones por partida (ordenado, MEDIO) ==
+peron: COPARTICIPACION_CABA 1, COPARTICIPACION 5.2, INVERTIR 11.6, PEDIDO 13.05, LEY 1, PRESUPUESTO 20.9, ACTO 18.85, GASTO_ELECTORAL 2, PROMESA_EXTRA 3, EXPEDIENTE 0.35, IMPUESTOS 0.55, CEPO 0.05, VENDER_EMPRESA 0.1
+cefelina: RETENCIONES 1, COPARTICIPACION_CABA 1, COPARTICIPACION 4.4, HABILIDAD 3.4, CEPO 1, INVERTIR 13.25, PEDIDO 13.9, LEY 1, PRESUPUESTO 6.75, EXPEDIENTE 0.15, IMPUESTOS 1.65, ACTO 23.55, GASTO_ELECTORAL 1.75, PROMESA_EXTRA 2.6, AUDITAR 0.55, EMITIR 0.15, MESA_DIALOGO 0.1
+menem: COPARTICIPACION_CABA 1, VENDER_EMPRESA 3.15, COPARTICIPACION 2.85, INVERTIR 6.95, PEDIDO 12.4, LEY 1, PRESUPUESTO 4.9, AUDITAR 0.35, ACTO 19.65, GASTO_ELECTORAL 1.45, PROMESA_EXTRA 2.15, MESA_DIALOGO 0.3, IMPUESTOS 1.3, EMITIR 0.15
+nestor: COPARTICIPACION_CABA 1, MESA_DIALOGO 1, INVERTIR 9.8, PEDIDO 14.05, LEY 1, CANCELAR_FMI 1, COPARTICIPACION 2.8, PRESUPUESTO 13.35, GASTO_ELECTORAL 2, PROMESA_EXTRA 3, IMPUESTOS 2.15, ACTO 22.05, AUDITAR 0.65, EMITIR 0.05, EXPEDIENTE 0.05
+alfonsin: COPARTICIPACION_CABA 1, COPARTICIPACION 2.3, MESA_DIALOGO 1, HABILIDAD 1.5, INVERTIR 2.35, PEDIDO 4.95, LEY 1, DNU 3.3, PRESUPUESTO 2.8, IMPUESTOS 3.5, DEVALUAR 0.85, CEPO 1.55, CANCELAR_FMI 0.45, VENDER_EMPRESA 0.55
+duhalde: COPARTICIPACION_CABA 1, DEVALUAR 1, COPARTICIPACION 1, INVERTIR 9, PEDIDO 13.4, LEY 1, AUDITAR 1.3, PRESUPUESTO 16.9, IMPUESTOS 4.55, CANCELAR_FMI 1, ACTO 20.65, GASTO_ELECTORAL 2, PROMESA_EXTRA 3, EMITIR 0.6, EXPEDIENTE 0.15, MESA_DIALOGO 0.2
+milanga: COPARTICIPACION_CABA 1, COPARTICIPACION 2.75, INVERTIR 8.85, PEDIDO 12.15, LEY 1, PRESUPUESTO 11.85, CANCELAR_FMI 1, IMPUESTOS 2.55, EMITIR 0.25, ACTO 15.8, GASTO_ELECTORAL 1.55, PROMESA_EXTRA 2.3, AUDITAR 0.4, EXPEDIENTE 0.05
+de-la-rua: COPARTICIPACION_CABA 1, DEVALUAR 2.1, COPARTICIPACION 1.45, AUDITAR 1.2, MESA_DIALOGO 1, PEDIDO 6.9, LEY 1, PRESUPUESTO 4, INVERTIR 6.95, EXPEDIENTE 0.35, CANCELAR_FMI 0.5, IMPUESTOS 0.15, CEPO 0.1, TOMAR_DEUDA 0.05
+
+== Serie media peron ==
+vivos  c   ap    es    inf   br   usd    ex    sat   dev   vote  co
+20     0   80    85    25    0    15     45    56.2  50    65.3  25
+20     3   63.7  89.1  22.8  0    29.5   46.9  56.8  51.4  57.6  25.6
+20     6   57.4  92.3  21    0.4  40.1   48.6  58.7  52.4  55.3  27.7
+20     9   54.6  99    19    0.4  54.5   50.1  61    54.4  54.8  29.3
+20     12  53.9  99.2  16.8  0.1  97.1   51.7  63.3  56.2  55.4  31.7
+20     15  53    98.9  15    0.2  135.8  53.4  65.7  57.7  56.3  33
+20     18  52.7  98.8  13.2  0    158.9  55    67.9  60    57.4  33.2
+20     21  52.9  97.8  10.7  0.5  175.9  56.6  70.2  62.7  58.6  33.4
+20     24  52.2  97.8  9.5   0.8  193.2  58.3  72.2  64.8  59.3  33.6
+20     27  53    96.2  8.4   0.8  208.8  59.9  73.5  67.3  60.2  32.7
+20     30  54.2  97.2  6.9   0.3  222.7  61.9  74.6  70.5  61.2  32.8
+20     33  54    97.2  5.5   0.2  237.7  64.3  75.6  74.2  61.7  32.9
+20     36  53.9  97.3  5.5   0.4  259.4  67    76.2  76.9  61.8  32.5
+20     39  67.9  96.7  5.1   0.6  273.4  69.4  76.5  80.3  65.5  31.4
+20     42  95.1  95.3  4.9   1    284.7  79.4  76.6  83.7  83.9  31
+
+== Serie media cefelina ==
+vivos  c   ap    es    inf   br   usd    ex    sat   dev   vote  co
+20     0   55    70    36    0    55     50    47.8  55    48.7  38
+20     3   51.5  76.2  35.6  3.4  59.8   51.5  50    56.3  48    38.7
+20     6   49.3  75.2  37.2  6.7  58.4   53.1  53    57.6  48.4  40.3
+20     9   47.6  87.1  35.5  8.2  62.1   54.5  55.3  59.8  48.6  42.1
+20     12  46    87.6  34.1  6.6  91.7   56.1  56.8  61.8  48.3  44.3
+20     15  43.8  88.2  32.9  4.5  110.4  57.6  58.2  63.6  48    45.8
+20     18  41.6  85    32    3.1  117.2  59.1  59.2  66.5  47.3  46.3
+20     21  41.3  83.8  31    2.7  137.4  60.8  60    68.2  47.3  46.9
+20     24  38.9  81    29.9  3    156.6  62.4  60.7  70.1  47    47
+20     27  37.7  78.2  29.2  3.7  174.9  63.8  61.3  72.3  46.6  47.2
+19     30  39.4  78.1  25.9  2.1  197.9  65.4  63.4  75.2  48.5  46.9
+19     33  38.6  75.2  26    2.6  207.7  67    63.7  77.4  48.3  46.8
+19     36  36.7  72.2  26.1  3.4  222.4  68.6  63.7  79.9  47.1  45
+18     39  49.8  68.7  23.9  2.3  238.2  70.2  65.1  82.6  50.8  43.2
+17     42  78.4  67.7  23.6  3.6  248.4  79.1  65.6  84.6  70.5  41.1
+
+== Serie media menem ==
+vivos  c   ap    es    inf   br   usd    ex    sat   dev   vote  co
+20     0   55    60    20    0    70     55    60.5  50    55    40
+20     3   53    58.8  24.8  2.8  135.9  55.3  60.4  50.1  54    41
+20     6   53    57.6  28.2  5.5  132.4  55.8  61.1  50.6  54.2  41.6
+20     9   51.6  57.6  29.4  4.2  130.5  56.1  60.8  51.5  53.3  42.9
+20     12  51.5  55.5  30.7  1.8  142.8  56.4  60.8  52.5  52.9  45.5
+20     15  50.6  54.2  31.5  2.5  148.9  56.7  60.8  53.3  52.4  46.4
+20     18  49.3  50.9  32.4  2.5  152.8  57.2  60.6  54    52    47.8
+20     21  48.6  47.6  33.7  2.7  162.2  57.6  60.4  55.2  51.3  49.4
+19     24  48.2  47.5  33.9  2.6  170.4  58    60.9  56.7  51.5  49.4
+19     27  46.7  45.6  36    3.9  169.1  58.4  60.1  57.7  50.3  49.6
+18     30  45.9  44    37.2  3.6  174.4  58.9  59.6  58.6  49.4  49.7
+18     33  43.9  39.4  38.7  4.4  176.5  59.7  58.7  60.8  48    48.2
+17     36  43.1  36.1  40    4.8  174    60.3  58.3  62.9  47.4  47.3
+15     39  52.7  36.2  40.6  6.4  175.2  61.3  57.8  64.2  48.7  46.2
+14     42  79.5  33.4  41.3  5.4  181.8  69.3  57.9  66.1  68.2  45.7
+
+== Serie media nestor ==
+vivos  c   ap    es    inf   br    usd    ex    sat   dev   vote  co
+20     0   30    54    24    15    18     32    50.7  35    37.6  32
+20     3   30.1  68.8  19.5  13.7  30.6   32.2  51.9  35.9  38.2  33.2
+20     6   29.2  74.6  17.5  13.1  46.3   32.2  53.3  36.7  38.4  34
+20     9   31    85.7  14.9  10.2  45.8   32.2  55    38.3  39.9  35
+20     12  32.4  89.5  12.9  6.8   85.5   32.2  56.9  39.1  41.4  37.7
+20     15  32.7  91.4  11.2  2.6   114.7  35.3  58.8  40.2  42.6  39.9
+20     18  33.7  91.4  10.1  1.8   138.1  38    60.5  42    43.7  41.9
+20     21  34.6  89.7  9     1.9   165.9  40.7  61.8  43.3  44.9  42.4
+20     24  34.6  90    7.5   2.1   187.3  43.1  62.7  44.8  45.5  44.1
+20     27  35.9  90.4  6.5   2.1   209.5  45.1  63.8  46.3  46.7  44.8
+20     30  36.6  89.8  6.3   1.7   224    47    64.9  48.1  47.5  44.9
+20     33  37.4  89    5.3   1.1   236.1  48.8  66.5  50.7  48.4  45.7
+20     36  37.7  88.3  4.6   0.6   249    50.5  68.4  52.3  49.9  44.2
+20     39  51.4  87.2  5.2   0.4   265.3  52.2  70    54.3  53.8  43.3
+20     42  77.2  85.7  5.2   0.4   272.4  61.2  72.2  57    74.1  42.8
+
+== Serie media alfonsin ==
+vivos  c   ap    es    inf   br    usd   ex    sat   dev   vote  co
+20     0   70    50    80    35    8     68    20.7  45    42.6  30
+20     3   45.6  56.2  69.6  43.5  13.1  68.5  25.1  45.8  32.4  31.5
+20     6   31.3  45.5  73.1  65.9  27.3  68.8  29    47.1  27.4  33.5
+20     9   17.2  34.8  61.6  19.1  43.5  69.1  32.8  48.4  21.4  35.4
+17     12  10.5  35.9  49.3  20    46.1  69.5  39.1  49.5  21.3  38.3
+8      15  11.9  33.9  31.5  17.4  34.4  69.6  49.2  50.9  27.4  41.4
+5      18  11.2  32.3  28.9  13.1  44.4  70.3  54.9  51.9  30.1  43.6
+3      21  15.3  33.5  28.4  19.8  58.2  71.1  56.7  54.4  31.4  48.1
+3      24  11.1  20.4  31.6  20    53.5  71.5  56.8  56.2  29.9  51.4
+2      27  1.4   5     32.6  8.3   40    72.2  58.4  57.9  27.2  52.1
+
+== Serie media duhalde ==
+vivos  c   ap    es    inf   br   usd    ex    sat   dev   vote  co
+20     0   55    58    28    25   8      40    47.1  35    48.3  45
+20     3   45.1  59.2  36    6.4  38.7   40.6  46.2  35.1  42.8  38.6
+20     6   40.7  68.1  30.9  3.9  74.1   41.2  47    35.4  41    39.4
+20     9   40.2  80.8  25    0.4  99.8   42    49.5  36.5  42.2  40.6
+20     12  37.5  88.2  21.2  0.2  156.1  42.6  52.4  37.4  42.1  44
+20     15  37.3  92.2  18.9  0.4  177.8  43.5  54.9  38.4  43.2  44.6
+20     18  34.3  96.5  16.8  0    210.9  44.4  56.8  39.9  42.7  45.5
+20     21  38.9  96.6  14.7  0    171.4  45.4  58.6  41.4  46    47.1
+20     24  39.4  96.6  12.8  0    199.8  46.3  60.4  42.1  47.1  46.8
+20     27  39.9  95.9  11.1  0    218.7  47.2  62    43.6  48.1  47.1
+20     30  39.9  95.3  10.2  0.4  233.9  48.2  63.6  44.4  49    47.5
+20     33  40.4  94.8  10.1  0.5  246.1  49.1  64.8  46.3  49.7  48.3
+20     36  41.5  93.4  9.7   0.4  256.9  50.1  65.9  47.4  50.9  49.8
+20     39  55.5  93.4  9.2   0.3  267.8  51.1  66.9  48.9  54.3  51.2
+20     42  80.4  91.8  10.7  0.7  277.3  59.8  68.5  50    73.5  49.5
+
+== Serie media milanga ==
+vivos  c   ap    es    inf   br    usd    ex    sat   dev   vote  co
+20     0   70    65    40    15    10     50    43.9  40    54.2  35
+20     3   56.5  66.1  38    15.2  23.4   50.5  45.1  40.1  48    36.6
+20     6   51.6  62    35.2  26.7  33.7   50.8  47.6  40.4  46.8  36.4
+20     9   46.8  65.3  32.6  26.2  44     51.1  48.7  41.5  44.6  36.3
+20     12  42.4  70.3  30.7  24.2  50.6   51.3  50    41.9  43.2  39.9
+20     15  40.9  68    29.2  22.6  58.1   51.6  51.5  42.8  43.1  42.1
+20     18  37.4  66.1  28    19.7  86.2   51.9  53    43.8  42.1  43.5
+20     21  36.3  63.5  26.1  15.5  104.5  52.3  54.4  44.7  42.2  45.9
+20     24  35.1  61.2  23.1  11.1  128.2  52.6  56.3  45.6  42.4  47.7
+20     27  34.4  58    20.2  7.5   145.6  52.9  58.5  46.7  43.3  49.4
+19     30  34.7  58.2  16.2  3.3   159.9  53.3  61.6  47.1  45    50.5
+17     33  36.2  58.8  12.6  2     170.4  53.8  64.5  48.5  47.1  51.3
+17     36  36.3  53.8  11.2  1.1   188.8  54.3  66.1  49.3  48    51.5
+16     39  50    51.8  9.8   0.5   203.8  54.9  68.4  50.4  52.3  50.8
+15     42  74.9  52    9.8   0.9   216.5  63.2  69.6  49.7  70.7  52
+
+== Serie media de-la-rua ==
+vivos  c   ap    es    inf   br   usd    ex    sat   dev   vote  co
+20     0   25    32    15    25   5      64    51.7  30    35.6  55
+20     3   18.9  35    25.3  7.1  35.1   64.3  53.2  30.4  33.1  48
+20     6   18.5  38    25.9  7.3  63     64.6  56    31.1  33.9  53
+20     9   20.9  38.8  26.9  5.9  72.5   64.9  57.5  32    35.8  52.9
+20     12  11.3  32.8  37.6  2.2  42.3   65.2  56.5  33.2  30.8  55.9
+18     15  12.8  29.1  38.1  3.8  75.2   65.5  55.6  34.4  30.6  57.2
+18     18  10.8  25.4  39.7  5.9  117.6  65.9  54.5  36    28.8  57.4
+15     21  11.1  19.8  42.2  3.2  116.7  66.2  53.8  37.9  29.3  56
+9      24  5.7   16.7  41.1  1.5  113.9  66.6  53.8  38.7  27    53.7
+
+== Eventos (117 distintos, 3362 en total) ==
+paritarias 119, vas-por-la-reeleccion 109, discurso-promesa 109, discurso-alabanza 109, discurso-culpa 109, marcha-universitaria 99, epidemia 96, legislativas-perdidas 88, apagon-nacional 77, paro-general 69, guerra-medio-oriente 65, con-la-mia 64, el-hermano-del-intendente 64, boom-de-commodities 58, escandalo-corrupcion 58, pago-deuda 58, huelga-general 57, fiebre-mundialista 56, desinversion 52, legislativas-ganadas 49, gripe-porcina 48, tierra-con-escritura 48, la-ley-de-medios 48, normalizacion-sanitaria 45, un-libro-ocupa-mucho-espacio 45, mega-yacimiento-asia 44, fuga-de-capitales 44, cazas-de-ocasion 38, los-cuadernos 38, el-dolar-de-cada-uno 37
+
+== Ablaciones (ordenadas por cambio en reeleccion) ==
+cambio                           d_reelecto  d_completo  d_meses  d_voto_pre  n   reelecto  completo  meses  legislativas  voto_pre  voto  inflacion  reservas  estabilidad  satisfaccion  desarrollo  corrupcion
+emitir siempre                   -83.3       -81.2       -15.1    -27.6       48  0         2.1       27.9   24.6          23.9      49.6  61         144       6.9          38            56.9        41.3
+obras: solo industria            -81.2       -77         -16      -16.9       48  2.1       6.3       27     39.5          34.6      47.7  51.6       15.1      5.5          47.3          53.2        54.3
+juego sucio                      -72.9       -72.9       -12.3    2.7         48  10.4      10.4      30.7   46.1          54.2      73.8  38.6       138.2     2.5          56            60.3        91
+retenciones agro 0               -56.2       -52         -8.1     -7.2        48  27.1      31.3      34.9   36.3          44.3      71.4  55.7       133.4     23.6         46.9          58.4        44.1
+cepo permanente                  -43.7       -41.6       -5.4     -5.6        48  39.6      41.7      37.6   42.8          45.9      72.1  38.6       190       16.4         56            62.6        63
+deuda grande al inicio           -41.6       -41.6       -9.2     -4.7        48  41.7      41.7      33.8   42.9          46.8      70.9  41.1       118.6     23.8         53.9          58.5        51.9
+obras: petroleo y mineria        -35.4       -33.3       -6.3     -4.7        48  47.9      50        36.7   42.3          46.8      75.4  37.1       83        29.1         56.3          60.2        50.9
+sin obras                        -29.1       -25         -3.5     -4.5        48  54.2      58.3      39.5   45.9          47        72.5  42.5       45.5      49.4         54.2          63.3        38.3
+impuestos fijos 18               -25         -22.9       -2.7     -3.9        48  58.3      60.4      40.3   47.5          47.6      75.2  50.8       166       39.7         57.1          62.3        44.6
+coparticipacion -5               -16.6       -14.5       -0.6     -1.9        48  66.7      68.8      42.4   46.2          49.6      77    17.8       199.8     60.1         67.7          66.2        46.5
+vender todas las empresas        -14.5       -14.5       -1.5     -2.2        48  68.8      68.8      41.5   45.8          49.3      77.3  31.8       198       35.7         60.3          66.9        40.3
+sin campaña                      -14.5       0           0        0           48  68.8      83.3      43     48.1          51.5      59.8  21.2       234.8     62.3         65.3          66.8        45.7
+eventos al azar                  -12.5       -12.5       -0.4     -3.3        48  70.8      70.8      42.6   47            48.2      73.5  27.1       218.6     33.6         63            61.2        54.3
+sin adaptacion al presidente     -12.5       -12.5       -1.7     1.2         48  70.8      70.8      41.3   45.9          52.7      79.3  21.7       271.6     55.1         64.2          64.9        47.3
+obras desde el mes 15            -10.4       -8.3        -2       0.1         48  72.9      75        41     45.8          51.6      78    25.4       163.7     65.7         63            64.8        40.8
+negociar votos                   -10.4       -2          -0.1     -0.6        48  72.9      81.3      42.9   48.4          50.9      76.5  23.8       224       63.2         64.8          65.6        46.9
+campaña: actos solo en la mayor  -6.2        0           0        0           48  77.1      83.3      43     48.1          51.5      66.5  21.2       234       62.6         65.3          66.8        45.9
+seguridad +10                    -4.1        -4.1        0.3      3.2         48  79.2      79.2      43.3   51.8          54.7      80.2  27.9       205.1     57.2         68            65.9        44.2
+rechazar todos los pedidos       -4.1        -4.1        -0.2     0.1         48  79.2      79.2      42.8   47.6          51.6      78.4  24.1       200.5     60.3         65.6          65.7        44
+ignorar metas del FMI            -4.1        -2          -0.8     -3.3        48  79.2      81.3      42.2   46            48.2      75    27.5       217.4     53           62            66.7        45.5
+sin auditorias                   -4.1        -4.1        -0.3     0.7         48  79.2      79.2      42.7   47.9          52.2      78.4  24.5       230.4     55.3         64.2          66.9        52
+campaña: solo promesas y gasto   -4.1        0           0        0           48  79.2      83.3      43     48.1          51.5      69.1  21.3       235.2     62.8         65.8          66.8        45.4
+presupuesto congelado            -2          2.1         0        -6.7        48  81.3      85.4      43     43.6          44.8      72.4  18.7       273.4     67.9         59.5          64.6        45.5
+impuestos fijos 25               -2          0           -0.1     0.1         48  81.3      83.3      42.9   48            51.6      76.8  25         230.8     60.4         64.7          66.4        45.4
+coparticipacion +8               -2          -2          0        3.3         48  81.3      81.3      43     49.3          54.8      79.6  24.4       257.3     63.9         65            66.2        44.8
+campaña: solo actos              -2          0           0        0           48  81.3      83.3      43     48.1          51.5      73.1  21.7       234.6     61.9         65.2          66.6        45.9
+base                             0           0           0        0           48  83.3      83.3      43     48.1          51.5      78.2  21.7       234.9     62.3         65.7          66.6        45.7
+obras: solo agro                 0           2.1         0.1      0.4         48  83.3      85.4      43.1   48.6          51.9      79.3  22.1       276       71.9         65.4          66.9        37.7
+gasto social +10                 0           0           0.1      7.3         48  83.3      83.3      43.1   54.5          58.8      80.5  30.2       184.2     55.5         68.1          69.8        44.4
+coparticipacion sin tocar        0           2.1         0.6      -0.4        48  83.3      85.4      43.6   48            51.1      78.3  19.4       208.1     60.6         67.4          66.8        44.3
+aceptar todos los pedidos        0           0           -0.1     1.5         48  83.3      83.3      42.9   48.6          53        77.2  23.8       228.6     60.6         64.9          65.6        47.2
+nunca cepo                       0           0           0        0           48  83.3      83.3      43     48.1          51.5      78.2  21.7       234.9     62.3         65.7          66.6        45.7
+devaluar con brecha > 25         0           0           0        0.1         48  83.3      83.3      43     47.9          51.6      77.1  21.6       236.3     61.5         66            66          45.3
+no devaluar por brecha           0           0           0        0           48  83.3      83.3      43     48.1          51.5      78.2  21.7       234.9     62.3         65.7          66.6        45.7
+sin rescates de emergencia       0           2.1         0.3      0           48  83.3      85.4      43.3   48.2          51.5      76.9  20.3       237.1     63.5         66.3          66.9        46.3
+sin mesa de dialogo              0           0           0        -0.5        48  83.3      83.3      43     47.6          51        78    23.2       254.1     60.8         64.9          66.8        45.4
+mitad de eventos al azar         2.1         2.1         0.2      -1.3        48  85.4      85.4      43.2   46.7          50.2      76.7  22.9       236.8     50.2         65            63.1        48
+trabajo +10 desde el inicio      2.1         4.2         -0.2     4.1         48  85.4      87.5      42.8   51.4          55.6      78.7  21.4       224.4     65.1         66.4          67.4        45
+salud +10                        2.1         4.2         0.5      -1.5        48  85.4      87.5      43.5   47.4          50        75.1  21.2       207.7     62.2         62.4          63          46.6
+educacion +10                    2.1         6.3         0.6      -3.5        48  85.4      89.6      43.6   46.2          48        72.8  27.5       202.9     53.1         59.7          65.8        46.2
+importaciones +10                2.1         2.1         0        4.4         48  85.4      85.4      43     51.2          55.9      80.2  17.9       209.3     65           67.8          65.6        44.9
+obras: solo turismo              4.2         4.2         0.6      -1.1        48  87.5      87.5      43.6   48.6          50.4      76.6  21.3       243.9     69           66.1          66          42.9
+retenciones agro 30              4.2         4.2         0        2.2         48  87.5      87.5      43     46.6          53.7      81.3  16.3       602.5     81.3         67.9          69.1        39.5
+sin leyes                        4.2         4.2         0.5      1.7         48  87.5      87.5      43.5   48.3          53.2      80.1  17.4       236.7     68           67.9          67          42.4
+congelar precios                 4.2         4.2         0.4      3.7         48  87.5      87.5      43.4   52.7          55.2      80.9  15.6       213       62           69.3          66.3        46.4
+recorte parejo (-5 en 4 rubros)  6.3         6.3         1.1      1.4         48  89.6      89.6      44.1   48.2          52.9      80.8  12.3       337.2     71.6         70.7          67.1        42.8
+auditar desde 30                 6.3         10.5        1        2.8         48  89.6      93.8      44     49.7          54.3      79.6  18.3       251.7     78.6         68.1          66.6        36
+obras: doble ritmo               8.4         8.4         1.3      1.3         48  91.7      91.7      44.3   48.3          52.8      80    14.7       327.8     64.9         69.4          65.5        44.3
+las tres leyes                   8.4         8.4         1        3.3         48  91.7      91.7      44     48.4          54.8      82.2  12         328.9     79.2         70.4          68.1        38.9
+impuestos fijos 35               12.5        12.5        1.7      3           48  95.8      95.8      44.7   48.7          54.5      81.6  8.9        369.5     82           70            68.6        43.1
+
+== Finales por ablacion ==
+base: REELECTO 40, COLAPSO_SOCIAL 7, GOLPE_MILITAR 1
+eventos al azar: REELECTO 34, COLAPSO_SOCIAL 13, GOLPE_MILITAR 1
+mitad de eventos al azar: REELECTO 41, ESTALLIDO_SOCIAL 2, COLAPSO_SOCIAL 5
+sin obras: REELECTO 26, COLAPSO_ECONOMICO 5, COLAPSO_SOCIAL 9, ESTALLIDO_SOCIAL 5, PERDIO_ELECCIONES 2, DEFAULT_DEUDA 1
+obras desde el mes 15: REELECTO 35, COLAPSO_SOCIAL 6, ESTALLIDO_SOCIAL 4, COLAPSO_ECONOMICO 2, PERDIO_ELECCIONES 1
+obras: solo industria: COLAPSO_ECONOMICO 11, COLAPSO_SOCIAL 31, DEFAULT_DEUDA 2, PERDIO_ELECCIONES 2, REELECTO 1, ESTALLIDO_SOCIAL 1
+obras: solo agro: REELECTO 40, ESTALLIDO_SOCIAL 1, PERDIO_ELECCIONES 1, COLAPSO_SOCIAL 6
+obras: solo turismo: REELECTO 42, COLAPSO_SOCIAL 5, GOLPE_MILITAR 1
+obras: petroleo y mineria: REELECTO 23, COLAPSO_SOCIAL 18, PERDIO_ELECCIONES 1, COLAPSO_ECONOMICO 2, ESTALLIDO_SOCIAL 3, DEFAULT_DEUDA 1
+obras: doble ritmo: REELECTO 44, COLAPSO_SOCIAL 4
+presupuesto congelado: REELECTO 39, COLAPSO_SOCIAL 5, ESTALLIDO_SOCIAL 2, PERDIO_ELECCIONES 2
+gasto social +10: REELECTO 40, COLAPSO_SOCIAL 7, GOLPE_MILITAR 1
+trabajo +10 desde el inicio: REELECTO 41, COLAPSO_SOCIAL 5, PERDIO_ELECCIONES 1, GOLPE_MILITAR 1
+salud +10: REELECTO 41, COLAPSO_SOCIAL 5, GOLPE_MILITAR 1, PERDIO_ELECCIONES 1
+educacion +10: REELECTO 41, COLAPSO_SOCIAL 5, PERDIO_ELECCIONES 2
+seguridad +10: REELECTO 38, COLAPSO_SOCIAL 8, GOLPE_MILITAR 1, ESTALLIDO_SOCIAL 1
+importaciones +10: REELECTO 41, COLAPSO_SOCIAL 6, GOLPE_MILITAR 1
+recorte parejo (-5 en 4 rubros): REELECTO 43, GOLPE_MILITAR 2, ESTALLIDO_SOCIAL 1, COLAPSO_SOCIAL 2
+impuestos fijos 25: REELECTO 39, ESTALLIDO_SOCIAL 2, COLAPSO_SOCIAL 5, GOLPE_MILITAR 1, PERDIO_ELECCIONES 1
+impuestos fijos 35: REELECTO 46, COLAPSO_SOCIAL 1, GOLPE_MILITAR 1
+impuestos fijos 18: REELECTO 28, COLAPSO_SOCIAL 19, PERDIO_ELECCIONES 1
+retenciones agro 30: REELECTO 42, ESTALLIDO_SOCIAL 5, COLAPSO_SOCIAL 1
+retenciones agro 0: REELECTO 13, ESTALLIDO_SOCIAL 10, COLAPSO_SOCIAL 23, PERDIO_ELECCIONES 2
+coparticipacion -5: REELECTO 32, COLAPSO_SOCIAL 5, ESTALLIDO_SOCIAL 1, CRISIS_FEDERAL 9, PERDIO_ELECCIONES 1
+coparticipacion +8: REELECTO 39, COLAPSO_SOCIAL 8, GOLPE_MILITAR 1
+coparticipacion sin tocar: REELECTO 40, COLAPSO_SOCIAL 7, PERDIO_ELECCIONES 1
+aceptar todos los pedidos: REELECTO 40, COLAPSO_SOCIAL 7, GOLPE_MILITAR 1
+rechazar todos los pedidos: REELECTO 38, COLAPSO_SOCIAL 9, ESTALLIDO_SOCIAL 1
+emitir siempre: COLAPSO_SOCIAL 28, ESTALLIDO_SOCIAL 17, PERDIO_ELECCIONES 1, GOLPE_MILITAR 2
+cepo permanente: REELECTO 19, COLAPSO_SOCIAL 24, ESTALLIDO_SOCIAL 4, PERDIO_ELECCIONES 1
+nunca cepo: REELECTO 40, COLAPSO_SOCIAL 7, GOLPE_MILITAR 1
+devaluar con brecha > 25: REELECTO 40, COLAPSO_SOCIAL 5, ESTALLIDO_SOCIAL 2, GOLPE_MILITAR 1
+no devaluar por brecha: REELECTO 40, COLAPSO_SOCIAL 7, GOLPE_MILITAR 1
+deuda grande al inicio: REELECTO 20, COLAPSO_SOCIAL 22, ESTALLIDO_SOCIAL 5, GOLPE_MILITAR 1
+vender todas las empresas: REELECTO 33, COLAPSO_SOCIAL 14, ESTALLIDO_SOCIAL 1
+sin rescates de emergencia: REELECTO 40, PERDIO_ELECCIONES 1, ESTALLIDO_SOCIAL 1, COLAPSO_SOCIAL 5, GOLPE_MILITAR 1
+ignorar metas del FMI: REELECTO 38, COLAPSO_SOCIAL 8, ESTALLIDO_SOCIAL 1, PERDIO_ELECCIONES 1
+sin auditorias: REELECTO 38, COLAPSO_SOCIAL 8, GOLPE_MILITAR 1, ESTALLIDO_SOCIAL 1
+auditar desde 30: REELECTO 43, PERDIO_ELECCIONES 2, ESTALLIDO_SOCIAL 1, COLAPSO_SOCIAL 2
+sin mesa de dialogo: REELECTO 40, COLAPSO_SOCIAL 7, GOLPE_MILITAR 1
+sin leyes: REELECTO 42, COLAPSO_SOCIAL 5, GOLPE_MILITAR 1
+las tres leyes: REELECTO 44, ESTALLIDO_SOCIAL 2, COLAPSO_SOCIAL 2
+negociar votos: REELECTO 35, COLAPSO_SOCIAL 7, GOLPE_MILITAR 2, PERDIO_ELECCIONES 4
+congelar precios: REELECTO 42, COLAPSO_SOCIAL 5, DEFAULT_DEUDA 1
+juego sucio: JUICIO_POLITICO 6, COLAPSO_SOCIAL 36, REELECTO 5, GOLPE_MILITAR 1
+sin adaptacion al presidente: REELECTO 34, COLAPSO_SOCIAL 11, GOLPE_MILITAR 1, ESTALLIDO_SOCIAL 2
+sin campaña: REELECTO 33, PERDIO_ELECCIONES 7, COLAPSO_SOCIAL 7, GOLPE_MILITAR 1
+campaña: solo actos: REELECTO 39, COLAPSO_SOCIAL 7, PERDIO_ELECCIONES 1, GOLPE_MILITAR 1
+campaña: solo promesas y gasto: REELECTO 38, COLAPSO_SOCIAL 7, PERDIO_ELECCIONES 2, GOLPE_MILITAR 1
+campaña: actos solo en la mayor: REELECTO 37, COLAPSO_SOCIAL 7, PERDIO_ELECCIONES 3, GOLPE_MILITAR 1
+
+== Reeleccion por presidente ==
+cambio                           peron  cefelina  menem  nestor  milanga  duhalde
+base                             100    75        75     100     50       100
+eventos al azar                  100    62.5      62.5   50      50       100
+mitad de eventos al azar         100    62.5      87.5   100     75       87.5
+sin obras                        75     0         12.5   100     37.5     100
+obras desde el mes 15            100    12.5      37.5   100     87.5     100
+obras: solo industria            0      0         0      0       0        12.5
+obras: solo agro                 100    87.5      25     100     87.5     100
+obras: solo turismo              100    87.5      75     100     62.5     100
+obras: petroleo y mineria        62.5   0         0      87.5    50       87.5
+obras: doble ritmo               100    100       62.5   100     87.5     100
+presupuesto congelado            100    75        37.5   100     75       100
+gasto social +10                 100    75        50     100     75       100
+trabajo +10 desde el inicio      100    62.5      62.5   100     87.5     100
+salud +10                        100    50        87.5   100     87.5     87.5
+educacion +10                    100    75        62.5   87.5    87.5     100
+seguridad +10                    100    50        37.5   100     87.5     100
+importaciones +10                100    87.5      62.5   100     62.5     100
+recorte parejo (-5 en 4 rubros)  100    75        75     100     87.5     100
+impuestos fijos 25               100    75        75     100     50       87.5
+impuestos fijos 35               100    100       100    100     75       100
+impuestos fijos 18               100    50        0      87.5    25       87.5
+retenciones agro 30              100    87.5      100    100     37.5     100
+retenciones agro 0               100    0         0      25      37.5     0
+coparticipacion -5               100    75        62.5   75      62.5     25
+coparticipacion +8               100    75        50     100     62.5     100
+coparticipacion sin tocar        100    62.5      50     100     87.5     100
+aceptar todos los pedidos        100    75        75     100     50       100
+rechazar todos los pedidos       100    50        50     87.5    87.5     100
+emitir siempre                   0      0         0      0       0        0
+cepo permanente                  87.5   25        12.5   50      0        62.5
+nunca cepo                       100    75        75     100     50       100
+devaluar con brecha > 25         100    75        75     100     50       100
+no devaluar por brecha           100    75        75     100     50       100
+deuda grande al inicio           12.5   0         75     12.5    50       100
+vender todas las empresas        87.5   37.5      50     87.5    62.5     87.5
+sin rescates de emergencia       100    75        75     100     50       100
+ignorar metas del FMI            100    75        75     100     37.5     87.5
+sin auditorias                   100    87.5      62.5   100     50       75
+auditar desde 30                 100    87.5      62.5   100     87.5     100
+sin mesa de dialogo              100    75        75     100     50       100
+sin leyes                        100    87.5      62.5   100     75       100
+las tres leyes                   100    87.5      75     100     87.5     100
+negociar votos                   100    62.5      37.5   100     62.5     75
+congelar precios                 100    62.5      87.5   100     87.5     87.5
+juego sucio                      25     12.5      0      0       0        25
+sin adaptacion al presidente     100    87.5      50     100     50       37.5
+sin campaña                      100    62.5      50     100     25       75
+campaña: solo actos              100    75        62.5   100     50       100
+campaña: solo promesas y gasto   100    75        62.5   100     50       87.5
+campaña: actos solo en la mayor  100    75        62.5   100     50       75
+
+== Barridos ==
+variable          valor  n   reelecto  completo  meses  legislativas  voto_pre  voto  inflacion  reservas  estabilidad  satisfaccion  desarrollo  corrupcion
+trabajo           0      30  93.3      93.3      44.3   41.6          41.6      69.7  12.2       282.7     73.4         58.8          63.6        45
+trabajo           5      30  83.3      86.7      43.7   45.1          45.6      73.3  17.2       266.3     67.5         60.7          65.9        46.4
+trabajo           10     30  86.7      90        43.9   48.7          51        77.5  18.4       253       68.9         64.3          67.2        43.7
+trabajo           15     30  86.7      90        44     52            54.4      77.7  22.5       212       62.6         66.7          70.1        44.9
+trabajo           20     30  90        93.3      44.8   56.1          57.2      80.2  20.2       202.6     66.9         70.5          71.1        42.7
+trabajo           25     30  80        80        42.2   57.7          62.1      82.5  25.9       164.5     58.7         69.3          70.4        44.1
+trabajo           30     30  80        80        42.5   58.1          59.2      80.5  36.6       139.3     46.8         67.3          72.4        44.3
+impuestos         15     30  53.3      63.3      40     45.9          44.7      67.3  62.5       149       30.3         51.2          63.4        44.5
+impuestos         20     30  66.7      70        42.1   48.9          52.3      76.7  38.9       195.7     48.4         60.4          66          43.8
+impuestos         25     30  80        83.3      43.2   48.8          51.6      76    26.8       224.8     56.3         63.7          66.7        46.9
+impuestos         30     30  93.3      93.3      44.4   49.8          54.8      82.4  8.4        296.5     78.9         71.4          69.1        41.9
+impuestos         35     30  96.7      96.7      44.8   49.2          54.7      82    9.2        362.2     83.4         70            70.2        42.8
+impuestos         45     30  96.7      96.7      44.7   47.2          51.8      79.6  11.2       411.8     80.4         67.1          71.1        42.1
+retenciones       0      30  23.3      26.7      34.6   36.7          46.1      74.1  55.7       123.3     22.1         46.6          58.1        44.1
+retenciones       10     30  80        80        43.4   49.4          51.9      78    22.7       217.6     57.8         65.8          67          46.8
+retenciones       15     30  86.7      86.7      43.9   49.6          53.3      81.9  15.2       295.7     70.1         69.1          68.3        43.2
+retenciones       25     30  86.7      86.7      42.8   47.3          57.7      84.4  14.1       539.9     77.7         68.8          69.4        40.4
+retenciones       35     30  90        90        43.3   45.2          52.4      80.4  16.4       653.2     79.3         67.7          69.1        37.9
+retenciones       50     30  70        70        40     42.3          52.3      81    25.7       536.8     63.8         62.2          67.6        41.4
+coparticipacion   -8     30  3.3       3.3       30.9   44.9          43        77.8  17         175.7     70.5         64.5          59.4        43.8
+coparticipacion   -4     30  86.7      86.7      43.9   48            50.3      77.4  16.1       205.3     60.5         68.5          65.6        43.6
+coparticipacion   0      30  90        90        44.7   49            50.4      78.1  18.9       227.6     64           67.3          67.9        44.5
+coparticipacion   4      30  90        90        43.5   49.3          52.3      77.7  22.1       233.7     60.4         65.8          65.4        45.8
+coparticipacion   8      30  86.7      86.7      43.5   50.5          55.3      79.7  23.3       265.8     61.6         65.5          66.5        43.5
+coparticipacion   12     30  83.3      83.3      42.9   50.2          54.3      79.3  26.1       244.7     58.8         64.8          64.6        46.1
+actos             0      30  70        83.3      43.3   48.8          51        59.3  22.5       229.3     58.2         64.6          67.2        47
+actos             1      30  76.7      83.3      43.3   48.8          51        65.9  22.5       228       58.5         64.6          67.3        47.3
+actos             2      30  76.7      83.3      43.3   48.8          51        68.8  22.7       228.2     58.4         64.6          67.2        47
+actos             3      30  76.7      83.3      43.3   48.8          51        70.4  22.9       228.2     58.4         64.6          67.2        46.7
+actos             5      30  80        83.3      43.3   48.8          51        72    23.1       228.9     58.1         64.6          67.1        46.7
+actos             7      30  80        83.3      43.3   48.8          51        72.8  23.3       228.8     57.9         64.5          67.1        46.9
+mes_suba_trabajo  1      30  86.7      86.7      43.9   54            56.1      79.3  27         232.8     56.4         65.8          69.3        45.8
+mes_suba_trabajo  10     30  90        90        44.1   52.4          59.5      83    16.5       250.9     69.4         70.5          69.7        44.7
+mes_suba_trabajo  20     30  93.3      93.3      44.3   47.2          53.5      77.2  20.2       267.8     64.6         66.9          68.3        48.7
+mes_suba_trabajo  30     30  80        83.3      43.5   45.1          50.4      77.7  20.3       270.1     62.7         66.3          66.3        47.5
+mes_suba_trabajo  39     30  83.3      86.7      43.8   45.1          44.8      75.8  18.4       279.7     65.1         64.6          66          47
+
+== Busqueda general ==
+{"tax":30,"budget":{"TRABAJO":"+10","INFRAESTRUCTURA":"-10"},"audit":35,"laws":["presupuesto"],"ret":{"AGRO":15}}
+0  158.9  inicio
+1  172.1  tax=30
+1  170.7  budget={"TRABAJO":"+10","INFRAESTRUCTURA":"-10"}
+1  169.7  audit=35
+1  169.2  laws=["presupuesto"]
+1  168.2  ret={"AGRO":15}
+1  167.4  fmi="asap"
+1  167.1  followMax=6
+1  164  invest=1.5
+1  163.7  table=70
+1  163.3  budget={"TRABAJO":"+10","EDUCACION":"-8"}
+1  161.9  follow=-8
+1  161.6  follow=10
+1  161.5  follow=5
+1  160.7  budget={"TRABAJO":"+8"}
+1  160.6  follow=null
+1  160.5  tags=["AGRO","TURISMO"]
+1  160.2  laws=["blanqueo","presupuesto"]
+1  159.7  laws=[]
+1  159.3  fmi="strict"
+1  159  budget={"SALUD":"+8"}
+1  159  tags=["AGRO","TURISMO","INDUSTRIA"]
+1  158.9  devalue=0
+1  158.9  devalue=35
+1  158.9  cepo="never"
+1  158.7  table=40
+1  158.2  invest=2
+1  157.6  copart=0
+1  156.2  budget={"IMPORTACIONES":"+8"}
+1  156.1  decrees=[{"id":"precios-congelados","if":["inflacion",30]}]
+1  154.7  followMax=20
+1  154.7  audit=0
+1  153.9  requests="all"
+1  152.9  copart=5
+1  152.6  fmi="ignore"
+1  152.3  requests="none"
+1  151.6  budget={"SEGURIDAD":"+8"}
+1  151.2  reserve=6000
+1  148.7  invest=0.5
+1  146  reserve=1000
+1  141.9  investCap=80
+1  139.7  ret={"AGRO":5}
+1  138.6  tax=20
+1  175.7  elegido {"tax":30,"budget":{"TRABAJO":"+10","INFRAESTRUCTURA":"-10"},"audit":35,"laws":["presupuesto"],"ret":{"AGRO":15}}
+2  176.5  decrees=[{"id":"precios-congelados","if":["inflacion",30]}]
+2  176.2  follow=5
+2  176.2  follow=10
+2  176  fmi="asap"
+2  175.8  tax=20
+2  175.8  copart=5
+2  175.7  followMax=20
+2  175.7  devalue=0
+2  175.7  devalue=35
+2  175.7  cepo="never"
+2  175.6  followMax=6
+2  175.6  requests="all"
+2  175.6  table=40
+2  175.6  laws=["blanqueo","presupuesto"]
+2  175.6  tags=["AGRO","TURISMO"]
+2  175.5  reserve=1000
+2  175.5  reserve=6000
+2  175.5  fmi="strict"
+2  175.4  budget={"TRABAJO":"+10","EDUCACION":"-8"}
+2  175.4  tags=["AGRO","TURISMO","INDUSTRIA"]
+2  175.3  invest=1.5
+2  175.3  budget={"TRABAJO":"+8"}
+2  175.2  requests="none"
+2  175.2  audit=0
+2  175.2  laws=[]
+2  175.1  budget={"SEGURIDAD":"+8"}
+2  174.9  invest=0.5
+2  174.9  fmi="ignore"
+2  174.8  invest=2
+2  174.8  copart=0
+2  174.7  budget={"IMPORTACIONES":"+8"}
+2  174.4  follow=null
+2  172.9  budget={"SALUD":"+8"}
+2  171.5  table=70
+2  171.2  follow=-8
+2  170.6  ret={"AGRO":5}
+2  162.5  investCap=80
+caso               n    reelecto  completo  meses  legislativas  voto_pre  voto  inflacion  reservas  estabilidad  satisfaccion  desarrollo  corrupcion  fit    finales
+base               150  90.7      91.3      44.2   49.5          52.5      78.8  19.8       233.4     65.1         67.3          67          45.5        159.7  REELECTO 136, COLAPSO_SOCIAL 13, PERDIO_ELECCIONES 1
+mejor              150  100       100       45     54.1          60.2      84.2  6.3        456.8     94           74.5          72.5        30.2        175.1  REELECTO 150
+base sin campaña   90   74.4      94.4      44.6   50            52.3      59.7  18.4       236.3     65.6         67.2          67.8        44.7        144.6  REELECTO 67, PERDIO_ELECCIONES 18, COLAPSO_SOCIAL 5
+mejor sin campaña  90   98.9      100       45     54            60.4      70.7  6          458.1     93.7         74.2          72.5        30.3        174.1  REELECTO 89, PERDIO_ELECCIONES 1
+base realista      30   63.3      63.3      39.7   44            46.1      72.6  33.2       195.6     53.2         57.8          59.6        49.1        118.4  REELECTO 19, CRISIS_FEDERAL 1, COLAPSO_SOCIAL 9, GOLPE_MILITAR 1
+mejor realista     30   70        70        41.4   48.3          55.7      77.5  26.7       251.1     73.5         62.5          63.9        32.2        130.9  REELECTO 21, COLAPSO_SOCIAL 4, ESTALLIDO_SOCIAL 4, CRISIS_FEDERAL 1
+
+== Componentes de la mejor estrategia (sin campaña, salvo los dos presidentes dificiles) ==
+caso                    n   reelecto  completo  meses  legislativas  voto_pre  voto  inflacion  reservas  estabilidad  satisfaccion  desarrollo  corrupcion  fit    finales
+base                    90  80        95.6      44.6   50.1          52.8      61.1  15.9       251.8     74.4         68.5          67.1        41.7        150.1  REELECTO 72, PERDIO_ELECCIONES 14, COLAPSO_SOCIAL 4
+mejor                   90  97.8      100       45     54.2          59.9      70.5  6.1        441.2     94.5         74.2          71.9        30.9        172.7  REELECTO 88, PERDIO_ELECCIONES 2
+solo tax                90  92.2      98.9      44.8   49.9          55        63.9  9.8        324.5     79.4         70.3          68.3        42.2        164.3  REELECTO 83, PERDIO_ELECCIONES 6, ESTALLIDO_SOCIAL 1
+sin tax                 90  96.7      98.9      44.9   54.6          60.6      71.3  7.2        362.2     92.2         74.9          71.2        31.1        171.5  REELECTO 87, COLAPSO_SOCIAL 1, PERDIO_ELECCIONES 2
+solo budget             90  85.6      92.2      44.2   54.3          57.3      66.4  19.4       268.2     68.8         69.6          69          42          157.2  REELECTO 77, COLAPSO_SOCIAL 6, PERDIO_ELECCIONES 6, GOLPE_MILITAR 1
+sin budget              90  98.9      100       45     49.8          56.5      66.8  4.8        421.7     94.9         73.1          69.9        30.3        172.1  REELECTO 89, PERDIO_ELECCIONES 1
+solo audit              90  88.9      94.4      44.5   50.3          54.8      63.9  13         257.2     82           70.1          66.4        36.2        159.8  REELECTO 80, PERDIO_ELECCIONES 5, COLAPSO_SOCIAL 4, ESTALLIDO_SOCIAL 1
+sin audit               90  97.8      100       45     53            58.2      68.8  7.5        417.3     88.1         73.3          71.1        37.8        171.9  REELECTO 88, PERDIO_ELECCIONES 2
+solo laws               90  84.4      96.7      44.7   50.3          53.5      62.1  13.5       240.2     79.8         69.5          66.8        39.5        155.3  REELECTO 76, PERDIO_ELECCIONES 11, COLAPSO_SOCIAL 3
+sin laws                90  97.8      100       45     54.2          59.7      69.8  7.7        454.4     90.9         73.5          71.4        31.4        172.6  REELECTO 88, PERDIO_ELECCIONES 2
+solo ret                90  88.9      97.8      44.7   50.1          54.5      63.6  11.8       330.5     81.8         70.7          69.5        39          160.2  REELECTO 80, PERDIO_ELECCIONES 8, COLAPSO_SOCIAL 1, GOLPE_MILITAR 1
+sin ret                 90  100       100       45     54.7          60.2      69.9  7.3        356.2     93.9         73.8          69.7        31.3        175.1  REELECTO 90
+mejor + impuestos 35    90  100       100       45     53.6          60.4      71    5.3        511.4     96.5         73.7          72.1        30.2        175.2  REELECTO 90
+mejor + retenciones 25  90  92.2      95.6      44.4   51.9          59.1      70.1  8          616.3     93.3         72.7          72.5        30.2        165.2  REELECTO 83, GOLPE_MILITAR 1, PERDIO_ELECCIONES 3, ESTALLIDO_SOCIAL 3
+mejor sin obras         90  35.6      55.6      39.1   48.8          48.6      52.1  44.8       26.4      52.6         54            63.7        30          89.7   REELECTO 32, COLAPSO_ECONOMICO 19, PERDIO_ELECCIONES 18, COLAPSO_SOCIAL 9, ESTALLIDO_SOCIAL 6, DEFAULT_DEUDA 6
+base alfonsin           30  0         0         15.9   26.9                          57.7       44.2      11.8         40.6          51.8        42.4        15.9   ESTALLIDO_SOCIAL 19, COLAPSO_SOCIAL 9, COLAPSO_ECONOMICO 1, DEFAULT_DEUDA 1
+mejor alfonsin          30  6.7       6.7       20.3   37.7          41.4      75.1  53.6       42.2      11.8         50.2          56.3        41.3        29     COLAPSO_SOCIAL 13, ESTALLIDO_SOCIAL 15, REELECTO 2
+base de-la-rua          30  0         0         22.4   30.2                          42.5       90.8      8.5          53.8          38.4        59.4        22.4   COLAPSO_SOCIAL 15, ESTALLIDO_SOCIAL 15
+mejor de-la-rua         30  10        10        30.6   36.6          35.1      61.3  49         122.7     6            57.9          46.1        52.6        42.4   ESTALLIDO_SOCIAL 11, COLAPSO_SOCIAL 16, REELECTO 3
+
+== Busqueda alfonsin ==
+0  14  inicio
+1  63.8  elegido {"devalueNow":0,"devalue":30,"decrees":[],"fmi":"strict","cepo":"never"}
+2  136.1  elegido {"devalueNow":0,"devalue":30,"decrees":[{"id":"precios-congelados","if":["inflacion",35]},{"id":"intervenir-indec"}],"fmi":"strict","cepo":"never","budget":{"TRABAJO":"+15","IMPORTACIONES":"+10","INFRAESTRUCTURA":"-15","EDUCACION":"-8"},"sell":"all","tax":30,"copart":6}
+3  160.9  elegido {"devalueNow":0,"devalue":30,"decrees":[{"id":"precios-congelados","if":["inflacion",35]},{"id":"intervenir-indec"}],"fmi":"strict","cepo":"never","budget":{"TRABAJO":"+15"},"sell":"all","tax":30,"copart":6}
+caso   n   reelecto  completo  meses  legislativas  voto_pre  voto  inflacion  reservas  estabilidad  satisfaccion  desarrollo  corrupcion  finales
+base   40  0         0         16.6   31.9                          50.9       43.3      13.7         42.9          52.2        42.4        COLAPSO_SOCIAL 12, ESTALLIDO_SOCIAL 25, COLAPSO_ECONOMICO 2, DEFAULT_DEUDA 1
+mejor  40  77.5      77.5      43     56.7          54.8      79.4  27.3       140.8     22           69.4          76.5        37.7        REELECTO 31, COLAPSO_SOCIAL 8, COLAPSO_ECONOMICO 1
+
+== Busqueda de-la-rua ==
+0  26  inicio
+1  55.9  elegido {"budget":{"TRABAJO":"+15","IMPORTACIONES":"+10","INFRAESTRUCTURA":"-15","EDUCACION":"-8"},"sell":"all"}
+2  134.2  elegido {"budget":{"TRABAJO":"+15","IMPORTACIONES":"+10","INFRAESTRUCTURA":"-15","EDUCACION":"-8"},"sell":"all","decrees":[{"id":"precios-congelados","if":["inflacion",35]}],"laws":["blanqueo","presupuesto"],"tax":30}
+3  136.6  elegido {"budget":{"TRABAJO":"+15","IMPORTACIONES":"+10","INFRAESTRUCTURA":"-15","EDUCACION":"-8"},"sell":"all","decrees":[{"id":"precios-congelados","if":["inflacion",35]}],"laws":["blanqueo","presupuesto"],"tax":30,"copart":6}
+caso   n   reelecto  completo  meses  legislativas  voto_pre  voto  inflacion  reservas  estabilidad  satisfaccion  desarrollo  corrupcion  finales
+base   40  0         0         23.3   30.4                          42.9       83.2      7.4          53.9          38.6        59.1        ESTALLIDO_SOCIAL 21, COLAPSO_SOCIAL 19
+mejor  40  45        45        39.8   46.8          46.3      75.8  31.8       193.3     8.6          68.4          51.1        47.8        COLAPSO_SOCIAL 21, REELECTO 18, GOLPE_MILITAR 1
+
+== Busqueda menem ==
+0  93.9  inicio
+1  174.5  elegido {"budget":{"SEGURIDAD":"+10","SALUD":"+10","INFRAESTRUCTURA":"-15"},"tax":30,"fmi":"asap","table":80,"decrees":[{"id":"precios-congelados","if":["inflacion",35]},{"id":"intervenir-indec"}]}
+caso   n   reelecto  completo  meses  legislativas  voto_pre  voto  inflacion  reservas  estabilidad  satisfaccion  desarrollo  corrupcion  finales
+base   40  77.5      80        42.8   52.3          48.4      71.8  45         157.4     30.1         55.7          67.9        45.8        REELECTO 31, PERDIO_ELECCIONES 1, COLAPSO_SOCIAL 8
+mejor  40  97.5      97.5      44.7   53.6          56.7      82.8  10.5       214.7     72.6         71.6          62.9        42.2        REELECTO 39, COLAPSO_SOCIAL 1
+
+== Varios mandatos ==
+presidente  estilo            n   gana1  gana2  gana3  gana4  meses  puntaje
+peron       ordenado          12  100    83.3   41.7   8.3    128.1  14305.7
+peron       mejor             12  100    100    100    58.3   173.8  18875
+peron       campaña moderada  12  100    83.3   66.7   33.3   150.8  16575
+nestor      ordenado          12  100    33.3   0      0      79.1   9283.1
+nestor      mejor             12  100    100    91.7   83.3   176.3  19125
+nestor      campaña moderada  12  100    0      0      0      74.3   8791
+milanga     ordenado          12  58.3   0      0      0      48.3   5869.7
+milanga     mejor             12  100    83.3   58.3   41.7   139.3  15387.8
+milanga     campaña moderada  12  58.3   0      0      0      48.7   5908.3
+cefelina    ordenado          12  83.3   25     25     8.3    88.3   10270.5
+cefelina    mejor             12  91.7   83.3   66.7   41.7   147.8  16264.5
+cefelina    campaña moderada  12  75     50     41.7   33.3   106.5  12083.8
+peron|ordenado: PERDIO_ELECCIONES 2, COLAPSO_SOCIAL 8, ESTALLIDO_SOCIAL 1, REELECTO 1
+peron|mejor: REELECTO 7, ESTALLIDO_SOCIAL 4, COLAPSO_SOCIAL 1
+peron|campaña moderada: REELECTO 4, COLAPSO_SOCIAL 6, PERDIO_ELECCIONES 2
+nestor|ordenado: COLAPSO_SOCIAL 11, COLAPSO_ECONOMICO 1
+nestor|mejor: REELECTO 10, PERDIO_ELECCIONES 2
+nestor|campaña moderada: COLAPSO_SOCIAL 12
+milanga|ordenado: COLAPSO_SOCIAL 11, GOLPE_MILITAR 1
+milanga|mejor: REELECTO 5, COLAPSO_SOCIAL 6, COLAPSO_ECONOMICO 1
+milanga|campaña moderada: COLAPSO_SOCIAL 11, GOLPE_MILITAR 1
+cefelina|ordenado: COLAPSO_SOCIAL 8, ESTALLIDO_SOCIAL 2, PERDIO_ELECCIONES 1, REELECTO 1
+cefelina|mejor: PERDIO_ELECCIONES 3, ESTALLIDO_SOCIAL 3, REELECTO 5, COLAPSO_SOCIAL 1
+cefelina|campaña moderada: COLAPSO_SOCIAL 7, REELECTO 4, PERDIO_ELECCIONES 1

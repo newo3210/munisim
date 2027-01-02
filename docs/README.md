@@ -20,7 +20,20 @@ No hay árbol de habilidades. La mecánica es un simulador de mandato por turnos
 - [La partida ideal](partida-ideal.md): plan para ganar la reelección, armado con unas 4.000 partidas simuladas en el motor 0.1.109.
 - [Dificultad de cada municipio](dificultad-municipios.md): cómo se calculan las estrellas y qué cambia entre distritos.
 - [Otros simuladores de gobernanza](otros-simuladores.md): juegos comparables y qué estudiar de cada uno.
+- [Simuladores de políticas públicas con datos reales](simuladores-politicas-reales.md): relevamiento de herramientas aplicadas.
+- [Epuyén: datos y simulación](epuyen-datos-y-simulacion.md): datos públicos del municipio y propuesta para capturar datos y simular políticas.
+- [Sistema digital de Epuyén](epuyen-sistema-digital.md): propuesta para unir Mesa de Entrada, el tablero con mapa y las series públicas.
+- [EpuyenSim](../epuyensim/README.md): interfaz de gestión con mapa satélite, HUD y hojas emergentes.
 - [Catálogos rearmados](catalogos.md): entrevistas, diario, vecinos, tutorial, campaña, delegado y nombres, extraídos del cliente 0.1.83.
+
+### Otros juegos analizados
+
+Cada uno tiene su propio método y alcance. Los simuladores están en `_rea_otros/`.
+
+- [Ingobernable](otros/ingobernable.md): reservas, inflación, expectativas y campaña.
+- [Dynamic Social Democracy](otros/dynamic-social-democracy.md): desempleo, coaliciones y facciones en la República de Weimar.
+- [Half-Earth Socialism](otros/half-earth-socialism.md): capital político y planificación global de energía y alimentos.
+- [En-ROADS](otros/en-roads.md): peso y demora de cada palanca climática.
 
 ## Cómo se extrajo
 

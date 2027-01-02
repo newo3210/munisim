@@ -1,0 +1,121 @@
+id,group,label,min,default,max,baseline_lo,baseline_hi,slr_lo,slr_hi,min2_lo,min2_hi,all17_lo,all17_hi,span
+78,Climate system sensitivities,Climate sensitivity,2,3,5,-0.946,1.629,-0.19,0.32,-0.595,1.057,-0.509,0.902,2.575
+533,Radiative forcings,Change in other forcings from chosen trajectory,-1,0,1,-0.535,0.542,-0.07,0.08,-0.558,0.572,-0.571,0.577,1.148
+80,Land carbon and methane cycles,CO2 fertilization coefficient,0.2,0.3,0.7,0.189,-0.543,0.05,-0.13,0.181,-0.474,0.167,-0.421,0.732
+318,Land carbon and methane cycles,CO2 fertilization limit,1.1,1.31,3,0.308,-0.178,0.06,-0.03,0.222,-0.088,0.182,-0.068,0.486
+79,Climate system sensitivities,Ocean mixing,0.7,1.05,1.3,0.238,-0.131,0.05,-0.03,0.141,-0.08,0.114,-0.066,0.369
+496,Data centers including artificial intelligence (AI),Maximum economic productivity boost from AI,0,0,25,0,0.254,0,0.03,0,0.1,0,0.042,0.254
+506,Ocean alkalinity enhancement (OAE),OAE market at cost parity,0.1,0.3,2,0,0,0,0,0.024,-0.205,0.026,-0.226,0.252
+82,Climate system sensitivities,Effect of temperature on ocean carbon uptake,0,0.3,0.7,-0.083,0.115,-0.01,0.02,-0.066,0.095,-0.061,0.087,0.198
+365,Direct air carbon capture and storage (DACCS),DACCS market at cost parity,0.1,0.3,2,0,0,0,0,0.018,-0.16,0.02,-0.176,0.196
+327,Agriculture,Livestock feed conversion ratio,5,10,15,-0.075,0.1,-0.01,0.01,-0.079,0.114,-0.035,0.015,0.193
+171,Energy supply progress ratios,Progress ratio (Renewables),0.6,0.8,1,-0.045,0.102,0,0.01,-0.013,0.021,-0.001,0,0.147
+214,Afforestation and reforestation,Land available for afforestation and reforestation,100,550,900,0,0,0,0,0.083,-0.064,0.082,-0.063,0.147
+251,Electrification and energy efficiency,Electric equipment progress ratio,0.6,0.8,1,-0.061,0.07,-0.01,0.01,-0.043,0.069,-0.012,0.017,0.131
+447,"Industrial processes, waste, and leakage",Rate of improvement in feedstock intensity of GDP,-1.5,1.5,3,0.107,-0.017,0.01,0,0.046,-0.005,0.014,-0.001,0.124
+237,Mineralization,Land available for mineralization,100,300,900,0,0,0,0,0.029,-0.088,0.031,-0.093,0.124
+95,Agricultural carbon dioxide removal,Biochar,1,1.5,5,0,0,0,0,0.013,-0.094,0.014,-0.098,0.112
+319,Land carbon and methane cycles,Effect of temperature on CO2 respiration rates,0,1.5,2,-0.08,0.028,-0.02,0.01,-0.059,0.021,-0.052,0.018,0.108
+424,Afforestation and reforestation,Equilibrium carbon density of biomass,70,107,135,0,0,0,0,0.044,-0.03,0.044,-0.031,0.075
+96,Agricultural carbon dioxide removal,Agricultural soil carbon,1,2,10,0,0,0,0,0.008,-0.062,0.008,-0.064,0.072
+238,Mineralization,Mineralization rock application,12,25,48,0,0,0,0,0.023,-0.04,0.024,-0.043,0.067
+253,Carbon dioxide storage,CO2 storage leak rate,0,0,5,0,0.001,0,0,0,0.056,0,0.035,0.056
+495,Data centers including artificial intelligence (AI),Strength of cumulative data center use on compute intensity of GDP,0,0.5,1,-0.018,0.036,0,0,-0.003,0.007,-0.001,0.001,0.054
+531,"Industrial processes, waste, and leakage",Max reduction of industrial process CO2,25,80,90,0,0,0,0,0.044,-0.008,0.045,-0.008,0.053
+170,Energy supply progress ratios,Progress ratio (Nuclear),0.6,0.98,1,-0.049,0.001,0,0,-0.029,0.002,-0.001,0,0.05
+432,"Industrial processes, waste, and leakage","Max reduction of industrial F-gas, CH4, and N2O emissions from practices",25,50,90,0,0,0,0,0.018,-0.03,0.017,-0.028,0.048
+320,Bioenergy,Forest harvest for wood costs to double,0.1,0.5,2,-0.026,0.021,0,0,0,0,-0.004,0.002,0.047
+174,Electricity storage and demand response,Other storage progress ratio,0.6,0.8,1,-0.02,0.027,0,0,-0.02,0.019,0,0,0.047
+328,Agriculture,Crop CH4 emissions factor change rate,-2,-0.6,0,-0.022,0.016,0,0,-0.027,0.019,-0.012,0.008,0.046
+379,Forest fires,Increase in forest fires from warming,0,0.04,0.1,-0.017,0.026,0,0,-0.015,0.022,-0.013,0.019,0.043
+288,Agriculture,Potential crop yield,2,2.8,4,0.027,-0.014,0,0,0.031,-0.012,-0.008,0.002,0.043
+410,Energy supply policy timing,Years to achieve energy supply taxes or subsidies,1,10,20,0,0,0,0,-0.001,0.002,-0.023,0.017,0.04
+483,Initial fossil fuel resource remaining,Initial resource remaining (Oil),2100,3000,3900,-0.026,0.014,0,0,-0.015,0.01,-0.001,0.001,0.04
+329,Agriculture,Crop N2O emissions factor change rate,-2,-0.5,0,-0.021,0.011,0,0,-0.023,0.012,-0.01,0.005,0.035
+541,Agriculture,Max reduction of crop CH4 and N2O emissions factor,50,62,80,0,0,0,0,0,0,0.014,-0.021,0.035
+87,Carbon dioxide storage,Mineralization loss rate,0,0,5,0,0,0,0,0,0.03,0,0.032,0.032
+88,Carbon dioxide storage,Biochar loss rate,0,0.2,5,0,0,0,0,-0.003,0.028,-0.003,0.029,0.032
+85,Land carbon and methane cycles,Temperature threshold for permafrost and clathrates,1,2,4,0.016,-0.015,0,0,0.022,0,0.018,0,0.031
+425,Afforestation and reforestation,Change in growth rate of afforested and reforested land,-50,0,50,0,0,0,0,0.016,-0.008,0.019,-0.011,0.03
+512,Ocean alkalinity enhancement (OAE),OAE infrastructure completion time,2,15,30,0,0,0,0,-0.014,0.014,-0.015,0.015,0.03
+240,Mineralization,Specific mineralization potential,0.16,0.22,0.3,0,0,0,0,0.012,-0.016,0.013,-0.017,0.03
+435,"Industrial processes, waste, and leakage",Present-year stock of Montreal gases,0,20,50,-0.012,0.017,0,0,-0.003,0.005,-0.004,0.005,0.029
+84,Land carbon and methane cycles,Effect of temperature on rate of CO2 and CH4 emissions from permafrost and clathrates,0,0.5,1,-0.015,0.013,0,0,0,0,0,0,0.028
+352,Carbon dioxide capture and transport,CCS completion time,10,15,30,0,0,0,0,-0.008,0.02,-0.006,0.015,0.028
+330,Agriculture,Livestock CH4 emissions factor change rate,-2,-1,0,-0.007,0.013,0,0,-0.009,0.016,-0.005,0.009,0.025
+172,Energy supply progress ratios,Progress ratio (Hydro),0.6,0.95,1,-0.021,0.002,0,0,-0.009,0.001,0,0,0.023
+392,Hydrogen,Hydrogen leakage rate,0,2,20,-0.002,0.018,0,0,-0.002,0.017,-0.002,0.021,0.023
+433,"Industrial processes, waste, and leakage",Max reduction of F-gas by alternatives,25,50,90,0,0,0,0,0.008,-0.013,0.006,-0.01,0.021
+434,"Industrial processes, waste, and leakage",Max rate of F-gas destruction,5,10,50,0,0,0,0,0.01,-0.011,0.009,-0.01,0.021
+509,Ocean alkalinity enhancement (OAE),Initial cost of OAE (excluding energy),50,250,800,0,0,0,0,-0.005,0.011,-0.009,0.011,0.02
+351,Carbon dioxide capture and transport,Carbon capture & storage (CCS) effectiveness,30,80,99,0,0,0,0,0.01,-0.01,0.005,-0.004,0.02
+160,Renewables flow constraint on source,Flow constraint on source (Hydro),20,35,100,0.007,-0.011,0,0,0.006,-0.01,0.002,-0.003,0.018
+304,Agriculture,Effect of temperature on crop yield,0,4,10,-0.006,0.011,0,0,-0.003,0.005,0,0,0.017
+498,Data centers including artificial intelligence (AI),Progress ratio (Energy intensity),0.7,0.85,1,-0.007,0.009,0,0,-0.001,0.002,0,0,0.016
+484,Initial fossil fuel resource remaining,Initial resource remaining (Gas),12600,18000,23400,-0.009,0.005,0,0,-0.009,0.005,0,0,0.014
+155,Electricity storage and demand response,Max potential for demand response,0,50,100,0.008,-0.006,0,0,0.003,-0.002,0,0,0.014
+348,Direct air carbon capture and storage (DACCS),Initial cost of DACCS (excluding energy),200,500,900,0,0,0,0,-0.005,0.008,-0.005,0.008,0.013
+168,Energy supply progress ratios,Progress ratio (Gas),0.75,0.95,1,-0.006,0.002,0,0,0.009,-0.003,0.001,0,0.012
+497,Data centers including artificial intelligence (AI),Strength of cost on compute intensity of GDP,0,0.5,1,-0.005,0.006,0,0,-0.001,0.001,0,0,0.011
+411,Electrification and energy efficiency,Years to achieve energy efficiency improvement rates,1,10,20,0,0,0,0,0,0,-0.006,0.005,0.011
+542,Agriculture,Max reduction of livestock CH4 and N2O emissions factor,45,51,80,0,0,0,0,0,0,0.002,-0.008,0.01
+241,Mineralization,Time to deploy mineralization,19,30,60,0,0,0,0,-0.002,0.007,-0.003,0.007,0.01
+322,Energy supply progress ratios,Bioenergy feedstocks,0.75,0.95,1,0.007,-0.002,0,0,0,0,-0.001,0,0.009
+176,Electricity storage and demand response,Demand response progress ratio,0.6,0.8,1,-0.003,0.006,0,0,-0.001,0.002,0,0,0.009
+511,Ocean alkalinity enhancement (OAE),Mineral OAE absorption ratio,0.1,0.7,0.9,0,0,0,0,0.009,0,0.005,0,0.009
+83,Land carbon and methane cycles,Effect of temperature on CH4 respiration rates,0,1,2,-0.004,0.004,0,0,-0.003,0.003,-0.003,0.003,0.008
+141,Plant construction time,Plant construction time (Renewables),1,2,15,-0.001,0.007,0,0,-0.001,0.006,-0.001,0.005,0.008
+371,Electrification and energy efficiency,Time to build transport charging infrastructure for future demand,1,30,50,-0.003,0,0,0,-0.002,0,-0.006,0.002,0.008
+419,"Industrial processes, waste, and leakage",Max reduction of methane in energy systems,40,60,80,0,0,0,0,0.004,-0.004,0.001,-0.001,0.008
+231,Renewables flow constraint on source,Flow constraint on source (Solar),500,1000,2000,0.005,-0.002,0,0,0.001,-0.001,0,0,0.007
+490,Electrification and energy efficiency,Years to achieve electric transport and equipment subsidies,1,10,50,0,0,0,0,0,0,-0.002,0.005,0.007
+503,Ocean alkalinity enhancement (OAE),Mineral OAE material energy intensity,200,400,2000,0,0,0,0,-0.001,0.006,-0.001,0.004,0.007
+232,Renewables flow constraint on source,Flow constraint on source (Geothermal),10,50,200,0.003,-0.003,0,0,0.002,-0.004,0,0,0.006
+505,Ocean alkalinity enhancement (OAE),Percent electrochemical (vs. mineral) OAE,0,30,100,0,0,0,0,-0.002,0.004,-0.002,0.003,0.006
+347,Direct air carbon capture and storage (DACCS),Progress ratio (DACCS),0.6,0.9,1,0,0,0,0,-0.003,0.002,-0.004,0.002,0.006
+169,Energy supply progress ratios,Progress ratio (Bioenergy),0.75,0.85,1,0.002,-0.003,0,0,0,0,0,0,0.005
+321,Bioenergy,Farmland harvest for bioenergy crop costs to double,0.1,0.5,2,0.001,-0.004,0,0,0.001,0,0,0,0.005
+508,Ocean alkalinity enhancement (OAE),Progress ratio (OAE),0.6,0.9,1,0,0,0,0,-0.003,0.001,-0.004,0.001,0.005
+436,Direct air carbon capture and storage (DACCS),DACCS scale before constraints increase costs,1,20,100,0,0,0,0,0.004,0,0.005,0,0.005
+133,Plant development time,Plant development time (Renewables),1,1,10,0,0.004,0,0,0,0.003,0,0.003,0.004
+504,Ocean alkalinity enhancement (OAE),Time for CDR response to OAE,5,15,25,0,0,0,0,-0.002,0.002,-0.002,0.002,0.004
+173,Energy supply progress ratios,Progress ratio (New Zero-Carbon),0.6,0.8,1,0,0,0,0,0,0,-0.001,0.002,0.003
+482,Initial fossil fuel resource remaining,Initial resource remaining (Coal),15000,21500,28000,-0.002,0.001,0,0,0,0,0,0,0.003
+230,Renewables flow constraint on source,Flow constraint on source (Wind),500,1000,2000,0.002,-0.001,0,0,0.001,0,0,0,0.003
+233,Renewables flow constraint on source,Flow constraint on source (Other renewables),10,10,100,0,0,0,0,0,-0.003,0,-0.001,0.003
+450,Hydrogen,Rate of improvement in efficiency of hydrogen production,0,0.5,1,0.002,-0.001,0,0,-0.001,0,0,0,0.003
+507,Ocean alkalinity enhancement (OAE),OAE scale before constraints increase costs,1,20,100,0,0,0,0,0.003,0,0.003,0,0.003
+510,Ocean alkalinity enhancement (OAE),Electrochemical OAE energy intensity,1000,2400,3000,0,0,0,0,-0.002,0.001,-0.001,0,0.003
+380,Forest fires,Percentage of severe forest fires resulting in deforestation,5,20,35,-0.001,0.001,0,0,-0.001,0.001,-0.001,0.001,0.002
+331,Agriculture,Livestock N2O emissions factor change rate,-2,-0.5,0,-0.001,0.001,0,0,-0.001,0.001,-0.001,0,0.002
+142,Plant construction time,Plant construction time (New zero-carbon),1,5,15,0,0,0,0,0,0,0,-0.002,0.002
+451,Hydrogen,Hydrogen production via electrolysis progress ratio,0.8,0.85,0.88,-0.001,0.001,0,0,-0.001,0.001,0,0,0.002
+175,Carbon dioxide capture and transport,Progress ratio (CCS infrastructure),0.6,0.95,1,0,0,0,0,0.002,0,0,0,0.002
+478,Data centers including artificial intelligence (AI),Progress ratio (Infrastructure costs),0.7,0.85,1,0,-0.001,0,0,0,0,0,0,0.001
+167,Energy supply progress ratios,Progress ratio (Oil),0.75,0.98,1,0.001,0,0,0,0,0,0,0,0.001
+131,Plant development time,Plant development time (Nuclear),1,6,20,0,0,0,0,0,0,0,-0.001,0.001
+134,Plant development time,Plant development time (New zero-carbon),1,5,10,0,0,0,0,0,0,0,-0.001,0.001
+139,Plant construction time,Plant construction time (Nuclear),1,6,15,-0.001,0,0,0,-0.001,0,-0.001,0,0.001
+140,Plant construction time,Plant construction time (Hydro),1,4,15,0,0,0,0,-0.001,0,0,0,0.001
+360,Carbon dioxide capture and transport,Progress ratio (CCS energy use),0.6,0.95,1,0,0,0,0,0,0,-0.001,0,0.001
+416,Land carbon and methane cycles,% of global land area at risk of ecosystem shifts at 2ºC,5,7,10,0,0,0,0,0,0,0,0,0
+285,Sea level rise,Contribution to sea level rise from ice sheet melt in Antarctica,0.02,0.11,0.56,0,0,-0.09,0.45,0,0,0,0,0
+286,Sea level rise,Contribution to sea level rise from ice sheet melt in Greenland,0,0.11,0.59,0,0,-0.11,0.48,0,0,0,0,0
+522,Data centers including artificial intelligence (AI),Delay in economic productivity boost from AI,1,10,30,0,0,0,0,0,0,0,0,0
+412,Energy supply policy timing,Years to achieve new energy supply infrastructure reductions,1,10,80,0,0,0,0,0,0,0,0,0
+221,Energy supply policy timing,Years to achieve energy supply utilization reductions,1,40,80,0,0,0,0,0,0,0,0,0
+166,Energy supply progress ratios,Progress ratio (Coal),0.75,0.98,1,0,0,0,0,0,0,0,0,0
+110,Breakthrough commercialization time,Breakthrough commercialization time (Nuclear),1,5,20,0,0,0,0,0,0,0,0,0
+112,Breakthrough commercialization time,Breakthrough commercialization time (Renewables),1,5,20,0,0,0,0,0,0,0,0,0
+117,Breakthrough commercialization time,Breakthrough commercialization time (Delivered bioenergy),1,5,20,0,0,0,0,0,0,0,0,0
+132,Plant development time,Plant development time (Hydro),1,1,10,0,0,0,0,0,0,0,0,0
+222,Air pollution from energy,Coal,0.06,0.12,0.18,0,0,0,0,0,0,0,0,0
+223,Air pollution from energy,Oil,0.0025,0.005,0.0075,0,0,0,0,0,0,0,0,0
+224,Air pollution from energy,Gas,0.00005,0.0001,0.00015,0,0,0,0,0,0,0,0,0
+225,Air pollution from energy,Bioenergy,0.02,0.04,0.06,0,0,0,0,0,0,0,0,0
+454,Hydrogen,Hydrogen policy phase-in time,1,10,50,0,0,0,0,0,0,0,0,0
+215,Agricultural carbon dioxide removal,Land required for agricultural soil carbon per unit removed,20,35,60,0,0,0,0,0,0,0,0,0
+239,Mineralization,Energy intensity of mineralization,0.1,0.36,0.5,0,0,0,0,0,0,0,0,0
+343,Carbon dioxide storage,CO2 storage for cost to double,100,700,1100,0,0,0,0,0,0,0,0,0
+91,Carbon dioxide storage,Agricultural soil carbon loss rate,0,1,5,0,0,0,0,0,0,0,0,0
+437,Carbon dioxide capture and transport,CCS scale before constraints increase costs,20,100,500,0,0,0,0,0,0,0,0,0

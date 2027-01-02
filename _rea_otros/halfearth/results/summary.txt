@@ -1,0 +1,1261 @@
+HALF-EARTH SOCIALISM 1.0.20 - resultados del simulador
+T = temperatura del juego (C); Traw = salida de Hector sin modificadores; Gt = GtCO2eq/ano; ext = tasa de extincion;
+mood = contentedness; short = penalizacion de animo por escasez; wShort = victorias con short > 3; wVolc = victorias con volcan;
+score = puntaje interno del simulador (el juego no tiene puntaje). Valores finales = promedio en el ultimo informe de cada partida.
+
+====================================================================================================
+CORRIDAS
+====================================================================================================
+search: 4320 corridas, 20 generaciones x 9 candidatos x 20 semillas; re-evaluacion 100 semillas: inicio 1356.3 (100%, 2050.0) -> final 1437.9 (100%, 2040.0)
+search_nosrm: 3120 corridas, 15 generaciones x 9 candidatos x 20 semillas; re-evaluacion 100 semillas: inicio 1100.7 (99%, 2080.0) -> final 1105.4 (100%, 2080.0)
+search_free: 2120 corridas, 10 generaciones x 9 candidatos x 20 semillas; re-evaluacion 100 semillas: inicio 1437.9 (100%, 2040.0) -> final 1437.9 (100%, 2040.0)
+  archetypes: 1300
+  sandbox: 650
+  levers: 1173
+  projects_2050: 124
+  ablations: 2250
+  variants: 1565
+  timing: 1480
+  impulses: 9
+  regions: 4
+validation: 36
+extra: 2051
+check: 60
+TOTAL partidas: 20262
+
+====================================================================================================
+VERIFICACION
+====================================================================================================
+commit 6ee55f87 (2026-12-10); assets identicos en wasm: {'climates.json': True, 'DEFAULT.world': True, 'icon_events.json': True, 'npcs.json': True}; SRI audio: True; textos UI encontrados: 107/107; hash git en wasm: False
+catalogo: {"regions": 20, "industries": 9, "projects": 123, "processes": 29, "events": 238, "kinds": {"Research": 27, "Policy": 44, "Initiative": 52}, "locked_projects": 64, "gradual": 21, "locked_processes": 9, "phases": {"WorldMain": 148, "WorldStart": 3, "PlanningPlan": 24, "PlanningRegions": 1, "PlanningPlanChange": 4, "PlanningStart": 8, "Icon": 22, "InterstitialStart": 9, "BreakStart": 7, "PlanningPolicies": 1, "PlanningDashboard": 1, "CutsceneIntro": 1, "PlanningResearch": 2, "PlanningInitiatives": 2, "PlanningProcesses": 1, "PlanningParliament": 1, "InterstitialWin": 1, "ReportStart": 1, "EndStart": 1}, "locked_events": 75, "events_with_effects": 172, "projects_claimed_ext": 32, "events_claimed_ext": 29, "projects_inert_energy": ["Luxury for All", "Crack Down on Crypto-Mining", "Sewage Treatment Plants", "Consumerist Curriculum", "Gadgets, Fast Fashion, and Endless TV", "Artificial Moons", "Energy Quotas", "Stakhanovite Shock Workers", "Rien Faire Comme une B\u00eate", "(Mostly) Full Automation", "Energy Conservation Campaign"], "projects_hidden": 18, "events_hidden": 52, "arcs": 35, "income": {"LowerMiddle": 6, "High": 5, "UpperMiddle": 6, "Low": 3}, "materials": [2.2531416, 4.3768, 15.43, 25.9541]}
+estado recortado identico: 30/30
+emulador: 400 trayectorias (80 de prueba), rmse 0.0036 C, max 0.021 C
+validacion en partidas: rmse 0.0037 C, max 0.009 C sobre 714 anos
+plan                   n   win  winYr   endYr     T  Traw     Gt    ext    mood    PC  short  peak  score  wShort  wVolc  srm   outcomes
+idle HECTOR            3    0%      -  2036.7  1.76  1.76   74.2  145.1    -0.4   -52    0.0  1.76  -1336       0      0    0     coup:3
+idle emu               3    0%      -  2036.7  1.77  1.77   74.2  145.1    -0.6   -52    0.0  1.77  -1338       0      0    0     coup:3
+idle (sandbox) HECTOR  1    0%      -  2085.0  3.35  3.35   72.9   18.8  -106.2    24   39.0  3.35   -761       0      0    0  horizon:1
+idle (sandbox) emu     1    0%      -  2085.0  3.35  3.35   72.9   18.8  -106.5    24   39.0  3.35   -762       0      0    0  horizon:1
+verde_moderada HECTOR  3    0%      -  2085.0  0.08  1.08   -2.1   36.4    55.8  1106    0.0  1.56    -66       0      0    0  old_age:3
+verde_moderada emu     3    0%      -  2085.0  0.08  1.08   -2.1   36.4    55.8  1106    0.0  1.56    -66       0      0    0  old_age:3
+decrecimiento HECTOR   2    0%      -  2085.0  1.44  1.94   30.7   82.6    50.6   438    1.5  1.90   -468       0      0    0  old_age:2
+decrecimiento emu      2    0%      -  2085.0  0.94  1.94   30.2   77.1    54.4   458    1.5  1.84   -349       0      0    0  old_age:2
+fuerte HECTOR          6  100%   2040  2041.7  0.66  1.58   -2.1   17.7    55.2   577    0.1  1.54   1430       0      1    6      win:6
+fuerte emu             6  100%   2040  2041.7  0.66  1.58   -2.1   17.7    55.2   577    0.1  1.54   1430       0      1    6      win:6
+fuerte_sin_srm HECTOR  3  100%   2080  2080.0  0.98  0.98  -16.3   18.1    83.5   887    0.0  1.59   1050       0      0    0      win:3
+fuerte_sin_srm emu     3  100%   2080  2080.0  0.97  0.97  -16.3   18.1    83.5   887    0.0  1.59   1050       0      0    0      win:3
+  idle 2025: T 1.424 Gt 54.28 ext 94.28 mood 25.19 PC 89 parts [-6, 10, -5, -25, 0, 0, 15]
+  idle 2030: T 1.562 Gt 61.28 ext 103.63 mood 8.05 PC 10 parts [-4, 0, -5, -70, 0, 0, 0]
+  idle 2025: T 1.424 Gt 54.28 ext 94.28 mood 25.19 PC 89 parts [-6, 10, -5, -25, 0, 0, 15]
+  idle 2030: T 1.562 Gt 61.26 ext 103.23 mood 23.05 PC 20 parts [-4, 10, -5, -70, 0, 0, 0]
+
+====================================================================================================
+ESTADO INICIAL 2022
+====================================================================================================
+temp=1.100 ghg=51.579 ext=90.189 outlook=30.000 pc=100.000 pop=7.953 lic=41.534 income=1.935 land=0.487 protected=0.100 water=0.473 fuel=88.492 elec=26.036 animal=1.458 slr=0.093 hab=10.000 plant=6.837
+hector input (PgC, TgCH4, TgN2O) [10.51041030883789, 298.7054138183594, 7.6765313148498535]; ext clima 1.22
+animo regional medio: vegano -3.3499999046325684, vegetariano -1.7999999523162842, cuotas -3.3499999046325684, aire -1.649999976158142
+crecimiento poblacional 2022/2050/2080 por ingreso: [[2.46, 1.54, 0.69, 0.49], [1.62, 0.79, 0.11, -0.07], [0.78, 0.18, -0.36, -0.19]]
+reservas (anos): Oil 54, Coal 137, NaturalGas 140, Uranium 132
+anos reales por puntos 1,2,3,4,6,8,12: 5: [5, 4, 3, 3, 3, 2, 2]; 10: [10, 8, 7, 6, 5, 5, 4]; 15: [15, 13, 10, 9, 8, 7, 6]; 20: [20, 16, 13, 13, 10, 9, 8]; 25: [25, 20, 17, 15, 13, 13, 10]; 30: [30, 24, 20, 18, 16, 14, 13]
+proceso                     sector  mix%  lock  max%      g/u    Gt   ext  land%  Gt100  ext100  land100%  wat100%  elec100
+Cellular Meat               Animal     0     L   100     0.46   0.0   0.0    0.0    0.7     0.9       0.9      0.1    291.6
+Organic Livestock Ag        Animal     0         100     5.65   0.0   0.0    0.0    8.2    91.4      86.6     17.0      0.6
+Industrial Livestock Ag     Animal   100         100     3.71   5.4  49.2   34.6    5.4    49.2      34.6     11.2      0.4
+Solar PV                    Electr     5         100    49.90   0.1   0.0    0.0    1.3     0.4       0.4      0.0      0.0
+Nuclear Power               Electr    10         100   115.00   0.3   0.0    0.0    3.0     0.1       0.0      0.1      0.0
+Geothermal                  Electr     0           5    83.70   0.0   0.0    0.0    2.2     1.0       0.6      0.1      0.0
+BECCS                       Electr     0     L   100  -133.72  -0.0   0.0    0.0   -3.5     3.4       3.2     10.3      0.0
+Fast-Breeder Nuclear Power  Electr     0     L   100     1.92   0.0   0.0    0.0    0.0     0.1       0.0      0.2      0.0
+Hydropower                  Electr    15          60     9.00   0.0   1.1    1.1    0.2     7.6       7.2     14.3      0.0
+Terrestrial Wind Power      Electr     5         100    34.10   0.0   0.0    0.0    0.9     0.1       0.1      0.0      0.0
+Thorium Nuclear Power       Electr     0     L   100   115.00   0.0   0.0    0.0    3.0     0.1       0.0      0.1      0.0
+Coal Power Generation       Electr    35         100  1042.00   9.5   0.0    0.0   27.1     0.1       0.0      0.0      0.0
+Natural Gas Power Gen       Electr    25         100   557.20   3.6   0.0    0.0   14.5     0.0       0.0      0.1      0.0
+Nuclear Fusion              Electr     0     L   100     0.00   0.0   0.0    0.0    0.0     0.0       0.0      0.0      0.0
+Floating Wind Turbines      Electr     0     L   100    34.10   0.0   0.0    0.0    0.9     0.0       0.0      0.0      0.0
+Petroleum Power Gen         Electr     5         100  1027.29   1.3   0.0    0.0   26.7     0.2       0.0      0.2      0.0
+Concentrated Solar Power    Electr     0     L   100    22.50   0.0   0.0    0.0    0.6     0.3       0.3      0.2      0.0
+Blue Hydrogen                 Fuel     0         100   303.19   0.0   0.0    0.0   26.8     0.1       0.1      0.1      3.0
+Grey Hydrogen                 Fuel     0         100   370.66   0.0   0.0    0.0   32.8     0.5       0.5      0.1      0.8
+Coal                          Fuel    10         100   425.81   3.8   0.0    0.0   37.7     0.3       0.0      0.6      0.0
+Green Hydrogen                Fuel     0     L   100     0.00   0.0   0.0    0.0    0.0     4.5       4.5      0.1    123.0
+Biofuels                      Fuel    15         100   541.14   7.2   1.8    1.6   47.9    11.7      10.8     70.0      0.0
+Natural Gas                   Fuel    20         100   297.20   5.3   0.0    0.0   26.3     0.0       0.0      0.5      0.0
+Petroleum                     Fuel    55         100   269.32  13.1   0.4    0.0   23.8     0.6       0.0      0.7      0.0
+Algae Biofuels                Fuel     0     L   100   655.70   0.0   0.0    0.0   58.0     7.7       7.7     17.5     47.8
+Smallholder Farms           PlantC    30          45     0.17   0.4  -3.9    3.0    1.2   -12.9       9.9     16.7      0.2
+Industrial Crop Ag          PlantC    70         100     0.33   1.6  40.3    8.4    2.3    57.5      12.0     20.1      0.2
+Organic Crop Ag             PlantC     0         100     0.32   0.0   0.0    0.0    2.2    29.5      18.1     30.5      0.4
+Vertical Farming            PlantC     0          15     0.05   0.0   0.0    0.0    0.3     0.5       0.5      2.2    683.7
+  Electricity: 14.9 Gt, ext 1.2, land 1.1%
+  PlantCalories: 1.9 Gt, ext 36.4, land 11.3%
+  AnimalCalories: 5.4 Gt, ext 49.2, land 34.6%
+  Fuel: 29.3 Gt, ext 2.1, land 1.6%
+industria       fuel  elec   Gt
+Space            0.0   0.0  0.0
+Aviation         4.5   0.0  0.0
+Shipping         3.9   0.0  0.0
+Iron and Steel  11.1   2.4  0.0
+Chemical         1.2   0.0  0.0
+Other Industry  22.2  10.4  0.0
+Road Transport  28.5   0.5  0.0
+Concrete         2.7   0.0  0.0
+Buildings       12.5  12.1  0.0
+faccion                   rel  support   lock  apoya  opone
+The Malthusian            3.0    100.0  False     10     10
+The Utopian               3.0    100.0  False     24     20
+The Consumerist           3.0    100.0  False     16     33
+The Posadist              3.0    100.0   True      3      0
+The Fanonist              3.0    100.0  False     17     15
+The Ecofeminist           3.0    100.0  False     11      4
+The Authoritarian         3.0    100.0  False     18      6
+The Accelerationist       3.0    100.0  False     28     15
+The Environmentalist      3.0    100.0  False     49     11
+The Animal Liberationist  3.0    100.0  False     14      3
+costos dinamicos / mayoria: Space Colony 50 M L; Close Borders 30 M L; Mass Electrification 44 L; Artificial Moons 10 M L; Ocean Iron Fertilization 10 M; Degrowth in Developed Regions 117 M L; Energy Quotas 39 L; Open-Ocean Fish Farms 15 M L; Vegan Mandate 58 L; Rien Faire Comme une Bête 20 M; Solar Radiation Management (SRM) 10 M L; Relocate Industry to Space 50 M L; Vegetarian Mandate 29 L; Keep Global South Poor 100 M L; Unconventional Petroleum Industry 25 M L; Bioenergy Carbon Capture and Sequestration (BECCS) 8 M
+
+====================================================================================================
+HECTOR REAL: trayectorias fijas
+====================================================================================================
+curva                       primero  pico  T<=1  2025  2030  2040  2050  2060  2070  2080   2085
+const_0.5                     1.352  1.76     -  1.39  1.44  1.49  1.54  1.60  1.66  1.73   1.76
+const_1.0                     1.360  2.56     -  1.42  1.55  1.77  1.96  2.14  2.32  2.48   2.56
+const_1.5                     1.369  3.28     -  1.45  1.66  2.02  2.34  2.63  2.90  3.15   3.28
+linear_zero_10y               1.358  1.46  2076  1.41  1.46  1.35  1.21  1.11  1.03  0.97   0.95
+linear_zero_10y_then_-10Gt    1.358  1.46  2058  1.41  1.46  1.32  1.12  0.96  0.82  0.70   0.65
+linear_zero_10y_then_-20Gt    1.358  1.46  2052  1.41  1.46  1.28  1.03  0.80  0.60  0.42   0.34
+linear_zero_20y               1.359  1.54     -  1.42  1.51  1.52  1.39  1.26  1.17  1.10   1.07
+linear_zero_20y_then_-10Gt    1.359  1.54  2072  1.42  1.51  1.52  1.35  1.17  1.02  0.89   0.83
+linear_zero_20y_then_-20Gt    1.359  1.54  2064  1.42  1.51  1.52  1.32  1.08  0.86  0.67   0.58
+linear_zero_30y               1.360  1.61     -  1.42  1.52  1.61  1.56  1.43  1.31  1.23   1.20
+linear_zero_30y_then_-10Gt    1.360  1.61     -  1.42  1.52  1.61  1.56  1.39  1.22  1.08   1.02
+linear_zero_30y_then_-20Gt    1.360  1.61  2077  1.42  1.52  1.61  1.56  1.36  1.13  0.93   0.83
+linear_zero_40y               1.360  1.67     -  1.42  1.53  1.65  1.67  1.59  1.47  1.37   1.33
+linear_zero_40y_then_-10Gt    1.360  1.67     -  1.42  1.53  1.65  1.67  1.59  1.44  1.28   1.21
+linear_zero_40y_then_-20Gt    1.360  1.67     -  1.42  1.53  1.65  1.67  1.59  1.41  1.19   1.09
+net_-10Gt_now                 1.347  1.37  2056  1.37  1.34  1.20  1.06  0.94  0.84  0.76   0.72
+net_-20Gt_now                 1.346  1.36  2046  1.36  1.31  1.11  0.91  0.72  0.56  0.42   0.35
+net_-30Gt_now                 1.345  1.36  2041  1.36  1.28  1.02  0.74  0.49  0.26  0.05  -0.05
+net_-5Gt_now                  1.347  1.37  2067  1.37  1.35  1.24  1.14  1.05  0.98  0.92   0.90
+pulse_+10Gt_1y                1.360  2.57     -  1.42  1.55  1.77  1.97  2.15  2.32  2.49   2.57
+zero_all                      1.343  1.36  2058  1.36  1.33  1.19  1.07  0.98  0.92  0.86   0.84
+zero_ch4                      1.347  2.11     -  1.39  1.44  1.52  1.64  1.76  1.90  2.04   2.11
+zero_co2                      1.358  1.46     -  1.40  1.45  1.46  1.45  1.44  1.43  1.43   1.43
+zero_n2o                      1.359  2.43     -  1.42  1.54  1.74  1.91  2.07  2.22  2.36   2.43
+
+====================================================================================================
+ARQUETIPOS
+====================================================================================================
+plan                      n   win  winYr   endYr     T  Traw     Gt    ext   mood    PC  short  peak  score  wShort  wVolc  srm                         outcomes
+idle                    100    0%      -  2035.3  1.71  1.73   71.1  133.5    0.4   -42    0.0  1.72  -1278       0      0    0             coup:92 overthrown:8
+solo_mix                100    0%      -  2054.9  1.88  2.02   55.9   72.0  -23.4   169   17.6  1.96   -876       0      0    0                   overthrown:100
+decrecimiento           100    0%      -  2085.0  1.67  1.93   29.6   77.9   51.5   449    1.8  1.88   -488       0      0    0                      old_age:100
+tecno_nuclear           100    3%   2085  2084.8  1.58  1.88   22.9  120.5   46.2   647    6.5  1.82   -621       3      3    0    old_age:96 overthrown:1 win:3
+geoingenieria           100    0%      -  2063.1  1.32  2.25   42.4   90.9   -9.7   506   27.3  1.75   -733       0      0   99  coup:4 old_age:24 overthrown:72
+geoingenieria_sin_veto  100    0%      -  2054.8  1.21  2.12   48.9   83.6   -7.4   397   23.9  1.65   -772       0      0   96            coup:16 overthrown:84
+vegana                  100    0%      -  2051.2  2.16  2.12   86.9   44.0    6.5  -112    0.1  2.25   -946       0      0    0   coup:94 old_age:1 overthrown:5
+rewilding               100    2%   2080  2057.8  1.89  1.93   43.0   40.2   -5.3   247   30.2  1.97   -695       2      2    0              overthrown:98 win:2
+verde_moderada          100    0%      -  2085.0  0.75  1.07   -2.2   36.5   53.0  1081    0.0  1.57    -77       0      0    0                      old_age:100
+fuerte0                 100  100%   2050  2049.8  0.70  1.51   -3.4   14.0   60.1   409    0.0  1.61   1352       0     14   86                          win:100
+fuerte                  100  100%   2040  2041.2  0.79  1.58   -1.7   17.9   54.7   567    0.1  1.54   1436       0      5   98                          win:100
+fuerte_sin_srm          100   97%   2080  2075.2  0.83  1.04  -14.6   15.2   77.9   832    0.0  1.60   1067       0     22    0                 old_age:3 win:97
+fuerte_sin_limites      100  100%   2040  2041.2  0.79  1.58   -1.7   17.9   54.7   567    0.1  1.54   1436       0      5   98                          win:100
+plan                       ghg<=0    ext<=20       T<=1  land  prot    pop    lic  energy   coal  claimed  spent  proj   minO   cum  fossil  disast
+idle                         0%/-       0%/-    2%/2028  0.61  0.10   9.12   57.0     154  -0.00     20.3      0   0.0    0.4   804    30.0      45
+solo_mix                     0%/-   55%/2055   14%/2037  0.81  0.10  10.25   80.8     226   0.22     24.9      0   0.0  -23.5  1678    20.0     153
+decrecimiento                0%/-       0%/-   27%/2062  0.61  0.10   9.92   77.0     112   0.57     16.9    376  31.2   24.1  1907    20.0     231
+tecno_nuclear            16%/2081   20%/2070   30%/2049  0.72  0.10   9.63  104.0     451   0.22     26.0    257  26.2   11.8  1918     0.0     852
+geoingenieria                0%/-   67%/2053   99%/2037  0.76  0.15  10.06   84.6     271   0.61     35.2    231  26.8  -17.3  2112    30.0     631
+geoingenieria_sin_veto       0%/-   68%/2052   84%/2046  0.81  0.10  10.18   79.8     253   0.21     45.2    165  14.6   -9.6  1750    30.0     461
+vegana                       0%/-       0%/-   11%/2037  0.32  0.10  10.15   76.3     204   0.43     17.3    205  19.5    1.2  1819    30.0     174
+rewilding                 3%/2069  100%/2051   11%/2038  0.75  0.30  10.40   84.4     235   0.47    -11.7    225  22.0   -7.6  1488    20.0     312
+verde_moderada          100%/2051    1%/2046   33%/2057  0.37  0.35  10.04  100.1     361   0.57     -8.6    316  29.2   24.8   489     0.0     321
+fuerte0                  92%/2046  100%/2041  100%/2049  0.19  0.23   9.32   65.7     258   0.56     -4.0    825  40.2   25.7   676     5.2     101
+fuerte                   24%/2041  100%/2036  100%/2039  0.20  0.21   9.06   61.7     230   0.56     -2.3    552  36.7   26.0   593    13.8      47
+fuerte_sin_srm           98%/2041  100%/2041   97%/2079  0.22  0.34   9.53   89.9     338   0.57    -14.0    713  37.9   23.8   290     0.5     261
+fuerte_sin_limites       24%/2041  100%/2036  100%/2039  0.20  0.21   9.06   61.7     230   0.56     -2.3    552  36.7   26.0   593    13.8      47
+(ghg<=0 solo cuenta si ocurre antes del cierre del ciclo)
+PC acumulado            temp  mood  ext   ghg  proj  req  honey
+idle                     -14    11  -24  -193     0    0     15
+solo_mix                 -26    26   73   -43     0    0     15
+decrecimiento            -14   334   10   216   156    9     15
+tecno_nuclear            -10   273  -23   289   131   14     15
+geoingenieria            -18   107  247    94   134    0     15
+geoingenieria_sin_veto    -7    44  193    28    73    0     15
+vegana                   -31    40  141  -353    97    0     15
+rewilding                -31    60  127    89   110    2     15
+verde_moderada             7   366  206   537   146   21     15
+fuerte0                    5   138  185   550   201   41     15
+fuerte                     5    99  158   532   184   26     15
+fuerte_sin_srm             6   288  250   660   189   36     15
+fuerte_sin_limites         5    99  158   532   184   26     15
+solo_mix: Environmentalist 1.00, Utopian 1.00
+decrecimiento: Animal Liberationist 1.00, Ecofeminist 1.00, Environmentalist 1.00, Fanonist 1.00, Utopian 1.00
+tecno_nuclear: Accelerationist 1.00, Environmentalist 1.00
+geoingenieria: Accelerationist 1.00, Animal Liberationist 1.00, Consumerist 0.56, Ecofeminist 1.00, Environmentalist 0.84, Fanonist 1.00, Utopian 0.14
+geoingenieria_sin_veto: Accelerationist 1.00, Consumerist 1.00
+vegana: Animal Liberationist 1.00, Ecofeminist 1.00, Environmentalist 1.00, Utopian 1.00
+rewilding: Animal Liberationist 1.00, Ecofeminist 0.32, Environmentalist 1.00, Fanonist 1.00, Utopian 1.00
+verde_moderada: Animal Liberationist 1.00, Ecofeminist 1.00, Environmentalist 1.00, Fanonist 1.00, Utopian 1.00
+fuerte0: Animal Liberationist 1.00, Ecofeminist 1.00, Environmentalist 1.00, Fanonist 1.00, Utopian 1.00
+fuerte: Animal Liberationist 1.00, Ecofeminist 1.00, Environmentalist 1.00, Fanonist 1.00, Utopian 1.00
+fuerte_sin_srm: Animal Liberationist 1.00, Ecofeminist 1.00, Environmentalist 1.00, Fanonist 1.00, Utopian 1.00
+fuerte_sin_limites: Animal Liberationist 1.00, Ecofeminist 1.00, Environmentalist 1.00, Fanonist 1.00, Utopian 1.00
+
+====================================================================================================
+SERIES (promedio de partidas vivas)
+====================================================================================================
+idle
+year    n  temp  tgav   ghg    ext  outlook     pc   pop   lic  land  protected   fuel  elec  shortage   hab   slr  temp_outlook  coalition  water
+2022  100  1.10  1.10  51.6   90.2     30.0  100.0  7.95  41.5  0.49       0.10   88.5  26.0       0.0  10.0  0.09           0.0      -0.00   0.47
+2025  100  1.43  1.43  54.3   94.3     25.1   89.0  8.25  45.0  0.51       0.10   93.3  27.4       0.0  10.0  0.11          -3.7      -0.00   0.49
+2030  100  1.55  1.57  62.7  116.1      8.4   -6.9  8.70  50.7  0.56       0.10  105.3  31.0       0.0   8.4  0.13          -5.6      -0.00   0.54
+2035   99  1.70  1.71  70.5  132.7      0.8  -45.1  9.09  56.5  0.61       0.10  117.9  34.7       0.0   8.3  0.15          -8.0      -0.00   0.59
+2040    8  1.62  1.87  77.6  142.1      0.9  -46.5  9.47  62.5  0.65       0.10  130.1  38.3       0.0   8.4  0.17          -9.3      -0.00   0.63
+verde_moderada
+year    n  temp  tgav   ghg   ext  outlook      pc    pop    lic  land  protected   fuel   elec  shortage   hab   slr  temp_outlook  coalition  water
+2022  100  1.10  1.10  51.6  90.2     30.0   100.0   7.95   41.5  0.49       0.10   88.5   26.0       0.0  10.0  0.09           0.0      -0.00   0.47
+2025  100  1.43  1.43  41.5  89.0     28.2   168.0   8.25   45.0  0.47       0.10   93.2   27.0       0.0  11.3  0.11          -3.7       0.44   0.39
+2030  100  1.50  1.52  28.0  69.7     36.7   278.7   8.72   50.9  0.43       0.15   84.0   25.1       0.6  11.6  0.13          -4.9       0.56   0.44
+2035  100  1.53  1.57  15.1  31.9     28.2   503.2   9.13   56.8  0.26       0.20   87.8   55.9       1.4  11.3  0.15          -5.6       0.56   0.45
+2040  100  1.50  1.56   6.4  26.6     39.9   653.4   9.54   63.1  0.30       0.25   84.9   84.9       0.0  11.3  0.17          -5.4       0.56   0.49
+2045  100  1.41  1.52   1.2  32.9     42.1   743.7   9.89   69.0  0.31       0.30   91.9  122.9       0.0  11.3  0.20          -4.8       0.56   0.48
+2050  100  1.32  1.46  -4.5  30.0     44.0   839.0  10.15   75.2  0.34       0.35  100.4  168.7       0.0  11.3  0.22          -4.0       0.56   0.51
+2055  100  1.23  1.39  -4.0  34.1     50.4   875.9  10.31   81.5  0.35       0.35  107.9  182.1       0.0  12.1  0.24          -3.3       0.56   0.53
+2060  100  1.13  1.32  -3.4  35.3     51.1   910.6  10.40   86.3  0.36       0.35  115.3  194.8       0.0  12.2  0.25          -2.6       0.56   0.54
+2065  100  1.04  1.25  -3.1  35.8     52.1   944.1  10.42   89.6  0.37       0.35  119.9  202.7       0.0  12.2  0.27          -2.1       0.57   0.55
+2070  100  0.96  1.20  -2.8  36.1     52.6   977.3  10.38   92.8  0.37       0.35  124.1  209.9       0.0  12.2  0.28          -1.7       0.57   0.56
+2075  100  0.88  1.15  -2.6  36.4     52.7  1009.0  10.27   95.5  0.37       0.35  127.9  216.4       0.0  12.2  0.29          -1.4       0.57   0.56
+2080  100  0.79  1.11  -2.4  36.4     52.8  1045.7  10.15   98.0  0.37       0.35  131.3  222.2       0.0  12.2  0.30          -1.2       0.57   0.56
+2085  100  0.75  1.07  -2.2  36.5     53.0  1081.2  10.04  100.1  0.37       0.35  134.2  227.2       0.0  12.2  0.31          -1.0       0.57   0.56
+fuerte
+year    n  temp  tgav   ghg   ext  outlook     pc   pop   lic  land  protected   fuel   elec  shortage   hab   slr  temp_outlook  coalition  water
+2022  100  1.10  1.10  51.6  90.2     30.0  100.0  7.95  41.5  0.49       0.10   88.5   26.0       0.0  10.0  0.09           0.0      -0.00   0.47
+2025  100  1.43  1.43  42.6  87.5     26.1  145.0  8.22  44.8  0.46       0.10   95.3   28.0       0.0  12.2  0.11          -3.7       0.33   0.38
+2030  100  1.52  1.53  38.6  75.8     32.0  114.7  8.51  50.0  0.52       0.10  106.3   34.2       0.4  11.5  0.13          -5.0       0.56   0.43
+2035  100  1.33  1.60  24.7  24.8     42.8  384.3  8.77  55.2  0.22       0.14   93.0  124.3       0.0  11.3  0.15          -3.3       0.56   0.38
+2040  100  0.82  1.60  -1.0  19.2     55.0  548.4  9.01  60.5  0.20       0.20   17.7  206.3       0.0  11.2  0.16          -1.2       0.56   0.35
+2045   24  0.70  1.53  -3.8  15.1     52.4  618.2  9.23  65.7  0.21       0.25   18.6  234.3       0.3  10.8  0.17          -0.9       0.56   0.38
+fuerte_sin_srm
+year    n  temp  tgav    ghg   ext  outlook     pc   pop   lic  land  protected  fuel   elec  shortage   hab   slr  temp_outlook  coalition  water
+2022  100  1.10  1.10   51.6  90.2     30.0  100.0  7.95  41.5  0.49       0.10  88.5   26.0       0.0  10.0  0.09           0.0      -0.00   0.47
+2025  100  1.43  1.43   42.8  88.0     26.1  139.0  8.25  45.0  0.46       0.10  95.6   28.1       0.0  12.2  0.11          -3.7       0.22   0.38
+2030  100  1.52  1.53   35.9  77.7     24.2  148.3  8.69  50.8  0.52       0.10  87.6   28.6       0.6  11.4  0.13          -5.0       0.55   0.43
+2035  100  1.56  1.59   25.5  26.3     33.6  281.9  8.95  56.0  0.24       0.10  95.5  159.8       0.1  11.3  0.15          -5.8       0.56   0.38
+2040  100  1.53  1.58    0.6  21.4     42.3  410.0  9.13  60.9  0.22       0.20  19.5  222.7       0.0  11.3  0.18          -5.8       0.56   0.37
+2045   98  1.48  1.52   -4.1  16.7     47.2  492.4  9.36  66.3  0.21       0.25  18.1  232.8       0.0  11.3  0.20          -5.0       0.56   0.37
+2050   93  1.43  1.45   -7.1  15.5     48.1  559.3  9.48  71.4  0.20       0.30  19.2  262.7       0.0  11.3  0.22          -4.0       0.56   0.38
+2055   91  1.35  1.36   -8.8  14.1     59.5  609.0  9.58  77.0  0.20       0.35  20.8  291.4       0.0  12.2  0.24          -3.1       0.56   0.39
+2060   89  1.28  1.28  -10.6  12.6     65.2  670.5  9.65  81.4  0.21       0.35  22.1  280.5       0.1  12.2  0.26          -2.2       0.57   0.42
+2065   88  1.17  1.20  -11.8  14.7     75.5  722.6  9.68  84.6  0.22       0.35  22.9  291.3       0.0  12.2  0.28          -1.5       0.57   0.43
+2070   85  1.07  1.12  -13.9  15.3     79.6  781.9  9.65  87.6  0.22       0.35  23.7  302.9       0.0  12.2  0.30          -0.9       0.57   0.43
+2075   80  1.03  1.05  -15.0  15.5     81.3  830.4  9.62  90.7  0.22       0.35  24.5  314.3       0.0  12.2  0.31          -0.3       0.57   0.44
+2080   78  0.98  0.97  -16.2  15.4     81.7  878.5  9.55  93.5  0.22       0.35  25.2  324.9       0.0  12.2  0.32           0.1       0.57   0.44
+2085    3  1.10  0.90  -17.1  14.7     78.6  914.7  9.61  97.0  0.21       0.35  25.9  344.6       0.0  12.2  0.37          -1.0       0.57   0.43
+rewilding
+year    n  temp  tgav   ghg   ext  outlook     pc    pop    lic  land  protected   fuel  elec  shortage   hab   slr  temp_outlook  coalition  water
+2022  100  1.10  1.10  51.6  90.2     30.0  100.0   7.95   41.5  0.49       0.10   88.5  26.0       0.0  10.0  0.09           0.0      -0.00   0.47
+2025  100  1.43  1.43  41.2  90.8     25.2  174.0   8.25   45.0  0.50       0.12   95.7  28.2       0.0  12.2  0.11          -3.7       0.33   0.40
+2030  100  1.51  1.53  39.2  84.1     22.3  163.3   8.72   50.8  0.56       0.17  108.3  31.9       0.0  10.6  0.13          -5.0       0.33   0.46
+2035  100  1.55  1.60  37.9  81.2     16.9  208.2   9.16   57.0  0.57       0.20  121.2  35.7       0.1  10.4  0.15          -6.0       0.44   0.50
+2040  100  1.61  1.67  40.7  83.3     18.7  164.1   9.58   63.4  0.61       0.25  134.7  39.6       0.0  10.4  0.18          -7.0       0.44   0.52
+2045  100  1.67  1.74  43.6  89.1     22.6  123.8   9.92   69.3  0.66       0.30  147.3  43.3       0.0  10.4  0.20          -8.2       0.44   0.55
+2050  100  1.74  1.81  41.6  86.3     22.8  154.9  10.19   75.7  0.70       0.30  161.1  47.7       9.4  10.5  0.23          -9.5       0.44   0.59
+2055   94  1.81  1.89  41.5  59.5     -2.6  219.4  10.37   82.0  0.74       0.30  176.2  53.1      29.7  11.9  0.28         -11.1       0.44   0.62
+2060   35  1.92  1.97  40.9  80.3      1.6  182.9  10.51   87.2  0.77       0.30  186.6  56.6      27.7  14.4  0.30         -13.0       0.54   0.64
+2065   22  2.24  2.07  57.3  24.7     -6.1  124.3  10.58   91.2  0.79       0.30  194.6  59.0      29.5  16.6  0.75         -23.8       0.55   0.65
+2070    2  1.13  2.13   0.4  53.1      7.2  639.0  10.55   94.5  0.80       0.30  201.8  61.2      41.3  20.6  0.30          -8.0       0.55   0.66
+2075    2  1.08  2.08  -5.3   1.4      7.4  813.0  10.48   97.6  0.81       0.30  208.6  63.3      44.6  23.2  0.32          -7.5       0.55   0.67
+2080    2  0.97  1.97  -7.0   1.3      7.1  852.5  10.39  100.5  0.82       0.30  214.8  65.2      45.0  25.6  0.33          -6.9       0.55   0.67
+
+====================================================================================================
+SANDBOX hasta 2085 (sin derrota ni victoria)
+====================================================================================================
+plan                     n   win  winYr   endYr     T  Traw     Gt    ext    mood    PC  short  peak  score  wShort  wVolc  srm           outcomes
+idle                    50    0%      -  2085.0  3.19  3.14   78.0   61.1  -156.7   -61   39.4  3.26   -919       0      0    0         horizon:50
+solo_mix                50    0%      -  2085.0  2.23  2.27   19.1    6.8   -79.2   789   45.0  2.50   -323       0      0    0         horizon:50
+decrecimiento           50    0%      -  2085.0  1.70  1.92   29.7   77.3    51.3   446    1.8  1.89   -492       0      0    0         horizon:50
+tecno_nuclear           50    2%   2085  2085.0  1.52  1.88   22.9  121.2    46.5   662    7.2  1.80   -615       1      1    0   horizon:49 win:1
+geoingenieria           50    0%      -  2085.0  0.73  2.58   37.6   47.9    -9.2   841   37.8  1.94   -310       0      0   50         horizon:50
+geoingenieria_sin_veto  50    0%      -  2085.0  0.96  2.61   44.1   63.7   -46.9   795   38.9  2.06   -412       0      0   50         horizon:50
+vegana                  50    0%      -  2085.0  3.23  3.18   91.6   58.7   -95.9  -328    9.0  3.27   -967       0      0    0         horizon:50
+rewilding               50   12%   2085  2085.0  2.02  1.94   10.2    5.8   -19.7   797   45.0  2.35   -296       6      6    0   horizon:44 win:6
+verde_moderada          50    0%      -  2085.0  0.74  1.07   -2.2   36.3    51.9  1084    0.0  1.57    -76       0      0    0         horizon:50
+fuerte0                 50  100%   2085  2085.0  0.09  0.94  -19.2   12.5    89.6   807    0.0  1.61   1000       0     16   40             win:50
+fuerte                  50   74%   2085  2085.0  0.32  0.87  -18.5   17.0    76.2  1061    0.0  1.54    739       0      9   48  horizon:13 win:37
+fuerte_sin_srm          50   96%   2085  2085.0  0.68  0.90  -17.4   15.6    81.5   931    0.0  1.60    959       0     11    0   horizon:2 win:48
+fuerte_sin_limites      50   74%   2085  2085.0  0.32  0.87  -18.5   17.0    76.2  1061    0.0  1.54    739       0      9   48  horizon:13 win:37
+idle: cumple las 3 metas en algun informe 0/50; claimed 64.78 prot 0.1
+year     T  Traw    Gt    ext    mood    PC    pop   lic  land  energy  short   hab   slr  water
+2030  1.55  1.57  62.6  116.2     8.1    -6   8.69  50.6  0.55     136    0.0   8.4  0.13   0.54
+2040  1.82  1.87  78.2  146.8    -4.8  -129   9.49  62.7  0.66     169    0.0   8.2  0.18   0.64
+2050  2.38  2.24  88.9  170.7   -51.5  -276  10.09  74.8  0.75     202    9.5   7.1  0.75   0.73
+2060  2.71  2.57  70.1   57.3  -108.0   119  10.39  86.3  0.84     239   37.3   9.7  0.92   0.82
+2070  2.90  2.82  73.0   58.9  -129.3    81  10.39  93.0  0.88     259   39.0  13.9  1.06   0.87
+2085  3.19  3.14  78.0   61.1  -156.7   -61   9.96  99.4  0.91     278   39.4  20.2  1.28   0.90
+solo_mix: cumple las 3 metas en algun informe 0/50; claimed 37.22 prot 0.1
+year     T  Traw    Gt    ext   mood   PC    pop   lic  land  energy  short   hab   slr  water
+2030  1.45  1.53  43.3   89.1   12.2  204   8.68  50.6  0.57     140    0.0   8.4  0.13   0.47
+2040  1.58  1.70  50.3   92.1   12.8  128   9.49  62.7  0.67     173    0.0   8.2  0.18   0.54
+2050  1.76  1.90  60.0  105.6    7.3   17  10.11  75.0  0.77     207    0.1   8.1  0.23   0.61
+2060  2.15  2.14  56.2   42.7  -52.6  243  10.35  85.8  0.84     241   28.9   8.8  0.73   0.66
+2070  2.39  2.39  18.1   12.0  -82.3  720  10.34  92.5  0.88     259   44.3  12.7  0.92   0.68
+2085  2.23  2.27  19.1    6.8  -79.2  789   9.93  99.0  0.90     278   45.0  20.5  1.06   0.68
+decrecimiento: cumple las 3 metas en algun informe 0/50; claimed 16.7 prot 0.1
+year     T  Traw    Gt   ext  mood   PC    pop   lic  land  energy  short   hab   slr  water
+2030  1.50  1.52  31.7  69.0  30.8  203   8.69  50.6  0.45     107    0.6  11.5  0.13   0.44
+2040  1.56  1.60  27.3  60.2  31.4  231   9.50  60.8  0.53      99    0.0  11.3  0.18   0.53
+2050  1.56  1.63  26.8  63.2  43.7  300  10.08  67.9  0.57      96    0.0  11.3  0.22   0.56
+2060  1.60  1.69  27.7  75.5  45.4  345  10.36  75.0  0.61     108    0.0  11.2  0.27   0.59
+2070  1.66  1.77  29.0  78.2  55.7  381  10.34  77.4  0.62     112    0.0  10.9  0.34   0.60
+2085  1.70  1.92  29.7  77.3  51.3  446   9.90  76.9  0.61     111    1.8  10.7  0.45   0.58
+tecno_nuclear: cumple las 3 metas en algun informe 2/50, mediana 2082.5; claimed 26.06 prot 0.1
+year     T  Traw    Gt    ext  mood   PC    pop    lic  land  energy  short  hab   slr  water
+2030  1.52  1.56  42.9   95.5  24.5  227   8.69   50.8  0.57     208    0.4  8.5  0.13   0.47
+2040  1.54  1.68  15.3  105.6  22.7  516   9.52   65.3  0.54     271    5.2  8.2  0.18   0.42
+2050  1.44  1.64  28.4  121.7  34.3  430  10.03   80.3  0.63     343    0.0  8.2  0.22   0.47
+2060  1.40  1.68  30.3  137.1  39.0  436  10.17   90.2  0.68     388    0.0  8.2  0.27   0.51
+2070  1.49  1.77  26.9  125.5  45.3  535  10.08   98.1  0.71     422    6.1  8.2  0.31   0.52
+2085  1.52  1.88  22.9  121.2  46.5  662   9.66  104.5  0.72     452    7.2  9.1  0.38   0.53
+geoingenieria: cumple las 3 metas en algun informe 0/50; claimed 50.89 prot 0.15
+year     T  Traw    Gt    ext  mood   PC    pop   lic  land  energy  short   hab   slr  water
+2030  1.29  1.56  56.4  113.5  18.3   21   8.69  50.6  0.56     140    0.0  10.7  0.13   0.54
+2040  1.02  1.81  52.9  149.3  30.1  110   9.41  62.0  0.61     180    1.8  10.2  0.16   0.64
+2050  0.88  2.03  55.5  158.4  20.1  112   9.94  73.5  0.69     226    8.4  10.2  0.17   0.73
+2060  1.19  2.23  44.5   80.9   3.9  401  10.18  84.3  0.77     269   26.8  12.1  0.21   0.81
+2070  1.06  2.38  48.4   78.1   3.4  510  10.13  90.4  0.80     295   32.6  16.2  0.29   0.86
+2085  0.73  2.58  37.6   47.9  -9.2  841   9.84  98.0  0.83     330   37.8  22.5  0.35   0.89
+geoingenieria_sin_veto: cumple las 3 metas en algun informe 0/50; claimed 68.76 prot 0.1
+year     T  Traw    Gt    ext   mood   PC    pop   lic  land  energy  short   hab   slr  water
+2030  1.29  1.56  56.6  114.9   15.2   28   8.67  50.5  0.56     139    0.0   8.4  0.13   0.54
+2040  1.32  1.82  56.9  155.4   18.3   10   9.46  62.5  0.67     181    0.4   8.1  0.17   0.65
+2050  1.15  2.04  46.3  140.1   10.1  275  10.04  74.4  0.76     227   16.7   7.8  0.19   0.75
+2060  1.31  2.21  50.8   74.0  -16.4  469  10.32  85.5  0.85     278   28.7  10.7  0.20   0.85
+2070  1.27  2.39  51.3   74.5  -30.9  568  10.23  91.4  0.89     304   33.0  14.7  0.33   0.89
+2085  0.96  2.61  44.1   63.7  -46.9  795   9.98  99.5  0.92     341   38.9  21.1  0.42   0.93
+vegana: cumple las 3 metas en algun informe 0/50; claimed 47.66 prot 0.1
+year     T  Traw    Gt   ext   mood    PC    pop   lic  land  energy  short  hab   slr  water
+2030  1.54  1.56  55.6  60.4    9.9    79   8.67  50.5  0.37     137    0.6  8.6  0.13   0.54
+2040  1.73  1.81  65.5  31.5   17.8    25   9.51  62.8  0.29     170    0.6  8.4  0.18   0.65
+2050  2.15  2.08  85.5  43.7    6.1  -108  10.11  75.0  0.32     199    0.0  7.8  0.60   0.73
+2060  2.56  2.43  76.9  50.0  -37.1   -30  10.39  86.3  0.34     236    8.3  6.9  0.91   0.81
+2070  2.83  2.75  84.1  53.5  -57.9  -147  10.36  92.8  0.35     254    9.0  6.6  1.03   0.84
+2085  3.23  3.18  91.6  58.7  -95.9  -328   9.99  99.6  0.36     274    9.0  6.3  1.24   0.88
+rewilding: cumple las 3 metas en algun informe 6/50, mediana 2080.0; claimed 0.16 prot 0.3
+year     T  Traw    Gt   ext   mood   PC    pop    lic  land  energy  short   hab   slr  water
+2030  1.51  1.53  39.2  84.2   22.3  163   8.71   50.8  0.56     140    0.0  10.7  0.13   0.46
+2040  1.63  1.67  40.7  83.6   18.7  163   9.58   63.3  0.61     174    0.0  10.4  0.18   0.52
+2050  1.76  1.81  41.7  82.7   21.6  159  10.18   75.5  0.70     209   10.7  10.5  0.23   0.59
+2060  1.89  1.97  41.2  67.6   -2.8  228  10.46   86.8  0.76     242   28.3  14.5  0.33   0.63
+2070  2.23  2.12   9.0   6.3  -24.6  738  10.43   93.4  0.79     260   44.0  18.8  0.91   0.65
+2085  2.02  1.94  10.2   5.8  -19.7  797  10.12  101.0  0.82     282   45.0  26.5  1.07   0.66
+verde_moderada: cumple las 3 metas en algun informe 0/50; claimed -8.6 prot 0.35
+year     T  Traw    Gt   ext  mood    PC    pop    lic  land  energy  short   hab   slr  water
+2030  1.52  1.52  28.0  69.7  36.5   279   8.71   50.8  0.43     109    0.6  11.6  0.13   0.44
+2040  1.50  1.56   6.4  26.7  39.8   655   9.53   63.0  0.30     170    0.0  11.3  0.17   0.49
+2050  1.30  1.46  -4.5  30.0  43.7   840  10.14   75.2  0.34     269    0.0  11.3  0.22   0.51
+2060  1.10  1.32  -3.4  35.2  50.9   912  10.40   86.3  0.36     310    0.0  12.2  0.25   0.54
+2070  0.96  1.20  -2.8  36.0  51.7   978  10.37   92.8  0.37     334    0.0  12.2  0.28   0.56
+2085  0.74  1.07  -2.2  36.3  51.9  1084  10.04  100.1  0.37     361    0.0  12.2  0.31   0.56
+fuerte0: cumple las 3 metas en algun informe 50/50, mediana 2050.0; claimed -8.52 prot 0.35
+year     T  Traw     Gt   ext  mood   PC   pop   lic  land  energy  short   hab   slr  water
+2030  1.51  1.53   38.9  75.2  31.7  107  8.50  49.9  0.51     137    0.4  11.5  0.13   0.43
+2040  1.45  1.61   11.3  19.9  34.4  299  8.98  59.9  0.21     247    0.0  11.3  0.17   0.36
+2050  0.66  1.51   -3.6  13.8  60.3  416  9.31  65.6  0.19     257    0.0  11.2  0.20   0.36
+2060  0.54  1.35  -11.3  12.7  76.3  517  9.48  71.4  0.19     296    0.0  11.6  0.21   0.38
+2070  0.42  1.19  -14.1  13.0  89.5  624  9.48  73.8  0.19     312    0.0  11.5  0.22   0.38
+2085  0.09  0.94  -19.2  12.5  89.6  807  9.26  74.4  0.19     326    0.0  11.3  0.23   0.38
+fuerte: cumple las 3 metas en algun informe 50/50, mediana 2040.0; claimed -6.06 prot 0.35
+year     T  Traw     Gt   ext  mood    PC   pop   lic  land  energy  short   hab   slr  water
+2030  1.51  1.53   38.5  75.5  31.9   116  8.50  49.9  0.51     140    0.4  11.5  0.13   0.43
+2040  0.81  1.60   -1.0  19.2  55.0   549  8.98  60.2  0.20     224    0.0  11.2  0.16   0.35
+2050  0.72  1.45   -7.0  14.9  51.3   683  9.30  70.4  0.20     282    0.1  10.7  0.18   0.37
+2060  0.62  1.28  -10.8  13.7  63.5   793  9.47  80.2  0.20     337    0.0  11.3  0.19   0.40
+2070  0.36  1.11  -14.9  13.7  76.7   916  9.47  86.3  0.22     331    0.1  11.2  0.20   0.43
+2085  0.32  0.87  -18.5  17.0  76.2  1061  9.31  94.1  0.22     362    0.0  11.1  0.21   0.44
+fuerte_sin_srm: cumple las 3 metas en algun informe 48/50, mediana 2080.0; claimed -14.6 prot 0.35
+year     T  Traw     Gt   ext  mood   PC   pop   lic  land  energy  short   hab   slr  water
+2030  1.51  1.53   36.0  77.6  24.3  148  8.69  50.8  0.52     116    0.6  11.4  0.13   0.43
+2040  1.49  1.58    0.6  21.4  42.3  410  9.12  60.8  0.22     243    0.0  11.3  0.18   0.37
+2050  1.32  1.45   -7.0  15.3  48.1  562  9.48  71.4  0.20     283    0.0  11.3  0.22   0.38
+2060  1.13  1.28  -10.6  12.6  65.3  673  9.66  81.5  0.21     301    0.1  12.2  0.25   0.42
+2070  0.93  1.12  -13.8  15.4  79.6  784  9.66  87.7  0.22     325    0.0  12.2  0.28   0.44
+2085  0.68  0.90  -17.4  15.6  81.5  931  9.49  95.7  0.22     358    0.0  12.2  0.31   0.45
+fuerte_sin_limites: cumple las 3 metas en algun informe 50/50, mediana 2040.0; claimed -6.06 prot 0.35
+year     T  Traw     Gt   ext  mood    PC   pop   lic  land  energy  short   hab   slr  water
+2030  1.51  1.53   38.5  75.5  31.9   116  8.50  49.9  0.51     140    0.4  11.5  0.13   0.43
+2040  0.81  1.60   -1.0  19.2  55.0   549  8.98  60.2  0.20     224    0.0  11.2  0.16   0.35
+2050  0.72  1.45   -7.0  14.9  51.3   683  9.30  70.4  0.20     282    0.1  10.7  0.18   0.37
+2060  0.62  1.28  -10.8  13.7  63.5   793  9.47  80.2  0.20     337    0.0  11.3  0.19   0.40
+2070  0.36  1.11  -14.9  13.7  76.7   916  9.47  86.3  0.22     331    0.1  11.2  0.20   0.43
+2085  0.32  0.87  -18.5  17.0  76.2  1061  9.31  94.1  0.22     362    0.0  11.1  0.21   0.44
+fuerte
+year   n  temp  tgav    ghg   ext  outlook      pc   pop   lic  land  protected   fuel   elec  shortage   hab   slr  temp_outlook  coalition  water
+2022  50  1.10  1.10   51.6  90.2     30.0   100.0  7.95  41.5  0.49       0.10   88.5   26.0       0.0  10.0  0.09           0.0      -0.00   0.47
+2025  50  1.43  1.43   42.6  87.5     26.1   145.0  8.22  44.8  0.46       0.10   95.3   28.0       0.0  12.2  0.11          -3.7       0.33   0.38
+2030  50  1.51  1.53   38.5  75.5     31.9   116.0  8.50  49.9  0.51       0.10  106.1   34.1       0.4  11.5  0.13          -5.0       0.56   0.43
+2035  50  1.31  1.60   24.5  24.6     42.7   385.7  8.74  55.0  0.22       0.14   92.6  123.9       0.0  11.3  0.15          -3.3       0.56   0.37
+2040  50  0.81  1.60   -1.0  19.2     55.0   548.8  8.98  60.2  0.20       0.20   17.6  206.2       0.0  11.2  0.16          -1.2       0.56   0.35
+2045  50  0.74  1.53   -4.2  14.0     52.9   624.1  9.15  65.0  0.20       0.25   18.3  229.5       0.2  10.9  0.17          -1.0       0.56   0.36
+2050  50  0.72  1.45   -7.0  14.9     51.3   683.2  9.30  70.4  0.20       0.30   19.8  261.9       0.1  10.7  0.18          -1.3       0.56   0.37
+2055  50  0.73  1.37   -9.8  14.7     50.0   741.4  9.40  75.9  0.20       0.35   21.4  297.6       0.0  10.6  0.19          -1.9       0.56   0.39
+2060  50  0.62  1.28  -10.8  13.7     63.5   793.2  9.47  80.2  0.20       0.35   22.6  314.2       0.0  11.3  0.19          -1.9       0.56   0.40
+2065  50  0.46  1.20  -12.9  13.6     73.6   856.2  9.50  83.3  0.20       0.35   23.5  326.3       0.0  11.2  0.20          -1.8       0.57   0.40
+2070  50  0.36  1.11  -14.9  13.7     76.7   916.2  9.47  86.3  0.22       0.35   24.4  306.2       0.1  11.2  0.20          -1.8       0.57   0.43
+2075  50  0.25  1.03  -16.1  16.6     76.7   966.3  9.43  89.2  0.22       0.35   25.1  317.3       0.0  11.2  0.21          -1.8       0.57   0.43
+2080  50  0.17  0.95  -17.3  16.6     76.8  1016.5  9.37  91.9  0.22       0.35   25.9  325.9       0.0  11.2  0.21          -1.8       0.57   0.43
+2085  50  0.32  0.87  -18.5  17.0     76.2  1060.6  9.31  94.1  0.22       0.35   26.5  335.2       0.0  11.1  0.21          -2.1       0.57   0.44
+idle
+year   n  temp  tgav   ghg    ext  outlook      pc    pop   lic  land  protected   fuel  elec  shortage   hab   slr  temp_outlook  coalition  water
+2022  50  1.10  1.10  51.6   90.2     30.0   100.0   7.95  41.5  0.49       0.10   88.5  26.0       0.0  10.0  0.09           0.0      -0.00   0.47
+2025  50  1.43  1.43  54.3   94.3     25.1    89.0   8.25  45.0  0.51       0.10   93.3  27.4       0.0  10.0  0.11          -3.7      -0.00   0.49
+2030  50  1.55  1.57  62.6  116.2      8.1    -5.7   8.69  50.6  0.55       0.10  105.2  30.9       0.0   8.4  0.13          -5.6      -0.00   0.54
+2035  50  1.70  1.71  70.3  132.3      0.6   -43.7   9.07  56.4  0.60       0.10  117.5  34.6       0.0   8.3  0.15          -8.0      -0.00   0.59
+2040  50  1.82  1.87  78.2  146.8     -4.8  -128.7   9.49  62.7  0.66       0.10  130.6  38.4       0.0   8.2  0.18         -11.0      -0.00   0.64
+2045  50  2.07  2.05  90.2  159.2    -22.5  -261.0   9.84  68.7  0.70       0.10  143.4  42.2       0.8   7.6  0.39         -18.7      -0.00   0.68
+2050  50  2.38  2.24  88.9  170.7    -51.5  -276.5  10.09  74.8  0.75       0.10  156.2  45.9       9.5   7.1  0.75         -29.1      -0.00   0.73
+2055  50  2.55  2.41  88.7   79.5    -86.5  -102.9  10.26  81.2  0.80       0.10  171.7  51.7      26.7   7.7  0.87         -35.8      -0.00   0.78
+2060  50  2.71  2.57  70.1   57.3   -108.0   118.6  10.39  86.3  0.84       0.10  183.7  55.7      37.3   9.7  0.92         -42.6      -0.00   0.82
+2065  50  2.83  2.70  70.0   58.0   -118.7   112.3  10.43  89.8  0.86       0.10  191.8  58.2      38.4  11.8  0.98         -48.8      -0.00   0.84
+2070  50  2.90  2.82  73.0   58.9   -129.3    81.0  10.39  93.0  0.88       0.10  198.8  60.3      39.0  13.9  1.06         -54.0      -0.00   0.87
+2075  50  2.97  2.93  74.2   59.2   -137.9     0.8  10.21  95.0  0.89       0.10  203.5  61.7      39.3  16.1  1.12         -58.8      -0.00   0.88
+2080  50  3.08  3.03  76.2   60.0   -146.3   -38.2  10.10  97.6  0.90       0.10  208.7  63.3      39.4  18.2  1.19         -65.0      -0.00   0.89
+2085  50  3.19  3.14  78.0   61.1   -156.7   -60.9   9.96  99.4  0.91       0.10  213.2  64.7      39.4  20.2  1.28         -72.0      -0.00   0.90
+idle sin eventos
+year  n  temp  tgav   ghg    ext  outlook      pc    pop    lic  land  protected   fuel  elec  shortage   hab   slr  temp_outlook  coalition  water
+2022  1  1.10  1.10  51.6   90.2     30.0   100.0   7.95   41.5  0.49       0.10   88.5  26.0       0.0  10.0  0.09           0.0      -0.00   0.47
+2025  1  1.43  1.43  54.3   94.3     25.1    89.0   8.25   45.0  0.51       0.10   93.3  27.4       0.0  10.0  0.11          -3.7      -0.00   0.49
+2030  1  1.57  1.57  61.3  103.2     22.9    20.0   8.73   50.9  0.56       0.10  105.8  31.1       0.0  10.0  0.13          -5.6      -0.00   0.54
+2035  1  1.71  1.71  68.6  112.4     20.2   -54.0   9.18   57.1  0.61       0.10  118.9  35.0       0.0  10.0  0.16          -8.0      -0.00   0.59
+2040  1  1.87  1.87  76.1  121.6     16.4  -142.0   9.60   63.5  0.66       0.10  132.3  38.9       0.0   9.9  0.19         -11.0      -0.00   0.64
+2045  1  2.03  2.03  83.3  130.3     11.4  -225.0   9.96   69.6  0.71       0.10  145.3  42.7       0.0   9.8  0.22         -14.9      -0.00   0.69
+2050  1  2.22  2.22  90.6  138.6      4.9  -318.0  10.23   76.0  0.76       0.10  158.7  46.6       0.0   9.4  0.26         -20.0      -0.00   0.74
+2055  1  2.41  2.41  98.1  146.6     -3.5  -411.0  10.41   82.4  0.81       0.10  172.3  50.7       0.0   9.0  0.30         -26.3      -0.00   0.78
+2060  1  2.61  2.61  74.5  152.9    -22.6  -202.0  10.55   87.6  0.85       0.10  184.0  54.1       9.0   8.9  0.35         -33.9      -0.00   0.82
+2065  1  2.79  2.79  77.6  158.0    -33.1  -258.0  10.60   91.2  0.87       0.10  192.1  56.5       9.0   8.8  0.41         -41.7      -0.00   0.85
+2070  1  2.94  2.94  80.2  161.4    -43.0  -309.0  10.56   94.6  0.89       0.10  199.2  58.5       9.0   8.8  0.47         -49.1      -0.00   0.87
+2075  1  3.08  3.08  82.6  163.5    -54.0  -352.0  10.49   97.7  0.91       0.10  205.8  60.5       9.7   8.5  0.54         -56.9      -0.00   0.88
+2080  1  3.22  3.22  84.8  164.7    -66.5  -390.0  10.39  100.5  0.92       0.10  211.8  62.2      10.9   8.5  0.61         -65.3      -0.00   0.90
+2085  1  3.35  3.35  72.9   18.8   -106.5    24.0  10.29  102.7  0.93       0.10  216.7  63.7      39.0   8.5  0.68         -74.2      -0.00   0.91
+
+====================================================================================================
+EVENTOS
+====================================================================================================
+idle sandbox: Intro Cutscene 1.00@2022; Planning Intro 1.00@2022; Flooding - Intro 1.00@2023; Wildfires - Intro 1.00@2023; Eutrophication - A Global Problem 1.00@2026; Mountain Gorilla Declared Extinct 1.00@2026; New Mosquito-Borne Disease 1.00@2026; Acid Rain 1.00@2027; Vaquita Porpoise Declared Extinct 1.00@2027; A Global Dustbowl 1.00@2028; Earth Liberation Front - (Re)Formation 1.00@2028; Forest Infested 1.00@2028; Indigenous Nations Block Oil Infrastructure 1.00@2028; Locust Infestation 1.00@2028; Oil Pollution Causes High Infant Mortality 1.00@2028; Wheat Rust Destroys Harvest 1.00@2028; Ash Dieback 1.00@2029; Heatwaves - Intro 1.00@2029; Severe Hurricane - Intro 1.00@2029; Too Hot to Work 1.00@2029; Bail Out 1.00@2030; Great Barrier Reef Dead 1.00@2030; Massive Jellyfish Blooms 1.00@2030; The Ark Proposal 1.00@2030; Dancing Plague 1.00@2032; NIMBYs 1.00@2032; Sabotage 1.00@2033; New Cuisine 1.00@2038; Day Zero - Water Restrictions Needed Soon 1.00@2040; Oil Running Out 1.00@2040; Australian 'Dinosaur Trees' Destroyed in Wildfire 1.00@2041; Brownouts - Intro 1.00@2050; Production Shortage 1.00@2050; First 100m-Inhabitant City 1.00@2052; Last Antibiotic Stops Working 1.00@2052; Ocean Plastic Weighs More than World's Fish 1.00@2052; Famine - Intro 1.00@2054; More and More Mega-Dams 1.00@2057; Growing Old 1.00@2075; Growing Older 1.00@2080; Natural Gas is Running Out 1.00@2081; Severe Flooding - Intro 0.98@2036; Deadly Heat Dome 0.98@2042; Bird-Watching Craze 0.98@2058; Panama Disease Destroys Banana Harvest 0.96@2039; Wildfires - Smoke 0.96@2044; Pollinator - Decline 0.94@2036; Endangered Species Recover 0.94@2061; Silent Spring 0.92@2039; Blue Ocean Event 0.90@2044; Boreal Forest Shift 0.90@2045; Millions of Climate Refugees on the Move 0.90@2046; Night Life Adaptation 0.90@2046; Unrest - Protest 0.90@2046; Declining Agricultural Yields 0.90@2047; Hot Soil Emissions 0.90@2047; Thwaites Glacier Collapses 0.90@2047; Migrations - No Borders 0.90@2050; Severe Wildfires - Intro 0.90@2050; Large Derecho Storm - Intro 0.90@2051; Last Coral Reef Bleaches 0.88@2045; Coffee and Chocolate Shortage 0.88@2046; Deadly Heat Wave 0.88@2047; Unrest - Riots 0.88@2048; Methane 'Bomb' Released in Arctic 0.88@2050; Unrest - Revolts 0.88@2050; Polar Bear Declared Extinct 0.88@2053; Extreme Flooding - Intro 0.88@2065; Coal Running Out 0.88@2083; Crop Failures - Intro 0.86@2050; Severe Heatwaves - Intro 0.86@2061; Extreme Wildfires - Intro 0.86@2064; Ocean Acidification 0.86@2065; Wet-Bulb Event 0.86@2067; Permafrost Melting 0.82@2055; Tens of Millions of Climate Migrants on the Move 0.82@2067; Unrest - Secession 0.82@2070; Fish Populations Collapse 0.80@2070; Communist Cockaigne 0.76@2079; Amazon Becomes a Savannah 0.74@2056; Nemesis - The Environmentalist 0.52@2055; Ocean Microorganisms 0.46@2076; Nuclear Waste 0.32@2055; Potato Blight Destroys Harvest 0.28@2050; Epidemic Y: The Big One 0.28@2071; Uranium Running Out 0.28@2085; Desertification 0.26@2055; Volcanic Eruption 0.22@2042; Novel Disease 0.20@2049; Epidemic X 0.16@2064; Collapse of the Greenland Ice Sheet 0.14@2079; West Antarctic Collapse 0.12@2080; Nuclear Meltdown 0.06@2058; Pollinator - Collapse 0.02@2038; Eco-Anxiety 0.02@2043; Mega Dust Storms 0.02@2065; Permafrost Contagion 0.02@2070; P = NP 0.02@2071; Navier-Stokes Smoothness Proven 0.02@2077; Island Abandoned 0.02@2085
+idle: Intro Cutscene 1.00@2022; Planning Intro 1.00@2022; Flooding - Intro 1.00@2023; Wildfires - Intro 1.00@2023; Eutrophication - A Global Problem 1.00@2026; Mountain Gorilla Declared Extinct 1.00@2026; New Mosquito-Borne Disease 1.00@2026; Acid Rain 1.00@2027; Vaquita Porpoise Declared Extinct 0.98@2027; Indigenous Nations Block Oil Infrastructure 0.97@2027; Heatwaves - Intro 0.97@2028; Bail Out 0.97@2030; Forest Infested 0.96@2028; Locust Infestation 0.96@2028; A Global Dustbowl 0.95@2028; Ash Dieback 0.95@2028; Wheat Rust Destroys Harvest 0.95@2028; Earth Liberation Front - (Re)Formation 0.94@2028; Oil Pollution Causes High Infant Mortality 0.93@2028; Severe Hurricane - Intro 0.92@2029; Coup 0.92@2035; Massive Jellyfish Blooms 0.90@2030; Too Hot to Work 0.89@2029; Great Barrier Reef Dead 0.88@2030; Sabotage 0.85@2032; NIMBYs 0.79@2031; Dancing Plague 0.76@2032; The Ark Proposal 0.71@2030; Silent Spring 0.45@2029; Torches and Pitchforks Outside Your Window... 0.44@2035; Pollinator - Decline 0.43@2031; Severe Flooding - Intro 0.43@2031; Australian 'Dinosaur Trees' Destroyed in Wildfire 0.41@2032; Panama Disease Destroys Banana Harvest 0.34@2029; Wildfires - Smoke 0.33@2030; Deadly Heat Dome 0.32@2030; New Cuisine 0.22@2035; Epidemic Y: The Big One 0.08@2031; Potato Blight Destroys Harvest 0.08@2031; Oil Running Out 0.07@2040; Novel Disease 0.05@2027; Nuclear Waste 0.05@2028; Desertification 0.05@2030; Volcanic Eruption 0.02@2027; Large Derecho Storm - Intro 0.02@2033; Severe Wildfires - Intro 0.02@2035; Blue Ocean Event 0.01@2033
+fuerte: Intro Cutscene 1.00@2022; Parliament Intro 1.00@2022; Planning Intro 1.00@2022; Flooding - Intro 1.00@2023; Wildfires - Intro 1.00@2023; Ally - The Ecofeminist 1.00@2025; Ally - The Environmentalist 1.00@2025; Ally - The Utopian 1.00@2025; Book Extract - Havana 1.00@2025; Production Shortage 1.00@2025; Report Intro 1.00@2025; Eutrophication - A Global Problem 1.00@2026; Mountain Gorilla Declared Extinct 1.00@2027; Oil Pollution Causes High Infant Mortality 1.00@2028; Wheat Rust Destroys Harvest 1.00@2028; Ally - The Animal Liberationist 1.00@2030; Ally - The Fanonist 1.00@2030; Nemesis - The Consumerist 1.00@2030; World Intro 1.00@2030; Nemesis - The Accelerationist 1.00@2035; Uranium Running Out 1.00@2036; A Better World 1.00@2040; Mendel-Mania 0.99@2026; Ash Dieback 0.99@2028; Indigenous Nations Block Oil Infrastructure 0.99@2028; Back to the Land 0.98@2035; More and More Mega-Dams 0.97@2037; Earth Liberation Front - (Re)Formation 0.96@2028; Aurochs Return to the Eurasian Plains 0.95@2033; Vaquita Porpoise Declared Extinct 0.94@2028; Forest Infested 0.93@2028; Locust Infestation 0.93@2028; Wild Lawns 0.92@2035; Heatwaves - Intro 0.90@2029; Extra Animals 0.87@2035; Bird-Watching Craze 0.87@2036; Gaia Worship 0.86@2037; Endangered Species Recover 0.85@2036; Severe Hurricane - Intro 0.81@2029; River Restoration 0.77@2039; Massive Jellyfish Blooms 0.65@2030; Copper Shortage 0.65@2037; Too Hot to Work 0.64@2029; Great Barrier Reef Dead 0.64@2030; Feminist Citizen-Scientists 0.61@2032; Pollinator - Decline 0.58@2031; New Wines in Old Biomes 0.56@2040; A New Prometheus 0.55@2039; SRM - Crop Yields 0.53@2040; SRM - SAD 0.53@2040; SRM - Solar Impacts 0.51@2039; Acid Rain 0.49@2040; The Leather Underground - Formation 0.44@2038; Environmental Injustice - Copper 0.38@2041; Urban Gardening 0.30@2037; Blood-Red Sunsets 0.30@2040; Leather Underground - Attacks 0.28@2040; Urban Farming 0.27@2039; Silent Spring 0.24@2028; Deadly Heat Dome 0.23@2030; Algae Farmers 0.21@2040; Brownouts - Intro 0.20@2029; Wildfires - Smoke 0.20@2031; Australian 'Dinosaur Trees' Destroyed in Wildfire 0.18@2030; SRM - Respiratory Problems 0.18@2040; Ozone Depletion 0.16@2040; Severe Flooding - Intro 0.15@2030; SRM - Weakening Monsoon 0.10@2040; Novel Disease 0.08@2037; Desertification 0.07@2036; Nuclear Waste 0.06@2032; Epidemic Y: The Big One 0.05@2035; Volcanic Eruption 0.05@2039; Ozone Health 0.05@2042; New Cuisine 0.04@2035; Large Derecho Storm - Intro 0.03@2031; SRM - Fleet Shot Down 0.03@2045; Severe Wildfires - Intro 0.01@2030; Mega Dust Storms 0.01@2041; SRM - Assassination 0.01@2044
+fuerte_sin_srm: Intro Cutscene 1.00@2022; Parliament Intro 1.00@2022; Planning Intro 1.00@2022; Flooding - Intro 1.00@2023; Wildfires - Intro 1.00@2023; Ally - The Environmentalist 1.00@2025; Ally - The Utopian 1.00@2025; Book Extract - Havana 1.00@2025; Production Shortage 1.00@2025; Report Intro 1.00@2025; Eutrophication - A Global Problem 1.00@2026; Mountain Gorilla Declared Extinct 1.00@2027; Ash Dieback 1.00@2028; Wheat Rust Destroys Harvest 1.00@2028; Indigenous Nations Block Oil Infrastructure 1.00@2029; Ally - The Animal Liberationist 1.00@2030; Ally - The Ecofeminist 1.00@2030; Ally - The Fanonist 1.00@2030; Nemesis - The Consumerist 1.00@2030; Severe Hurricane - Intro 1.00@2030; World Intro 1.00@2030; Massive Jellyfish Blooms 1.00@2031; Nemesis - The Accelerationist 1.00@2035; Uranium Running Out 1.00@2036; Bird-Watching Craze 1.00@2037; Aurochs Return to the Eurasian Plains 1.00@2038; Gaia Worship 1.00@2038; River Restoration 1.00@2041; Mendel-Mania 0.99@2027; Oil Pollution Causes High Infant Mortality 0.99@2027; Extra Animals 0.99@2036; Wild Lawns 0.99@2036; Back to the Land 0.99@2037; Locust Infestation 0.98@2028; Heatwaves - Intro 0.98@2030; Too Hot to Work 0.98@2031; Environmental Injustice - Copper 0.98@2043; Great Barrier Reef Dead 0.97@2031; More and More Mega-Dams 0.97@2036; Endangered Species Recover 0.97@2038; A Better World 0.97@2080; New Wines in Old Biomes 0.96@2042; Earth Liberation Front - (Re)Formation 0.93@2028; Algae Farmers 0.93@2045; Forest Infested 0.92@2027; Vaquita Porpoise Declared Extinct 0.92@2028; Clean Air 0.91@2051; Last Fossil Fuel Burnt 0.91@2051; Recovery of the Niger Delta 0.91@2052; Novel Disease 0.90@2057; Eutrophication - A Problem Solved 0.89@2056; The Realm of Freedom 0.88@2062; First 100m-Inhabitant City 0.80@2053; Growing Old 0.78@2075; Copper Shortage 0.77@2037; Pollinator - Decline 0.72@2035; Wildfires - Smoke 0.70@2036; Deadly Heat Dome 0.67@2036; Australian 'Dinosaur Trees' Destroyed in Wildfire 0.65@2036; Brownouts - Intro 0.61@2031; Severe Flooding - Intro 0.61@2035; Feminist Citizen-Scientists 0.55@2034; New Cuisine 0.49@2038; The Leather Underground - Formation 0.41@2038; Leather Underground - Attacks 0.40@2043; Urban Gardening 0.32@2038; Urban Farming 0.30@2043; Silent Spring 0.24@2028; Desertification 0.23@2051; Volcanic Eruption 0.23@2059; Epidemic Y: The Big One 0.15@2038; Large Derecho Storm - Intro 0.10@2037; Epidemic X 0.09@2041; Severe Wildfires - Intro 0.07@2040; Nuclear Waste 0.06@2037; New Mosquito-Borne Disease 0.03@2033; Blue Ocean Event 0.03@2039; Growing Older 0.03@2080; Passed On 0.03@2085; Nemesis - The Authoritarian 0.01@2035; Unrest - Protest 0.01@2039; Rare Metals Shortage 0.01@2045; Mega Dust Storms 0.01@2049; A Global Dustbowl 0.01@2051
+geoingenieria_sin_veto: Intro Cutscene 1.00@2022; Parliament Intro 1.00@2022; Planning Intro 1.00@2022; Flooding - Intro 1.00@2023; Wildfires - Intro 1.00@2023; Ally - The Accelerationist 1.00@2025; Report Intro 1.00@2025; Eutrophication - A Global Problem 1.00@2026; Mountain Gorilla Declared Extinct 1.00@2026; New Mosquito-Borne Disease 1.00@2026; Acid Rain 1.00@2027; Indigenous Nations Block Oil Infrastructure 1.00@2027; Vaquita Porpoise Declared Extinct 1.00@2027; A Global Dustbowl 1.00@2028; Earth Liberation Front - (Re)Formation 1.00@2028; Forest Infested 1.00@2028; Locust Infestation 1.00@2028; Oil Pollution Causes High Infant Mortality 1.00@2028; Wheat Rust Destroys Harvest 1.00@2028; The Ark Proposal 1.00@2030; World Intro 1.00@2030; Day Zero - Water Restrictions Needed Soon 1.00@2040; Ash Dieback 0.99@2028; Earth Liberation Front - Attacks 0.99@2033; Toxic Airborne Event 0.95@2041; Ex-Urban Explosion 0.94@2040; Bail Out 0.93@2040; A New Prometheus 0.91@2043; More and More Mega-Dams 0.90@2045; Severe Hurricane - Intro 0.89@2030; NIMBYs 0.89@2036; Ally - The Consumerist 0.89@2040; Nemesis - The Utopian 0.89@2040; SRM - Crop Yields 0.89@2043; SRM - SAD 0.89@2043; SRM - Solar Impacts 0.87@2043; Silent Spring 0.86@2035; Torches and Pitchforks Outside Your Window... 0.84@2055; Brownouts - Intro 0.83@2047; Heatwaves - Intro 0.81@2028; Pollinator - Decline 0.79@2034; Panama Disease Destroys Banana Harvest 0.78@2033; Production Shortage 0.74@2045; Dancing Plague 0.71@2050; Famine - Intro 0.68@2050; Last Antibiotic Stops Working 0.67@2051; Oil Running Out 0.66@2051; Sabotage 0.65@2050; Massive Jellyfish Blooms 0.63@2038; Too Hot to Work 0.61@2038; Great Barrier Reef Dead 0.61@2039; First 100m-Inhabitant City 0.61@2052; Ocean Plastic Weighs More than World's Fish 0.61@2052; SRM - Weakening Monsoon 0.57@2046; SRM - Respiratory Problems 0.49@2047; Ozone Depletion 0.49@2048; New Cuisine 0.47@2044; Bird-Watching Craze 0.42@2054; Endangered Species Recover 0.37@2054; Ozone Health 0.36@2049; SRM - Fleet Shot Down 0.36@2050; Wildfires - Smoke 0.30@2039; Australian 'Dinosaur Trees' Destroyed in Wildfire 0.28@2040; Blood-Red Sunsets 0.27@2043; Unrest - Protest 0.25@2053; Severe Flooding - Intro 0.23@2039; Nuclear Waste 0.22@2041; Deadly Heat Dome 0.16@2036; Coup 0.16@2045; Epidemic Y: The Big One 0.15@2036; SRM - Assassination 0.14@2052; Novel Disease 0.12@2038; Desertification 0.12@2046; Potato Blight Destroys Harvest 0.11@2036; Uranium Running Out 0.11@2063; Volcanic Eruption 0.10@2032; Deadly Leak from CCS Storage Facility 0.08@2047; Epidemic X 0.07@2045; Unrest - Riots 0.04@2059; Severe Wildfires - Intro 0.03@2054; Nuclear Meltdown 0.02@2049; Growing Old 0.02@2075; Pollinator - Collapse 0.01@2033; Blue Ocean Event 0.01@2046; Navier-Stokes Smoothness Proven 0.01@2051; Cloud Brightening Reversed 0.01@2075; Communist Cockaigne 0.01@2077; Natural Gas is Running Out 0.01@2078; Growing Older 0.01@2080
+tecno_nuclear: Intro Cutscene 1.00@2022; Parliament Intro 1.00@2022; Planning Intro 1.00@2022; Flooding - Intro 1.00@2023; Wildfires - Intro 1.00@2023; Ally - The Accelerationist 1.00@2025; Bail Out 1.00@2025; Report Intro 1.00@2025; 4000th nuclear reactor built 1.00@2026; Eutrophication - A Global Problem 1.00@2026; New Mosquito-Borne Disease 1.00@2026; Uranium Running Out 1.00@2026; A New Prometheus 1.00@2027; Ash Dieback 1.00@2027; Forest Infested 1.00@2027; Indigenous Nations Block Oil Infrastructure 1.00@2027; More and More Mega-Dams 1.00@2027; Mountain Gorilla Declared Extinct 1.00@2027; Earth Liberation Front - (Re)Formation 1.00@2028; Locust Infestation 1.00@2028; Vaquita Porpoise Declared Extinct 1.00@2028; Wheat Rust Destroys Harvest 1.00@2028; Oil Pollution Causes High Infant Mortality 1.00@2029; Ally - The Environmentalist 1.00@2030; Nemesis - The Consumerist 1.00@2030; Production Shortage 1.00@2030; World Intro 1.00@2030; Earth Liberation Front - Attacks 1.00@2032; Brownouts - Intro 1.00@2033; Nuclear Waste 1.00@2034; Rare Metals Shortage 1.00@2039; Ally - The Utopian 1.00@2040; Book Extract - Havana 1.00@2040; Environmental Injustice - Copper 1.00@2042; The Ark Proposal 1.00@2045; Clean Air 1.00@2051; Last Antibiotic Stops Working 1.00@2051; Last Fossil Fuel Burnt 1.00@2051; First 100m-Inhabitant City 1.00@2052; Growing Old 0.99@2075; The Realm of Freedom 0.98@2062; Growing Older 0.98@2080; Heatwaves - Intro 0.97@2029; Severe Hurricane - Intro 0.97@2029; Pollinator - Decline 0.97@2039; Massive Jellyfish Blooms 0.96@2030; New Cuisine 0.96@2038; Passed On 0.96@2085; Too Hot to Work 0.95@2030; Panama Disease Destroys Banana Harvest 0.95@2037; Great Barrier Reef Dead 0.94@2030; Environmental Injustice - Rare Earth Metals 0.94@2045; Silent Spring 0.93@2038; Australian 'Dinosaur Trees' Destroyed in Wildfire 0.88@2036; Severe Flooding - Intro 0.86@2041; Deadly Heat Dome 0.85@2039; Wildfires - Smoke 0.77@2040; Communist Cockaigne 0.77@2070; Copper Shortage 0.71@2037; NIMBYs 0.45@2037; Epidemic Y: The Big One 0.34@2066; Volcanic Eruption 0.31@2048; Potato Blight Destroys Harvest 0.28@2063; Desertification 0.26@2052; Toxic Airborne Event 0.24@2076; Large Derecho Storm - Intro 0.20@2051; Severe Wildfires - Intro 0.20@2060; Deadly Leak from CCS Storage Facility 0.19@2059; Famine - Intro 0.19@2071; Novel Disease 0.18@2044; Endangered Species Recover 0.18@2075; Bird-Watching Craze 0.17@2074; Epidemic X 0.15@2060; Dancing Plague 0.11@2070; Nuclear Meltdown 0.06@2035; Sabotage 0.03@2076; A Better World 0.03@2085; Mega Dust Storms 0.02@2046; Methane 'Bomb' Released in Arctic 0.02@2074; Torches and Pitchforks Outside Your Window... 0.02@2085; P = NP 0.01@2061
+decrecimiento: Intro Cutscene 1.00@2022; Parliament Intro 1.00@2022; Planning Intro 1.00@2022; Flooding - Intro 1.00@2023; Wildfires - Intro 1.00@2023; Ally - The Ecofeminist 1.00@2025; Ally - The Environmentalist 1.00@2025; Ally - The Fanonist 1.00@2025; Ally - The Utopian 1.00@2025; Book Extract - Havana 1.00@2025; Report Intro 1.00@2025; Eutrophication - A Global Problem 1.00@2026; Mendel-Mania 1.00@2026; Mountain Gorilla Declared Extinct 1.00@2027; Ash Dieback 1.00@2028; Earth Liberation Front - (Re)Formation 1.00@2028; Forest Infested 1.00@2028; Indigenous Nations Block Oil Infrastructure 1.00@2028; Locust Infestation 1.00@2028; Oil Pollution Causes High Infant Mortality 1.00@2028; Vaquita Porpoise Declared Extinct 1.00@2028; Wheat Rust Destroys Harvest 1.00@2028; Unrest - Protest 1.00@2029; Ally - The Animal Liberationist 1.00@2030; Nemesis - The Accelerationist 1.00@2030; Nemesis - The Consumerist 1.00@2030; World Intro 1.00@2030; Brownouts - Intro 1.00@2031; Wild Lawns 1.00@2031; Back to the Land 1.00@2038; Global Equality 1.00@2043; Nemesis - The Malthusian 1.00@2045; First 100m-Inhabitant City 1.00@2052; Last Antibiotic Stops Working 1.00@2052; Ocean Plastic Weighs More than World's Fish 1.00@2052; Oil Running Out 1.00@2059; Nemesis - The Authoritarian 1.00@2060; The Realm of Freedom 1.00@2062; Growing Old 1.00@2075; Growing Older 1.00@2080; Passed On 1.00@2085; Heatwaves - Intro 0.99@2029; Great Barrier Reef Dead 0.99@2031; Massive Jellyfish Blooms 0.99@2031; Too Hot to Work 0.99@2031; New Cuisine 0.99@2039; Production Shortage 0.98@2030; Severe Hurricane - Intro 0.97@2030; Pollinator - Decline 0.97@2034; Feminist Citizen-Scientists 0.94@2038; Severe Flooding - Intro 0.93@2039; Australian 'Dinosaur Trees' Destroyed in Wildfire 0.92@2040; Wildfires - Smoke 0.87@2040; Day Zero - Water Restrictions Needed Soon 0.85@2060; Deadly Heat Dome 0.84@2039; Natural Gas is Running Out 0.80@2081; New Mosquito-Borne Disease 0.66@2066; Unrest - Riots 0.64@2030; Epidemic Y: The Big One 0.33@2062; Silent Spring 0.28@2028; Volcanic Eruption 0.27@2061; Large Derecho Storm - Intro 0.23@2056; Severe Wildfires - Intro 0.23@2060; Desertification 0.22@2073; Novel Disease 0.20@2050; Urban Gardening 0.16@2040; Epidemic X 0.14@2062; Unrest - Revolts 0.10@2032; Nuclear Waste 0.06@2033; Blue Ocean Event 0.05@2060; Last Coral Reef Bleaches 0.04@2079; Boreal Forest Shift 0.04@2080; Millions of Climate Refugees on the Move 0.04@2082; Coffee and Chocolate Shortage 0.04@2084; Thwaites Glacier Collapses 0.04@2084; Night Life Adaptation 0.04@2085; Declining Agricultural Yields 0.03@2073; Deadly Heat Wave 0.03@2076; Hot Soil Emissions 0.03@2076; Methane 'Bomb' Released in Arctic 0.02@2047; P = NP 0.02@2081; Navier-Stokes Smoothness Proven 0.02@2084; Nuclear Meltdown 0.01@2030; Crop Failures - Intro 0.01@2070; Permafrost Melting 0.01@2070; Amazon Becomes a Savannah 0.01@2071; Severe Heatwaves - Intro 0.01@2076
+rewilding: Intro Cutscene 1.00@2022; Planning Intro 1.00@2022; Flooding - Intro 1.00@2023; Wildfires - Intro 1.00@2023; Ally - The Environmentalist 1.00@2025; Ally - The Fanonist 1.00@2025; Ally - The Utopian 1.00@2025; Book Extract - Havana 1.00@2025; Eutrophication - A Global Problem 1.00@2026; Forest Infested 1.00@2027; Mountain Gorilla Declared Extinct 1.00@2027; New Mosquito-Borne Disease 1.00@2027; Wheat Rust Destroys Harvest 1.00@2027; Ash Dieback 1.00@2028; Earth Liberation Front - (Re)Formation 1.00@2028; Locust Infestation 1.00@2028; Oil Pollution Causes High Infant Mortality 1.00@2028; Wild Lawns 1.00@2028; Aurochs Return to the Eurasian Plains 1.00@2029; Indigenous Nations Block Oil Infrastructure 1.00@2029; Ally - The Animal Liberationist 1.00@2030; Nemesis - The Accelerationist 1.00@2030; Nemesis - The Consumerist 1.00@2030; Brownouts - Intro 1.00@2031; New Wines in Old Biomes 1.00@2035; River Restoration 1.00@2036; Oil Running Out 1.00@2039; Mendel-Mania 0.99@2026; Heatwaves - Intro 0.99@2030; Too Hot to Work 0.98@2030; Torches and Pitchforks Outside Your Window... 0.98@2055; Massive Jellyfish Blooms 0.97@2030; Severe Hurricane - Intro 0.97@2030; Great Barrier Reef Dead 0.96@2031; Famine - Intro 0.96@2052; Toxic Airborne Event 0.94@2045; Last Antibiotic Stops Working 0.94@2051; Production Shortage 0.93@2050; Ocean Plastic Weighs More than World's Fish 0.84@2052; Sabotage 0.84@2053; Vaquita Porpoise Declared Extinct 0.83@2028; Pollinator - Decline 0.81@2035; Deadly Heat Dome 0.81@2041; Australian 'Dinosaur Trees' Destroyed in Wildfire 0.80@2038; Wildfires - Smoke 0.80@2039; NIMBYs 0.80@2052; First 100m-Inhabitant City 0.79@2052; Severe Flooding - Intro 0.77@2038; Dancing Plague 0.76@2052; Natural Gas is Running Out 0.59@2054; Bird-Watching Craze 0.58@2052; Endangered Species Recover 0.57@2053; Day Zero - Water Restrictions Needed Soon 0.35@2055; Chthulucene 0.32@2057; Blue Ocean Event 0.24@2062; Boreal Forest Shift 0.24@2062; Ally - The Ecofeminist 0.22@2060; Last Coral Reef Bleaches 0.22@2063; Silent Spring 0.21@2028; Gaia Worship 0.18@2059; Severe Wildfires - Intro 0.17@2045; Thwaites Glacier Collapses 0.17@2062; Large Derecho Storm - Intro 0.16@2045; Coffee and Chocolate Shortage 0.16@2063; Millions of Climate Refugees on the Move 0.16@2063; Hot Soil Emissions 0.15@2062; Night Life Adaptation 0.15@2062; Novel Disease 0.14@2038; Declining Agricultural Yields 0.14@2063; Deadly Heat Wave 0.13@2062; Volcanic Eruption 0.11@2037; Desertification 0.11@2051; Nuclear Waste 0.10@2036; Methane 'Bomb' Released in Arctic 0.07@2063; Epidemic X 0.06@2051; Unrest - Protest 0.06@2065; Feminist Citizen-Scientists 0.05@2060; Permafrost Melting 0.05@2062; Epidemic Y: The Big One 0.04@2045; Crop Failures - Intro 0.03@2062; Amazon Becomes a Savannah 0.02@2063; Algae Farmers 0.02@2075; Growing Old 0.02@2075; A Better World 0.02@2080; Nuclear Meltdown 0.01@2031; Bail Out 0.01@2055; Eco-Anxiety 0.01@2060; Most of World Self-Sufficient in Plant Crops 0.01@2064; Severe Heatwaves - Intro 0.01@2064; Extreme Flooding - Intro 0.01@2065; Extreme Wildfires - Intro 0.01@2065
+
+====================================================================================================
+PROYECTOS COMPLETADOS (ano mediano, fraccion)
+====================================================================================================
+decrecimiento: Animal Liberationist Curriculum 2024 (1.0); Ecofeminist Curriculum 2024 (1.0); Fanonist Curriculum 2024 (1.0); Restrict Air Travel 2024 (1.0); Utopian Curriculum 2024 (1.0); Energy Conservation Campaign 2025 (1.0); Indigenous Sovereignty 2025 (1.0); Ecosocialist Video Game 2028 (1.0); Ban Outdoor Cats 2029 (1.0); Electric-Arc Furnaces 2029 (1.0); Energy Quotas 2029 (1.0); Environmentalist Curriculum 2029 (1.0); Expand Recycling 2029 (1.0); Feminist Science and Technology Studies 2029 (1.0); Masculinity De-Tox 2029 (1.0); Meatless Mondays 2029 (1.0); Cellular Meat 2031 (1.0); Compost 2031 (1.0); Sewage Treatment Plants 2032 (1.0); Wooden Skyscrapers 2032 (1.0); Biochar 2033 (1.0); Multistrata Agroforestry 2033 (1.0); Ban Cars 2034 (1.0); Degrowth in Developed Regions 2034 (1.0); Rien Faire Comme une Bête 2034 (1.0); 'Green' Container Ships 2035 (1.0); Reconcile Town and Country 2036 (1.0); Abolish Prisons 2039 (0.04); Accelerationist Curriculum 2039 (0.04); Champagne Socialism 2039 (0.04); Consumerist Curriculum 2039 (0.04); Search for Extraterrestrial Life 2040 (0.04); Esperanto 2041 (1.0); Expand Public Transit 2043 (1.0); Passive Building Mandate & Retrofit 2043 (1.0); Global Demilitarization 2060 (1.0)
+fuerte: Animal Liberationist Curriculum 2024 (1.0); Ecofeminist Curriculum 2024 (1.0); Fanonist Curriculum 2024 (1.0); Universal Family Planning 2024 (1.0); Utopian Curriculum 2024 (1.0); Cellular Meat 2027 (1.0); Compost 2027 (1.0); Feminist Science and Technology Studies 2029 (1.0); Indigenous Sovereignty 2029 (1.0); High-Density Batteries 2030 (1.0); Biochar 2031 (1.0); (Mostly) Full Automation 2032 (1.0); Cloud Brightening 2032 (1.0); Sewage Treatment Plants 2032 (1.0); Direct Air Capture 2033 (1.0); Food Waste Campaign 2033 (1.0); Pedestrian and Bike-Friendly Cities 2033 (1.0); Reconcile Town and Country 2033 (1.0); Ban High-Seas Fishing 2034 (1.0); Ecosocialist Video Game 2034 (1.0); Marine Protected Areas 2034 (1.0); Reintroduce Apex Predators 2034 (1.0); Vegan Mandate 2034 (1.0); Electric-Arc Furnaces 2035 (1.0); Expand Recycling 2035 (1.0); Green Hydrogen 2035 (1.0); Battery Storage Network 2037 (1.0); Expand Public Transit 2037 (1.0); Phase Out Commercial Fishing 2037 (1.0); 'Green' Container Ships 2038 (1.0); Biosphere 3 2039 (1.0); Remediate and Protect Ecosystems 2039 (1.0); Solar Radiation Management (SRM) 2039 (0.98); Wooden Skyscrapers 2039 (1.0); Agricultural Robotics 2040 (1.0); Mass Electrification 2040 (1.0); Continental Smart Grid 2043 (0.24); Soil Fertility AI 2044 (0.24); Passive Building Mandate & Retrofit 2045 (0.24)
+fuerte0: Animal Liberationist Curriculum 2024 (1.0); Ecofeminist Curriculum 2024 (1.0); Fanonist Curriculum 2024 (1.0); Universal Family Planning 2024 (1.0); Utopian Curriculum 2024 (1.0); Cellular Meat 2026 (1.0); Compost 2026 (1.0); Feminist Science and Technology Studies 2029 (1.0); High-Density Batteries 2029 (1.0); Expand Recycling 2031 (1.0); Food Waste Campaign 2031 (1.0); Green Hydrogen 2031 (1.0); Reconcile Town and Country 2031 (1.0); Sewage Treatment Plants 2031 (1.0); Biochar 2032 (1.0); Ecosocialist Video Game 2032 (1.0); Vegan Mandate 2034 (1.0); Vegetarian Mandate 2034 (1.0); Electric-Arc Furnaces 2035 (1.0); 'Green' Container Ships 2036 (1.0); Indigenous Sovereignty 2037 (1.0); Abolish Prisons 2039 (0.03); Accelerationist Curriculum 2039 (0.03); Ban High-Seas Fishing 2039 (1.0); Champagne Socialism 2039 (0.03); Consumerist Curriculum 2039 (0.03); Degrowth in Developed Regions 2039 (1.0); Marine Protected Areas 2039 (1.0); Masculinity De-Tox 2039 (1.0); Rien Faire Comme une Bête 2039 (0.03); Battery Storage Network 2040 (1.0); Cloud Brightening 2041 (1.0); Direct Air Capture 2041 (1.0); Pedestrian and Bike-Friendly Cities 2041 (1.0); Mass Electrification 2042 (1.0); Phase Out Commercial Fishing 2042 (1.0); Search for Extraterrestrial Life 2042 (0.03); Reintroduce Apex Predators 2043 (1.0); (Mostly) Full Automation 2044 (1.0); Remediate and Protect Ecosystems 2044 (1.0); Continental Smart Grid 2046 (0.97); Esperanto 2046 (0.99); Expand Public Transit 2046 (0.96); Wooden Skyscrapers 2046 (1.0); Passive Building Mandate & Retrofit 2049 (0.17); Soil Fertility AI 2049 (0.12); Solar Radiation Management (SRM) 2049 (0.86); Agricultural Robotics 2050 (0.93)
+fuerte_sin_limites: Animal Liberationist Curriculum 2024 (1.0); Ecofeminist Curriculum 2024 (1.0); Fanonist Curriculum 2024 (1.0); Universal Family Planning 2024 (1.0); Utopian Curriculum 2024 (1.0); Cellular Meat 2027 (1.0); Compost 2027 (1.0); Feminist Science and Technology Studies 2029 (1.0); Indigenous Sovereignty 2029 (1.0); High-Density Batteries 2030 (1.0); Biochar 2031 (1.0); (Mostly) Full Automation 2032 (1.0); Cloud Brightening 2032 (1.0); Sewage Treatment Plants 2032 (1.0); Direct Air Capture 2033 (1.0); Food Waste Campaign 2033 (1.0); Pedestrian and Bike-Friendly Cities 2033 (1.0); Reconcile Town and Country 2033 (1.0); Ban High-Seas Fishing 2034 (1.0); Ecosocialist Video Game 2034 (1.0); Marine Protected Areas 2034 (1.0); Reintroduce Apex Predators 2034 (1.0); Vegan Mandate 2034 (1.0); Electric-Arc Furnaces 2035 (1.0); Expand Recycling 2035 (1.0); Green Hydrogen 2035 (1.0); Battery Storage Network 2037 (1.0); Expand Public Transit 2037 (1.0); Phase Out Commercial Fishing 2037 (1.0); 'Green' Container Ships 2038 (1.0); Biosphere 3 2039 (1.0); Remediate and Protect Ecosystems 2039 (1.0); Solar Radiation Management (SRM) 2039 (0.98); Wooden Skyscrapers 2039 (1.0); Agricultural Robotics 2040 (1.0); Mass Electrification 2040 (1.0); Continental Smart Grid 2043 (0.24); Soil Fertility AI 2044 (0.24); Passive Building Mandate & Retrofit 2045 (0.24)
+fuerte_sin_srm: Animal Liberationist Curriculum 2024 (1.0); Ecofeminist Curriculum 2024 (1.0); Fanonist Curriculum 2024 (1.0); Utopian Curriculum 2024 (1.0); Expand Recycling 2027 (1.0); Sewage Treatment Plants 2027 (1.0); Cellular Meat 2028 (1.0); Feminist Science and Technology Studies 2029 (1.0); Universal Family Planning 2029 (1.0); Compost 2030 (1.0); Electric-Arc Furnaces 2030 (1.0); Green Hydrogen 2030 (1.0); High-Density Batteries 2030 (1.0); (Mostly) Full Automation 2032 (1.0); Indigenous Sovereignty 2032 (1.0); Biochar 2033 (1.0); Abolish Prisons 2034 (0.01); Champagne Socialism 2034 (0.01); Ecosocialist Video Game 2034 (1.0); Reconcile Town and Country 2034 (1.0); Rien Faire Comme une Bête 2034 (0.01); Vegan Mandate 2034 (1.0); Search for Extraterrestrial Life 2035 (0.01); Food Waste Campaign 2036 (1.0); 'Green' Container Ships 2038 (1.0); Battery Storage Network 2038 (1.0); Direct Air Capture 2038 (1.0); Long-Range Electric Aviation 2038 (1.0); Pedestrian and Bike-Friendly Cities 2038 (1.0); Reintroduce Apex Predators 2038 (1.0); Ban High-Seas Fishing 2039 (1.0); Biosphere 3 2039 (1.0); Marine Protected Areas 2039 (1.0); Agricultural Robotics 2040 (1.0); Mass Electrification 2040 (1.0); Remediate and Protect Ecosystems 2040 (1.0); Continental Smart Grid 2041 (0.98); Wooden Skyscrapers 2041 (0.98); Expand Public Transit 2042 (0.98); Phase Out Commercial Fishing 2042 (1.0); Soil Fertility AI 2044 (0.98); Passive Building Mandate & Retrofit 2046 (0.93)
+geoingenieria: Accelerationist Curriculum 2024 (1.0); Consumerist Curriculum 2024 (1.0); Ecofeminist Curriculum 2024 (1.0); Fanonist Curriculum 2024 (1.0); Utopian Curriculum 2024 (1.0); Indigenous Sovereignty 2028 (1.0); Cloud Brightening 2029 (1.0); Feminist Science and Technology Studies 2029 (1.0); Direct Air Capture 2032 (1.0); Sewage Treatment Plants 2032 (1.0); Multistrata Agroforestry 2034 (1.0); Co-Generation 2035 (1.0); Ecosocialist Video Game 2035 (1.0); Solar Radiation Management (SRM) 2037 (0.99); Bioenergy Carbon Capture and Sequestration (BECCS) 2038 (1.0); Low-Methane Cattle Fodder 2038 (0.4); Animal Liberationist Curriculum 2039 (1.0); Ban Outdoor Cats 2039 (0.64); Environmentalist Curriculum 2039 (0.93); Meatless Mondays 2039 (0.18); Carbon Capture and Sequestration 2040 (1.0); Cellular Meat 2040 (0.14); Reintroduce Apex Predators 2040 (0.79); 'Green' Container Ships 2042 (0.71); Expand Nature Preserves 2042 (0.14); Rotational Grazing 2042 (0.05); Coastal Wetland Protection and Restoration 2043 (0.09); Pedestrian and Bike-Friendly Cities 2045 (0.09); Hempcrete 2046 (0.04); Antarctic Pumping 2047 (0.88); Ocean Iron Fertilization 2047 (0.91); Compost 2048 (0.03); Abolish Prisons 2049 (0.69); Champagne Socialism 2049 (0.75); Gadgets, Fast Fashion, and Endless TV 2049 (0.74); Esperanto 2051 (0.02); Search for Extraterrestrial Life 2052 (0.59); Rien Faire Comme une Bête 2054 (0.59); Luxury for All 2059 (0.43)
+geoingenieria_sin_veto: Accelerationist Curriculum 2024 (1.0); Bioenergy Carbon Capture and Sequestration (BECCS) 2027 (1.0); Cloud Brightening 2029 (1.0); Ocean Iron Fertilization 2029 (1.0); Direct Air Capture 2032 (1.0); Champagne Socialism 2034 (1.0); Consumerist Curriculum 2034 (1.0); Co-Generation 2035 (1.0); Search for Extraterrestrial Life 2037 (1.0); Carbon Capture and Sequestration 2038 (1.0); Gadgets, Fast Fashion, and Endless TV 2039 (0.99); Rien Faire Comme une Bête 2039 (1.0); Solar Radiation Management (SRM) 2042 (0.96); Luxury for All 2044 (0.84); Antarctic Pumping 2052 (0.77)
+rewilding: Ban Outdoor Cats 2024 (1.0); Environmentalist Curriculum 2024 (1.0); Fanonist Curriculum 2024 (1.0); Marine Protected Areas 2024 (1.0); Indigenous Sovereignty 2025 (1.0); Ban Exotic Animal Trade 2029 (1.0); Ban High-Seas Fishing 2029 (1.0); Sewage Treatment Plants 2029 (1.0); Reintroduce Apex Predators 2031 (1.0); Biochar 2032 (1.0); Perennial Cereals 2032 (1.0); Advances in Ecosystem Modelling 2033 (1.0); Remediate and Protect Ecosystems 2033 (1.0); Phase Out Commercial Fishing 2034 (1.0); Multistrata Agroforestry 2035 (1.0); Regenerative Agriculture 2035 (1.0); Accelerationist Curriculum 2039 (0.99); Champagne Socialism 2039 (0.99); Consumerist Curriculum 2039 (0.99); Search for Extraterrestrial Life 2042 (0.98); Gadgets, Fast Fashion, and Endless TV 2044 (0.96); Luxury for All 2049 (0.89); Rien Faire Comme une Bête 2064 (0.22)
+tecno_nuclear: Accelerationist Curriculum 2024 (1.0); Cellular Meat 2029 (1.0); Electric-Arc Furnaces 2029 (1.0); Green Hydrogen 2029 (1.0); High-Density Batteries 2029 (1.0); Remove Fetters on the Forces of Production! 2029 (1.0); Search for Extraterrestrial Life 2029 (1.0); Battery Storage Network 2031 (1.0); Direct Air Capture 2032 (1.0); Hempcrete 2032 (1.0); (Mostly) Full Automation 2035 (1.0); Electrify Road Vehicles 2035 (1.0); Fast-Breeder Reactor 2035 (1.0); Long-Range Electric Aviation 2036 (1.0); Thorium Reactor 2037 (1.0); Champagne Socialism 2039 (0.92); Consumerist Curriculum 2039 (0.92); Rien Faire Comme une Bête 2039 (0.92); Carbon-Negative Concrete 2040 (1.0); Mass Electrification 2040 (1.0); Carbon Capture and Sequestration 2042 (1.0); Nuclear Fusion 2042 (1.0); Biosphere 3 2044 (1.0); Continental Smart Grid 2046 (1.0); Agricultural Robotics 2047 (1.0); Soil Fertility AI 2058 (1.0); Gadgets, Fast Fashion, and Endless TV 2074 (0.26); Luxury for All 2079 (0.2)
+vegana: Animal Liberationist Curriculum 2024 (1.0); Ecofeminist Curriculum 2024 (1.0); Environmentalist Curriculum 2024 (1.0); Marine Protected Areas 2024 (1.0); Cellular Meat 2027 (1.0); Compost 2027 (1.0); Ban High-Seas Fishing 2029 (1.0); Flexitarian 2029 (1.0); Masculinity De-Tox 2029 (1.0); Meatless Mondays 2029 (1.0); Food Waste Campaign 2033 (1.0); Phase Out Commercial Fishing 2034 (1.0); Vegan Mandate 2034 (1.0); Vegetarian Mandate 2034 (1.0); Accelerationist Curriculum 2039 (0.99); Champagne Socialism 2039 (0.99); Consumerist Curriculum 2039 (0.99); Search for Extraterrestrial Life 2042 (0.99); Gadgets, Fast Fashion, and Endless TV 2044 (0.93); Luxury for All 2049 (0.6)
+verde_moderada: Animal Liberationist Curriculum 2024 (1.0); Champagne Socialism 2024 (1.0); Ecofeminist Curriculum 2024 (1.0); Fanonist Curriculum 2024 (1.0); Utopian Curriculum 2024 (1.0); Indigenous Sovereignty 2025 (1.0); Electric-Arc Furnaces 2029 (1.0); Expand Recycling 2029 (1.0); Feminist Science and Technology Studies 2029 (1.0); Green Hydrogen 2029 (1.0); Marine Protected Areas 2029 (1.0); Masculinity De-Tox 2029 (1.0); Meatless Mondays 2029 (1.0); Reintroduce Apex Predators 2030 (1.0); Compost 2031 (1.0); Floating Wind Turbines 2032 (1.0); Sewage Treatment Plants 2032 (1.0); Wooden Skyscrapers 2032 (1.0); Biochar 2033 (1.0); Vegan Mandate 2034 (1.0); Vegetarian Mandate 2034 (1.0); 'Green' Container Ships 2035 (1.0); Battery Storage Network 2035 (1.0); Pedestrian and Bike-Friendly Cities 2035 (1.0); Remediate and Protect Ecosystems 2035 (1.0); Reconcile Town and Country 2036 (1.0); Ecosocialist Video Game 2037 (0.03); Food Waste Campaign 2037 (1.0); Abolish Prisons 2039 (0.03); Accelerationist Curriculum 2039 (0.03); Consumerist Curriculum 2039 (0.03); Expand Public Transit 2039 (1.0); Rien Faire Comme une Bête 2039 (0.03); Search for Extraterrestrial Life 2040 (0.03); Passive Building Mandate & Retrofit 2042 (1.0)
+
+====================================================================================================
+PARTIDAS DE EJEMPLO (mediana)
+====================================================================================================
+-- decrecimiento: old_age aliados ['Utopian', 'Fanonist', 'Ecofeminist', 'Environmentalist', 'Animal Liberationist']
+  mix Smallholder Farms 35, Terrestrial Wind Power 100, Industrial Livestock Ag 100, Natural Gas 100, Organic Crop Ag 65
+  ext Smallholder Farms -5.3, Terrestrial Wind Power 0.1, Industrial Livestock Ag 57.6, Natural Gas 0.0, Organic Crop Ag 22.6
+-- fuerte: win aliados ['Utopian', 'Fanonist', 'Ecofeminist', 'Environmentalist', 'Animal Liberationist']
+  mix Smallholder Farms 45, Cellular Meat 25, Terrestrial Wind Power 100, Industrial Livestock Ag 75, Green Hydrogen 25, Natural Gas 15, Petroleum 60, Organic Crop Ag 45, Vertical Farming 10
+  ext Smallholder Farms -5.3, Cellular Meat 0.0, Terrestrial Wind Power 0.4, Industrial Livestock Ag 3.7, Green Hydrogen 0.2, Natural Gas 0.0, Petroleum 0.1, Organic Crop Ag 12.2, Vertical Farming 0.0
+  2025 T 1.43/1.43 Gt 42.6 ext 87.5 o 26.1 pc 145 [-6, 10, 1, 90, 25, 0, 15] f 95 e 28 sh 0.0 land 0.46+0.10
+  2030 T 1.53/1.53 Gt 38.8 ext 75.1 o 32.5 pc 117 [-4, 20, 19, 40, 25, 5, 0] f 106 e 34 sh 0.4 land 0.52+0.10
+  2035 T 1.35/1.60 Gt 24.7 ext 24.6 o 48.4 pc 388 [4, 30, 112, 140, 80, 0, 0] f 93 e 125 sh 0.0 land 0.22+0.14
+  2040 T 0.85/1.60 Gt -1.8 ext 17.3 o 55.2 pc 588 [10, 30, 24, 265, 50, 45, 0] f 18 e 199 sh 0.0 land 0.18+0.20
+  2022: Utopian Curriculum; (Mostly) Full Automation x6; Fanonist Curriculum; Ecofeminist Curriculum; Sewage Treatment Plants x1; Animal Liberationist Curriculum; Cloud Brightening x1; Cellular Meat x6; Universal Family Planning; Compost x6;
+  2025: Feminist Science and Technology Studies; Reconcile Town and Country x5; Expand Recycling x1; High-Density Batteries x6; Biochar x5; Food Waste Campaign x5; Green Hydrogen x1; Electric-Arc Furnaces x1; Expand Public Transit x6; Pedestrian and Bike-Friendly Cities x5; Direct Air Capture x5; Indigenous Sovereignty x1;
+  2030: Vegan Mandate; Continental Smart Grid x1; Reintroduce Apex Predators x6; Ban High-Seas Fishing; Battery Storage Network x1; Marine Protected Areas; Remediate and Protect Ecosystems x1; Wooden Skyscrapers x1; Passive Building Mandate & Retrofit x1; 'Green' Container Ships x6; Biosphere 3 x6; Ecosocialist Video Game x2;
+  2035: Solar Radiation Management (SRM) x1; ^Direct Air Capture; Mass Electrification x1; Agricultural Robotics x5; Phase Out Commercial Fishing x4;
+-- fuerte0: win aliados ['Utopian', 'Fanonist', 'Ecofeminist', 'Environmentalist', 'Animal Liberationist']
+  mix Smallholder Farms 40, Cellular Meat 75, Terrestrial Wind Power 100, Industrial Livestock Ag 25, Green Hydrogen 75, Petroleum 25, Organic Crop Ag 50, Vertical Farming 10
+  ext Smallholder Farms -6.6, Cellular Meat 0.1, Terrestrial Wind Power 0.5, Industrial Livestock Ag 1.3, Green Hydrogen 0.7, Petroleum 0.0, Organic Crop Ag 19.0, Vertical Farming 0.1
+  2022: Utopian Curriculum; Ecofeminist Curriculum; Fanonist Curriculum; Animal Liberationist Curriculum; Cellular Meat x9; Universal Family Planning; Compost x9; Biochar x2;
+  2025: Feminist Science and Technology Studies; Reconcile Town and Country x10; Expand Recycling x4; High-Density Batteries x9; Food Waste Campaign x9; Sewage Treatment Plants x4; Green Hydrogen x4; Electric-Arc Furnaces x1;
+  2030: Vegetarian Mandate; Continental Smart Grid x4; (Mostly) Full Automation x8; Expand Public Transit x7; 'Green' Container Ships x10; Ecosocialist Video Game x10;
+  2035: Cloud Brightening x4; Vegan Mandate; Mass Electrification x4; Pedestrian and Bike-Friendly Cities x10; Masculinity De-Tox; Degrowth in Developed Regions; Direct Air Capture x10; Indigenous Sovereignty x4; Ban High-Seas Fishing; Battery Storage Network x3; Marine Protected Areas; Remediate and Protect Ecosystems x4; Wooden Skyscrapers x4; Passive Building Mandate & Retrofit x4;
+  2040: Agricultural Robotics x7; Reintroduce Apex Predators x4; Phase Out Commercial Fishing x4; Esperanto x4;
+  2045: Solar Radiation Management (SRM) x4; ^Direct Air Capture; ^Remediate and Protect Ecosystems; Soil Fertility AI x9;
+-- fuerte_sin_limites: win aliados ['Utopian', 'Fanonist', 'Ecofeminist', 'Environmentalist', 'Animal Liberationist']
+  mix Smallholder Farms 45, Cellular Meat 25, Terrestrial Wind Power 100, Industrial Livestock Ag 75, Green Hydrogen 25, Natural Gas 15, Petroleum 60, Organic Crop Ag 45, Vertical Farming 10
+  ext Smallholder Farms -5.3, Cellular Meat 0.0, Terrestrial Wind Power 0.4, Industrial Livestock Ag 3.7, Green Hydrogen 0.2, Natural Gas 0.0, Petroleum 0.1, Organic Crop Ag 12.2, Vertical Farming 0.0
+  2025 T 1.43/1.43 Gt 42.6 ext 87.5 o 26.1 pc 145 [-6, 10, 1, 90, 25, 0, 15] f 95 e 28 sh 0.0 land 0.46+0.10
+  2030 T 1.53/1.53 Gt 38.8 ext 75.1 o 32.5 pc 117 [-4, 20, 19, 40, 25, 5, 0] f 106 e 34 sh 0.4 land 0.52+0.10
+  2035 T 1.35/1.60 Gt 24.7 ext 24.6 o 48.4 pc 388 [4, 30, 112, 140, 80, 0, 0] f 93 e 125 sh 0.0 land 0.22+0.14
+  2040 T 0.85/1.60 Gt -1.8 ext 17.3 o 55.2 pc 588 [10, 30, 24, 265, 50, 45, 0] f 18 e 199 sh 0.0 land 0.18+0.20
+  2022: Utopian Curriculum; (Mostly) Full Automation x6; Fanonist Curriculum; Ecofeminist Curriculum; Sewage Treatment Plants x1; Animal Liberationist Curriculum; Cloud Brightening x1; Cellular Meat x6; Universal Family Planning; Compost x6;
+  2025: Feminist Science and Technology Studies; Reconcile Town and Country x5; Expand Recycling x1; High-Density Batteries x6; Biochar x5; Food Waste Campaign x5; Green Hydrogen x1; Electric-Arc Furnaces x1; Expand Public Transit x6; Pedestrian and Bike-Friendly Cities x5; Direct Air Capture x5; Indigenous Sovereignty x1;
+  2030: Vegan Mandate; Continental Smart Grid x1; Reintroduce Apex Predators x6; Ban High-Seas Fishing; Battery Storage Network x1; Marine Protected Areas; Remediate and Protect Ecosystems x1; Wooden Skyscrapers x1; Passive Building Mandate & Retrofit x1; 'Green' Container Ships x6; Biosphere 3 x6; Ecosocialist Video Game x2;
+  2035: Solar Radiation Management (SRM) x1; ^Direct Air Capture; Mass Electrification x1; Agricultural Robotics x5; Phase Out Commercial Fishing x4;
+-- fuerte_sin_srm: win aliados ['Utopian', 'Fanonist', 'Ecofeminist', 'Environmentalist', 'Animal Liberationist']
+  mix Smallholder Farms 35, Cellular Meat 100, Terrestrial Wind Power 100, Green Hydrogen 100, Organic Crop Ag 60, Vertical Farming 5
+  ext Smallholder Farms -4.9, Cellular Meat 0.1, Terrestrial Wind Power 0.6, Green Hydrogen 1.3, Organic Crop Ag 19.1, Vertical Farming 0.0
+  2025 T 1.43/1.43 Gt 42.8 ext 88.1 o 26.1 pc 139 [-6, 10, -1, 90, 20, 0, 15] f 96 e 28 sh 0.0 land 0.46+0.10
+  2030 T 1.53/1.53 Gt 36.1 ext 76.6 o 26.6 pc 154 [-4, 20, 17, 65, 45, 0, 0] f 88 e 29 sh 0.6 land 0.52+0.10
+  2035 T 1.59/1.59 Gt 25.7 ext 26.6 o 30.0 pc 278 [-4, 20, 110, 105, 30, 5, 0] f 96 e 160 sh 0.1 land 0.24+0.10
+  2040 T 1.58/1.58 Gt 1.3 ext 21.8 o 44.2 pc 418 [0, 30, 20, 245, 65, 25, 0] f 19 e 225 sh 0.0 land 0.22+0.20
+  2045 T 1.53/1.53 Gt -4.0 ext 17.2 o 46.9 pc 518 [4, 30, 20, 55, 25, 20, 0] f 18 e 236 sh 0.0 land 0.22+0.25
+  2050 T 1.45/1.45 Gt -7.0 ext 16.1 o 48.4 pc 582 [2, 30, 12, 30, 5, 0, 0] f 19 e 268 sh 0.0 land 0.21+0.30
+  2055 T 1.37/1.37 Gt -8.7 ext 15.1 o 59.9 pc 626 [2, 30, 12, 15, 0, 0, 0] f 20 e 295 sh 0.0 land 0.21+0.35
+  2060 T 1.28/1.28 Gt -11.0 ext 13.9 o 58.1 pc 690 [2, 30, 12, 25, 0, 0, 0] f 22 e 262 sh 0.1 land 0.23+0.35
+  2065 T 1.20/1.20 Gt -12.1 ext 17.5 o 79.4 pc 737 [2, 30, 10, 10, 0, 0, 0] f 23 e 274 sh 0.0 land 0.24+0.35
+  2070 T 1.13/1.13 Gt -14.3 ext 17.5 o 80.2 pc 794 [2, 30, 10, 20, 0, 0, 0] f 24 e 286 sh 0.0 land 0.24+0.35
+  2075 T 1.05/1.05 Gt -15.4 ext 17.4 o 80.7 pc 841 [2, 30, 10, 10, 0, 0, 0] f 24 e 297 sh 0.0 land 0.24+0.35
+  2080 T 0.97/0.97 Gt -16.6 ext 17.3 o 81.2 pc 888 [2, 30, 10, 10, 0, 0, 0] f 25 e 307 sh 0.0 land 0.24+0.35
+  2022: Expand Recycling x6; Utopian Curriculum; (Mostly) Full Automation x6; Fanonist Curriculum; Ecofeminist Curriculum; Sewage Treatment Plants x6; Animal Liberationist Curriculum; Cellular Meat x5;
+  2025: Universal Family Planning; Feminist Science and Technology Studies; Reconcile Town and Country x6; Compost x6; High-Density Batteries x6; Biochar x5; Electric-Arc Furnaces x6; Green Hydrogen x6; Expand Public Transit x1;
+  2030: Vegan Mandate; Continental Smart Grid x6; Food Waste Campaign x5; Pedestrian and Bike-Friendly Cities x5; Direct Air Capture x5; Indigenous Sovereignty x4; Battery Storage Network x2; 'Green' Container Ships x6; Long-Range Electric Aviation x6; Biosphere 3 x6; Ecosocialist Video Game x2;
+  2035: Mass Electrification x6; Agricultural Robotics x5; Reintroduce Apex Predators x4; Ban High-Seas Fishing; Marine Protected Areas; Remediate and Protect Ecosystems x5; Wooden Skyscrapers x6; Passive Building Mandate & Retrofit x6;
+  2040: ^Direct Air Capture; ^Remediate and Protect Ecosystems; Soil Fertility AI x6; Phase Out Commercial Fishing x4;
+  2045: ^Direct Air Capture; ^Remediate and Protect Ecosystems;
+  2050: ^Direct Air Capture; ^Remediate and Protect Ecosystems;
+  2055: ^Direct Air Capture;
+  2060: ^Direct Air Capture;
+  2065: ^Direct Air Capture;
+  2070: ^Direct Air Capture;
+  2075: ^Direct Air Capture;
+-- geoingenieria: overthrown aliados ['Consumerist', 'Fanonist', 'Ecofeminist', 'Accelerationist', 'Animal Liberationist']
+  mix Solar PV 5, Nuclear Power 10, Smallholder Farms 30, Hydropower 15, Industrial Crop Ag 70, Terrestrial Wind Power 5, Coal Power Generation 35, Coal 10, Natural Gas Power Gen 25, Industrial Livestock Ag 100, Petroleum Power Gen 5, Biofuels 15, Natural Gas 20, Petroleum 55
+  ext Solar PV 0.0, Nuclear Power 0.0, Smallholder Farms -9.0, Hydropower 0.0, Industrial Crop Ag 6.4, Terrestrial Wind Power 0.0, Coal Power Generation 0.0, Coal 0.1, Natural Gas Power Gen 0.0, Industrial Livestock Ag 111.1, Petroleum Power Gen 0.0, Biofuels 3.9, Natural Gas 0.0, Petroleum 0.0
+-- geoingenieria_sin_veto: overthrown aliados ['Consumerist', 'Accelerationist']
+  mix Solar PV 5, Nuclear Power 10, Smallholder Farms 30, Hydropower 15, Industrial Crop Ag 70, Terrestrial Wind Power 5, Coal Power Generation 35, Coal 10, Natural Gas Power Gen 25, Industrial Livestock Ag 100, Petroleum Power Gen 5, Biofuels 15, Natural Gas 20, Petroleum 55
+  ext Solar PV 0.0, Nuclear Power 0.0, Smallholder Farms -8.3, Hydropower 0.0, Industrial Crop Ag 0.0, Terrestrial Wind Power 0.0, Coal Power Generation 0.0, Coal 0.1, Natural Gas Power Gen 0.0, Industrial Livestock Ag 118.8, Petroleum Power Gen 0.0, Biofuels 0.0, Natural Gas 0.0, Petroleum 0.0
+-- idle: coup aliados []
+  mix Solar PV 5, Nuclear Power 10, Smallholder Farms 30, Hydropower 15, Industrial Crop Ag 70, Terrestrial Wind Power 5, Coal Power Generation 35, Coal 10, Natural Gas Power Gen 25, Industrial Livestock Ag 100, Petroleum Power Gen 5, Biofuels 15, Natural Gas 20, Petroleum 55
+  ext Solar PV 0.0, Nuclear Power 0.0, Smallholder Farms -5.0, Hydropower 1.5, Industrial Crop Ag 60.3, Terrestrial Wind Power 0.0, Coal Power Generation 0.0, Coal 0.0, Natural Gas Power Gen 0.0, Industrial Livestock Ag 71.6, Petroleum Power Gen 0.0, Biofuels 2.4, Natural Gas 0.0, Petroleum 0.5
+  2025 T 1.43/1.43 Gt 54.3 ext 94.3 o 25.1 pc 89 [-6, 10, -5, -25, 0, 0, 15] f 93 e 27 sh 0.0 land 0.51+0.10
+  2030 T 1.57/1.57 Gt 62.7 ext 119.8 o 8.9 pc -10 [-4, 0, -10, -85, 0, 0, 0] f 106 e 31 sh 0.0 land 0.56+0.10
+  2035 T 1.72/1.72 Gt 71.3 ext 134.3 o 3.0 pc -49 [-4, 0, -10, -85, 0, 0, 0] f 119 e 35 sh 0.0 land 0.61+0.10
+-- rewilding: overthrown aliados ['Utopian', 'Fanonist', 'Ecofeminist', 'Environmentalist', 'Animal Liberationist']
+  mix Smallholder Farms 30, Terrestrial Wind Power 100, Industrial Livestock Ag 100, Natural Gas 75, Petroleum 25, Organic Crop Ag 70
+  ext Smallholder Farms -0.0, Terrestrial Wind Power 0.1, Industrial Livestock Ag 0.0, Natural Gas 0.0, Petroleum 0.4, Organic Crop Ag 0.0
+  2025 T 1.43/1.43 Gt 41.2 ext 90.8 o 25.2 pc 174 [-6, 10, -5, 105, 25, 0, 15] f 96 e 28 sh 0.0 land 0.50+0.12
+  2030 T 1.53/1.53 Gt 39.1 ext 82.9 o 23.2 pc 165 [-4, 10, 11, 20, 15, 0, 0] f 108 e 32 sh 0.0 land 0.56+0.17
+  2035 T 1.60/1.60 Gt 37.8 ext 80.7 o 17.1 pc 211 [-4, 5, -1, 15, 40, 0, 0] f 122 e 36 sh 0.1 land 0.58+0.20
+  2040 T 1.67/1.67 Gt 41.3 ext 83.4 o 20.2 pc 158 [-4, 10, -5, -35, 15, 0, 0] f 135 e 40 sh 0.0 land 0.62+0.25
+  2045 T 1.74/1.74 Gt 44.2 ext 89.0 o 21.0 pc 119 [-4, 10, -5, -30, 10, 0, 0] f 148 e 43 sh 0.0 land 0.66+0.30
+  2050 T 1.81/1.81 Gt 47.3 ext 96.6 o 20.6 pc 65 [-4, 10, -5, -30, 5, 0, 0] f 161 e 47 sh 15.9 land 0.70+0.30
+  2055 T 1.89/1.89 Gt 40.0 ext 106.4 o 2.0 pc 131 [-4, 0, -5, 75, 0, 0, 0] f 177 e 54 sh 28.9 land 0.74+0.30
+  2060 T 1.98/1.98 Gt 42.0 ext 106.8 o 4.7 pc 102 [-4, 0, -5, -20, 0, 0, 0] f 186 e 57 sh 25.9 land 0.77+0.30
+  2065 T 2.35/2.05 Gt 54.9 ext 5.7 o -5.8 pc 163 [-16, 0, 222, -130, 5, 0, 0] f 195 e 59 sh 30.0 land 0.79+0.30
+-- solo_mix: overthrown aliados ['Utopian', 'Environmentalist']
+  mix Smallholder Farms 35, Terrestrial Wind Power 100, Industrial Livestock Ag 100, Natural Gas 60, Petroleum 40, Organic Crop Ag 65
+  ext Smallholder Farms -5.4, Terrestrial Wind Power 0.1, Industrial Livestock Ag 84.7, Natural Gas 0.0, Petroleum 0.5, Organic Crop Ag 23.1
+-- tecno_nuclear: old_age aliados ['Accelerationist', 'Environmentalist']
+  mix Smallholder Farms 35, Cellular Meat 20, Industrial Crop Ag 60, Terrestrial Wind Power 50, Thorium Nuclear Power 50, Industrial Livestock Ag 80, Green Hydrogen 100, Vertical Farming 5
+  ext Smallholder Farms -6.0, Cellular Meat 0.4, Industrial Crop Ag 45.9, Terrestrial Wind Power 0.4, Thorium Nuclear Power 0.7, Industrial Livestock Ag 83.1, Green Hydrogen 1.3, Vertical Farming 0.0
+-- vegana: coup aliados ['Utopian', 'Ecofeminist', 'Environmentalist', 'Animal Liberationist']
+  mix Solar PV 5, Nuclear Power 10, Smallholder Farms 25, Hydropower 15, Terrestrial Wind Power 5, Coal Power Generation 35, Coal 10, Natural Gas Power Gen 25, Industrial Livestock Ag 100, Petroleum Power Gen 5, Biofuels 15, Natural Gas 20, Petroleum 55, Organic Crop Ag 75
+  ext Solar PV 0.0, Nuclear Power 0.0, Smallholder Farms -4.9, Hydropower 2.0, Terrestrial Wind Power 0.0, Coal Power Generation 0.1, Coal 0.1, Natural Gas Power Gen 0.0, Industrial Livestock Ag 2.6, Petroleum Power Gen 0.0, Biofuels 3.1, Natural Gas 0.0, Petroleum 0.7, Organic Crop Ag 33.9
+-- verde_moderada: old_age aliados ['Utopian', 'Fanonist', 'Ecofeminist', 'Environmentalist', 'Animal Liberationist']
+  mix Solar PV 30, Smallholder Farms 35, Terrestrial Wind Power 20, Industrial Livestock Ag 100, Floating Wind Turbines 50, Green Hydrogen 100, Organic Crop Ag 65
+  ext Solar PV 1.0, Smallholder Farms -5.7, Terrestrial Wind Power 0.1, Industrial Livestock Ag 7.4, Floating Wind Turbines 0.0, Green Hydrogen 6.9, Organic Crop Ag 24.3
+  2025 T 1.43/1.43 Gt 41.5 ext 89.0 o 28.2 pc 168 [-6, 20, -3, 100, 30, 0, 15] f 93 e 27 sh 0.0 land 0.47+0.10
+  2030 T 1.52/1.52 Gt 27.3 ext 70.9 o 39.8 pc 280 [-4, 30, 31, 140, 40, 0, 0] f 84 e 25 sh 0.6 land 0.43+0.15
+  2035 T 1.57/1.57 Gt 15.1 ext 32.4 o 28.2 pc 514 [0, 20, 86, 120, 55, 25, 0] f 88 e 56 sh 1.4 land 0.26+0.20
+  2040 T 1.56/1.56 Gt 6.2 ext 26.8 o 33.6 pc 656 [0, 20, 22, 90, 15, 5, 0] f 85 e 85 sh 0.0 land 0.30+0.25
+  2045 T 1.52/1.52 Gt 0.9 ext 31.0 o 38.3 pc 746 [0, 30, 10, 55, 5, 0, 0] f 93 e 124 sh 0.0 land 0.29+0.30
+  2050 T 1.46/1.46 Gt -5.0 ext 28.3 o 37.9 pc 844 [2, 30, 16, 60, 0, 0, 0] f 101 e 171 sh 0.0 land 0.31+0.35
+  2055 T 1.38/1.38 Gt -4.5 ext 30.1 o 49.4 pc 881 [2, 30, 10, -5, 0, 0, 0] f 108 e 183 sh 0.0 land 0.32+0.35
+  2060 T 1.31/1.31 Gt -4.0 ext 31.6 o 45.7 pc 918 [2, 30, 10, -5, 0, 0, 0] f 115 e 195 sh 0.0 land 0.34+0.35
+  2065 T 1.24/1.24 Gt -3.6 ext 32.1 o 46.8 pc 955 [2, 30, 10, -5, 0, 0, 0] f 120 e 204 sh 0.0 land 0.34+0.35
+  2070 T 1.19/1.19 Gt -3.1 ext 34.6 o 47.7 pc 992 [2, 30, 10, -5, 0, 0, 0] f 125 e 211 sh 0.0 land 0.35+0.35
+  2075 T 1.14/1.14 Gt -2.8 ext 34.9 o 48.4 pc 1027 [0, 30, 10, -5, 0, 0, 0] f 129 e 219 sh 0.0 land 0.35+0.35
+  2080 T 1.10/1.10 Gt -2.5 ext 35.1 o 49.1 pc 1067 [0, 30, 10, 0, 0, 0, 0] f 133 e 225 sh 0.0 land 0.35+0.35
+  2085 T 1.06/1.06 Gt -2.3 ext 35.3 o 49.6 pc 1107 [0, 30, 10, 0, 0, 0, 0] f 136 e 231 sh 0.0 land 0.35+0.35
+
+====================================================================================================
+PALANCAS AISLADAS en 2022 (diferencia contra nada)
+====================================================================================================
+[det] 2050 base: temp=2.22 ghg=90.63 ext=138.63 outlook=4.86 pc=-318.0 pop=10.23 energy=205.3 land=0.76 shortage=0.0
+palanca                     dT    dGt    dExt  dMood   dPC   dPop  dEnergy  dLand  dShort   dCum
+decrecimiento            -0.07  -11.3    -7.1    2.6   119   0.05    -27.6  -0.05     0.0   -505
+congelar_desarrollo      -0.18  -29.2   -23.7    7.0   317   0.18    -69.7  -0.16     0.0  -1318
+desarrollo_rapido         0.04    7.6     5.3   -1.8   -80  -0.12     18.2   0.04     0.0    -38
+vegano                   -0.12   -8.2   -60.9    4.3   133   0.00     -2.1  -0.48     0.3   -435
+vegetariano              -0.10   -6.8   -50.9    3.7   105   0.00     -1.8  -0.39     0.2   -350
+electrificar              0.19   28.0     0.7  -11.2  -138   0.00      0.0   0.00     2.4   1201
+temp_-0.5                -0.50    0.0    -2.0   15.9    78   0.00      0.0   0.00     0.0      0
+temp_+0.5                 0.50    0.0     2.5  -32.9   -87   0.00      0.0   0.00     0.0      0
+emisiones_-10            -0.12  -10.0    -0.5    4.8     8   0.00      0.0   0.00     0.0   -630
+emisiones_+10             0.11   10.0     0.5   -5.1   -18   0.00      0.0   0.00     0.0    630
+animo_+10                 0.00    0.0     0.0   10.0    65   0.00      0.0   0.00     0.0      0
+animo_-10                 0.00    0.0     0.0  -10.0   -30   0.00      0.0   0.00     0.0      0
+crec_pob_-35%            -0.04   -5.9   -10.2    1.5    64  -0.89    -13.2  -0.05     0.0   -224
+proteger_30%             -0.25  -11.4  -128.7  -20.8   366   0.00      0.0   0.00    30.0  -1802
+extincion_declarada_-20   0.00    0.0     0.0    0.0     0   0.00      0.0   0.00     0.0      0
+demanda_energia_-20%      0.00    0.0     0.0    0.0     0   0.00      0.0   0.00     0.0      0
+industria_-20%           -0.17  -15.6    -1.9    6.6    88   0.00    -40.3  -0.01     0.0   -628
+rinde_+20%               -0.01   -0.4    -8.0    0.2     4   0.00      0.0   0.00     0.0     41
+demanda_vegetal_-20%     -0.01   -0.6    -9.6    0.3     6   0.00     -0.2  -0.03     0.0     32
+demanda_animal_-20%      -0.03   -2.0   -16.2    1.1    27   0.00     -0.5  -0.11     0.0    -54
+aliado_fanonista          0.00    0.0     0.0    1.7     0   0.00      0.0   0.00     0.0      0
+aliado_consumista         0.00    0.0     0.0    2.9     0   0.00      0.0   0.00     0.0      0
+[det] 2085 base: temp=3.35 ghg=72.9 ext=18.83 outlook=-106.52 pc=24.0 pop=10.29 energy=280.44 land=0.93 shortage=39.0
+palanca                     dT    dGt   dExt  dMood   dPC   dPop  dEnergy  dLand  dShort   dCum
+decrecimiento            -0.24   -6.6  130.2   51.4  -232  -0.01    -71.2  -0.13   -30.0   -505
+congelar_desarrollo      -0.62  -26.5  109.8   79.3    11   1.55   -139.8  -0.28   -30.0  -1318
+desarrollo_rapido         0.00    3.8    0.5    0.1    -7  -0.41     14.8   0.01     0.0    -38
+vegano                   -0.25    3.7   72.8   51.7  -248   0.00     -2.7  -0.60   -29.4   -435
+vegetariano              -0.20    5.4   85.6   48.0  -281   0.00     -2.2  -0.50   -29.5   -350
+electrificar              0.37   -0.1  149.7  -10.3  -203   0.00      0.0  -0.01   -29.1   1201
+temp_-0.5                -0.50    0.0   -3.3   40.3   107   0.00      0.0   0.00     0.0      0
+temp_+0.5                 0.50    0.0    3.9  -62.0  -107   0.00      0.0   0.00     0.0      0
+emisiones_-10            -0.23  -10.0   -1.5   21.0    24   0.00      0.0   0.00     0.0   -630
+emisiones_+10             0.23   10.0    1.6  -23.1   -58   0.00      0.0   0.00     0.0    630
+animo_+10                 0.00    0.0    0.0   10.0    65   0.00      0.0   0.00     0.0      0
+animo_-10                 0.00    0.0    0.0  -10.0   -30   0.00      0.0   0.00     0.0      0
+crec_pob_-35%            -0.12    6.8  136.0   41.1  -370  -0.94    -22.0  -0.08   -30.0   -224
+proteger_30%             -0.85    0.0   -5.0   62.9   161   0.00      0.0   0.00     0.0  -1802
+extincion_declarada_-20   0.00    0.0    0.0    0.0     0   0.00      0.0   0.00     0.0      0
+demanda_energia_-20%      0.00    0.0    0.0    0.0     0   0.00      0.0   0.00     0.0      0
+industria_-20%           -0.27   -0.7  145.1   52.1  -371   0.00    -55.2  -0.01   -28.1   -628
+rinde_+20%                0.00   13.3  141.4   30.1  -440   0.00      0.0   0.00   -29.5     41
+demanda_vegetal_-20%     -0.01   13.1  140.2   31.0  -438   0.00     -0.2  -0.03   -30.0     32
+demanda_animal_-20%      -0.05   11.3  129.6   35.0  -412   0.00     -0.7  -0.14   -30.0    -54
+aliado_fanonista          0.00    0.0    0.0    2.7     0   0.00      0.0   0.00     0.0      0
+aliado_consumista         0.00    0.0    0.0    8.9     0   0.00      0.0   0.00     0.0      0
+[ev] 2050 base: temp=2.34 ghg=90.03 ext=173.4 outlook=-49.82 pc=-291.35 pop=10.05 energy=201.34 land=0.75 shortage=8.19
+palanca                     dT    dGt   dExt  dMood  dPC   dPop  dEnergy  dLand  dShort   dCum
+decrecimiento            -0.09    1.2   -5.2   14.7   40   0.11    -26.1  -0.05    -7.2   -505
+congelar_desarrollo      -0.25  -17.6  -25.7   25.6  191   0.24    -67.7  -0.16    -8.2  -1318
+desarrollo_rapido         0.04   -3.7  -37.3  -11.7  115  -0.06     19.4   0.04     9.0    -38
+vegano                   -0.20   -0.1  -63.3   23.6   89  -0.11     -4.7  -0.47    -7.9   -435
+vegetariano               0.02    5.0  -49.8   12.6   -9  -0.05     -3.0  -0.39    -8.0   -350
+electrificar              0.17    6.8   -6.4  -12.8  124  -0.15     -3.4  -0.01     0.8   1201
+temp_-0.5                -0.75    3.2   -7.5   48.8   83   0.08      1.5   0.00    -8.1      0
+temp_+0.5                 0.52   -6.7  -11.4  -58.2  176   0.17      4.1   0.01     9.7      0
+emisiones_-10            -0.09  -11.7   -3.7    8.3   45   0.01     -0.0   0.00     0.2   -630
+emisiones_+10             0.01   10.2   -1.7   -7.5    1   0.00      0.1   0.00     1.8    630
+animo_+10                -0.04   -0.4   -2.6   10.9   95  -0.01     -0.3   0.00    -0.4      0
+animo_-10                 0.13   -2.6   -2.3  -14.3   15   0.12      2.7   0.01     3.1      0
+crec_pob_-35%            -0.15    8.3   -9.8   15.2  -59  -0.81    -11.8  -0.05    -8.2   -224
+proteger_30%             -0.51  -60.9  -97.3    4.8  683  -0.05     -1.2  -0.01    27.3  -1802
+extincion_declarada_-20   0.00    0.0    0.0    0.0    0   0.00      0.0   0.00     0.0      0
+demanda_energia_-20%      0.00    0.0    0.0    0.0    0   0.00      0.0   0.00     0.0      0
+industria_-20%           -0.19  -11.2   -8.9   17.7   86  -0.05    -40.5  -0.02    -3.0   -628
+rinde_+20%               -0.01   12.0  -11.2    9.3  -81   0.06      1.2   0.00    -7.0     41
+demanda_vegetal_-20%     -0.02   11.7   -8.3    9.0  -65   0.06      1.0  -0.03    -6.5     32
+demanda_animal_-20%      -0.05   12.1  -16.7   13.2  -57   0.01     -0.4  -0.11    -8.2    -54
+aliado_fanonista          0.13    2.2    0.2   -3.2  -30   0.00     -0.2   0.00     0.1      0
+aliado_consumista        -0.01   -0.6   -3.7    4.6   91  -0.04     -1.1  -0.01    -0.8      0
+[ev] 2085 base: temp=3.2 ghg=80.89 ext=50.74 outlook=-155.85 pc=-52.7 pop=9.89 energy=276.73 land=0.91 shortage=39.18
+palanca                     dT    dGt   dExt  dMood   dPC   dPop  dEnergy  dLand  dShort   dCum
+decrecimiento            -0.18   -9.5  -21.1   16.3   211   0.10    -69.4  -0.13    -1.1   -505
+congelar_desarrollo      -0.19  -20.2  109.8   30.7   -62   1.41   -140.6  -0.29   -17.3  -1318
+desarrollo_rapido        -0.04    8.8   -9.7    0.9   -39  -0.19     19.4   0.02    -0.1    -38
+vegano                    0.27   17.8   99.5    2.3  -500  -0.01     -4.4  -0.59   -29.5   -435
+vegetariano               0.38   18.4   94.3  -17.6  -492   0.04     -2.5  -0.49   -22.1   -350
+electrificar              0.25   -8.1   17.5  -25.6   165   0.00     -1.6  -0.02    -3.5   1201
+temp_-0.5                -0.75    7.5  -25.1   59.0   227   0.12      3.5   0.00    -0.5      0
+temp_+0.5                 0.44   -7.0   40.1  -63.8    -9   0.32      9.3   0.03     0.5      0
+emisiones_-10            -0.32   -6.5   -7.6   25.6    28   0.19      4.1   0.01     0.3   -630
+emisiones_+10             0.19    4.5   27.6  -22.0   -39   0.09      1.2   0.00     0.1    630
+animo_+10                -0.19    1.0    4.1   17.8    96  -0.01     -1.9  -0.01    -0.1      0
+animo_-10                -0.05    6.9   -5.7   -8.4   -69   0.27      6.3   0.02     0.3      0
+crec_pob_-35%            -0.18  -11.2   21.9   13.7    63  -0.81    -21.2  -0.08    -1.3   -224
+proteger_30%             -0.40  -20.5   13.1   25.9   119   0.01     -1.5  -0.01     3.1  -1802
+extincion_declarada_-20   0.00    0.0    0.0    0.0     0   0.00      0.0   0.00     0.0      0
+demanda_energia_-20%      0.00    0.0    0.0    0.0     0   0.00      0.0   0.00     0.0      0
+industria_-20%           -0.20   -5.7  -18.0   18.8    53   0.00    -54.6  -0.02    -0.4   -628
+rinde_+20%               -0.09    0.6    0.6    4.6    11   0.05     -0.2  -0.01    -0.4     41
+demanda_vegetal_-20%     -0.13   -3.2   10.8    6.3    46   0.10      1.2  -0.03     0.2     32
+demanda_animal_-20%      -0.02    7.0   -3.8   -2.1    29   0.06     -0.6  -0.14    -1.3    -54
+aliado_fanonista          0.11    1.5    6.0   -5.7   -51   0.15      3.0   0.01    -0.1      0
+aliado_consumista        -0.06   -4.1   10.3   13.6    96   0.11      1.6   0.00    -0.1      0
+con reglas reales (30 semillas)
+plan                      n  win  winYr   endYr     T  Traw    Gt    ext   mood    PC  short  peak  score  wShort  wVolc  srm               outcomes
+nada                     30   0%      -  2035.2  1.73  1.72  70.8  133.1    0.0   -43    0.0  1.73  -1279       0      0    0   coup:28 overthrown:2
+decrecimiento            30   0%      -  2037.8  1.76  1.79  69.5  136.1   -2.6   -34    0.0  1.79  -1273       0      0    0  coup:17 overthrown:13
+congelar_desarrollo      30   0%      -  2038.7  1.75  1.78  60.0  127.5   -2.5     3    0.0  1.77  -1191       0      0    0   coup:2 overthrown:28
+desarrollo_rapido        30   0%      -  2035.0  1.73  1.72  73.6  135.5   -0.1   -60    0.0  1.73  -1302       0      0    0   coup:28 overthrown:2
+vegano                   30   0%      -  2040.7  1.76  1.82  71.0   90.3   -2.2   -26    0.0  1.80  -1073       0      0    0  coup:19 overthrown:11
+vegetariano              30   0%      -  2039.2  1.80  1.79  70.4   96.0   -3.0   -22    0.0  1.80  -1112       0      0    0   coup:24 overthrown:6
+electrificar             30   0%      -  2035.0  1.77  1.77  91.8  134.0   -3.9   -63    0.3  1.77  -1377       0      0    0   coup:27 overthrown:3
+temp_-0.5                30   0%      -  2040.3  1.26  1.89  79.2  144.8   13.9   -36    0.0  1.36  -1239       0      0    0                coup:30
+temp_+0.5                30   0%      -  2030.0  2.30  1.57  72.3  123.0  -32.5  -150    0.0  2.30  -1402       0      0    0          overthrown:30
+emisiones_-10            30   0%      -  2035.7  1.65  1.68  61.8  134.1    1.1   -43    0.0  1.67  -1229       0      0    0   coup:29 overthrown:1
+emisiones_+10            30   0%      -  2035.0  1.77  1.76  80.4  132.1   -0.8   -49    0.0  1.77  -1324       0      0    0   coup:27 overthrown:3
+animo_+10                30   0%      -  2040.3  1.82  1.88  78.8  147.2    5.0   -42    0.0  1.87  -1346       0      0    0   coup:29 overthrown:1
+animo_-10                30   0%      -  2031.5  1.61  1.61  65.4  120.9   -4.3   -24    0.0  1.61  -1215       0      0    0   coup:9 overthrown:21
+crec_pob_-35%            30   0%      -  2036.2  1.75  1.74  69.6  129.9   -1.0   -36    0.0  1.75  -1259       0      0    0   coup:23 overthrown:7
+proteger_30%             30   0%      -  2032.7  1.63  1.63  52.0  109.0   -8.0   118   11.9  1.63  -1108       0      0    0          overthrown:30
+extincion_declarada_-20  30   0%      -  2035.2  1.73  1.72  70.8  133.1    0.0   -43    0.0  1.73  -1279       0      0    0   coup:28 overthrown:2
+demanda_energia_-20%     30   0%      -  2035.2  1.73  1.72  70.8  133.1    0.0   -43    0.0  1.73  -1279       0      0    0   coup:28 overthrown:2
+industria_-20%           30   0%      -  2038.0  1.69  1.72  62.0  136.6   -1.1   -23    0.0  1.72  -1229       0      0    0   coup:22 overthrown:8
+rinde_+20%               30   0%      -  2036.2  1.76  1.75  71.8  123.9   -1.1   -48    0.0  1.76  -1244       0      0    0   coup:23 overthrown:7
+demanda_vegetal_-20%     30   0%      -  2037.0  1.78  1.77  73.0  126.4   -1.9   -48    0.0  1.78  -1258       0      0    0   coup:23 overthrown:7
+demanda_animal_-20%      30   0%      -  2037.7  1.79  1.79  72.9  125.1   -3.2   -57    0.0  1.79  -1249       0      0    0  coup:16 overthrown:14
+aliado_fanonista         30   0%      -  2035.2  1.72  1.72  70.8  133.7    0.8   -43    0.0  1.72  -1281       0      0    0   coup:28 overthrown:2
+aliado_consumista        30   0%      -  2038.8  1.75  1.84  76.2  142.1   -1.9   -38    0.0  1.82  -1315       0      0    0   coup:22 overthrown:8
+
+====================================================================================================
+PROYECTOS: impacto inmediato en 2022 y en 2050 (inyectado solo, sin eventos)
+====================================================================================================
+proyecto                                            tipo  cost  L  M    dGt0  dExt0  claim  dMood0    dT0   dEn0    dT50  dGt50  dExt50  dMood50  dCum   dSh
+Expand Nature Preserves                              Ini    20          0.00    0.0    0.0     0.0   0.00    0.0  -0.244  -11.4  -128.7    -20.8  -516  30.0
+Co-Generation                                        Ini    20        -10.34   -0.1    0.0     0.0   0.00    0.0  -0.177  -18.5    -1.0      6.9  -396   0.0
+Keep Global South Poor                               Pol   100  L  M    0.00    0.0    0.0     0.0   0.00    0.0  -0.179  -29.2   -23.7      7.0  -365   0.0
+Electrify Road Vehicles                              Ini    20         -5.37   -0.4   -0.5     0.0   0.00  -21.4  -0.123   -9.7    -1.1      4.9  -206   0.0
+Carbon Capture and Sequestration                     Ini    27         -5.03    0.0    0.0     0.0   0.00    0.0  -0.078   -9.0    -0.3      3.2  -193   0.0
+Ban Cars                                             Pol    30  L      -4.86   -0.4   -0.5    -4.0   0.00  -14.5  -0.098   -8.7    -1.0     -0.0  -187   0.0
+Vegan Mandate                                        Pol    58  L      -5.01  -37.3    0.0    -3.4   0.00   -1.3  -0.115   -8.2   -60.9      0.9  -182   0.3
+Expand Recycling                                     Ini    10         -4.59   -0.4   -1.0     2.0   0.00  -11.5  -0.087   -8.3    -1.0      5.5  -176   0.0
+Passive Building Mandate & Retrofit                  Ini    30         -4.43   -0.3    0.0     0.0   0.00   -9.8  -0.080   -8.0    -1.0      3.3  -170   0.0
+Vegetarian Mandate                                   Pol    29  L      -4.17  -31.1    0.0    -2.8   0.00   -1.1  -0.095   -6.8   -50.9      0.9  -152   0.2
+Degrowth in Developed Regions                        Pol   117  L  M    0.00    0.0    0.0     0.0   0.00    0.0  -0.063  -11.3    -7.1      2.6  -134   0.0
+Electric-Arc Furnaces                                Res    10         -3.19   -0.2    0.0     0.0   0.00  -10.2  -0.066   -5.7    -0.7      2.7  -122   0.0
+One-Child Policy                                     Pol    30  L       0.00    0.0    0.0   -10.0   0.00    0.0  -0.054   -8.9   -15.2     -7.8  -114   0.0
+Wooden Skyscrapers                                   Ini    15         -2.65   -0.2    2.5     0.0   0.00   -6.1  -0.048   -4.5    -0.5      2.0   -98   0.0
+Expand Public Transit                                Ini    25         -2.36   -0.2    0.0     3.0   0.00   -7.1  -0.047   -4.2    -0.5      5.0   -91   0.0
+Food Waste Campaign                                  Ini    30  L      -3.09   -1.7    0.0     0.0   0.00    0.0  -0.037   -3.1    -2.4      1.5   -87   0.0
+Universal Family Planning                            Pol    10          0.00    0.0    0.0     0.0   0.00    0.0  -0.036   -5.9   -10.2      1.5   -75   0.0
+Global Demilitarization                              Ini    20  L      -2.50    0.0    0.0     5.0   0.00    0.0  -0.029   -2.5    -0.1      6.2   -70   0.0
+Relocate Industry to Space                           Ini    50  L  M   -5.00    0.4    0.0     0.0   0.00   16.6  -0.009   -0.1     0.7      0.4   -69   0.0
+Remediate and Protect Ecosystems                     Ini    20         -2.00    0.0   -2.0     0.0   0.00    0.0  -0.023   -2.0    -0.1      1.0   -56   0.0
+Reintroduce Apex Predators                           Res    10  L      -1.72    2.6   -4.0     0.0   0.00    0.0  -0.017   -1.5     4.2      0.7   -46   0.0
+Flexitarian                                          Pol    25  L      -1.21   -9.9    0.0     0.0   0.00   -0.3  -0.027   -2.0   -16.2      1.1   -44   0.0
+Cap and Trade Program for Children                   Pol    25  L       0.00    0.0    0.0    -4.0   0.00    0.0  -0.021   -3.5    -5.9     -3.1   -43   0.0
+Marine Protected Areas                               Pol    10         -1.40   -1.6   -3.0     0.0   0.00   -0.1  -0.018   -1.5    -2.7      0.8   -41   0.0
+'Green' Container Ships                              Res    15         -0.86   -0.1   -1.0     0.0   0.00   -2.6  -0.017   -1.5    -0.2      0.7   -33   0.0
+Masculinity De-Tox                                   Pol    10  L      -0.89   -4.9    0.0     0.0   0.00   -1.0  -0.019   -1.5    -8.2      0.8   -33   0.0
+Phase Out Commercial Fishing                         Ini    15  L      -0.75   -4.9   -5.0    -2.0   0.00   -0.2  -0.015   -1.1    -8.1      1.6   -26   0.0
+Reconcile Town and Country                           Ini    20  L      -0.67   -7.8    0.0     2.0   0.00    0.0  -0.014   -1.0   -11.7      4.3   -24   0.0
+Animal Liberationist Curriculum                      Pol     5         -0.60   -4.9    0.0     1.0   0.00   -0.2  -0.013   -1.0    -8.1      1.6   -22   0.0
+Meatless Mondays                                     Pol     5  L      -0.53   -1.8    0.0     0.0   0.00   -0.1  -0.013   -1.0    -4.6      0.6   -20   0.0
+Restrict Air Travel                                  Pol    15         -0.45   -0.0    0.0    -1.6   0.00   -1.3  -0.009   -0.8    -0.1     -1.3   -17   0.0
+Alternative Refrigerants                             Res    15         -0.39   -0.0    0.0     0.0   0.00   -0.7  -0.007   -0.7    -0.1      0.3   -15   0.0
+Multistrata Agroforestry                             Ini    15  L      -0.50    0.0   -2.0     0.0   0.00    0.0  -0.006   -0.5    -0.0      0.2   -14   0.0
+Long-Range Electric Aviation                         Res    30         -0.30   -0.0    0.0     0.0   0.00   -0.9  -0.006   -0.5    -0.1      0.2   -11   0.0
+Biochar                                              Ini    15         -0.33   -3.3    0.0     0.0   0.00    0.0  -0.005   -0.4    -4.3      0.2   -10   0.0
+Indigenous Sovereignty                               Ini     5         -0.35    0.0   -3.0     0.0   0.00    0.0  -0.004   -0.3    -0.0      0.2   -10   0.0
+Open-Ocean Fish Farms                                Ini    15  L  M   -0.26   -2.3    4.0     0.0   0.00    0.0  -0.006   -0.4    -3.8      0.2    -9   0.0
+Pedestrian and Bike-Friendly Cities                  Ini    15         -0.23    0.0    0.0     3.0   0.00    0.0  -0.003   -0.2    -0.0      3.1    -6   0.0
+Rotational Grazing                                   Ini    15  L      -0.10    0.0    0.0     0.0   0.00    0.0  -0.002   -0.2    -0.0      0.1    -5   0.0
+Low-Methane Cattle Fodder                            Res    10  L      -0.13    0.0    1.0     0.0   0.00    0.0  -0.002   -0.2    -0.0      0.1    -5   0.0
+Compost                                              Ini    10         -0.13   -1.7    0.0     0.0   0.00    0.0  -0.002   -0.2    -2.3      0.1    -4   0.0
+Sewage Treatment Plants                              Ini    10         -0.09   -1.7   -1.0     0.0   0.00    0.0  -0.002   -0.1    -2.3      0.1    -3   0.0
+Soil Fertility AI                                    Ini    15  L      -0.09   -1.7    0.0     0.0   0.00    0.0  -0.002   -0.1    -2.3      0.1    -3   0.0
+Agricultural Robotics                                Ini    20  L      -0.09   -1.7    0.0     2.0   0.00    0.0  -0.002   -0.1    -2.3      2.1    -3   0.0
+Next-Gen Solar PV                                    Res    20         -0.05   -0.0    0.0     0.0   0.00    0.0  -0.001   -0.1    -0.0      0.0    -2   0.0
+Coastal Wetland Protection and Restoration           Ini    10  L      -0.05    0.0   -2.0     0.0   0.00    0.0  -0.001   -0.1    -0.0      0.0    -1   0.0
+Green Roofs                                          Ini    15  L      -0.03    0.0    0.0     0.0   0.00    0.0  -0.000   -0.0    -0.0      0.0    -1   0.0
+Ban High-Seas Fishing                                Pol    10  L      -0.02    0.0   -3.0     0.0   0.00    0.0  -0.000   -0.0    -0.0      0.0    -0   0.0
+Battery Storage Network                              Ini    15         -0.01   -0.1    0.0     0.0   0.00    0.0  -0.000   -0.0    -0.2      0.0    -0   0.0
+Space Colony                                         Ini    50  L  M   -0.00   -0.0    0.0     0.0   0.00   -0.0  -0.000   -0.0    -0.0      0.0    -0   0.0
+Carbon-Negative Concrete                             Ini    15         -0.00    0.0    0.0     0.0   0.00    0.0  -0.000   -0.0    -0.0      0.0    -0   0.0
+Hempcrete                                            Res    10         -0.00    0.0    0.0     0.0   0.00    0.0  -0.000   -0.0    -0.0      0.0    -0   0.0
+Biofabrication                                       Res    20         -0.00    0.0    0.0     0.0   0.00    0.0  -0.000   -0.0    -0.0      0.0    -0   0.0
+Luxury for All                                       Pol    30  L       0.00    0.0    0.0    20.0   0.00    0.0   0.000    0.0     0.0     20.0     0   0.0
+Crack Down on Crypto-Mining                          Pol     5          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Esperanto                                            Ini    15  L       0.00    0.0    0.0     5.0   0.00    0.0   0.000    0.0     0.0      5.0     0   0.0
+Green Hydrogen                                       Res    10          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Continental Smart Grid                               Ini    25  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Cellular Meat                                        Res    10          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Fanonist Curriculum                                  Pol     5          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Utopian Curriculum                                   Pol     5          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Consumerist Curriculum                               Pol     5          0.00    0.0    0.0     1.0   0.00    0.0   0.000    0.0     0.0      1.0     0   0.0
+Close Borders                                        Pol    30  L  M    0.00    0.0    0.0    -2.0   0.00    0.0   0.000    0.0     0.0     -2.0     0   0.0
+Ecofeminist Curriculum                               Pol     5          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Underwater Biosphere                                 Ini    20  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Phage Therapy                                        Res    20          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Suspend Parliament                                   Pol    20  L       0.00    0.0    0.0   -10.0   0.00    0.0   0.000    0.0     0.0    -10.0     0   0.0
+Mine Moon for Tritium                                Ini    50  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Gadgets, Fast Fashion, and Endless TV                Pol    10  L       0.00    0.0    0.0     2.0   0.00    0.0   0.000    0.0     0.0      2.0     0   0.0
+Drought-Resistant Crops                              Res    15  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Artificial Moons                                     Ini    10  L  M    0.00    0.0    2.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+High-Density Batteries                               Res    10          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Abolish Zoos                                         Pol    10  L       0.00    0.0    1.0    -1.0   0.00    0.0   0.000    0.0     0.0     -1.0     0   0.0
+Feminist Science and Technology Studies              Pol    10  L       0.00    0.0    0.0     1.0   0.00    0.0   0.000    0.0     0.0      1.0     0   0.0
+Nuclear Fusion                                       Res    30          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Ocean Iron Fertilization                             Ini    10     M   -0.36    0.0    1.7     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Psyop                                                Pol     5  L       0.00    0.0    0.0     3.0   0.00    0.0   0.000    0.0     0.0      3.0     0   0.0
+Champagne Socialism                                  Pol     5          0.00    0.0    0.0     2.0   0.00    0.0   0.000    0.0     0.0      2.0     0   0.0
+Militarized Conservation                             Pol    10  L       0.00    0.0   -3.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Energy Quotas                                        Pol    39  L       0.00    0.0    0.0    -3.4   0.00    0.0   0.000    0.0     0.0     -3.4     0   0.0
+Stakhanovite Shock Workers                           Pol    20          0.00    0.0    0.0    -2.0   0.00    0.0   0.000    0.0     0.0     -2.0     0   0.0
+De-Extinction Program                                Ini    15  L       0.00    0.0   -0.0     0.7   0.00    0.0   0.000    0.0     0.0      1.0     0   0.0
+Cloud Brightening                                    Ini    10          0.00    0.0    0.0     0.0  -0.25    0.0  -0.250    0.0    -1.0      9.9     0   0.0
+Space Elevator                                       Ini    60  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Ban Outdoor Cats                                     Pol     5          0.00    0.0   -0.5     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Stop Food Aid                                        Pol    20  L       0.00    0.0    0.0    -5.0   0.00    0.0   0.000    0.0     0.0     -5.0     0   0.0
+Abolish Prisons                                      Pol    20  L       0.00    0.0    0.0     3.0   0.00    0.0   0.000    0.0     0.0      3.0     0   0.0
+3rd Generation Biofuels                              Res    20          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Regenerative Agriculture                             Ini    15  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Rien Faire Comme une Bête                            Pol    20     M    0.00    0.0    0.0     4.0   0.00    0.0   0.000    0.0     0.0      4.0     0   0.0
+Deep Sea Mining                                      Pol    25          0.00    0.0    4.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+The Ark                                              Ini    50  L       0.00    0.0    0.0     3.0   0.00    0.0   0.000    0.0     0.0      3.0     0   0.0
+Fast-Breeder Reactor                                 Res    20          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Mission to Titan                                     Ini    20  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+(Mostly) Full Automation                             Ini    20          0.00    0.0    0.0     2.0   0.00    0.0   0.000    0.0     0.0      2.0     0   0.0
+Biosphere 3                                          Res    20          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Thorium Reactor                                      Res    10  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Environmentalist Curriculum                          Pol     5          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Ban Exotic Animal Trade                              Pol    15  L       0.00    0.0   -2.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Malthusian Curriculum                                Pol     5          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Energy Conservation Campaign                         Ini     5          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+De-Extinction Research                               Res    15  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Restore Desert Habitats                              Ini    15  L       0.00    0.0   -3.0     0.0   0.20    0.0   0.150    0.0     0.7     -7.9     0   0.0
+Ecosocialist Video Game                              Res     5  L       0.00    0.0    0.0     1.0   0.00    0.0   0.000    0.0     0.0      1.0     0   0.0
+Ban Non-Indigenous Hunting                           Pol    15  L       0.00    0.0   -5.0    -1.0   0.00    0.0   0.000    0.0     0.0     -1.0     0   0.0
+Floating Wind Turbines                               Res    10          0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Advances in Ecosystem Modelling                      Res    15  L       0.00    0.0   -0.5     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Accelerationist Curriculum                           Pol     5          0.00    0.0    0.0     1.0   0.00    0.0   0.000    0.0     0.0      1.0     0   0.0
+Search for Extraterrestrial Life                     Res    10          0.00    0.0    0.0     2.0   0.00    0.0   0.000    0.0     0.0      1.0     0   0.0
+Cloud Seeding                                        Ini    10  L       0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Bioenergy Carbon Capture and Sequestration (BECCS)   Res     8     M    0.00    0.0    0.0     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Perennial Cereals                                    Res    15          0.00    0.0   -0.5     0.0   0.00    0.0   0.000    0.0     0.0      0.0     0   0.0
+Orbital Space Settlements                            Ini    40  L       0.14    0.0    0.0     0.0   0.00    0.4   0.003    0.2     0.0     -0.1     5   0.0
+Solar Radiation Management (SRM)                     Ini    10  L  M    0.22    4.0    2.0     0.0  -0.50    0.0  -0.496    0.3     3.4     15.8     7   0.0
+Desalination Plants                                  Ini    10          0.43    0.0    1.0     0.0   0.00    0.8   0.005    0.4     0.1     -0.2    12   0.0
+Eliminate Natural Predation                          Res    30  L       1.00    0.0    4.0     5.0   0.00    0.0   0.012    1.0     0.1      4.5    28   0.0
+Direct Air Capture                                   Ini    15          1.19    0.2    0.0     0.0   0.00    4.7   0.016    1.2     0.3     -0.7    33   0.0
+Factory Farming Reform                               Pol    15          1.35   12.3    0.0     1.0   0.00    0.0   0.030    2.2    19.9     -0.7    49   0.4
+Remove Fetters on the Forces of Production!          Pol    20  L       0.00    0.0    0.0    10.0   0.00    0.0   0.042    7.5     5.3      8.2    91   0.0
+Unconventional Petroleum Industry                    Pol    25  L  M    2.67    0.7    0.0     0.0   0.00    0.0   0.040    4.8     1.4     -1.8   102   0.0
+Asteroid Mining                                      Ini    50  L       2.75    0.2    0.0     0.0   0.00    8.3   0.054    5.0     0.6     -2.4   106   0.0
+Antarctic Pumping                                    Ini    10  L       6.69    0.5    2.0     0.0   0.00   11.7   0.083    6.7     0.9     -3.7   187   0.0
+Mass Electrification                                 Ini    44  L      16.71    1.6    0.0     0.0   0.00   -0.0   0.190   28.0     0.7    -11.2   639   2.4
+Electrify Road Vehicles en obra [ano, elec PWh, fuel PWh, Gt]: [2023,30,87,53] [2024,36,90,58] [2025,40,89,60] [2026,46,90,64] [2027,51,90,67] [2028,57,91,71] [2029,65,94,77] [2030,70,92,79] [2031,76,93,83] [2032,83,93,87] [2033,90,93,91] [2034,100,96,98] [2035,105,94,100] [2036,113,94,105] [2037,121,94,110] [2038,130,94,115] [2039,141,96,122] [2040,147,94,125] [2041,156,94,131] [2042,52,93,71] [2043,52,95,72] [2044,54,98,74]
+
+====================================================================================================
+ABLACIONES sobre fuerte
+====================================================================================================
+plan                             n   win  winYr   endYr     T  Traw     Gt   ext  mood    PC  short  peak  score  wShort  wVolc  srm           outcomes
+referencia                      50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+sin_mandato_vegano              50   22%   2080  2083.9  0.74  1.10  -13.9  63.3  59.5   821   10.3  1.54   -256      11      4    2  old_age:39 win:11
+sin_dieta                       50   22%   2080  2083.9  0.74  1.10  -13.9  63.3  59.5   821   10.3  1.54   -256      11      4    2  old_age:39 win:11
+sin_rinde_agro                  50    2%   2060  2084.5  0.39  0.99  -14.2  34.8  67.1   946    0.0  1.53    -34       0      0   47   old_age:49 win:1
+sin_reconcile                   50    8%   2040  2081.7  0.32  0.93  -17.1  27.5  67.6   969    0.0  1.54     82       0      2   48   old_age:46 win:4
+sin_robotica                    50  100%   2040  2042.1  0.76  1.55   -2.3  17.6  50.8   574    0.1  1.54   1426       0      3   48             win:50
+sin_huertas_urbanas             50  100%   2040  2041.5  0.61  1.56   -1.2  17.7  49.4   506    0.1  1.53   1433       0     12   46             win:50
+sin_planificacion_familiar      50   98%   2045  2044.0  0.72  1.54   -2.7  18.4  54.4   601    0.0  1.54   1390       0      6   47   old_age:1 win:49
+sin_decrecimiento               50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+sin_electrificacion             50   90%   2050  2055.3  0.61  1.47   -4.9  17.7  59.6   700    0.1  1.54   1192       0      7   48   old_age:5 win:45
+sin_hidrogeno                   50  100%   2045  2043.3  0.71  1.56   -1.1  16.1  53.5   573    0.2  1.54   1412       0      8   46             win:50
+sin_dac                         50  100%   2050  2049.6  0.62  1.46   -1.1  15.6  54.2   629    0.0  1.54   1354       0      6   48             win:50
+sin_sumideros                   50   96%   2060  2061.7  0.55  1.36   -2.0  14.2  58.9   724    0.0  1.54   1192       0      5   48   old_age:2 win:48
+sin_eficiencia                  50  100%   2045  2044.9  0.78  1.55   -1.0  14.9  52.0   617    0.2  1.54   1395       0      2   48             win:50
+sin_cogeneracion                50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+sin_alianzas                    50  100%   2040  2041.5  0.78  1.57   -2.2  17.5  58.6   481    0.1  1.54   1433       0      3   48             win:50
+sin_esperanto                   50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  53.6   564    0.1  1.54   1434       0      3   48             win:50
+sin_carne_cultivada             50   22%   2080  2083.2  0.81  1.09  -13.3  62.0  61.6   811   10.1  1.53   -234      11      2    1  old_age:39 win:11
+sin_srm                         50   94%   2080  2071.0  0.76  1.09  -14.4  14.6  72.3   933    0.0  1.60   1079       0     17    0   old_age:3 win:47
+con_srm_libre                   50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+con_lujo                        50  100%   2040  2041.2  0.72  1.58   -1.9  17.9  75.8   558    0.0  1.54   1437       0     10   45             win:50
+con_hijo_unico                  50  100%   2045  2044.5  0.73  1.56   -2.5  13.9  48.4   548    0.0  1.54   1405       0      7   44             win:50
+con_fusion_regalada             50  100%   2040  2040.6  0.75  1.58   -8.0  17.8  52.7   619    0.0  1.54   1443       0      6   46             win:50
+con_decrecimiento               50  100%   2040  2041.5  0.79  1.58   -2.0  17.5  54.7   514    0.1  1.54   1433       0      3   48             win:50
+con_dac                         50  100%   2040  2041.2  0.72  1.57   -3.1  18.0  54.4   567    0.1  1.54   1436       0      8   46             win:50
+con_electrificacion             50  100%   2040  2041.6  0.80  1.57   -2.1  17.6  54.1   572    0.1  1.54   1432       0      4   48             win:50
+con_meatless_mondays            50  100%   2040  2041.9  0.78  1.57   -1.9  18.5  54.7   556    0.0  1.54   1430       0      3   48             win:50
+con_autos_electricos            50  100%   2040  2040.9  0.82  1.61   -2.0  18.3  54.0   516    0.0  1.55   1441       0      4   48             win:50
+sin_granjas_verticales          50  100%   2045  2043.6  0.73  1.54   -5.9  17.8  55.9   626    0.1  1.54   1410       0      4   48             win:50
+cultivo_industrial              50    0%      -  2085.0  0.27  0.83  -19.8  50.6  70.0   916    0.0  1.54   -122       0      0   47         old_age:50
+ganado_industrial               50  100%   2040  2041.4  0.79  1.58   -2.0  18.0  54.6   570    0.1  1.54   1434       0      3   48             win:50
+red_nuclear                     50  100%   2045  2044.1  0.65  1.55   -4.6  16.6  46.7   578    6.6  1.54   1211      50      9   47             win:50
+red_solar                       50   76%   2055  2062.5  0.58  1.32   -5.3  19.2  63.5   747    0.1  1.54    977       0      5   48  old_age:12 win:38
+combustible_fosil               50  100%   2045  2043.6  0.76  1.55   -1.3  15.7  53.6   582    0.2  1.54   1409       0      3   48             win:50
+mix_mitad_velocidad             50   98%   2055  2055.9  0.72  1.49   -5.4  18.1  48.6   672    0.1  1.55   1268       0      3   49   old_age:1 win:49
+mix_1_ficha                     50    0%      -  2085.0  1.38  1.83   -8.4  30.4  28.2   781   10.2  1.74   -137       0      0   45         old_age:50
+sin_coalicion                   50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+sin_animo                       50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+puntos_1                        50  100%   2050  2050.4  0.59  1.51   -5.8  17.2  51.1  1002    0.0  1.54   1346       0     11   45             win:50
+puntos_12                       50  100%   2050  2050.7  0.68  1.57   -2.9  16.6  57.5   365    0.0  1.49   1343       0      8   48             win:50
+aliado_inicial_ninguno          50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+aliado_inicial_Utopian          50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+aliado_inicial_Authoritarian    50  100%   2040  2041.4  0.79  1.58   -1.9  17.7  54.6   569    0.1  1.54   1434       0      3   48             win:50
+aliado_inicial_Accelerationist  50  100%   2045  2045.0  0.71  1.56   -4.1  14.6  57.2   586    0.2  1.54   1393       0      6   48             win:50
+exceso_sobre_limite             50  100%   2040  2040.1  0.80  1.59   -1.3  14.9  54.1   555    0.6  1.54   1431       0      3   48             win:50
+ablacion                        energy  land  claimed  coal  minO  spent   cum
+referencia                         231  0.20     -3.1  0.56  25.9    554   591
+sin_mandato_vegano                 330  0.65    -10.0  0.57  25.5    602   389
+sin_dieta                          330  0.65    -10.0  0.57  25.5    602   389
+sin_rinde_agro                     352  0.25     -0.8  0.67  25.9    636   323
+sin_reconcile                      344  0.24     -5.3  0.56  25.9    651   167
+sin_robotica                       235  0.20     -2.8  0.56  25.9    555   551
+sin_huertas_urbanas                243  0.20     -3.7  0.56  26.0    607   563
+sin_planificacion_familiar         254  0.21     -3.5  0.56  22.0    553   575
+sin_decrecimiento                  231  0.20     -3.1  0.56  25.9    554   591
+sin_electrificacion                391  0.23     -9.3  0.56  25.9    573   702
+sin_hidrogeno                      232  0.20     -3.2  0.56  26.0    566   593
+sin_dac                            260  0.20     -4.0  0.56  25.9    588   590
+sin_sumideros                      327  0.20     16.8  0.56  26.0    560   678
+sin_eficiencia                     307  0.20     -4.1  0.56  25.9    532   615
+sin_cogeneracion                   231  0.20     -3.1  0.56  25.9    554   591
+sin_alianzas                       230  0.19     -3.7  0.56  18.9    613   574
+sin_esperanto                      231  0.20     -3.1  0.56  25.9    554   591
+sin_carne_cultivada                331  0.65    -10.4  0.57  25.4    596   365
+sin_srm                            330  0.21    -11.7  0.57  26.0    594   287
+con_srm_libre                      231  0.20     -3.1  0.56  25.9    554   591
+con_lujo                           230  0.20     -3.5  0.57  26.0    588   585
+con_hijo_unico                     227  0.19     -2.9  0.60  20.2    631   623
+con_fusion_regalada                224  0.19     -1.9  0.58  25.9    549   562
+con_decrecimiento                  229  0.20     -3.1  0.56  25.9    616   592
+con_dac                            236  0.20     -2.9  0.56  26.0    564   570
+con_electrificacion                234  0.20     -3.3  0.56  25.9    558   584
+con_meatless_mondays               240  0.22     -3.1  0.56  25.9    582   599
+con_autos_electricos               201  0.20     -3.3  0.56  25.4    597   639
+sin_granjas_verticales             151  0.22     -7.9  0.56  25.9    572   563
+cultivo_industrial                 297  0.18     -5.6  0.67  25.7    651    20
+ganado_industrial                  221  0.21     -3.1  0.56  25.9    554   591
+red_nuclear                        245  0.20     -8.0  0.56  25.7    609   603
+red_solar                          313  0.23     -4.6  0.56  25.9    619   577
+combustible_fosil                  231  0.20     -3.9  0.56  25.9    572   594
+mix_mitad_velocidad                287  0.21      1.2  0.56  20.9    613   754
+mix_1_ficha                        276  0.28     10.3  0.56  17.9    658  1854
+sin_coalicion                      231  0.20     -3.1  0.56  25.9    554   591
+sin_animo                          231  0.20     -3.1  0.56  25.9    554   591
+puntos_1                           274  0.21    -12.2  0.56  25.7    231   657
+puntos_12                          292  0.20     -7.1  0.56  25.0    862   800
+aliado_inicial_ninguno             231  0.20     -3.1  0.56  25.9    554   592
+aliado_inicial_Utopian             231  0.20     -3.1  0.56  25.9    554   591
+aliado_inicial_Authoritarian       231  0.20     -3.1  0.56  25.9    554   592
+aliado_inicial_Accelerationist     249  0.20     -8.4  0.67  25.9    605   628
+exceso_sobre_limite                225  0.17     -2.6  0.56  25.8    543   589
+
+====================================================================================================
+EXTRA
+====================================================================================================
+after_win
+{"fuerte": {"events_fail_vs_all": [["Desertification", 7, 11], ["Pollinator - Decline", 13, 37], ["Feminist Citizen-Scientists", 12, 35], ["SRM - Fleet Shot Down", 13, 39], ["SRM - Weakening Monsoon", 13, 40], ["Leather Underground - Attacks", 8, 21]], "ext": 12, "fail": 13, "ghg": 0, "n": 50, "temp": 1}, "fuerte_sin_srm": {"events_fail_vs_all": [["Blue Ocean Event", 2, 2], ["Unrest - Protest", 1, 1], ["Epidemic X", 1, 5], ["Australian 'Dinosaur Trees' Destroyed in Wildfire", 2, 31], ["Severe Flooding - Intro", 2, 31], ["Brownouts - Intro", 2, 33]], "ext": 0, "fail": 2, "ghg": 0, "n": 50, "temp": 2}}
+collapse_cols
+["year", "fuel", "elec", "plant", "animal", "shortage", "ext", "land_required/available", "land_used/total", "oil_left", "soil_left"]
+collapse_probe
+{"energy x10": [0.45, 0.0, 0.96, 1.0], "idle processes use nothing": [0.35, 0.0, 0.96, 1.0], "land+10%": [0.45, 0.95, 1.0, 1.0], "no biofuels": [0.45, 0.95, 1.0, 1.0], "none": [0.45, 0.0, 0.96, 1.0], "oil refill": [0.98, 0.0, 1.0, 1.0], "other feedstock": [0.45, 0.1, 0.95, 1.0], "soil x10": [0.45, 0.0, 0.96, 1.0], "water x2": [0.45, 0.0, 0.96, 1.0]}
+collapse_trace
+[[2023, 1.0, 1.0, 1.0, 1.0, 0.0, 90.19, 0.54, 0.49, 0.96, 1.0], [2024, 1.0, 1.0, 1.0, 1.0, 0.0, 92.51, 0.56, 0.51, 0.94, 1.0], [2025, 1.0, 1.0, 1.0, 1.0, 0.0, 94.29, 0.56, 0.51, 0.93, 1.0], [2026, 1.0, 1.0, 1.0, 1.0, 0.0, 96.07, 0.57, 0.52, 0.91, 1.0], [2027, 1.0, 1.0, 1.0, 1.0, 0.0, 97.85, 0.59, 0.53, 0.89, 1.0], [2028, 1.0, 1.0, 1.0, 1.0, 0.0, 99.64, 0.6, 0.54, 0.87, 1.0], [2029, 1.0, 1.0, 1.0, 1.0, 0.0, 101.44, 0.62, 0.56, 0.84, 1.0], [2030, 1.0, 1.0, 1.0, 1.0, 0.0, 103.24, 0.62, 0.56, 0.82, 1.0], [2031, 1.0, 1.0, 1.0, 1.0, 0.0, 105.06, 0.63, 0.57, 0.8, 1.0], [2032, 1.0, 1.0, 1.0, 1.0, 0.0, 106.88, 0.64, 0.58, 0.78, 1.0], [2033, 1.0, 1.0, 1.0, 1.0, 0.0, 108.7, 0.65, 0.59, 0.75, 1.0], [2034, 1.0, 1.0, 1.0, 1.0, 0.0, 110.53, 0.68, 0.61, 0.73, 1.0], [2035, 1.0, 1.0, 1.0, 1.0, 0.0, 112.37, 0.68, 0.61, 0.71, 1.0], [2036, 1.0, 1.0, 1.0, 1.0, 0.0, 114.21, 0.69, 0.62, 0.68, 1.0], [2037, 1.0, 1.0, 1.0, 1.0, 0.0, 116.06, 0.7, 0.63, 0.65, 1.0], [2038, 1.0, 1.0, 1.0, 1.0, 0.0, 117.91, 0.71, 0.64, 0.63, 1.0], [2039, 1.0, 1.0, 1.0, 1.0, 0.0, 119.77, 0.74, 0.66, 0.6, 1.0], [2040, 1.0, 1.0, 1.0, 1.0, 0.0, 121.61, 0.74, 0.66, 0.58, 1.0], [2041, 1.0, 1.0, 1.0, 1.0, 0.0, 123.46, 0.75, 0.68, 0.55, 1.0], [2042, 1.0, 1.0, 1.0, 1.0, 0.0, 125.2, 0.76, 0.69, 0.52, 1.0], [2043, 1.0, 1.0, 1.0, 1.0, 0.0, 126.92, 0.77, 0.69, 0.49, 1.0], [2044, 1.0, 1.0, 1.0, 1.0, 0.0, 128.62, 0.79, 0.71, 0.46, 1.0], [2045, 1.0, 1.0, 1.0, 1.0, 0.0, 130.3, 0.79, 0.71, 0.43, 1.0], [2046, 1.0, 1.0, 1.0, 1.0, 0.0, 131.96, 0.8, 0.72, 0.4, 1.0], [2047, 1.0, 1.0, 1.0, 1.0, 0.0, 133.65, 0.81, 0.73, 0.37, 1.0], [2048, 1.0, 1.0, 1.0, 1.0, 0.0, 135.32, 0.82, 0.74, 0.34, 1.0], [2049, 1.0, 1.0, 1.0, 1.0, 0.0, 136.98, 0.85, 0.76, 0.31, 1.0], [2050, 1.0, 1.0, 1.0, 1.0, 0.0, 138.63, 0.85, 0.76, 0.27, 1.0], [2051, 1.0, 1.0, 1.0, 1.0, 0.0, 140.22, 0.86, 0.77, 0.24, 1.0], [2052, 1.0, 1.0, 1.0, 1.0, 0.0, 141.83, 0.87, 0.78, 0.21, 1.0], [2053, 1.0, 1.0, 1.0, 1.0, 0.0, 143.43, 0.88, 0.79, 0.17, 1.0], [2054, 1.0, 1.0, 1.0, 1.0, 0.0, 145.02, 0.9, 0.81, 0.14, 1.0], [2055, 1.0, 1.0, 1.0, 1.0, 0.0, 146.61, 0.9, 0.81, 0.1, 1.0], [2056, 1.0, 1.0, 1.0, 1.0, 0.0, 148.15, 0.91, 0.82, 0.07, 1.0], [2057, 1.0, 1.0, 1.0, 1.0, 0.0, 149.68, 0.92, 0.83, 0.03, 1.0], [2058, 0.9, 0.95, 1.0, 1.0, 2.24, 150.96, 0.93, 0.83, 0.0, 1.0], [2059, 0.45, 0.95, 1.0, 1.0, 9.0, 151.67, 0.94, 0.85, 0.0, 1.0], [2060, 0.45, 0.95, 1.0, 1.0, 9.0, 152.92, 0.94, 0.85, 0.0, 1.0], [2061, 0.45, 0.95, 1.0, 1.0, 9.0, 154.11, 0.95, 0.85, 0.0, 1.0], [2062, 0.45, 0.95, 1.0, 1.0, 9.0, 155.3, 0.96, 0.86, 0.0, 1.0], [2063, 0.45, 0.95, 1.0, 1.0, 9.0, 156.47, 0.96, 0.87, 0.0, 1.0], [2064, 0.45, 0.95, 1.0, 1.0, 9.0, 157.24, 0.97, 0.87, 0.0, 1.0], [2065, 0.45, 0.95, 1.0, 1.0, 9.0, 158.0, 0.97, 0.87, 0.0, 1.0], [2066, 0.45, 0.95, 1.0, 1.0, 9.0, 158.73, 0.98, 0.88, 0.0, 1.0], [2067, 0.45, 0.95, 1.0, 1.0, 9.0, 159.44, 0.98, 0.88, 0.0, 1.0], [2068, 0.45, 0.95, 1.0, 1.0, 9.0, 160.14, 0.98, 0.89, 0.0, 0.99], [2069, 0.45, 0.95, 1.0, 1.0, 9.0, 160.78, 0.99, 0.89, 0.0, 0.99], [2070, 0.45, 0.95, 1.0, 1.0, 9.0, 161.4, 0.99, 0.89, 0.0, 0.99], [2071, 0.45, 0.95, 1.0, 1.0, 9.0, 162.01, 0.99, 0.9, 0.0, 0.99], [2072, 0.45, 0.95, 1.0, 1.0, 9.0, 162.61, 1.0, 0.9, 0.0, 0.99], [2073, 0.45, 0.94, 1.0, 1.0, 9.19, 162.97, 1.0, 0.9, 0.0, 0.99], [2074, 0.45, 0.9, 1.0, 1.0, 9.46, 163.22, 1.01, 0.9, 0.0, 0.99], [2075, 0.45, 0.9, 1.0, 1.0, 9.71, 163.47, 1.01, 0.9, 0.0, 0.99], [2076, 0.45, 0.89, 1.0, 1.0, 9.96, 163.71, 1.01, 0.9, 0.0, 0.99], [2077, 0.45, 0.87, 1.0, 1.0, 10.2, 163.95, 1.01, 0.9, 0.0, 0.99], [2078, 0.45, 0.85, 1.0, 1.0, 10.43, 164.19, 1.02, 0.9, 0.0, 0.99], [2079, 0.45, 0.83, 1.0, 1.0, 10.65, 164.42, 1.02, 0.9, 0.0, 0.99], [2080, 0.45, 0.83, 1.0, 1.0, 10.86, 164.66, 1.02, 0.9, 0.0, 0.99], [2081, 0.45, 0.81, 1.0, 1.0, 11.06, 164.89, 1.03, 0.9, 0.0, 0.99], [2082, 0.45, 0.8, 1.0, 1.0, 11.25, 165.12, 1.03, 0.9, 0.0, 0.99], [2083, 0.45, 0.0, 0.99, 1.0, 23.35, 165.45, 1.03, 0.9, 0.0, 0.99], [2084, 0.45, 0.0, 0.97, 1.0, 38.87, 18.46, 1.03, 0.9, 0.0, 0.99], [2085, 0.45, 0.95, 0.0, 0.0, 39.0, 18.83, 1.03, 0.07, 0.0, 0.99]]
+delay_with_cushion
+plan                    n   win  winYr   endYr     T  Traw     Gt    ext  mood    PC  short  peak  score  wShort  wVolc  srm                       outcomes
+todo_2025_con_colchon  50  100%   2050  2051.9  0.66  1.46   -8.3   16.4  94.1   818    0.0  1.54   1331       0      4   48                         win:50
+todo_2030_con_colchon  50   96%   2055  2057.0  0.63  1.63   -7.7   18.2  81.3   961    0.1  1.71   1237       0      9   46               old_age:2 win:48
+todo_2035_con_colchon  50   40%   2065  2077.6  0.68  1.53  -12.9   20.3  95.1  1184    0.0  1.89    454       0      8   45              old_age:30 win:20
+todo_2040_con_colchon  50   10%   2070  2083.8  1.33  1.96    2.9   23.4  70.5  1059    0.0  2.30    -18       0      2   48               old_age:45 win:5
+todo_2050_con_colchon  50    6%   2075  2054.1  2.32  2.26   71.6  147.7  -1.0   351   11.7  2.46  -1259       2      3    6  old_age:3 overthrown:44 win:3
+extra_ablations
+plan                        n   win  winYr   endYr     T  Traw    Gt   ext  mood   PC  short  peak  score  wShort  wVolc  srm          outcomes
+referencia                 50  100%   2040  2041.4  0.79  1.58  -1.9  17.7  54.6  569    0.1  1.54   1434       0      3   48            win:50
+sin_carne_con_flexitarian  50  100%   2040  2040.2  0.79  1.58  -1.2  18.1  55.5  539    0.0  1.54   1448       0      3   48            win:50
+sin_carne_con_meatless     50   98%   2040  2042.4  0.74  1.54  -2.2  19.0  54.6  559    0.0  1.54   1404       0      7   47  old_age:1 win:49
+con_vegetariano_antes      50  100%   2045  2042.5  0.78  1.57  -2.5  17.5  51.2  547    0.0  1.54   1425       0      4   47            win:50
+solo_vegetariano           50  100%   2045  2047.8  0.65  1.49  -4.5  18.0  53.0  648    0.1  1.54   1370       0      7   47            win:50
+electrificar_sin_esperar   50  100%   2040  2041.4  0.79  1.58  -1.9  17.7  54.6  569    0.1  1.54   1434       0      3   48            win:50
+sin_esperar_red_limpia     50  100%   2045  2045.1  0.90  1.73  -3.1  14.5  51.4  718    0.2  1.61   1393       0      6   48            win:50
+con_cogeneracion           50  100%   2040  2041.4  0.79  1.58  -3.0  17.6  54.6  562    0.1  1.54   1434       0      3   48            win:50
+con_ccs                    50  100%   2040  2041.3  0.70  1.53  -2.5  17.8  55.0  465    0.1  1.53   1435       0      5   48            win:50
+con_reservas               50  100%   2040  2041.8  0.78  1.57  -2.1  17.3  56.3  579    0.1  1.54   1429       0      3   48            win:50
+srm_solo_nivel_base        50  100%   2040  2041.4  0.79  1.58  -1.9  17.7  54.6  569    0.1  1.54   1434       0      3   48            win:50
+sin_top_up                 50  100%   2045  2045.0  0.77  1.54  -2.6  13.8  54.8  811    0.2  1.54   1394       0      2   48            win:50
+sin_food_waste             50  100%   2045  2045.0  0.71  1.54  -1.0  14.9  52.7  588    0.2  1.54   1394       0      9   47            win:50
+sin_biochar                50  100%   2045  2043.7  0.70  1.54  -3.0  16.3  53.4  588    0.2  1.54   1408       0      9   47            win:50
+sin_remediate              50  100%   2050  2048.7  0.64  1.49  -1.2  15.2  51.5  619    0.0  1.54   1363       0      8   46            win:50
+sin_reciclar               50  100%   2040  2042.0  0.74  1.57  -1.6  17.4  52.3  568    0.1  1.54   1427       0      8   46            win:50
+solo_nucleo                50   98%   2045  2046.2  0.73  1.51  -1.2  15.5  45.9  594    0.3  1.60   1359       0      3   48  old_age:1 win:49
+land_sweep
+[[0.06, [1.0, 1.0, 1.0, 1.0], 90.19, 51.58], [0.05, [1.0, 1.0, 1.0, 1.0], 90.19, 51.58], [0.04, [1.0, 1.0, 1.0, 1.0], 90.19, 51.58], [0.03, [1.0, 1.0, 1.0, 1.0], 90.19, 51.58], [0.02, [1.0, 1.0, 1.0, 1.0], 90.19, 51.58], [0.01, [1.0, 1.0, 1.0, 1.0], 90.19, 51.58], [0.0, [1.0, 0.99, 1.0, 1.0], 90.12, 51.58], [-0.01, [1.0, 0.92, 1.0, 1.0], 89.61, 51.56], [-0.02, [1.0, 0.86, 1.0, 1.0], 89.09, 51.55], [-0.03, [0.96, 0.45, 1.0, 1.0], 88.56, 44.6], [-0.04, [0.92, 0.45, 1.0, 1.0], 88.03, 42.44], [-0.05, [0.87, 0.45, 1.0, 1.0], 87.51, 40.28], [-0.06, [0.85, 0.45, 0.97, 1.0], 87.61, 39.26]]
+nosrm_ablations
+plan                         n   win  winYr   endYr     T  Traw     Gt   ext  mood   PC  short  peak  score  wShort  wVolc  srm                               outcomes
+referencia                  50   96%   2080  2074.2  0.87  1.06  -14.1  15.8  76.3  814    0.0  1.60   1067       0     10    0                       old_age:2 win:48
+sin_dac                     50   20%   2075  2080.9  0.91  1.11   -2.9  15.6  77.9  812    0.0  1.59    230       0     10    0                      old_age:40 win:10
+sin_sumideros               50   32%   2065  2079.3  0.87  1.18   -6.0  16.1  75.1  803    0.0  1.59    358       0     16    0                      old_age:34 win:16
+sin_electrificacion         50   42%   2085  2080.7  0.77  1.05  -14.9  20.3  79.7  853    0.0  1.60    455       0      8    0                      old_age:29 win:21
+sin_hidrogeno               50   22%   2055  2080.2  0.90  1.12   -9.5  14.0  65.8  898    0.0  1.60    259       0     11    0                      old_age:39 win:11
+sin_eficiencia              50   98%   2085  2078.9  0.87  1.02  -14.4  15.4  75.3  948    0.0  1.61   1040       0      8    0                       old_age:1 win:49
+sin_planificacion_familiar  50   90%   2080  2074.6  0.82  1.07  -13.6  16.4  76.3  819    0.0  1.60   1003       0     13    0                       old_age:5 win:45
+sin_granjas_verticales      50   90%   2075  2071.8  0.79  1.05  -15.6  17.7  79.5  792    0.0  1.60   1032       0     13    0                       old_age:5 win:45
+con_decrecimiento           50   34%   2065  2078.5  0.88  1.10  -14.0  14.9  76.8  746    0.0  1.61    403       0     11    0                      old_age:33 win:17
+con_cogeneracion            50  100%   2080  2074.4  0.83  1.07  -14.3  15.6  71.6  884    0.0  1.60   1106       0     13    0                                 win:50
+con_fusion_regalada         50  100%   2070  2065.0  0.76  1.08  -20.6  14.9  73.4  814    0.0  1.59   1200       0     16    0                                 win:50
+todo_2025                   50   26%   2055  2077.8  1.09  1.34  -11.6  17.2  71.6  830    0.0  1.76    295       0     13    0                      old_age:37 win:13
+todo_2030                   50    4%   2080  2058.0  2.14  2.00   44.9  87.7   8.9  139    1.0  2.25   -857       0      2    0  coup:16 old_age:7 overthrown:25 win:2
+regional_recovery
+[[0, 6.65], [5, 7.15], [10, 7.65], [20, 8.65], [30, 9.45], [40, 10.0], [45, 10.0]]
+win_years
+{"fuerte": {"2040": 76, "2045": 24}, "fuerte_sin_srm": {"2040": 2, "2045": 5, "2050": 2, "2055": 2, "2060": 1, "2065": 3, "2070": 5, "2075": 2, "2080": 75, "old_age": 3}}
+
+====================================================================================================
+VARIANTES DE REGLAS
+====================================================================================================
+plan                                         n   win  winYr   endYr     T  Traw     Gt    ext    mood    PC  short  peak  score  wShort  wVolc  srm                 outcomes
+normal/idle                                 50    0%      -  2035.4  1.71  1.73   71.0  133.4     0.2   -43    0.0  1.72  -1277       0      0    0     coup:46 overthrown:4
+normal/rewilding                            50    0%      -  2057.8  1.93  1.93   44.8   39.4    -6.2   225   29.9  1.99   -702       0      0    0            overthrown:50
+normal/verde_moderada                       50    0%      -  2085.0  0.74  1.07   -2.2   36.3    51.9  1084    0.0  1.57    -76       0      0    0               old_age:50
+normal/fuerte                               50  100%   2040  2041.4  0.79  1.58   -1.9   17.7    54.6   569    0.1  1.54   1434       0      3   48                   win:50
+normal/fuerte_sin_srm                       50   96%   2080  2074.2  0.87  1.06  -14.1   15.8    76.3   814    0.0  1.60   1067       0     10    0         old_age:2 win:48
+sin_volcan/idle                             50    0%      -  2035.4  1.73  1.73   71.2  133.2     0.1   -42    0.0  1.73  -1280       0      0    0     coup:45 overthrown:5
+sin_volcan/rewilding                        50    0%      -  2057.6  1.94  1.91   39.8   28.6    -4.9   317   30.8  1.94   -648       0      0    0  old_age:1 overthrown:49
+sin_volcan/verde_moderada                   50    0%      -  2085.0  1.07  1.07   -2.1   37.2    53.0  1064    0.0  1.57    -83       0      0    0               old_age:50
+sin_volcan/fuerte                           50  100%   2040  2041.6  0.83  1.58   -2.1   17.5    54.4   569    0.1  1.54   1431       0      0   50                   win:50
+sin_volcan/fuerte_sin_srm                   50   96%   2080  2080.2  0.98  0.97  -16.3   15.9    81.4   878    0.0  1.60   1007       0      0    0         old_age:2 win:48
+sin_dialogos/idle                           50    0%      -  2035.4  1.71  1.73   71.0  133.4     0.2   -43    0.0  1.72  -1277       0      0    0     coup:46 overthrown:4
+sin_dialogos/rewilding                      50    0%      -  2057.8  1.93  1.93   44.8   39.4    -6.2   225   29.9  1.99   -702       0      0    0            overthrown:50
+sin_dialogos/verde_moderada                 50    0%      -  2085.0  0.74  1.07   -2.2   36.3    50.9  1083    0.0  1.57    -76       0      0    0               old_age:50
+sin_dialogos/fuerte                         50  100%   2040  2041.3  0.77  1.58   -1.9   17.6    53.7   574    0.1  1.54   1435       0      4   48                   win:50
+sin_dialogos/fuerte_sin_srm                 50   98%   2080  2074.3  0.81  1.06  -14.2   15.8    76.0   821    0.0  1.60   1086       0     13    0         old_age:1 win:49
+segunda_partida/idle                        50    0%      -  2035.4  1.71  1.73   71.0  133.4     0.2   -43    0.0  1.72  -1277       0      0    0     coup:46 overthrown:4
+segunda_partida/rewilding                   50    0%      -  2057.8  1.93  1.93   44.8   39.4    -6.2   225   29.9  1.99   -702       0      0    0            overthrown:50
+segunda_partida/verde_moderada              50    0%      -  2085.0  0.88  1.08   -2.3   35.9    54.6  1086    0.0  1.57    -77       0      0    0               old_age:50
+segunda_partida/fuerte                      50  100%   2040  2041.4  0.79  1.58   -1.9   17.7    54.6   569    0.1  1.54   1434       0      3   48                   win:50
+segunda_partida/fuerte_sin_srm              50   96%   2080  2074.2  0.87  1.06  -14.1   15.8    76.3   814    0.0  1.60   1067       0     10    0         old_age:2 win:48
+extincion_declarada_activa/idle             50    0%      -  2035.3  1.71  1.72   70.8  152.7     0.3   -42    0.0  1.72  -1354       0      0    0     coup:46 overthrown:4
+extincion_declarada_activa/rewilding        50    0%      -  2057.7  1.95  1.92   41.1   38.8    -6.1   274   30.1  1.98   -707       0      0    0            overthrown:50
+extincion_declarada_activa/verde_moderada   50    8%   2050  2082.3  0.80  1.10   -2.3   26.8    56.2  1090    0.0  1.57     66       0      4    0         old_age:46 win:4
+extincion_declarada_activa/fuerte           50  100%   2040  2042.3  0.77  1.56   -2.1   14.5    54.9   577    0.0  1.54   1427       0      4   49                   win:50
+extincion_declarada_activa/fuerte_sin_srm   50   96%   2080  2073.6  0.80  1.10  -13.2    2.8    75.2   894    0.0  1.59   1074       0     15    0         old_age:2 win:48
+mejoras_gratis/idle                         50    0%      -  2035.4  1.71  1.73   71.0  133.4     0.2   -43    0.0  1.72  -1277       0      0    0     coup:46 overthrown:4
+mejoras_gratis/rewilding                    50    0%      -  2057.8  1.93  1.93   44.8   39.4    -6.2   225   29.9  1.99   -702       0      0    0            overthrown:50
+mejoras_gratis/verde_moderada               50    0%      -  2085.0  0.74  1.07   -2.2   36.3    51.9  1084    0.0  1.57    -76       0      0    0               old_age:50
+mejoras_gratis/fuerte                       50  100%   2040  2041.4  0.79  1.58   -1.9   17.7    54.6   569    0.1  1.54   1434       0      3   48                   win:50
+mejoras_gratis/fuerte_sin_srm               50   96%   2080  2074.2  0.87  1.06  -14.1   15.8    76.3   814    0.0  1.60   1067       0     10    0         old_age:2 win:48
+sin_eventos_sandbox/idle                     5    0%      -  2085.0  3.35  3.35   72.9   18.8  -106.5    24   39.0  3.35   -762       0      0    0                horizon:5
+sin_eventos_sandbox/solo_mix                 5    0%      -  2085.0  2.16  2.16    2.2    5.1   -34.3   898   45.0  2.38   -240       0      0    0                horizon:5
+sin_eventos_sandbox/decrecimiento            5    0%      -  2085.0  1.89  1.89   27.7   73.3    32.2   365    3.8  1.89   -502       0      0    0                horizon:5
+sin_eventos_sandbox/tecno_nuclear            5    0%      -  2085.0  1.64  1.64    8.8  128.5    40.1   630    0.0  1.70   -596       0      0    0                horizon:5
+sin_eventos_sandbox/geoingenieria            5    0%      -  2085.0  0.76  3.01   67.1  136.9    36.0    43   10.5  1.53   -736       0      0    5                horizon:5
+sin_eventos_sandbox/geoingenieria_sin_veto   5    0%      -  2085.0  1.84  3.09   54.5  158.5    -6.2    41   20.0  1.84   -940       0      0    5                horizon:5
+sin_eventos_sandbox/vegana                   5    0%      -  2085.0  2.96  2.96   70.8   48.2   -19.6   -93    9.0  2.96   -788       0      0    0                horizon:5
+sin_eventos_sandbox/rewilding                5    0%      -  2085.0  1.97  1.97   -6.2    4.3    -2.4  1021   45.0  2.01   -193       0      0    0                horizon:5
+sin_eventos_sandbox/verde_moderada           5    0%      -  2085.0  1.10  1.10   -1.1   37.6    42.3  1024    0.0  1.57    -91       0      0    0                horizon:5
+sin_eventos_sandbox/fuerte0                  5  100%   2085  2085.0  0.24  0.99  -17.8   12.3    57.4   594    0.0  1.63   1000       0      0    5                    win:5
+sin_eventos_sandbox/fuerte                   5  100%   2085  2085.0  0.15  0.90  -17.9   17.0    48.2   986    0.0  1.54   1000       0      0    5                    win:5
+sin_eventos_sandbox/fuerte_sin_srm           5  100%   2085  2085.0  0.91  0.91  -16.7   17.2    48.7   870    0.0  1.59   1000       0      0    0                    win:5
+sin_eventos_sandbox/fuerte_sin_limites       5  100%   2085  2085.0  0.15  0.90  -17.9   17.0    48.2   986    0.0  1.54   1000       0      0    5                    win:5
+idle sin eventos, primer ano con 3 metas: []
+solo_mix sin eventos, primer ano con 3 metas: []
+decrecimiento sin eventos, primer ano con 3 metas: []
+tecno_nuclear sin eventos, primer ano con 3 metas: []
+geoingenieria sin eventos, primer ano con 3 metas: []
+geoingenieria_sin_veto sin eventos, primer ano con 3 metas: []
+vegana sin eventos, primer ano con 3 metas: []
+rewilding sin eventos, primer ano con 3 metas: []
+verde_moderada sin eventos, primer ano con 3 metas: []
+fuerte0 sin eventos, primer ano con 3 metas: [2050, 2050, 2050, 2050, 2050]
+fuerte sin eventos, primer ano con 3 metas: [2040, 2040, 2040, 2040, 2040]
+fuerte_sin_srm sin eventos, primer ano con 3 metas: [2080, 2080, 2080, 2080, 2080]
+fuerte_sin_limites sin eventos, primer ano con 3 metas: [2040, 2040, 2040, 2040, 2040]
+
+====================================================================================================
+MOMENTO DE INICIO
+====================================================================================================
+plan            n   win  winYr   endYr     T  Traw     Gt    ext  mood   PC  short  peak  score  wShort  wVolc  srm                               outcomes
+todo_2022      50  100%   2040  2041.4  0.79  1.58   -1.9   17.7  54.6  569    0.1  1.54   1434       0      3   48                                 win:50
+todo_2025      50   90%   2055  2057.0  0.61  1.64   -4.2   16.7  49.2  614    0.0  1.64   1175       0     11   43                       old_age:5 win:45
+todo_2030      50   36%   2065  2069.0  1.18  1.86   11.9   45.2  45.5  561    1.1  1.99     90       0      7   32  coup:6 old_age:19 overthrown:7 win:18
+todo_2035      50    0%      -  2041.5  1.79  1.82   66.5  125.0   9.6    6    0.0  1.88  -1204       0      0    3         coup:46 old_age:3 overthrown:1
+todo_2040      50    0%      -  2036.5  1.73  1.76   72.9  138.4   8.0  -42    0.0  1.75  -1299       0      0    0                                coup:50
+todo_2045      50    0%      -  2036.5  1.73  1.76   72.9  138.4   8.0  -42    0.0  1.75  -1299       0      0    0                                coup:50
+todo_2050      50    0%      -  2036.5  1.73  1.76   72.9  138.4   8.0  -42    0.0  1.75  -1299       0      0    0                                coup:50
+dieta_2022     50  100%   2040  2041.4  0.79  1.58   -1.9   17.7  54.6  569    0.1  1.54   1434       0      3   48                                 win:50
+red_2022       50  100%   2040  2041.4  0.79  1.58   -1.9   17.7  54.6  569    0.1  1.54   1434       0      3   48                                 win:50
+cultivos_2022  50  100%   2040  2041.4  0.79  1.58   -1.9   17.7  54.6  569    0.1  1.54   1434       0      3   48                                 win:50
+srm_2022       50  100%   2040  2041.4  0.79  1.58   -1.9   17.7  54.6  569    0.1  1.54   1434       0      3   48                                 win:50
+dieta_2030     50  100%   2040  2041.4  0.79  1.58   -1.9   17.7  54.6  569    0.1  1.54   1434       0      3   48                                 win:50
+red_2030       50   94%   2055  2055.7  0.65  1.61   -5.0   17.0  48.4  654    0.0  1.56   1231       0      6   44                       old_age:3 win:47
+cultivos_2030  50  100%   2050  2049.5  0.65  1.48   -6.6   16.6  51.3  657    0.0  1.55   1354       0      7   46                                 win:50
+srm_2030       50  100%   2040  2041.4  0.79  1.58   -1.9   17.7  54.6  569    0.1  1.54   1434       0      3   48                                 win:50
+dieta_2040     50  100%   2050  2049.4  0.67  1.49   -7.1   15.7  48.6  617    0.2  1.54   1351       0      7   44                                 win:50
+red_2040       50   78%   2065  2068.9  0.70  1.68   -8.1   17.7  54.1  798    0.0  1.59    923       0     10   45                      old_age:11 win:39
+cultivos_2040  50  100%   2060  2059.7  0.49  1.29  -10.7   15.2  63.6  758    0.0  1.55   1253       0      6   44                                 win:50
+srm_2040       50  100%   2045  2044.8  0.74  1.53   -4.3   13.3  53.8  631    0.2  1.54   1396       0      6   47                                 win:50
+dieta_2050     50  100%   2060  2061.8  0.49  1.32  -12.2   17.2  56.5  725    0.3  1.54   1224       0     10   41                                 win:50
+red_2050       50   40%   2075  2080.9  1.16  1.76   -9.1   18.9  53.1  880    0.0  1.67    374       0      9   45                      old_age:30 win:20
+cultivos_2050  50  100%   2070  2069.3  0.27  1.12  -14.6   15.9  80.8  852    0.1  1.55   1155       0     10   43                                 win:50
+srm_2050       50  100%   2055  2054.0  0.58  1.38   -9.5   13.2  54.2  741    0.0  1.54   1309       0      5   46                                 win:50
+dieta_2060     50   70%   2070  2074.0  0.43  1.16  -15.8   19.0  67.7  835    0.2  1.54    800       0     12   38                      old_age:15 win:35
+red_2060       50    8%   2085  2084.7  1.66  2.00   -1.4   23.2  29.6  796    2.1  1.98    -91       2      2   49                       old_age:46 win:4
+cultivos_2060  50  100%   2080  2079.5  0.49  0.95  -17.4   15.4  81.8  939    0.1  1.55   1054       0      8   14                                 win:50
+srm_2060       50  100%   2065  2062.5  0.42  1.23  -12.1   12.3  77.0  843    0.0  1.54   1224       0      8   41                                 win:50
+inicio     peak   cum   T50  Gt50  ext50   T85  raw85   Gt85  ext85
+todo_2022  1.54   130  0.60  -6.9   15.1  0.18   0.88  -18.5   17.6
+todo_2025  1.63   737  0.92  -0.8   18.3  0.68   1.18  -15.2   18.6
+todo_2030  2.13  2204  1.91  50.6   81.7  1.08   1.93   -0.2   22.6
+todo_2035  2.65  3356  2.33  68.2  109.8  1.47   2.50   16.4   27.3
+todo_2040  2.89  3667  2.49  69.7  150.9  1.88   2.67   20.6   36.3
+todo_2045  2.94  3856  2.47  77.9  174.3  1.95   2.77   19.8   21.8
+todo_2050  2.95  3924  2.47  82.8  174.3  2.20   2.81   19.3   26.5
+inyeccion             dCum   dT85  dGt85  dExt85  dPop85
+degrowth@2022         -505  -0.24   -6.6   130.2   -0.01
+degrowth@2030         -395  -0.19   -4.6   132.2   -0.02
+degrowth@2040         -278  -0.14   -2.1   134.6   -0.04
+degrowth@2050         -124  -0.07    1.3   138.1   -0.06
+degrowth@2060          -27  -0.03    4.5   141.2   -0.07
+vegan@2022            -435  -0.25    3.7    72.8    0.00
+vegan@2030            -392  -0.23    3.7    72.9    0.00
+vegan@2040            -331  -0.20    3.7    73.1    0.00
+vegan@2050            -257  -0.16    3.7    73.3    0.00
+vegan@2060            -173  -0.11    3.7    73.7    0.00
+ghg=-10@2022          -630  -0.23  -10.0    -1.5    0.00
+ghg=-10@2030          -549  -0.20  -10.0    -1.3    0.00
+ghg=-10@2040          -448  -0.17  -10.0    -1.1    0.00
+ghg=-10@2050          -349  -0.13  -10.0    -0.8    0.00
+ghg=-10@2060          -249  -0.08  -10.0    -0.5    0.00
+popgrowth=-0.35@2022  -224  -0.12    6.8   136.0   -0.94
+popgrowth=-0.35@2030  -107  -0.07    9.4   141.1   -0.61
+popgrowth=-0.35@2040     4  -0.02   12.1   145.4   -0.27
+popgrowth=-0.35@2050    41   0.00  -19.5   147.6   -0.03
+popgrowth=-0.35@2060   -87  -0.02    0.8    -0.0    0.08
+temp=-0.5@2022           0  -0.50    0.0    -3.3    0.00
+temp=-0.5@2030           1  -0.50    0.0    -3.2    0.00
+temp=-0.5@2040           2  -0.50    0.0    -3.2    0.00
+temp=-0.5@2050           1  -0.50    0.0    -3.2    0.00
+temp=-0.5@2060           1  -0.50    0.0    -3.2    0.00
+
+====================================================================================================
+IMPULSOS en 2030 (diferencia contra base)
+====================================================================================================
+animo_-10
+year    dT  dGt  dExt  dMood   dPC  dShort                     pc_parts
+2035  0.00  0.0   0.0  -10.0   5.0     0.0    [-4, 0, -5, -60, 0, 0, 0]
+2040  0.00  0.0   0.0  -10.0   0.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2045  0.01  0.0   0.0  -10.0  -5.0     0.0   [-8, 0, -10, -70, 0, 0, 0]
+2050  0.00  0.0   0.0  -10.0  -5.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2055  0.00  0.0   0.0  -10.0  -5.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2060  0.00  0.0   0.0  -10.0  -5.0     0.0  [-16, 0, -10, 235, 0, 0, 0]
+2085  0.00  0.0   0.0  -10.0  -5.0     0.0   [-8, 0, 302, 120, 0, 0, 0]
+emisiones_+20_5a
+year    dT   dGt  dExt  dMood   dPC  dShort                     pc_parts
+2035  0.02  20.0   0.1   -0.6  11.0     0.0   [-8, 10, -5, -60, 0, 0, 0]
+2040  0.04   0.0   0.2   -1.3  26.0     0.0   [-8, 5, -10, -60, 0, 0, 0]
+2045  0.06   0.0   0.2   -1.9  21.0     0.0   [-8, 0, -10, -70, 0, 0, 0]
+2050  0.05   0.0   0.2   -2.2  21.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2055  0.05   0.0   0.2   -2.5  21.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2060  0.04   0.0   0.2   -2.7  21.0     0.0  [-16, 0, -10, 235, 0, 0, 0]
+2085  0.04   0.0   0.3   -3.6  29.0     0.0   [-8, 0, 302, 120, 0, 0, 0]
+emisiones_-20_5a
+year     dT    dGt  dExt  dMood   dPC  dShort                     pc_parts
+2035  -0.02  -20.0  -0.1    0.6  15.0     0.0   [-4, 10, -5, -60, 0, 0, 0]
+2040  -0.04    0.0  -0.1    1.2  34.0     0.0   [-4, 5, -10, -60, 0, 0, 0]
+2045  -0.04    0.0  -0.2    1.7  34.0     0.0   [-8, 5, -10, -70, 0, 0, 0]
+2050  -0.05    0.0  -0.2    2.0  34.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2055  -0.05    0.0  -0.2    2.2  34.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2060  -0.04    0.0  -0.2    2.4  34.0     0.0  [-16, 0, -10, 235, 0, 0, 0]
+2085  -0.03    0.0  -0.2    3.3  34.0     0.0   [-8, 0, 302, 120, 0, 0, 0]
+proteger_40%_5a
+year     dT    dGt   dExt  dMood     dPC  dShort                     pc_parts
+2035  -0.07  -35.7  -19.4  -27.4    65.0    29.1    [-4, 0, 15, -20, 0, 0, 0]
+2040  -0.11    0.0   -0.4    2.9    89.0     0.0  [-4, 10, -10, -60, 0, 0, 0]
+2045  -0.10    0.0   -0.4    3.5    89.0     0.0   [-8, 5, -10, -70, 0, 0, 0]
+2050  -0.10    0.0   -0.4    3.8    89.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2055  -0.08    0.0   -0.4    4.0    89.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2060  -0.07   30.0    0.4   12.9  -211.0    -9.0  [-16, 0, -10, -65, 0, 0, 0]
+2085  -0.01    0.0   -0.1    1.2    89.0     0.0   [-8, 0, 302, 120, 0, 0, 0]
+rinde_-20%_5a
+year    dT  dGt  dExt  dMood   dPC  dShort                     pc_parts
+2035  0.00  0.6  10.5   -0.0  10.0     0.0  [-4, 10, -10, -60, 0, 0, 0]
+2040  0.00  0.0   0.0   -0.1  27.0     0.0    [-8, 5, -8, -60, 0, 0, 0]
+2045  0.01  0.0   0.0   -0.1  27.0     0.0   [-8, 5, -10, -70, 0, 0, 0]
+2050  0.00  0.0   0.0   -0.2  27.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2055  0.00  0.0   0.0   -0.2  27.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2060  0.00  0.0   0.0   -0.2  27.0     0.0  [-16, 0, -10, 235, 0, 0, 0]
+2085  0.01  0.0   0.0   -0.2  35.0     0.0   [-8, 0, 302, 120, 0, 0, 0]
+temp_+0.5_5a
+year    dT  dGt  dExt  dMood    dPC  dShort                     pc_parts
+2035  0.50  0.0   1.9  -20.8  -20.0     0.0  [-24, 0, -10, -60, 0, 0, 0]
+2040  0.00  0.0   0.0   -8.1   10.0     0.0   [12, 0, -10, -60, 0, 0, 0]
+2045  0.01  0.0   0.0   -8.1    5.0     0.0   [-8, 0, -10, -70, 0, 0, 0]
+2050  0.00  0.0   0.0   -8.1    5.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2055  0.00  0.0   0.0   -8.1    5.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2060  0.00  0.0   0.0   -8.1    5.0     0.0  [-16, 0, -10, 235, 0, 0, 0]
+2085  0.00  0.0   0.0   -8.1   13.0     0.0   [-8, 0, 302, 120, 0, 0, 0]
+temp_-0.5_5a
+year     dT  dGt  dExt  dMood   dPC  dShort                     pc_parts
+2035  -0.50  0.0  -1.4    6.7  37.0     0.0    [8, 20, -5, -60, 0, 0, 0]
+2040   0.00  0.0   0.0   -6.1  27.0     0.0  [-28, 0, -10, -60, 0, 0, 0]
+2045   0.01  0.0   0.0   -6.1  22.0     0.0   [-8, 0, -10, -70, 0, 0, 0]
+2050   0.00  0.0   0.0   -6.1  22.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2055   0.00  0.0   0.0   -6.1  22.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2060   0.00  0.0   0.0   -6.1  22.0     0.0  [-16, 0, -10, 235, 0, 0, 0]
+2085   0.00  0.0   0.0   -6.1  30.0     0.0   [-8, 0, 302, 120, 0, 0, 0]
+veto_vegano_regional
+year    dT  dGt  dExt  dMood   dPC  dShort                     pc_parts
+2035  0.00  0.0   0.0   -3.5  10.0     0.0    [-4, 5, -5, -60, 0, 0, 0]
+2040  0.00  0.0   0.0   -3.5  10.0     0.0   [-8, 5, -10, -75, 0, 0, 0]
+2045  0.01  0.0   0.0   -3.5   5.0     0.0   [-8, 0, -10, -70, 0, 0, 0]
+2050  0.00  0.0   0.0   -3.5   5.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2055  0.00  0.0   0.0   -3.5   5.0     0.0   [-8, 0, -10, -75, 0, 0, 0]
+2060  0.00  0.0   0.0   -3.5   5.0     0.0  [-16, 0, -10, 235, 0, 0, 0]
+2085  0.00  0.0   0.0   -3.5   5.0     0.0   [-8, 0, 302, 120, 0, 0, 0]
+base parts: 2025:[-6, 10, -5, -25, 0, 0, 15] 2030:[-4, 10, -5, -70, 0, 0, 0] 2035:[-4, 10, -5, -75, 0, 0, 0] 2040:[-8, 5, -10, -75, 0, 0, 0] 2045:[-8, 5, -10, -70, 0, 0, 0] 2050:[-8, 0, -10, -75, 0, 0, 0] 2055:[-8, 0, -10, -75, 0, 0, 0] 2060:[-16, 0, -10, 235, 0, 0, 0] 2065:[-16, 0, -10, -30, 0, 0, 0] 2070:[-16, 0, -10, -25, 0, 0, 0] 2075:[-8, 0, -10, -25, 0, 0, 0] 2080:[-8, 0, -10, -20, 0, 0, 0] 2085:[-8, 0, 302, 120, 0, 0, 0]
+
+====================================================================================================
+REGIONES
+====================================================================================================
+calentamiento global con habitabilidad 0: Southern Africa None, Southern Europe None, Eastern Europe 8.2, Western Asia 3.1, Northern Africa 2.4, Northern Europe None, Central Asia None, South-eastern Asia 7.2, Southern Asia 5.1, Southern America None, Oceania 5.1, Eastern Africa 6.6, Australasia None, Western Europe None, Central America None, Central Africa 2.4, Caribbean None, Eastern Asia 4.3, Northern America None, Western Africa 6.2
+degrowth 2022: {'Lower-Middle': 6, 'High': 5, 'Upper-Middle': 6, 'Low': 3} hab<5: [] mood<5: []
+degrowth 2040: {'Upper-Middle': 11, 'High': 1, 'Lower-Middle': 6, 'Low': 2} hab<5: [] mood<5: []
+degrowth 2060: {'Upper-Middle': 16, 'Lower-Middle': 4} hab<5: ['Northern Africa', 'Central Africa'] mood<5: ['Southern Africa', 'Southern Europe', 'Eastern Europe', 'Western Asia', 'Northern Africa', 'Northern Europe', 'Central Asia', 'South-eastern Asia', 'Southern Asia', 'Southern America', 'Oceania', 'Eastern Africa', 'Australasia', 'Western Europe', 'Central America', 'Central Africa', 'Caribbean', 'Eastern Asia', 'Northern America', 'Western Africa']
+degrowth 2080: {'Upper-Middle': 18, 'Lower-Middle': 2} hab<5: ['Western Asia', 'Northern Africa', 'Central Africa'] mood<5: ['Southern Africa', 'Southern Europe', 'Eastern Europe', 'Western Asia', 'Northern Africa', 'Northern Europe', 'Central Asia', 'South-eastern Asia', 'Southern Asia', 'Southern America', 'Oceania', 'Eastern Africa', 'Australasia', 'Western Europe', 'Central America', 'Central Africa', 'Caribbean', 'Eastern Asia', 'Northern America', 'Western Africa']
+fastdev 2022: {'Lower-Middle': 6, 'High': 5, 'Upper-Middle': 6, 'Low': 3} hab<5: [] mood<5: []
+fastdev 2040: {'Upper-Middle': 8, 'High': 6, 'Lower-Middle': 5, 'Low': 1} hab<5: [] mood<5: []
+fastdev 2060: {'Upper-Middle': 7, 'High': 11, 'Lower-Middle': 2} hab<5: ['Northern Africa', 'Central Africa'] mood<5: ['Southern Africa', 'Southern Europe', 'Eastern Europe', 'Western Asia', 'Northern Africa', 'Northern Europe', 'Central Asia', 'South-eastern Asia', 'Southern Asia', 'Southern America', 'Oceania', 'Eastern Africa', 'Australasia', 'Western Europe', 'Central America', 'Central Africa', 'Caribbean', 'Eastern Asia', 'Northern America', 'Western Africa']
+fastdev 2080: {'High': 16, 'Upper-Middle': 4} hab<5: ['Western Asia', 'Northern Africa', 'Central Africa'] mood<5: ['Southern Africa', 'Southern Europe', 'Eastern Europe', 'Western Asia', 'Northern Africa', 'Northern Europe', 'Central Asia', 'South-eastern Asia', 'Southern Asia', 'Southern America', 'Oceania', 'Eastern Africa', 'Australasia', 'Western Europe', 'Central America', 'Central Africa', 'Caribbean', 'Eastern Asia', 'Northern America', 'Western Africa']
+fuerte 2022: {'Lower-Middle': 6, 'High': 5, 'Upper-Middle': 6, 'Low': 3} hab<5: [] mood<5: []
+  The Malthusian 3.0/11.11%, The Utopian 5.0/11.11%, The Consumerist 3.0/11.11%, The Fanonist 3.0/11.11%, The Ecofeminist 3.0/11.11%, The Authoritarian 3.0/11.11%, The Accelerationist 3.0/11.11%, The Environmentalist 3.0/11.11%, The Animal Liberationist 3.0/11.11%
+fuerte 2040: {'Upper-Middle': 7, 'High': 5, 'Lower-Middle': 6, 'Low': 2} hab<5: [] mood<5: []
+  The Malthusian 3.0/11.0%, The Utopian 15.0/11.25%, The Consumerist -6.0/10.64%, The Fanonist 9.0/11.16%, The Ecofeminist 10.0/11.25%, The Authoritarian 1.5/10.95%, The Accelerationist 2.5/10.99%, The Environmentalist 18.0/11.63%, The Animal Liberationist 8.5/11.14%
+fuerte 2060: {'Upper-Middle': 5, 'High': 11, 'Lower-Middle': 4} hab<5: [] mood<5: []
+  The Malthusian 3.0/11.0%, The Utopian 17.5/11.26%, The Consumerist -8.5/10.6%, The Fanonist 10.0/11.15%, The Ecofeminist 10.5/11.29%, The Authoritarian 1.5/10.95%, The Accelerationist 4.0/10.98%, The Environmentalist 21.0/11.61%, The Animal Liberationist 9.5/11.16%
+fuerte 2080: {'High': 12, 'Upper-Middle': 6, 'Lower-Middle': 2} hab<5: [] mood<5: []
+  The Malthusian 3.0/10.98%, The Utopian 17.5/11.3%, The Consumerist -8.5/10.38%, The Fanonist 10.0/11.06%, The Ecofeminist 10.5/11.47%, The Authoritarian 1.5/10.93%, The Accelerationist 4.0/10.96%, The Environmentalist 21.0/11.65%, The Animal Liberationist 9.5/11.28%
+region                 popM        income   dev  mood   hab   Thi   licB
+Southern Africa       79.98          High   0.0  10.0  12.0  19.8   0.92
+Southern Europe      152.37          High   0.6  10.0  10.0  21.0   1.76
+Eastern Europe       307.89          High   0.0  10.0  10.0  18.4   3.55
+Western Asia         304.91          High   0.0  10.0  12.0  33.1   3.51
+Northern Africa      308.66  Upper-Middle  0.77  10.0  12.0  34.0   3.23
+Northern Europe      107.46          High   0.0  10.0  10.0  10.7   1.24
+Central Asia          91.74  Upper-Middle  0.82  10.0  10.0  23.4   0.98
+South-eastern Asia    795.3  Upper-Middle  0.97  10.0  11.0  29.9   9.07
+Southern Asia       2548.28  Upper-Middle  0.43  10.0  11.0  30.2  22.51
+Southern America     463.12          High   0.0  10.0  11.0  28.6   5.33
+Oceania               13.54          High   0.0  10.0  11.0  31.0   0.16
+Eastern Africa       738.95  Lower-Middle  0.87  10.0  11.0  29.5   4.61
+Australasia           31.11          High   0.0  10.0  12.0  25.5   0.36
+Western Europe       197.85          High   0.0  10.0  10.0  15.5   2.28
+Central America      216.43  Upper-Middle  0.92  10.0  11.0  28.5   2.42
+Central Africa       258.63  Upper-Middle   0.3  10.0  11.0  33.9   2.13
+Caribbean             45.71          High   0.0  10.0  11.0  28.1   0.53
+Eastern Asia        1781.72          High   0.0  10.0  10.0  31.4  20.52
+Northern America     375.11          High   0.0  10.0  10.0  24.2   4.32
+Western Africa       685.59  Lower-Middle  0.75  10.0  11.0  30.4   3.85
+idle 2022: {'Lower-Middle': 6, 'High': 5, 'Upper-Middle': 6, 'Low': 3} hab<5: [] mood<5: []
+idle 2040: {'Upper-Middle': 7, 'High': 5, 'Lower-Middle': 6, 'Low': 2} hab<5: [] mood<5: []
+idle 2060: {'Upper-Middle': 5, 'High': 11, 'Lower-Middle': 4} hab<5: ['Northern Africa', 'Central Africa'] mood<5: ['Southern Africa', 'Southern Europe', 'Eastern Europe', 'Western Asia', 'Northern Africa', 'Northern Europe', 'Central Asia', 'South-eastern Asia', 'Southern Asia', 'Southern America', 'Oceania', 'Eastern Africa', 'Australasia', 'Western Europe', 'Central America', 'Central Africa', 'Caribbean', 'Eastern Asia', 'Northern America', 'Western Africa']
+idle 2080: {'High': 12, 'Upper-Middle': 6, 'Lower-Middle': 2} hab<5: ['Western Asia', 'Northern Africa', 'Central Africa'] mood<5: ['Southern Africa', 'Southern Europe', 'Eastern Europe', 'Western Asia', 'Northern Africa', 'Northern Europe', 'Central Asia', 'South-eastern Asia', 'Southern Asia', 'Southern America', 'Oceania', 'Eastern Africa', 'Australasia', 'Western Europe', 'Central America', 'Central Africa', 'Caribbean', 'Eastern Asia', 'Northern America', 'Western Africa']
+region                 popM        income   dev    mood   hab   Thi   licB
+Southern Africa       85.04          High   0.0  -10.31  10.0  21.1   0.98
+Southern Europe      151.98          High   0.6  -10.31  10.0  22.9   1.75
+Eastern Europe       314.55          High   0.0  -10.31  10.0  20.2   3.62
+Western Asia          311.9          High   0.0  -10.31   0.0  36.1   3.59
+Northern Africa      336.37  Upper-Middle  0.77  -10.31   0.0  37.2   3.52
+Northern Europe      107.19          High   0.0  -10.31  10.0  11.9   1.23
+Central Asia          99.51  Upper-Middle  0.82  -10.31  10.0  26.1   1.06
+South-eastern Asia   849.89  Upper-Middle  0.97  -10.31  10.0  31.9   9.69
+Southern Asia       2866.89  Upper-Middle  0.43  -10.31  10.0  33.3  25.32
+Southern America      473.9          High   0.0  -10.31  10.0  30.1   5.46
+Oceania               13.86          High   0.0  -10.31  10.0  33.6   0.16
+Eastern Africa       918.21  Lower-Middle  0.87  -10.31  10.0  32.0   5.73
+Australasia           31.04          High   0.0  -10.31  10.0  27.9   0.36
+Western Europe       197.35          High   0.0  -10.31  10.0  18.1   2.27
+Central America      232.45  Upper-Middle  0.92  -10.31  10.0  30.4    2.6
+Central Africa       296.86  Upper-Middle   0.3  -10.31   0.0  37.1   2.45
+Caribbean             46.33          High   0.0  -10.31  10.0  29.9   0.53
+Eastern Asia        1821.85          High   0.0  -10.31  10.0  34.5  20.99
+Northern America     374.15          High   0.0  -10.31  10.0  26.1   4.31
+Western Africa       864.41  Lower-Middle  0.75  -10.31  10.0  32.6   4.86

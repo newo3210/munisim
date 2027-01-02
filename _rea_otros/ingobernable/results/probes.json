@@ -1,0 +1,637 @@
+{
+ "inicio": {
+  "pesos": 12000,
+  "usd": 15,
+  "es": 85,
+  "ap": 80,
+  "inf": 25,
+  "br": 0,
+  "fin": 45,
+  "leg": 22,
+  "camp": 39,
+  "desgaste": 4
+ },
+ "acciones": {
+  "EMITIR": {
+   "pesos": 5000,
+   "estabilidad": -4,
+   "aprobacion": 3,
+   "inflacion": 6,
+   "MILITARES": -1.6,
+   "CAMPO": -1.6,
+   "MEDIOS": -3,
+   "IZQUIERDA": 6.4,
+   "DERECHA": -6.2
+  },
+  "DEVALUAR": {
+   "usd": 10.4,
+   "estabilidad": -8,
+   "aprobacion": -8,
+   "inflacion": 13.6,
+   "brecha": -30,
+   "MILITARES": 1.2,
+   "CAMPO": 6.2,
+   "IZQUIERDA": -5,
+   "DERECHA": 2.4
+  },
+  "CEPO": {
+   "aprobacion": 2,
+   "MILITARES": -2,
+   "CAMPO": -6,
+   "MEDIOS": -4,
+   "IZQUIERDA": 10.6,
+   "DERECHA": -9
+  },
+  "AUDITAR": {
+   "pesos": -6793.47,
+   "estabilidad": -2,
+   "corrupcion": -9,
+   "MILITARES": -0.8,
+   "CAMPO": -0.8,
+   "INDUSTRIA": -5,
+   "MEDIOS": 5,
+   "IZQUIERDA": 2,
+   "DERECHA": -1.6,
+   "ECOLOGISTAS": 4
+  },
+  "MESA_DIALOGO": {
+   "pesos": -8491.83,
+   "estabilidad": 12,
+   "inflacion": -3,
+   "MILITARES": -2,
+   "CAMPO": -2,
+   "INDUSTRIA": 5,
+   "IZQUIERDA": 5,
+   "DERECHA": -4,
+   "ECOLOGISTAS": -4
+  },
+  "TOMAR_DEUDA:3": {
+   "usd": 45,
+   "estabilidad": -10,
+   "corrupcion": 8
+  },
+  "VENDER_EMPRESA:correo": {
+   "usd": 8.4,
+   "estabilidad": -4,
+   "MILITARES": 2.4,
+   "CAMPO": 2.4,
+   "INDUSTRIA": 5,
+   "MEDIOS": -5,
+   "IZQUIERDA": -10.8,
+   "DERECHA": 10.8,
+   "ECOLOGISTAS": -4
+  },
+  "IMPUESTOS:35": {
+   "MILITARES": -0.6,
+   "CAMPO": -2.1,
+   "IZQUIERDA": 4.5,
+   "DERECHA": -4.2
+  },
+  "RETENCIONES:AGRO:30": {
+   "CAMPO": -5,
+   "IZQUIERDA": 2
+  },
+  "INVERTIR:noa:TURISMO": {
+   "pesos": -300,
+   "INDUSTRIA": -2.4,
+   "IZQUIERDA": -1.6,
+   "DERECHA": 2,
+   "ECOLOGISTAS": 3
+  },
+  "INVERTIR:noa:PETROLEO": {
+   "pesos": -1750,
+   "usd": -5,
+   "corrupcion": 2,
+   "MILITARES": 3,
+   "INDUSTRIA": 9.8,
+   "IZQUIERDA": -1.2,
+   "ECOLOGISTAS": -10
+  }
+ },
+ "laffer": {
+  "10": 10,
+  "20": 20,
+  "25": 25,
+  "30": 30,
+  "35": 35,
+  "40": 37.6,
+  "45": 39.6,
+  "50": 41
+ },
+ "mediosAgresivos": {
+  "30": true,
+  "39": true,
+  "41": false,
+  "59": false,
+  "61": false,
+  "80": false
+ },
+ "antagonismo": {
+  "MILITARES": {
+   "MILITARES": 10,
+   "IZQUIERDA": -4
+  },
+  "CAMPO": {
+   "CAMPO": 10,
+   "IZQUIERDA": -4
+  },
+  "INDUSTRIA": {
+   "INDUSTRIA": 10,
+   "ECOLOGISTAS": -8
+  },
+  "MEDIOS": {
+   "MEDIOS": 10
+  },
+  "IZQUIERDA": {
+   "MILITARES": -4,
+   "CAMPO": -4,
+   "IZQUIERDA": 10,
+   "DERECHA": -8
+  },
+  "DERECHA": {
+   "IZQUIERDA": -8,
+   "DERECHA": 10
+  },
+  "ECOLOGISTAS": {
+   "INDUSTRIA": -8,
+   "ECOLOGISTAS": 10
+  }
+ },
+ "obras": {
+  "0": [
+   [
+    "AGRO",
+    2000,
+    5657,
+    3
+   ],
+   [
+    "MINERIA",
+    6250,
+    17678,
+    18
+   ],
+   [
+    "PETROLEO",
+    8750,
+    24749,
+    14
+   ],
+   [
+    "INDUSTRIA",
+    5000,
+    14142,
+    8
+   ],
+   [
+    "TURISMO",
+    1500,
+    4243,
+    5
+   ],
+   [
+    "CONOCIMIENTO",
+    1500,
+    4243,
+    6
+   ]
+  ],
+  "1": [
+   [
+    "AGRO",
+    2000,
+    5657,
+    4
+   ],
+   [
+    "MINERIA",
+    6250,
+    17678,
+    24
+   ],
+   [
+    "PETROLEO",
+    8750,
+    24749,
+    18
+   ],
+   [
+    "INDUSTRIA",
+    5000,
+    14142,
+    10
+   ],
+   [
+    "TURISMO",
+    1500,
+    4243,
+    6
+   ],
+   [
+    "CONOCIMIENTO",
+    1500,
+    4243,
+    8
+   ]
+  ],
+  "2": [
+   [
+    "AGRO",
+    2600,
+    7354,
+    5
+   ],
+   [
+    "MINERIA",
+    8125,
+    22981,
+    30
+   ],
+   [
+    "PETROLEO",
+    11375,
+    32173,
+    23
+   ],
+   [
+    "INDUSTRIA",
+    6500,
+    18385,
+    13
+   ],
+   [
+    "TURISMO",
+    1950,
+    5515,
+    8
+   ],
+   [
+    "CONOCIMIENTO",
+    1950,
+    5515,
+    10
+   ]
+  ]
+ },
+ "presidentes": {
+  "peron": {
+   "c": 0,
+   "ap": 80,
+   "es": 85,
+   "inf": 25,
+   "br": 0,
+   "usd": 15,
+   "$": 12000,
+   "ex": 45,
+   "co": 25,
+   "ca": 0,
+   "edu": 55,
+   "di": 0,
+   "sat": 56.2,
+   "dev": 50,
+   "vote": 65.5,
+   "loy": 60,
+   "cong": 41.8,
+   "med": 50,
+   "mil": 50,
+   "fmin": 30,
+   "pbi": 5190,
+   "gasto": 73.29,
+   "bal": 1.97,
+   "social": 45,
+   "deuda": 0,
+   "fmi": false
+  },
+  "menem": {
+   "c": 0,
+   "ap": 55,
+   "es": 60,
+   "inf": 20,
+   "br": 0,
+   "usd": 70,
+   "$": 10000,
+   "ex": 55,
+   "co": 40,
+   "ca": 0,
+   "edu": 45,
+   "di": 0,
+   "sat": 60.5,
+   "dev": 50,
+   "vote": 55.1,
+   "loy": 60,
+   "cong": 41.8,
+   "med": 100,
+   "mil": 50,
+   "fmin": 25,
+   "pbi": 3685,
+   "gasto": 90.39,
+   "bal": -0.81,
+   "social": 45,
+   "deuda": 0,
+   "fmi": true
+  },
+  "cefelina": {
+   "c": 0,
+   "ap": 55,
+   "es": 70,
+   "inf": 36,
+   "br": 0,
+   "usd": 55,
+   "$": 14000,
+   "ex": 50,
+   "co": 38,
+   "ca": 0,
+   "edu": 58,
+   "di": 0,
+   "sat": 47.8,
+   "dev": 55,
+   "vote": 48.8,
+   "loy": 60,
+   "cong": 41.8,
+   "med": 55,
+   "mil": 42,
+   "fmin": 30,
+   "pbi": 4959,
+   "gasto": 49.74,
+   "bal": 5.24,
+   "social": 42,
+   "deuda": 0,
+   "fmi": false
+  },
+  "nestor": {
+   "c": 0,
+   "ap": 30,
+   "es": 54,
+   "inf": 24,
+   "br": 15,
+   "usd": 18,
+   "$": 9000,
+   "ex": 32,
+   "co": 32,
+   "ca": 0,
+   "edu": 52,
+   "di": 0,
+   "sat": 50.7,
+   "dev": 35,
+   "vote": 37.7,
+   "loy": 60,
+   "cong": 41.8,
+   "med": 50,
+   "mil": 50,
+   "fmin": 50,
+   "pbi": 2622,
+   "gasto": 58.85,
+   "bal": 3.52,
+   "social": 45,
+   "deuda": 0,
+   "fmi": true
+  },
+  "alfonsin": {
+   "c": 0,
+   "ap": 70,
+   "es": 50,
+   "inf": 80,
+   "br": 35,
+   "usd": 8,
+   "$": 10000,
+   "ex": 68,
+   "co": 30,
+   "ca": 0,
+   "edu": 55,
+   "di": 0,
+   "sat": 20.7,
+   "dev": 45,
+   "vote": 42.7,
+   "loy": 60,
+   "cong": 41.8,
+   "med": 50,
+   "mil": 25,
+   "fmin": 25,
+   "pbi": 2697,
+   "gasto": 89.56,
+   "bal": -0.41,
+   "social": 45,
+   "deuda": 25,
+   "fmi": true
+  },
+  "duhalde": {
+   "c": 0,
+   "ap": 55,
+   "es": 58,
+   "inf": 28,
+   "br": 25,
+   "usd": 8,
+   "$": 11000,
+   "ex": 40,
+   "co": 45,
+   "ca": 0,
+   "edu": 48,
+   "di": 0,
+   "sat": 47.1,
+   "dev": 35,
+   "vote": 48.4,
+   "loy": 60,
+   "cong": 41.8,
+   "med": 42,
+   "mil": 55,
+   "fmin": 42,
+   "pbi": 2117,
+   "gasto": 57.67,
+   "bal": 1.01,
+   "social": 45,
+   "deuda": 0,
+   "fmi": true
+  },
+  "milanga": {
+   "c": 0,
+   "ap": 70,
+   "es": 65,
+   "inf": 40,
+   "br": 15,
+   "usd": 10,
+   "$": 10000,
+   "ex": 50,
+   "co": 35,
+   "ca": 0,
+   "edu": 48,
+   "di": 0,
+   "sat": 43.9,
+   "dev": 40,
+   "vote": 54.3,
+   "loy": 60,
+   "cong": 41.8,
+   "med": 45,
+   "mil": 50,
+   "fmin": 15,
+   "pbi": 2611,
+   "gasto": 60.88,
+   "bal": 1.76,
+   "social": 45,
+   "deuda": 25,
+   "fmi": true
+  },
+  "de-la-rua": {
+   "c": 0,
+   "ap": 25,
+   "es": 32,
+   "inf": 15,
+   "br": 25,
+   "usd": 5,
+   "$": 10000,
+   "ex": 64,
+   "co": 55,
+   "ca": 0,
+   "edu": 50,
+   "di": 0,
+   "sat": 51.7,
+   "dev": 30,
+   "vote": 35.7,
+   "loy": 60,
+   "cong": 41.8,
+   "med": 50,
+   "mil": 50,
+   "fmin": 50,
+   "pbi": 1593,
+   "gasto": 95.57,
+   "bal": -2.54,
+   "social": 45,
+   "deuda": 100,
+   "fmi": true
+  }
+ },
+ "desgasteAprob": {
+  "0": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    25
+   ],
+   [
+    2,
+    25
+   ],
+   [
+    3,
+    25
+   ],
+   [
+    6,
+    24.9
+   ],
+   [
+    9,
+    24.7
+   ],
+   [
+    12,
+    24.6
+   ],
+   [
+    18,
+    24.2
+   ]
+  ],
+  "1": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    18.5
+   ],
+   [
+    2,
+    13.6
+   ],
+   [
+    3,
+    10.1
+   ],
+   [
+    6,
+    4.1
+   ],
+   [
+    9,
+    1.7
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    18,
+    0.9
+   ]
+  ],
+  "2": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    24.3
+   ],
+   [
+    2,
+    23.6
+   ],
+   [
+    3,
+    22.8
+   ],
+   [
+    6,
+    20.7
+   ],
+   [
+    9,
+    19
+   ],
+   [
+    12,
+    17.7
+   ],
+   [
+    18,
+    17.1
+   ]
+  ]
+ },
+ "inaccion": [
+  [
+   0,
+   47.5,
+   47.5,
+   54.2,
+   54.2
+  ],
+  [
+   6,
+   52.4,
+   50.5,
+   52.2,
+   52.3
+  ],
+  [
+   12,
+   61.8,
+   53.4,
+   48.7,
+   50.2
+  ],
+  [
+   18,
+   71.4,
+   56.4,
+   43.9,
+   48.8
+  ]
+ ],
+ "determinista": true
+}

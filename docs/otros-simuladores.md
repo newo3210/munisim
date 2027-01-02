@@ -2,6 +2,25 @@
 
 Juegos y simuladores con modelos de gobierno elaborados, relevados en diciembre de 2026. La mayoría trabaja a escala nacional. En los juegos de ciudades suele pesar más la construcción que la política.
 
+## Juegos analizados
+
+Los cuatro juegos gratuitos que se juegan en el navegador se estudiaron con el mismo método que MuniSim: reconstrucción de reglas y simulaciones por lotes sobre el motor de cada juego.
+
+| Juego | Simulaciones | Qué mueve el sistema | Resultado principal |
+| --- | ---: | --- | --- |
+| [Ingobernable](otros/ingobernable.md) | 13.234 | Reservas de dólares, inflación y expectativas | La mejor estrategia ganó 150 de 150 partidas con seis presidentes |
+| [Dynamic Social Democracy](otros/dynamic-social-democracy.md) | 1.982 | Desempleo, coaliciones y facciones internas | Sin plan de empleo el SPD pierde 14 puntos de voto |
+| [Half-Earth Socialism](otros/half-earth-socialism.md) | 20.262 | Capital político, alimentos y clima | Las recetas de un solo tema ganan como mucho el 3 % |
+| [En-ROADS](otros/en-roads.md) | 3.789 | Energía, emisiones y temperatura | Seis palancas bajan 2100 de 3,31 °C a 1,92 °C |
+
+Tres patrones se repiten:
+
+- **Lo que más pesa tarda en verse.** La brecha cambiaria, el desempleo y las emisiones casi no mueven el marcador el día en que cambian.
+- **Esperar tiene un costo medible.** En Dynamic Social Democracy y Half-Earth Socialism ese costo salta de golpe pasado cierto punto.
+- **Las piezas se combinan.** En En-ROADS las medidas energéticas se pisan entre sí, y en Ingobernable las piezas de la mejor estrategia se reemplazan unas a otras. Sumar efectos medidos por separado exagera el resultado.
+
+Para herramientas que trabajan con datos observados, ver [Simuladores de políticas públicas con datos reales](simuladores-politicas-reales.md).
+
 ## Simulación profunda
 
 | Juego | Qué simula | Idea para estudiar |

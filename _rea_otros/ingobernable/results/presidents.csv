@@ -1,0 +1,89 @@
+dificultad,presidente,estilo,n,reelecto,completo,meses,legislativas,voto_pre,voto,inflacion,reservas,estabilidad,satisfaccion,desarrollo,corrupcion
+FACIL,peron,inactivo (eventos al azar),12,0,25,37.2,59.9,37.5,29.8,40,8.9,47.4,48.4,71.5,38.4
+FACIL,peron,ordenado,12,100,100,45,76.7,83.6,85.2,2.8,305,99.5,77.1,86.3,28.4
+FACIL,peron,ordenado sin campaña,12,100,100,45,76.7,83.6,85.2,2.8,305,99.2,77.1,86.3,28.2
+FACIL,cefelina,inactivo (eventos al azar),12,0,0,17.4,27.6,,,55.1,36.3,0,38.9,63.8,65.9
+FACIL,cefelina,ordenado,12,83.3,83.3,42.8,51.5,58.5,82,23.5,313.2,72.2,65.9,85.8,41.1
+FACIL,cefelina,ordenado sin campaña,12,83.3,83.3,42.8,51.5,58.5,68.2,23,311.2,72.5,66,85.8,40.5
+FACIL,menem,inactivo (eventos al azar),12,0,0,26.1,27.1,,,74.1,25.5,0,33.4,53,54.5
+FACIL,menem,ordenado,12,50,50,39.8,55.6,55.4,76,59.8,142.8,19.3,48.3,69,47.8
+FACIL,menem,ordenado sin campaña,12,50,50,39.7,55.6,55.4,66.4,59.3,140.5,20.3,48.5,69.2,47.8
+FACIL,nestor,inactivo (eventos al azar),12,0,0,27.4,28,,,33.7,117.4,21.6,48.4,42.6,48.2
+FACIL,nestor,ordenado,12,100,100,45,46.9,55.7,82.9,9.7,268.3,70.1,72.3,59.8,52.2
+FACIL,nestor,ordenado sin campaña,12,91.7,100,45,46.9,55.7,65.8,8.9,268.3,71.9,71.6,59.7,51.7
+FACIL,alfonsin,inactivo (eventos al azar),12,0,0,12.3,,,,82.7,20.2,12.1,18.3,48.5,39.3
+FACIL,alfonsin,ordenado,12,0,0,19.4,32.3,,,44.7,49.7,5.2,47.8,54.1,44.1
+FACIL,alfonsin,ordenado sin campaña,12,0,0,19.4,32.3,,,44.7,49.7,5.2,47.8,54.1,44.1
+FACIL,duhalde,inactivo (eventos al azar),12,0,0,19.8,32.8,,,60.5,43.3,16.2,33.9,37.5,62.1
+FACIL,duhalde,ordenado,12,100,100,45,45.1,51.8,79.4,10.4,228.1,93.6,71.5,54.5,49.6
+FACIL,duhalde,ordenado sin campaña,12,91.7,100,45,45.1,51.8,61,8.1,230.2,96.4,70.7,54.4,50.1
+FACIL,milanga,inactivo (eventos al azar),12,0,0,22.2,32.4,,,47.8,39,21.5,38.4,42.7,48.7
+FACIL,milanga,ordenado,12,100,100,45,54.4,62.8,83.4,5.7,225.2,56.8,73.8,58.3,49
+FACIL,milanga,ordenado sin campaña,12,100,100,45,54.4,62.8,71.5,6.6,226.1,58.6,73.2,57.6,47.2
+FACIL,de-la-rua,inactivo (eventos al azar),12,0,0,5.2,,,,26.2,2.8,5.6,49.1,30.4,57.4
+FACIL,de-la-rua,ordenado,12,0,0,21.5,30.9,,,48.9,73.9,5.8,52.2,36.8,60.6
+FACIL,de-la-rua,ordenado sin campaña,12,0,0,21.5,30.9,,,48.9,73.9,5.8,52.2,36.8,60.6
+MEDIO,peron,inactivo (eventos al azar),20,0,55,41,45.2,30.1,25.6,39.6,24.7,43,48.7,72,31.6
+MEDIO,peron,solo eventos bien elegidos,20,0,90,43,47.6,33.4,31.3,37.5,33.7,76.5,50.1,78.5,21.3
+MEDIO,peron,solo campaña,20,65,90,43,47.6,33.4,57.5,36.9,35.6,79.7,50.6,77.9,21.7
+MEDIO,peron,ordenado,20,100,100,45,59,62.2,84.6,5.4,287.8,94,76.5,85.8,31.2
+MEDIO,peron,ordenado sin campaña,20,100,100,45,59,62.2,71.1,4.6,287.9,94.3,76.5,85.8,30.8
+MEDIO,cefelina,inactivo (eventos al azar),20,0,0,19.2,21.4,,,48.7,76.7,0.2,40.9,62.2,67.6
+MEDIO,cefelina,solo eventos bien elegidos,20,0,0,24.3,26.5,,,47.5,81.8,1.4,40.5,66.2,65.7
+MEDIO,cefelina,solo campaña,20,0,0,24.3,26.5,,,47.5,81.8,1.4,40.5,66.2,65.7
+MEDIO,cefelina,ordenado,20,85,85,43.7,47.7,46.5,75.7,32.5,211.2,54.5,61.4,86.3,41.8
+MEDIO,cefelina,ordenado sin campaña,20,60,85,43.7,47.7,46.5,55.2,32.1,210.8,55.2,61.3,86.6,42.4
+MEDIO,menem,inactivo (eventos al azar),20,0,0,24.7,27.1,,,59,26.7,7,40.8,51.5,54.3
+MEDIO,menem,solo eventos bien elegidos,20,0,0,27,29.4,,,66.3,39.6,4.2,37,53.5,52.3
+MEDIO,menem,solo campaña,20,0,0,27,29.4,,,66.3,39.6,4.2,37,53.5,52.3
+MEDIO,menem,ordenado,20,70,70,41.7,51.5,46.5,71.1,48.6,157.5,21,54.3,65.8,47.5
+MEDIO,menem,ordenado sin campaña,20,40,65,41.6,51.5,46.5,51.3,48.8,157.4,20,54.1,65.9,45.7
+MEDIO,nestor,inactivo (eventos al azar),20,0,0,26,27.9,,,30.7,161.2,36.7,50.9,41.7,44.5
+MEDIO,nestor,solo eventos bien elegidos,20,0,20,34.4,33.2,30.8,29.5,20.4,166.2,49.5,56.6,49.9,40
+MEDIO,nestor,solo campaña,20,20,20,34.4,33.2,30.8,56.1,19.7,168.4,51.6,56.7,49.7,40.3
+MEDIO,nestor,ordenado,20,100,100,45,45.2,50.7,80.3,5.2,277.7,84.9,73.4,58.3,43.3
+MEDIO,nestor,ordenado sin campaña,20,90,100,45,45.2,50.7,60.9,5.2,279.1,86,72.6,58.2,43.3
+MEDIO,alfonsin,inactivo (eventos al azar),20,0,0,10.6,,,,80.4,7.5,21.8,19.3,48,38.6
+MEDIO,alfonsin,solo eventos bien elegidos,20,0,0,15.8,16,,,51.6,23.5,22.6,32.1,49.8,40.7
+MEDIO,alfonsin,solo campaña,20,0,0,15.8,16,,,51.6,23.5,22.6,32.1,49.8,40.7
+MEDIO,alfonsin,ordenado,20,0,0,16.5,32.2,,,51.5,39,14.6,41.9,51.7,41
+MEDIO,alfonsin,ordenado sin campaña,20,0,0,16.5,32.2,,,51.5,39,14.6,41.9,51.7,41
+MEDIO,duhalde,inactivo (eventos al azar),20,0,0,18.4,20.4,,,52.9,57.2,0.4,34.7,36.2,56.5
+MEDIO,duhalde,solo eventos bien elegidos,20,0,0,20.3,18.4,,,57.6,51.5,8,33.6,38.7,50.8
+MEDIO,duhalde,solo campaña,20,0,0,20.3,18.4,,,57.6,51.5,8,33.6,38.7,50.8
+MEDIO,duhalde,ordenado,20,100,100,45,46.4,51.7,78.6,12.9,280.6,89.6,69.4,50.9,50.5
+MEDIO,duhalde,ordenado sin campaña,20,90,100,45,46.4,51.7,60.1,10.6,278.8,91.2,68.1,51.1,50.7
+MEDIO,milanga,inactivo (eventos al azar),20,0,0,22.8,29.6,30.1,,39.8,51.5,23.6,42.5,42.9,45.9
+MEDIO,milanga,solo eventos bien elegidos,20,0,0,25.7,31.4,29.1,,37.2,47.3,42.2,43.7,44.8,41.3
+MEDIO,milanga,solo campaña,20,5,5,25.8,31.4,29.1,54.4,37.3,46.9,42.2,43.7,44.8,41.3
+MEDIO,milanga,ordenado,20,70,70,42.1,42.6,49.6,77,15.7,202.8,38.8,65.9,50.5,55
+MEDIO,milanga,ordenado sin campaña,20,55,65,41.7,42.6,49.6,59,14.5,202.1,38.8,65.7,51,53.1
+MEDIO,de-la-rua,inactivo (eventos al azar),20,0,0,5.5,,,,23.3,1.8,4.1,49.2,30.4,58.1
+MEDIO,de-la-rua,solo eventos bien elegidos,20,0,0,5.5,,,,24.6,14.3,7.5,49.1,30.5,60.6
+MEDIO,de-la-rua,solo campaña,20,0,0,5.5,,,,24.6,14.3,7.5,49.1,30.5,60.6
+MEDIO,de-la-rua,ordenado,20,0,0,22.9,29.1,,,44.3,107.4,7.6,52.6,38.4,57.2
+MEDIO,de-la-rua,ordenado sin campaña,20,0,0,22.9,29.1,,,44.3,107.4,7.6,52.6,38.4,57.2
+REALISTA,peron,inactivo (eventos al azar),10,0,0,35,46.1,16.7,,58.1,10.8,35.3,38.9,65.8,30.7
+REALISTA,peron,ordenado,10,100,100,45,62.6,62.6,78.4,12.7,273.3,97.7,69.3,82.1,37.7
+REALISTA,peron,ordenado sin campaña,10,100,100,45,62.6,62.6,71.3,12.3,273.6,98.3,69.3,82.1,37
+REALISTA,cefelina,inactivo (eventos al azar),10,0,0,18.4,21.3,,,57.2,36.6,0,40.5,62.3,68.4
+REALISTA,cefelina,ordenado,10,20,20,33.6,35.9,33.3,58.7,62.5,72.3,27.8,42.2,71,46.3
+REALISTA,cefelina,ordenado sin campaña,10,0,20,33.6,35.9,33.3,38.1,62.4,74.3,27.5,42.1,71.2,45.9
+REALISTA,menem,inactivo (eventos al azar),10,0,0,22.9,23,,,56.5,13.8,1.5,39.8,49.7,56.9
+REALISTA,menem,ordenado,10,0,10,31.2,41.2,31.9,45,67.1,101.6,0.9,44.9,59.1,49.1
+REALISTA,menem,ordenado sin campaña,10,0,10,31.1,41.2,31.9,24,66.8,101.9,0.7,45.1,59,49.1
+REALISTA,nestor,inactivo (eventos al azar),10,0,0,24.1,25.7,,,42.9,130.2,33.4,44.9,40.3,45.3
+REALISTA,nestor,ordenado,10,80,80,43.7,38.5,38.1,66.8,21.3,296.3,79.9,59.6,54,44
+REALISTA,nestor,ordenado sin campaña,10,30,80,43.7,38.5,38.1,45.7,21.2,300.6,79.2,58.2,54.1,42.1
+REALISTA,alfonsin,inactivo (eventos al azar),10,0,0,9.5,,,,84.6,7.9,17.9,22.3,47.5,35.3
+REALISTA,alfonsin,ordenado,10,0,0,14.2,,,,58.8,38,3,44.5,49.6,44.6
+REALISTA,alfonsin,ordenado sin campaña,10,0,0,14.2,,,,58.8,38,3,44.5,49.6,44.6
+REALISTA,duhalde,inactivo (eventos al azar),10,0,0,15.8,,,,58.5,25.8,0,38.3,36.3,57.9
+REALISTA,duhalde,ordenado,10,100,100,45,42.4,46.4,74.7,4.3,272.7,97.5,68.3,47.8,52.2
+REALISTA,duhalde,ordenado sin campaña,10,90,100,45,42.4,46.4,55.9,4.2,274.7,97.8,65.2,47.6,50.4
+REALISTA,milanga,inactivo (eventos al azar),10,0,0,20.7,21.3,,,59.1,36.7,13.7,37,40.9,48.7
+REALISTA,milanga,ordenado,10,70,70,40.8,42.3,49.5,73.5,22.1,179.2,51.9,61.6,49.5,49.2
+REALISTA,milanga,ordenado sin campaña,10,60,70,40.8,42.3,49.5,56.9,21.8,184.7,52.7,60.9,48.6,46.5
+REALISTA,de-la-rua,inactivo (eventos al azar),10,0,0,5.3,,,,22,5.2,5.2,54.3,30.3,57.6
+REALISTA,de-la-rua,ordenado,10,0,0,22,29.2,,,50,90.7,2,55.3,37.5,64.6
+REALISTA,de-la-rua,ordenado sin campaña,10,0,0,22,29.2,,,50,90.7,2,55.3,37.5,64.6

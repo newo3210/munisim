@@ -1,0 +1,835 @@
+radio,cod_variable,variable,cod_categoria,categoria,cantidad
+Total,HOGAR_H14,Procedencia del agua para beber y cocinar,1,Red pública (agua corriente),808
+Total,HOGAR_H14,Procedencia del agua para beber y cocinar,2,Perforación con bomba a motor,47
+Total,HOGAR_H14,Procedencia del agua para beber y cocinar,3,Perforación con bomba manual,4
+Total,HOGAR_H14,Procedencia del agua para beber y cocinar,5,"Transporte por cisterna, agua de lluvia, río, canal, arroyo o acequia",94
+Total,HOGAR_H14,Procedencia del agua para beber y cocinar,6,Otra procedencia,16
+Total,HOGAR_H18,Desagüe del inodoro,1,A red pública (cloaca),232
+Total,HOGAR_H18,Desagüe del inodoro,2,A cámara séptica y pozo ciego,534
+Total,HOGAR_H18,Desagüe del inodoro,3,Sólo pozo ciego,155
+Total,HOGAR_H18,Desagüe del inodoro,4,"A hoyo, excavación en la tierra, etc.",39
+Total,HOGAR_H19,Combustible usado principalmente para cocinar,1,Electricidad,18
+Total,HOGAR_H19,Combustible usado principalmente para cocinar,2,Gas de red,593
+Total,HOGAR_H19,Combustible usado principalmente para cocinar,3,Gas en tubo o a granel (zeppelin),28
+Total,HOGAR_H19,Combustible usado principalmente para cocinar,4,Gas en garrafa,270
+Total,HOGAR_H19,Combustible usado principalmente para cocinar,5,Leña o carbón,60
+Total,HOGAR_H20CP,Hacinamiento del hogar,1,Hasta 0.50 personas por cuarto,291
+Total,HOGAR_H20CP,Hacinamiento del hogar,2,0.51 - 0.99 personas por cuarto,154
+Total,HOGAR_H20CP,Hacinamiento del hogar,3,1.00 - 1.49 personas por cuarto,315
+Total,HOGAR_H20CP,Hacinamiento del hogar,4,1.50 - 1.99 personas por cuarto,71
+Total,HOGAR_H20CP,Hacinamiento del hogar,5,2.00 - 3.00 personas por cuarto,119
+Total,HOGAR_H20CP,Hacinamiento del hogar,6,Más de 3.00 personas por cuarto,19
+Total,HOGAR_H22,Propiedad de la vivienda,1,Propia,669
+Total,HOGAR_H22,Propiedad de la vivienda,2,Alquilada,135
+Total,HOGAR_H22,Propiedad de la vivienda,3,Cedida por trabajo,43
+Total,HOGAR_H22,Propiedad de la vivienda,4,Prestada,85
+Total,HOGAR_H22,Propiedad de la vivienda,5,Otra situación,37
+Total,HOGAR_H23,Tenencia de escritura o boleto,1,Escritura,457
+Total,HOGAR_H23,Tenencia de escritura o boleto,2,Boleto de compra-venta,54
+Total,HOGAR_H23,Tenencia de escritura o boleto,3,Otra documentación,116
+Total,HOGAR_H23,Tenencia de escritura o boleto,4,No tiene documentación,42
+Total,HOGAR_H24A,El hogar tiene internet en la vivienda,1,Si,612
+Total,HOGAR_H24A,El hogar tiene internet en la vivienda,2,No,357
+Total,HOGAR_H24B,El hogar tiene celular con internet,1,Sí,783
+Total,HOGAR_H24B,El hogar tiene celular con internet,2,No,186
+Total,HOGAR_H24C,"El hogar tiene computadora, tablet",1,Sí,493
+Total,HOGAR_H24C,"El hogar tiene computadora, tablet",2,No,476
+Total,HOGAR_INMAT,Calidad de los materiales,1,Calidad I,778
+Total,HOGAR_INMAT,Calidad de los materiales,2,Calidad II,48
+Total,HOGAR_INMAT,Calidad de los materiales,3,Calidad III,76
+Total,HOGAR_INMAT,Calidad de los materiales,4,Calidad IV,34
+Total,HOGAR_INMAT,Calidad de los materiales,9,Ignorado,33
+Total,HOGAR_IPMH,Indice de privación material de los hogares,1,Sin privación,668
+Total,HOGAR_IPMH,Indice de privación material de los hogares,2,Privación solo de recursos corrientes,163
+Total,HOGAR_IPMH,Indice de privación material de los hogares,3,Privación solo recursos patrimoniales,109
+Total,HOGAR_IPMH,Indice de privación material de los hogares,4,Privación Convergente,29
+Total,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,1,Sí,43
+Total,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,2,No,926
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,1,Hogar unipersonal,297
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,2,Hogar nuclear completo de pareja sola,147
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,3,Hogar nuclear completo de pareja e hijos,280
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,4,Hogar nuclear incompleto,156
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,5,Hogar nuclear completo de pareja sola con otros familiares,4
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,6,Hogar nuclear completo de pareja e hijos con otros familiares,23
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,7,Hogar nuclear incompleto con otros familiares,29
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,8,Hogar sin núcleo familiar con otros familiares,23
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,11,Hogar nuclear incompleto con otros no familiares (con o sin otros familiares),1
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,12,Hogar sin núcleo familiar con otros no familiares (con otros familiares),1
+Total,HOGAR_TIPHOGAR,Tipo de hogar agregado,13,Hogar multipersonal no familiar (jefes y otros no familiares),8
+Total,PERSONA_CONDACT,Condición de actividad económica,1,Ocupado,1235
+Total,PERSONA_CONDACT,Condición de actividad económica,2,Desocupado,70
+Total,PERSONA_CONDACT,Condición de actividad económica,3,Inactivo,604
+Total,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,1,Le descuentan,470
+Total,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,2,Aporta por si mismo,190
+Total,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,3,No le descuentan ni aporta,546
+Total,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,9,Ignorado,29
+Total,PERSONA_EDADGRU,Edad en grandes grupos,1,HASTA 14 AÑOS,556
+Total,PERSONA_EDADGRU,Edad en grandes grupos,2,15 A 64 AÑOS,1601
+Total,PERSONA_EDADGRU,Edad en grandes grupos,3,65 AÑOS Y MÁS,256
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),1,"A. Agricultura, Ganadería, Caza, Silvicultura Y Pesca",45
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),2,B. Explotación De Minas Y Canteras,2
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),3,C. Industria Manufacturera,53
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),4,"D. Suministro De Electricidad, Gas, Vapor Y Aire Acondicionado",2
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),5,"E. Suministro De Agua; Cloacas; Gestión De Residuos, Recuperación De Materiales Y Saneamiento Publico",2
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),6,F. Construcción,125
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),7,G. Comercio Al Por Mayor Y Al Por Menor; Reparación De Vehículos Automotores Y Motocicletas,115
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),8,H. Servicio De Transporte Y Almacenamiento,14
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),9,I. Servicios De Alojamiento Y Servicios De Comida,28
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),10,J. Información Y Comunicaciones,8
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),11,K. Intermediación Financiera Y Servicios De Seguros,2
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),12,L. Servicios Inmobiliarios,3
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),13,"M. Servicios Profesionales, Científicos Y Técnicos",8
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),14,N. Actividades Administrativas Y Servicios De Apoyo,12
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),15,"O. Administración Pública, Defensa Y Seguridad Social Obligatoria",86
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),16,P. Enseñanza,120
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),17,Q. Salud Humana Y Servicios Sociales,33
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),18,"R. Servicios Artísticos, Culturales, Deportivos Y De Esparcimiento",13
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),19,S. Servicios De Asociaciones Y Servicios Personales,14
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),20,T. Actividades De Los Hogares Como Empleadores De Personal Doméstico; Actividades De Los Hogares Como Productores De Bienes O Servicios Para Uso Propio,43
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),22,V. Sin respuesta,313
+Total,PERSONA_LETRA,Rama de actividad económica (primer nivel),23,Z. Información insuficiente para codificar,194
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,1,Sin instrucción,201
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,2,Primario incompleto,435
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,3,Primario completo,267
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,4,Secundario incompleto,539
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,5,Secundario completo,323
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,6,Terciario incompleto,150
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,7,Terciario completo,217
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,8,Universitario incompleto,114
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,9,Universitario completo,99
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,10,Posgrado incompleto,14
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,11,Posgrado completo,34
+Total,PERSONA_MNI,Máximo nivel de instrucción alcanzado,99,Ignorado,20
+Total,PERSONA_P02,Sexo registrado al nacer,1,Mujer / Femenino,1229
+Total,PERSONA_P02,Sexo registrado al nacer,2,Varón / Masculino,1184
+Total,PERSONA_P13,Lugar de nacimiento,1,Esta provincia,1508
+Total,PERSONA_P13,Lugar de nacimiento,2,Otra provincia argentina,843
+Total,PERSONA_P13,Lugar de nacimiento,3,Otro país,62
+Total,PERSONA_P17,Lugar de residencia hace 5 años,1,Esta localidad o paraje,1863
+Total,PERSONA_P17,Lugar de residencia hace 5 años,2,Otra localidad o paraje de esta provincia,219
+Total,PERSONA_P17,Lugar de residencia hace 5 años,3,Otra provincia argentina,185
+Total,PERSONA_P17,Lugar de residencia hace 5 años,4,Otro paÍs,5
+Total,PERSONA_P17,Lugar de residencia hace 5 años,5,No habÍa nacido,141
+Total,PERSONA_P19,Cobertura de salud,1,Obra social o prepaga (incluye PAMI),1411
+Total,PERSONA_P19,Cobertura de salud,2,Programas o planes estatales de salud,172
+Total,PERSONA_P19,Cobertura de salud,3,"No tiene obra social, prepaga ni plan estatal",830
+Total,PERSONA_P20,Cobra jubilación o pensión,1,Sí,421
+Total,PERSONA_P20,Cobra jubilación o pensión,2,No,1992
+Total,PERSONA_P30,Ese trabajo ¿lo hace como…,1,Servicio doméstico,42
+Total,PERSONA_P30,Ese trabajo ¿lo hace como…,2,Empleada(o) u obrera(o),571
+Total,PERSONA_P30,Ese trabajo ¿lo hace como…,3,Cuenta propia,498
+Total,PERSONA_P30,Ese trabajo ¿lo hace como…,4,Patrón(a) o empleador(a),18
+Total,PERSONA_P30,Ese trabajo ¿lo hace como…,5,Trabajador(a) familiar,59
+Total,PERSONA_P30,Ese trabajo ¿lo hace como…,9,Ignorado,47
+Total,VIVIENDA_CODLOC,Localidad,26014000,ZONA RURAL,372
+Total,VIVIENDA_CODLOC,Localidad,26014060,Epuyén,557
+Total,VIVIENDA_CODLOC,Localidad,26014080,Lago Epuyén,316
+Total,VIVIENDA_V01,Tipo de vivienda,1,Casa,1209
+Total,VIVIENDA_V01,Tipo de vivienda,2,Rancho,8
+Total,VIVIENDA_V01,Tipo de vivienda,3,Casilla,6
+Total,VIVIENDA_V01,Tipo de vivienda,4,Departamento,15
+Total,VIVIENDA_V01,Tipo de vivienda,5,"Pieza en inquilinato, hotel familiar o pensión",3
+Total,VIVIENDA_V01,Tipo de vivienda,6,Local no construido para habitación ocupado,2
+Total,VIVIENDA_V01,Tipo de vivienda,7,Vivienda móvil ocupada,2
+Total,VIVIENDA_V02,Condición de ocupación,1,Hay personas presentes,967
+Total,VIVIENDA_V02,Condición de ocupación,2,No hay personas presentes,278
+Total,VIVIENDA_V04,Motivo por el que no realizó la entrevista,1,"La vivienda se usa para vacaciones, fin de semana, como segunda residencia u otro uso temporal",106
+Total,VIVIENDA_V04,Motivo por el que no realizó la entrevista,2,"La vivienda se usa como oficina, consultorio o comercio",19
+Total,VIVIENDA_V04,Motivo por el que no realizó la entrevista,3,La vivienda está en alquiler o venta,19
+Total,VIVIENDA_V04,Motivo por el que no realizó la entrevista,4,La vivienda está en construcción,40
+Total,VIVIENDA_V04,Motivo por el que no realizó la entrevista,5,"Habitualmente viven personas, pero no se encuentran presentes",54
+Total,VIVIENDA_V04,Motivo por el que no realizó la entrevista,6,Otra situación,40
+260140201,HOGAR_H14,Procedencia del agua para beber y cocinar,2,Perforación con bomba a motor,12
+260140201,HOGAR_H14,Procedencia del agua para beber y cocinar,3,Perforación con bomba manual,2
+260140201,HOGAR_H14,Procedencia del agua para beber y cocinar,5,"Transporte por cisterna, agua de lluvia, río, canal, arroyo o acequia",2
+260140201,HOGAR_H18,Desagüe del inodoro,2,A cámara séptica y pozo ciego,14
+260140201,HOGAR_H18,Desagüe del inodoro,3,Sólo pozo ciego,2
+260140201,HOGAR_H19,Combustible usado principalmente para cocinar,3,Gas en tubo o a granel (zeppelin),2
+260140201,HOGAR_H19,Combustible usado principalmente para cocinar,5,Leña o carbón,14
+260140201,HOGAR_H20CP,Hacinamiento del hogar,1,Hasta 0.50 personas por cuarto,9
+260140201,HOGAR_H20CP,Hacinamiento del hogar,2,0.51 - 0.99 personas por cuarto,2
+260140201,HOGAR_H20CP,Hacinamiento del hogar,3,1.00 - 1.49 personas por cuarto,4
+260140201,HOGAR_H20CP,Hacinamiento del hogar,5,2.00 - 3.00 personas por cuarto,1
+260140201,HOGAR_H22,Propiedad de la vivienda,3,Cedida por trabajo,16
+260140201,HOGAR_H24A,El hogar tiene internet en la vivienda,1,Si,4
+260140201,HOGAR_H24A,El hogar tiene internet en la vivienda,2,No,12
+260140201,HOGAR_H24B,El hogar tiene celular con internet,1,Sí,7
+260140201,HOGAR_H24B,El hogar tiene celular con internet,2,No,9
+260140201,HOGAR_H24C,"El hogar tiene computadora, tablet",1,Sí,2
+260140201,HOGAR_H24C,"El hogar tiene computadora, tablet",2,No,14
+260140201,HOGAR_INMAT,Calidad de los materiales,1,Calidad I,15
+260140201,HOGAR_INMAT,Calidad de los materiales,2,Calidad II,1
+260140201,HOGAR_IPMH,Indice de privación material de los hogares,1,Sin privación,15
+260140201,HOGAR_IPMH,Indice de privación material de los hogares,2,Privación solo de recursos corrientes,1
+260140201,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,2,No,16
+260140201,HOGAR_TIPHOGAR,Tipo de hogar agregado,1,Hogar unipersonal,12
+260140201,HOGAR_TIPHOGAR,Tipo de hogar agregado,2,Hogar nuclear completo de pareja sola,2
+260140201,HOGAR_TIPHOGAR,Tipo de hogar agregado,3,Hogar nuclear completo de pareja e hijos,2
+260140201,PERSONA_CONDACT,Condición de actividad económica,1,Ocupado,19
+260140201,PERSONA_CONDACT,Condición de actividad económica,3,Inactivo,3
+260140201,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,1,Le descuentan,18
+260140201,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,3,No le descuentan ni aporta,1
+260140201,PERSONA_EDADGRU,Edad en grandes grupos,1,HASTA 14 AÑOS,2
+260140201,PERSONA_EDADGRU,Edad en grandes grupos,2,15 A 64 AÑOS,22
+260140201,PERSONA_LETRA,Rama de actividad económica (primer nivel),1,"A. Agricultura, Ganadería, Caza, Silvicultura Y Pesca",3
+260140201,PERSONA_LETRA,Rama de actividad económica (primer nivel),3,C. Industria Manufacturera,7
+260140201,PERSONA_LETRA,Rama de actividad económica (primer nivel),7,G. Comercio Al Por Mayor Y Al Por Menor; Reparación De Vehículos Automotores Y Motocicletas,1
+260140201,PERSONA_LETRA,Rama de actividad económica (primer nivel),20,T. Actividades De Los Hogares Como Empleadores De Personal Doméstico; Actividades De Los Hogares Como Productores De Bienes O Servicios Para Uso Propio,1
+260140201,PERSONA_LETRA,Rama de actividad económica (primer nivel),22,V. Sin respuesta,3
+260140201,PERSONA_LETRA,Rama de actividad económica (primer nivel),23,Z. Información insuficiente para codificar,4
+260140201,PERSONA_MNI,Máximo nivel de instrucción alcanzado,1,Sin instrucción,2
+260140201,PERSONA_MNI,Máximo nivel de instrucción alcanzado,2,Primario incompleto,7
+260140201,PERSONA_MNI,Máximo nivel de instrucción alcanzado,3,Primario completo,8
+260140201,PERSONA_MNI,Máximo nivel de instrucción alcanzado,4,Secundario incompleto,5
+260140201,PERSONA_MNI,Máximo nivel de instrucción alcanzado,5,Secundario completo,2
+260140201,PERSONA_P02,Sexo registrado al nacer,1,Mujer / Femenino,5
+260140201,PERSONA_P02,Sexo registrado al nacer,2,Varón / Masculino,19
+260140201,PERSONA_P13,Lugar de nacimiento,1,Esta provincia,22
+260140201,PERSONA_P13,Lugar de nacimiento,2,Otra provincia argentina,2
+260140201,PERSONA_P17,Lugar de residencia hace 5 años,1,Esta localidad o paraje,16
+260140201,PERSONA_P17,Lugar de residencia hace 5 años,2,Otra localidad o paraje de esta provincia,8
+260140201,PERSONA_P19,Cobertura de salud,1,Obra social o prepaga (incluye PAMI),24
+260140201,PERSONA_P20,Cobra jubilación o pensión,2,No,24
+260140201,PERSONA_P30,Ese trabajo ¿lo hace como…,1,Servicio doméstico,1
+260140201,PERSONA_P30,Ese trabajo ¿lo hace como…,2,Empleada(o) u obrera(o),16
+260140201,PERSONA_P30,Ese trabajo ¿lo hace como…,3,Cuenta propia,1
+260140201,PERSONA_P30,Ese trabajo ¿lo hace como…,5,Trabajador(a) familiar,1
+260140201,VIVIENDA_CODLOC,Localidad,26014000,ZONA RURAL,25
+260140201,VIVIENDA_V01,Tipo de vivienda,1,Casa,24
+260140201,VIVIENDA_V01,Tipo de vivienda,2,Rancho,1
+260140201,VIVIENDA_V02,Condición de ocupación,1,Hay personas presentes,16
+260140201,VIVIENDA_V02,Condición de ocupación,2,No hay personas presentes,9
+260140201,VIVIENDA_V04,Motivo por el que no realizó la entrevista,1,"La vivienda se usa para vacaciones, fin de semana, como segunda residencia u otro uso temporal",4
+260140201,VIVIENDA_V04,Motivo por el que no realizó la entrevista,2,"La vivienda se usa como oficina, consultorio o comercio",2
+260140201,VIVIENDA_V04,Motivo por el que no realizó la entrevista,5,"Habitualmente viven personas, pero no se encuentran presentes",1
+260140201,VIVIENDA_V04,Motivo por el que no realizó la entrevista,6,Otra situación,2
+260141001,HOGAR_H14,Procedencia del agua para beber y cocinar,1,Red pública (agua corriente),9
+260141001,HOGAR_H14,Procedencia del agua para beber y cocinar,2,Perforación con bomba a motor,13
+260141001,HOGAR_H14,Procedencia del agua para beber y cocinar,3,Perforación con bomba manual,2
+260141001,HOGAR_H14,Procedencia del agua para beber y cocinar,5,"Transporte por cisterna, agua de lluvia, río, canal, arroyo o acequia",54
+260141001,HOGAR_H14,Procedencia del agua para beber y cocinar,6,Otra procedencia,6
+260141001,HOGAR_H18,Desagüe del inodoro,1,A red pública (cloaca),1
+260141001,HOGAR_H18,Desagüe del inodoro,2,A cámara séptica y pozo ciego,43
+260141001,HOGAR_H18,Desagüe del inodoro,3,Sólo pozo ciego,30
+260141001,HOGAR_H18,Desagüe del inodoro,4,"A hoyo, excavación en la tierra, etc.",9
+260141001,HOGAR_H19,Combustible usado principalmente para cocinar,1,Electricidad,3
+260141001,HOGAR_H19,Combustible usado principalmente para cocinar,2,Gas de red,1
+260141001,HOGAR_H19,Combustible usado principalmente para cocinar,3,Gas en tubo o a granel (zeppelin),8
+260141001,HOGAR_H19,Combustible usado principalmente para cocinar,4,Gas en garrafa,58
+260141001,HOGAR_H19,Combustible usado principalmente para cocinar,5,Leña o carbón,14
+260141001,HOGAR_H20CP,Hacinamiento del hogar,1,Hasta 0.50 personas por cuarto,26
+260141001,HOGAR_H20CP,Hacinamiento del hogar,2,0.51 - 0.99 personas por cuarto,10
+260141001,HOGAR_H20CP,Hacinamiento del hogar,3,1.00 - 1.49 personas por cuarto,28
+260141001,HOGAR_H20CP,Hacinamiento del hogar,4,1.50 - 1.99 personas por cuarto,7
+260141001,HOGAR_H20CP,Hacinamiento del hogar,5,2.00 - 3.00 personas por cuarto,12
+260141001,HOGAR_H20CP,Hacinamiento del hogar,6,Más de 3.00 personas por cuarto,1
+260141001,HOGAR_H22,Propiedad de la vivienda,1,Propia,68
+260141001,HOGAR_H22,Propiedad de la vivienda,2,Alquilada,3
+260141001,HOGAR_H22,Propiedad de la vivienda,3,Cedida por trabajo,3
+260141001,HOGAR_H22,Propiedad de la vivienda,4,Prestada,6
+260141001,HOGAR_H22,Propiedad de la vivienda,5,Otra situación,4
+260141001,HOGAR_H23,Tenencia de escritura o boleto,1,Escritura,37
+260141001,HOGAR_H23,Tenencia de escritura o boleto,2,Boleto de compra-venta,17
+260141001,HOGAR_H23,Tenencia de escritura o boleto,3,Otra documentación,12
+260141001,HOGAR_H23,Tenencia de escritura o boleto,4,No tiene documentación,2
+260141001,HOGAR_H24A,El hogar tiene internet en la vivienda,1,Si,51
+260141001,HOGAR_H24A,El hogar tiene internet en la vivienda,2,No,33
+260141001,HOGAR_H24B,El hogar tiene celular con internet,1,Sí,59
+260141001,HOGAR_H24B,El hogar tiene celular con internet,2,No,25
+260141001,HOGAR_H24C,"El hogar tiene computadora, tablet",1,Sí,40
+260141001,HOGAR_H24C,"El hogar tiene computadora, tablet",2,No,44
+260141001,HOGAR_INMAT,Calidad de los materiales,1,Calidad I,57
+260141001,HOGAR_INMAT,Calidad de los materiales,2,Calidad II,13
+260141001,HOGAR_INMAT,Calidad de los materiales,3,Calidad III,8
+260141001,HOGAR_INMAT,Calidad de los materiales,4,Calidad IV,6
+260141001,HOGAR_IPMH,Indice de privación material de los hogares,1,Sin privación,43
+260141001,HOGAR_IPMH,Indice de privación material de los hogares,2,Privación solo de recursos corrientes,18
+260141001,HOGAR_IPMH,Indice de privación material de los hogares,3,Privación solo recursos patrimoniales,17
+260141001,HOGAR_IPMH,Indice de privación material de los hogares,4,Privación Convergente,6
+260141001,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,1,Sí,4
+260141001,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,2,No,80
+260141001,HOGAR_TIPHOGAR,Tipo de hogar agregado,1,Hogar unipersonal,31
+260141001,HOGAR_TIPHOGAR,Tipo de hogar agregado,2,Hogar nuclear completo de pareja sola,17
+260141001,HOGAR_TIPHOGAR,Tipo de hogar agregado,3,Hogar nuclear completo de pareja e hijos,15
+260141001,HOGAR_TIPHOGAR,Tipo de hogar agregado,4,Hogar nuclear incompleto,14
+260141001,HOGAR_TIPHOGAR,Tipo de hogar agregado,5,Hogar nuclear completo de pareja sola con otros familiares,1
+260141001,HOGAR_TIPHOGAR,Tipo de hogar agregado,6,Hogar nuclear completo de pareja e hijos con otros familiares,1
+260141001,HOGAR_TIPHOGAR,Tipo de hogar agregado,7,Hogar nuclear incompleto con otros familiares,4
+260141001,HOGAR_TIPHOGAR,Tipo de hogar agregado,12,Hogar sin núcleo familiar con otros no familiares (con otros familiares),1
+260141001,PERSONA_CONDACT,Condición de actividad económica,1,Ocupado,95
+260141001,PERSONA_CONDACT,Condición de actividad económica,2,Desocupado,3
+260141001,PERSONA_CONDACT,Condición de actividad económica,3,Inactivo,55
+260141001,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,1,Le descuentan,31
+260141001,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,2,Aporta por si mismo,14
+260141001,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,3,No le descuentan ni aporta,48
+260141001,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,9,Ignorado,2
+260141001,PERSONA_EDADGRU,Edad en grandes grupos,1,HASTA 14 AÑOS,38
+260141001,PERSONA_EDADGRU,Edad en grandes grupos,2,15 A 64 AÑOS,127
+260141001,PERSONA_EDADGRU,Edad en grandes grupos,3,65 AÑOS Y MÁS,20
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),1,"A. Agricultura, Ganadería, Caza, Silvicultura Y Pesca",2
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),3,C. Industria Manufacturera,2
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),6,F. Construcción,10
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),7,G. Comercio Al Por Mayor Y Al Por Menor; Reparación De Vehículos Automotores Y Motocicletas,6
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),8,H. Servicio De Transporte Y Almacenamiento,3
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),10,J. Información Y Comunicaciones,1
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),15,"O. Administración Pública, Defensa Y Seguridad Social Obligatoria",1
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),16,P. Enseñanza,8
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),19,S. Servicios De Asociaciones Y Servicios Personales,1
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),20,T. Actividades De Los Hogares Como Empleadores De Personal Doméstico; Actividades De Los Hogares Como Productores De Bienes O Servicios Para Uso Propio,1
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),22,V. Sin respuesta,49
+260141001,PERSONA_LETRA,Rama de actividad económica (primer nivel),23,Z. Información insuficiente para codificar,11
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,1,Sin instrucción,11
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,2,Primario incompleto,42
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,3,Primario completo,29
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,4,Secundario incompleto,41
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,5,Secundario completo,15
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,6,Terciario incompleto,13
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,7,Terciario completo,17
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,8,Universitario incompleto,7
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,9,Universitario completo,2
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,10,Posgrado incompleto,1
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,11,Posgrado completo,5
+260141001,PERSONA_MNI,Máximo nivel de instrucción alcanzado,99,Ignorado,2
+260141001,PERSONA_P02,Sexo registrado al nacer,1,Mujer / Femenino,85
+260141001,PERSONA_P02,Sexo registrado al nacer,2,Varón / Masculino,100
+260141001,PERSONA_P13,Lugar de nacimiento,1,Esta provincia,99
+260141001,PERSONA_P13,Lugar de nacimiento,2,Otra provincia argentina,73
+260141001,PERSONA_P13,Lugar de nacimiento,3,Otro país,13
+260141001,PERSONA_P17,Lugar de residencia hace 5 años,1,Esta localidad o paraje,139
+260141001,PERSONA_P17,Lugar de residencia hace 5 años,2,Otra localidad o paraje de esta provincia,19
+260141001,PERSONA_P17,Lugar de residencia hace 5 años,3,Otra provincia argentina,18
+260141001,PERSONA_P17,Lugar de residencia hace 5 años,5,No habÍa nacido,9
+260141001,PERSONA_P19,Cobertura de salud,1,Obra social o prepaga (incluye PAMI),83
+260141001,PERSONA_P19,Cobertura de salud,2,Programas o planes estatales de salud,19
+260141001,PERSONA_P19,Cobertura de salud,3,"No tiene obra social, prepaga ni plan estatal",83
+260141001,PERSONA_P20,Cobra jubilación o pensión,1,Sí,37
+260141001,PERSONA_P20,Cobra jubilación o pensión,2,No,148
+260141001,PERSONA_P30,Ese trabajo ¿lo hace como…,1,Servicio doméstico,1
+260141001,PERSONA_P30,Ese trabajo ¿lo hace como…,2,Empleada(o) u obrera(o),39
+260141001,PERSONA_P30,Ese trabajo ¿lo hace como…,3,Cuenta propia,48
+260141001,PERSONA_P30,Ese trabajo ¿lo hace como…,5,Trabajador(a) familiar,3
+260141001,PERSONA_P30,Ese trabajo ¿lo hace como…,9,Ignorado,4
+260141001,VIVIENDA_CODLOC,Localidad,26014000,ZONA RURAL,114
+260141001,VIVIENDA_V01,Tipo de vivienda,1,Casa,112
+260141001,VIVIENDA_V01,Tipo de vivienda,3,Casilla,2
+260141001,VIVIENDA_V02,Condición de ocupación,1,Hay personas presentes,84
+260141001,VIVIENDA_V02,Condición de ocupación,2,No hay personas presentes,30
+260141001,VIVIENDA_V04,Motivo por el que no realizó la entrevista,1,"La vivienda se usa para vacaciones, fin de semana, como segunda residencia u otro uso temporal",15
+260141001,VIVIENDA_V04,Motivo por el que no realizó la entrevista,3,La vivienda está en alquiler o venta,2
+260141001,VIVIENDA_V04,Motivo por el que no realizó la entrevista,4,La vivienda está en construcción,2
+260141001,VIVIENDA_V04,Motivo por el que no realizó la entrevista,5,"Habitualmente viven personas, pero no se encuentran presentes",7
+260141001,VIVIENDA_V04,Motivo por el que no realizó la entrevista,6,Otra situación,4
+260141002,HOGAR_H14,Procedencia del agua para beber y cocinar,1,Red pública (agua corriente),143
+260141002,HOGAR_H14,Procedencia del agua para beber y cocinar,2,Perforación con bomba a motor,4
+260141002,HOGAR_H14,Procedencia del agua para beber y cocinar,5,"Transporte por cisterna, agua de lluvia, río, canal, arroyo o acequia",27
+260141002,HOGAR_H14,Procedencia del agua para beber y cocinar,6,Otra procedencia,4
+260141002,HOGAR_H18,Desagüe del inodoro,1,A red pública (cloaca),1
+260141002,HOGAR_H18,Desagüe del inodoro,2,A cámara séptica y pozo ciego,112
+260141002,HOGAR_H18,Desagüe del inodoro,3,Sólo pozo ciego,46
+260141002,HOGAR_H18,Desagüe del inodoro,4,"A hoyo, excavación en la tierra, etc.",15
+260141002,HOGAR_H19,Combustible usado principalmente para cocinar,1,Electricidad,4
+260141002,HOGAR_H19,Combustible usado principalmente para cocinar,2,Gas de red,57
+260141002,HOGAR_H19,Combustible usado principalmente para cocinar,3,Gas en tubo o a granel (zeppelin),5
+260141002,HOGAR_H19,Combustible usado principalmente para cocinar,4,Gas en garrafa,86
+260141002,HOGAR_H19,Combustible usado principalmente para cocinar,5,Leña o carbón,26
+260141002,HOGAR_H20CP,Hacinamiento del hogar,1,Hasta 0.50 personas por cuarto,51
+260141002,HOGAR_H20CP,Hacinamiento del hogar,2,0.51 - 0.99 personas por cuarto,26
+260141002,HOGAR_H20CP,Hacinamiento del hogar,3,1.00 - 1.49 personas por cuarto,64
+260141002,HOGAR_H20CP,Hacinamiento del hogar,4,1.50 - 1.99 personas por cuarto,11
+260141002,HOGAR_H20CP,Hacinamiento del hogar,5,2.00 - 3.00 personas por cuarto,22
+260141002,HOGAR_H20CP,Hacinamiento del hogar,6,Más de 3.00 personas por cuarto,4
+260141002,HOGAR_H22,Propiedad de la vivienda,1,Propia,127
+260141002,HOGAR_H22,Propiedad de la vivienda,2,Alquilada,21
+260141002,HOGAR_H22,Propiedad de la vivienda,3,Cedida por trabajo,2
+260141002,HOGAR_H22,Propiedad de la vivienda,4,Prestada,20
+260141002,HOGAR_H22,Propiedad de la vivienda,5,Otra situación,8
+260141002,HOGAR_H23,Tenencia de escritura o boleto,1,Escritura,95
+260141002,HOGAR_H23,Tenencia de escritura o boleto,2,Boleto de compra-venta,11
+260141002,HOGAR_H23,Tenencia de escritura o boleto,3,Otra documentación,13
+260141002,HOGAR_H23,Tenencia de escritura o boleto,4,No tiene documentación,8
+260141002,HOGAR_H24A,El hogar tiene internet en la vivienda,1,Si,100
+260141002,HOGAR_H24A,El hogar tiene internet en la vivienda,2,No,78
+260141002,HOGAR_H24B,El hogar tiene celular con internet,1,Sí,132
+260141002,HOGAR_H24B,El hogar tiene celular con internet,2,No,46
+260141002,HOGAR_H24C,"El hogar tiene computadora, tablet",1,Sí,83
+260141002,HOGAR_H24C,"El hogar tiene computadora, tablet",2,No,95
+260141002,HOGAR_INMAT,Calidad de los materiales,1,Calidad I,144
+260141002,HOGAR_INMAT,Calidad de los materiales,2,Calidad II,11
+260141002,HOGAR_INMAT,Calidad de los materiales,3,Calidad III,10
+260141002,HOGAR_INMAT,Calidad de los materiales,4,Calidad IV,12
+260141002,HOGAR_INMAT,Calidad de los materiales,9,Ignorado,1
+260141002,HOGAR_IPMH,Indice de privación material de los hogares,1,Sin privación,120
+260141002,HOGAR_IPMH,Indice de privación material de los hogares,2,Privación solo de recursos corrientes,29
+260141002,HOGAR_IPMH,Indice de privación material de los hogares,3,Privación solo recursos patrimoniales,26
+260141002,HOGAR_IPMH,Indice de privación material de los hogares,4,Privación Convergente,3
+260141002,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,1,Sí,14
+260141002,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,2,No,164
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,1,Hogar unipersonal,56
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,2,Hogar nuclear completo de pareja sola,31
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,3,Hogar nuclear completo de pareja e hijos,41
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,4,Hogar nuclear incompleto,27
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,5,Hogar nuclear completo de pareja sola con otros familiares,1
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,6,Hogar nuclear completo de pareja e hijos con otros familiares,6
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,7,Hogar nuclear incompleto con otros familiares,8
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,8,Hogar sin núcleo familiar con otros familiares,5
+260141002,HOGAR_TIPHOGAR,Tipo de hogar agregado,13,Hogar multipersonal no familiar (jefes y otros no familiares),3
+260141002,PERSONA_CONDACT,Condición de actividad económica,1,Ocupado,225
+260141002,PERSONA_CONDACT,Condición de actividad económica,2,Desocupado,12
+260141002,PERSONA_CONDACT,Condición de actividad económica,3,Inactivo,130
+260141002,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,1,Le descuentan,72
+260141002,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,2,Aporta por si mismo,38
+260141002,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,3,No le descuentan ni aporta,112
+260141002,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,9,Ignorado,3
+260141002,PERSONA_EDADGRU,Edad en grandes grupos,1,HASTA 14 AÑOS,72
+260141002,PERSONA_EDADGRU,Edad en grandes grupos,2,15 A 64 AÑOS,292
+260141002,PERSONA_EDADGRU,Edad en grandes grupos,3,65 AÑOS Y MÁS,68
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),1,"A. Agricultura, Ganadería, Caza, Silvicultura Y Pesca",15
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),3,C. Industria Manufacturera,7
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),6,F. Construcción,24
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),7,G. Comercio Al Por Mayor Y Al Por Menor; Reparación De Vehículos Automotores Y Motocicletas,15
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),9,I. Servicios De Alojamiento Y Servicios De Comida,13
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),10,J. Información Y Comunicaciones,2
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),12,L. Servicios Inmobiliarios,1
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),13,"M. Servicios Profesionales, Científicos Y Técnicos",1
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),14,N. Actividades Administrativas Y Servicios De Apoyo,2
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),15,"O. Administración Pública, Defensa Y Seguridad Social Obligatoria",12
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),16,P. Enseñanza,20
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),17,Q. Salud Humana Y Servicios Sociales,2
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),18,"R. Servicios Artísticos, Culturales, Deportivos Y De Esparcimiento",3
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),19,S. Servicios De Asociaciones Y Servicios Personales,3
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),20,T. Actividades De Los Hogares Como Empleadores De Personal Doméstico; Actividades De Los Hogares Como Productores De Bienes O Servicios Para Uso Propio,5
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),22,V. Sin respuesta,68
+260141002,PERSONA_LETRA,Rama de actividad económica (primer nivel),23,Z. Información insuficiente para codificar,32
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,1,Sin instrucción,31
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,2,Primario incompleto,79
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,3,Primario completo,45
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,4,Secundario incompleto,93
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,5,Secundario completo,53
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,6,Terciario incompleto,32
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,7,Terciario completo,44
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,8,Universitario incompleto,19
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,9,Universitario completo,26
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,10,Posgrado incompleto,2
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,11,Posgrado completo,7
+260141002,PERSONA_MNI,Máximo nivel de instrucción alcanzado,99,Ignorado,1
+260141002,PERSONA_P02,Sexo registrado al nacer,1,Mujer / Femenino,211
+260141002,PERSONA_P02,Sexo registrado al nacer,2,Varón / Masculino,221
+260141002,PERSONA_P13,Lugar de nacimiento,1,Esta provincia,237
+260141002,PERSONA_P13,Lugar de nacimiento,2,Otra provincia argentina,182
+260141002,PERSONA_P13,Lugar de nacimiento,3,Otro país,13
+260141002,PERSONA_P17,Lugar de residencia hace 5 años,1,Esta localidad o paraje,340
+260141002,PERSONA_P17,Lugar de residencia hace 5 años,2,Otra localidad o paraje de esta provincia,42
+260141002,PERSONA_P17,Lugar de residencia hace 5 años,3,Otra provincia argentina,31
+260141002,PERSONA_P17,Lugar de residencia hace 5 años,4,Otro paÍs,1
+260141002,PERSONA_P17,Lugar de residencia hace 5 años,5,No habÍa nacido,18
+260141002,PERSONA_P19,Cobertura de salud,1,Obra social o prepaga (incluye PAMI),227
+260141002,PERSONA_P19,Cobertura de salud,2,Programas o planes estatales de salud,58
+260141002,PERSONA_P19,Cobertura de salud,3,"No tiene obra social, prepaga ni plan estatal",147
+260141002,PERSONA_P20,Cobra jubilación o pensión,1,Sí,102
+260141002,PERSONA_P20,Cobra jubilación o pensión,2,No,330
+260141002,PERSONA_P30,Ese trabajo ¿lo hace como…,1,Servicio doméstico,4
+260141002,PERSONA_P30,Ese trabajo ¿lo hace como…,2,Empleada(o) u obrera(o),93
+260141002,PERSONA_P30,Ese trabajo ¿lo hace como…,3,Cuenta propia,101
+260141002,PERSONA_P30,Ese trabajo ¿lo hace como…,4,Patrón(a) o empleador(a),1
+260141002,PERSONA_P30,Ese trabajo ¿lo hace como…,5,Trabajador(a) familiar,18
+260141002,PERSONA_P30,Ese trabajo ¿lo hace como…,9,Ignorado,8
+260141002,VIVIENDA_CODLOC,Localidad,26014000,ZONA RURAL,233
+260141002,VIVIENDA_V01,Tipo de vivienda,1,Casa,226
+260141002,VIVIENDA_V01,Tipo de vivienda,2,Rancho,3
+260141002,VIVIENDA_V01,Tipo de vivienda,3,Casilla,2
+260141002,VIVIENDA_V01,Tipo de vivienda,5,"Pieza en inquilinato, hotel familiar o pensión",1
+260141002,VIVIENDA_V01,Tipo de vivienda,7,Vivienda móvil ocupada,1
+260141002,VIVIENDA_V02,Condición de ocupación,1,Hay personas presentes,177
+260141002,VIVIENDA_V02,Condición de ocupación,2,No hay personas presentes,56
+260141002,VIVIENDA_V04,Motivo por el que no realizó la entrevista,1,"La vivienda se usa para vacaciones, fin de semana, como segunda residencia u otro uso temporal",24
+260141002,VIVIENDA_V04,Motivo por el que no realizó la entrevista,3,La vivienda está en alquiler o venta,3
+260141002,VIVIENDA_V04,Motivo por el que no realizó la entrevista,4,La vivienda está en construcción,2
+260141002,VIVIENDA_V04,Motivo por el que no realizó la entrevista,5,"Habitualmente viven personas, pero no se encuentran presentes",17
+260141002,VIVIENDA_V04,Motivo por el que no realizó la entrevista,6,Otra situación,10
+260141003,HOGAR_H14,Procedencia del agua para beber y cocinar,1,Red pública (agua corriente),199
+260141003,HOGAR_H14,Procedencia del agua para beber y cocinar,2,Perforación con bomba a motor,10
+260141003,HOGAR_H14,Procedencia del agua para beber y cocinar,5,"Transporte por cisterna, agua de lluvia, río, canal, arroyo o acequia",3
+260141003,HOGAR_H18,Desagüe del inodoro,1,A red pública (cloaca),7
+260141003,HOGAR_H18,Desagüe del inodoro,2,A cámara séptica y pozo ciego,164
+260141003,HOGAR_H18,Desagüe del inodoro,3,Sólo pozo ciego,33
+260141003,HOGAR_H18,Desagüe del inodoro,4,"A hoyo, excavación en la tierra, etc.",6
+260141003,HOGAR_H19,Combustible usado principalmente para cocinar,1,Electricidad,2
+260141003,HOGAR_H19,Combustible usado principalmente para cocinar,2,Gas de red,167
+260141003,HOGAR_H19,Combustible usado principalmente para cocinar,3,Gas en tubo o a granel (zeppelin),3
+260141003,HOGAR_H19,Combustible usado principalmente para cocinar,4,Gas en garrafa,37
+260141003,HOGAR_H19,Combustible usado principalmente para cocinar,5,Leña o carbón,3
+260141003,HOGAR_H20CP,Hacinamiento del hogar,1,Hasta 0.50 personas por cuarto,81
+260141003,HOGAR_H20CP,Hacinamiento del hogar,2,0.51 - 0.99 personas por cuarto,30
+260141003,HOGAR_H20CP,Hacinamiento del hogar,3,1.00 - 1.49 personas por cuarto,56
+260141003,HOGAR_H20CP,Hacinamiento del hogar,4,1.50 - 1.99 personas por cuarto,20
+260141003,HOGAR_H20CP,Hacinamiento del hogar,5,2.00 - 3.00 personas por cuarto,21
+260141003,HOGAR_H20CP,Hacinamiento del hogar,6,Más de 3.00 personas por cuarto,4
+260141003,HOGAR_H22,Propiedad de la vivienda,1,Propia,146
+260141003,HOGAR_H22,Propiedad de la vivienda,2,Alquilada,40
+260141003,HOGAR_H22,Propiedad de la vivienda,3,Cedida por trabajo,7
+260141003,HOGAR_H22,Propiedad de la vivienda,4,Prestada,14
+260141003,HOGAR_H22,Propiedad de la vivienda,5,Otra situación,5
+260141003,HOGAR_H23,Tenencia de escritura o boleto,1,Escritura,122
+260141003,HOGAR_H23,Tenencia de escritura o boleto,2,Boleto de compra-venta,6
+260141003,HOGAR_H23,Tenencia de escritura o boleto,3,Otra documentación,13
+260141003,HOGAR_H23,Tenencia de escritura o boleto,4,No tiene documentación,5
+260141003,HOGAR_H24A,El hogar tiene internet en la vivienda,1,Si,137
+260141003,HOGAR_H24A,El hogar tiene internet en la vivienda,2,No,75
+260141003,HOGAR_H24B,El hogar tiene celular con internet,1,Sí,175
+260141003,HOGAR_H24B,El hogar tiene celular con internet,2,No,37
+260141003,HOGAR_H24C,"El hogar tiene computadora, tablet",1,Sí,118
+260141003,HOGAR_H24C,"El hogar tiene computadora, tablet",2,No,94
+260141003,HOGAR_INMAT,Calidad de los materiales,1,Calidad I,174
+260141003,HOGAR_INMAT,Calidad de los materiales,2,Calidad II,7
+260141003,HOGAR_INMAT,Calidad de los materiales,3,Calidad III,13
+260141003,HOGAR_INMAT,Calidad de los materiales,4,Calidad IV,11
+260141003,HOGAR_INMAT,Calidad de los materiales,9,Ignorado,7
+260141003,HOGAR_IPMH,Indice de privación material de los hogares,1,Sin privación,159
+260141003,HOGAR_IPMH,Indice de privación material de los hogares,2,Privación solo de recursos corrientes,27
+260141003,HOGAR_IPMH,Indice de privación material de los hogares,3,Privación solo recursos patrimoniales,22
+260141003,HOGAR_IPMH,Indice de privación material de los hogares,4,Privación Convergente,4
+260141003,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,1,Sí,8
+260141003,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,2,No,204
+260141003,HOGAR_TIPHOGAR,Tipo de hogar agregado,1,Hogar unipersonal,71
+260141003,HOGAR_TIPHOGAR,Tipo de hogar agregado,2,Hogar nuclear completo de pareja sola,29
+260141003,HOGAR_TIPHOGAR,Tipo de hogar agregado,3,Hogar nuclear completo de pareja e hijos,63
+260141003,HOGAR_TIPHOGAR,Tipo de hogar agregado,4,Hogar nuclear incompleto,39
+260141003,HOGAR_TIPHOGAR,Tipo de hogar agregado,6,Hogar nuclear completo de pareja e hijos con otros familiares,1
+260141003,HOGAR_TIPHOGAR,Tipo de hogar agregado,7,Hogar nuclear incompleto con otros familiares,3
+260141003,HOGAR_TIPHOGAR,Tipo de hogar agregado,8,Hogar sin núcleo familiar con otros familiares,5
+260141003,HOGAR_TIPHOGAR,Tipo de hogar agregado,13,Hogar multipersonal no familiar (jefes y otros no familiares),1
+260141003,PERSONA_CONDACT,Condición de actividad económica,1,Ocupado,255
+260141003,PERSONA_CONDACT,Condición de actividad económica,2,Desocupado,15
+260141003,PERSONA_CONDACT,Condición de actividad económica,3,Inactivo,116
+260141003,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,1,Le descuentan,87
+260141003,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,2,Aporta por si mismo,42
+260141003,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,3,No le descuentan ni aporta,121
+260141003,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,9,Ignorado,5
+260141003,PERSONA_EDADGRU,Edad en grandes grupos,1,HASTA 14 AÑOS,123
+260141003,PERSONA_EDADGRU,Edad en grandes grupos,2,15 A 64 AÑOS,308
+260141003,PERSONA_EDADGRU,Edad en grandes grupos,3,65 AÑOS Y MÁS,63
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),1,"A. Agricultura, Ganadería, Caza, Silvicultura Y Pesca",10
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),3,C. Industria Manufacturera,12
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),6,F. Construcción,33
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),7,G. Comercio Al Por Mayor Y Al Por Menor; Reparación De Vehículos Automotores Y Motocicletas,19
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),8,H. Servicio De Transporte Y Almacenamiento,1
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),9,I. Servicios De Alojamiento Y Servicios De Comida,7
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),10,J. Información Y Comunicaciones,1
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),12,L. Servicios Inmobiliarios,1
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),13,"M. Servicios Profesionales, Científicos Y Técnicos",5
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),14,N. Actividades Administrativas Y Servicios De Apoyo,3
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),15,"O. Administración Pública, Defensa Y Seguridad Social Obligatoria",16
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),16,P. Enseñanza,26
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),17,Q. Salud Humana Y Servicios Sociales,8
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),18,"R. Servicios Artísticos, Culturales, Deportivos Y De Esparcimiento",2
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),19,S. Servicios De Asociaciones Y Servicios Personales,1
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),20,T. Actividades De Los Hogares Como Empleadores De Personal Doméstico; Actividades De Los Hogares Como Productores De Bienes O Servicios Para Uso Propio,4
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),22,V. Sin respuesta,55
+260141003,PERSONA_LETRA,Rama de actividad económica (primer nivel),23,Z. Información insuficiente para codificar,51
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,1,Sin instrucción,42
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,2,Primario incompleto,89
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,3,Primario completo,54
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,4,Secundario incompleto,90
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,5,Secundario completo,66
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,6,Terciario incompleto,19
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,7,Terciario completo,63
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,8,Universitario incompleto,29
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,9,Universitario completo,28
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,10,Posgrado incompleto,3
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,11,Posgrado completo,9
+260141003,PERSONA_MNI,Máximo nivel de instrucción alcanzado,99,Ignorado,2
+260141003,PERSONA_P02,Sexo registrado al nacer,1,Mujer / Femenino,255
+260141003,PERSONA_P02,Sexo registrado al nacer,2,Varón / Masculino,239
+260141003,PERSONA_P13,Lugar de nacimiento,1,Esta provincia,293
+260141003,PERSONA_P13,Lugar de nacimiento,2,Otra provincia argentina,187
+260141003,PERSONA_P13,Lugar de nacimiento,3,Otro país,14
+260141003,PERSONA_P17,Lugar de residencia hace 5 años,1,Esta localidad o paraje,366
+260141003,PERSONA_P17,Lugar de residencia hace 5 años,2,Otra localidad o paraje de esta provincia,45
+260141003,PERSONA_P17,Lugar de residencia hace 5 años,3,Otra provincia argentina,48
+260141003,PERSONA_P17,Lugar de residencia hace 5 años,5,No habÍa nacido,35
+260141003,PERSONA_P19,Cobertura de salud,1,Obra social o prepaga (incluye PAMI),305
+260141003,PERSONA_P19,Cobertura de salud,2,Programas o planes estatales de salud,26
+260141003,PERSONA_P19,Cobertura de salud,3,"No tiene obra social, prepaga ni plan estatal",163
+260141003,PERSONA_P20,Cobra jubilación o pensión,1,Sí,94
+260141003,PERSONA_P20,Cobra jubilación o pensión,2,No,400
+260141003,PERSONA_P30,Ese trabajo ¿lo hace como…,1,Servicio doméstico,4
+260141003,PERSONA_P30,Ese trabajo ¿lo hace como…,2,Empleada(o) u obrera(o),110
+260141003,PERSONA_P30,Ese trabajo ¿lo hace como…,3,Cuenta propia,117
+260141003,PERSONA_P30,Ese trabajo ¿lo hace como…,4,Patrón(a) o empleador(a),4
+260141003,PERSONA_P30,Ese trabajo ¿lo hace como…,5,Trabajador(a) familiar,12
+260141003,PERSONA_P30,Ese trabajo ¿lo hace como…,9,Ignorado,8
+260141003,VIVIENDA_CODLOC,Localidad,26014080,Lago Epuyén,316
+260141003,VIVIENDA_V01,Tipo de vivienda,1,Casa,310
+260141003,VIVIENDA_V01,Tipo de vivienda,4,Departamento,4
+260141003,VIVIENDA_V01,Tipo de vivienda,5,"Pieza en inquilinato, hotel familiar o pensión",1
+260141003,VIVIENDA_V01,Tipo de vivienda,6,Local no construido para habitación ocupado,1
+260141003,VIVIENDA_V02,Condición de ocupación,1,Hay personas presentes,212
+260141003,VIVIENDA_V02,Condición de ocupación,2,No hay personas presentes,104
+260141003,VIVIENDA_V04,Motivo por el que no realizó la entrevista,1,"La vivienda se usa para vacaciones, fin de semana, como segunda residencia u otro uso temporal",45
+260141003,VIVIENDA_V04,Motivo por el que no realizó la entrevista,2,"La vivienda se usa como oficina, consultorio o comercio",10
+260141003,VIVIENDA_V04,Motivo por el que no realizó la entrevista,3,La vivienda está en alquiler o venta,7
+260141003,VIVIENDA_V04,Motivo por el que no realizó la entrevista,4,La vivienda está en construcción,20
+260141003,VIVIENDA_V04,Motivo por el que no realizó la entrevista,5,"Habitualmente viven personas, pero no se encuentran presentes",16
+260141003,VIVIENDA_V04,Motivo por el que no realizó la entrevista,6,Otra situación,6
+260141004,HOGAR_H14,Procedencia del agua para beber y cocinar,1,Red pública (agua corriente),242
+260141004,HOGAR_H14,Procedencia del agua para beber y cocinar,2,Perforación con bomba a motor,6
+260141004,HOGAR_H14,Procedencia del agua para beber y cocinar,5,"Transporte por cisterna, agua de lluvia, río, canal, arroyo o acequia",3
+260141004,HOGAR_H14,Procedencia del agua para beber y cocinar,6,Otra procedencia,5
+260141004,HOGAR_H18,Desagüe del inodoro,1,A red pública (cloaca),147
+260141004,HOGAR_H18,Desagüe del inodoro,2,A cámara séptica y pozo ciego,81
+260141004,HOGAR_H18,Desagüe del inodoro,3,Sólo pozo ciego,24
+260141004,HOGAR_H18,Desagüe del inodoro,4,"A hoyo, excavación en la tierra, etc.",2
+260141004,HOGAR_H19,Combustible usado principalmente para cocinar,1,Electricidad,2
+260141004,HOGAR_H19,Combustible usado principalmente para cocinar,2,Gas de red,217
+260141004,HOGAR_H19,Combustible usado principalmente para cocinar,3,Gas en tubo o a granel (zeppelin),2
+260141004,HOGAR_H19,Combustible usado principalmente para cocinar,4,Gas en garrafa,34
+260141004,HOGAR_H19,Combustible usado principalmente para cocinar,5,Leña o carbón,1
+260141004,HOGAR_H20CP,Hacinamiento del hogar,1,Hasta 0.50 personas por cuarto,69
+260141004,HOGAR_H20CP,Hacinamiento del hogar,2,0.51 - 0.99 personas por cuarto,50
+260141004,HOGAR_H20CP,Hacinamiento del hogar,3,1.00 - 1.49 personas por cuarto,82
+260141004,HOGAR_H20CP,Hacinamiento del hogar,4,1.50 - 1.99 personas por cuarto,19
+260141004,HOGAR_H20CP,Hacinamiento del hogar,5,2.00 - 3.00 personas por cuarto,29
+260141004,HOGAR_H20CP,Hacinamiento del hogar,6,Más de 3.00 personas por cuarto,7
+260141004,HOGAR_H22,Propiedad de la vivienda,1,Propia,167
+260141004,HOGAR_H22,Propiedad de la vivienda,2,Alquilada,45
+260141004,HOGAR_H22,Propiedad de la vivienda,3,Cedida por trabajo,9
+260141004,HOGAR_H22,Propiedad de la vivienda,4,Prestada,24
+260141004,HOGAR_H22,Propiedad de la vivienda,5,Otra situación,11
+260141004,HOGAR_H23,Tenencia de escritura o boleto,1,Escritura,136
+260141004,HOGAR_H23,Tenencia de escritura o boleto,2,Boleto de compra-venta,6
+260141004,HOGAR_H23,Tenencia de escritura o boleto,3,Otra documentación,20
+260141004,HOGAR_H23,Tenencia de escritura o boleto,4,No tiene documentación,5
+260141004,HOGAR_H24A,El hogar tiene internet en la vivienda,1,Si,162
+260141004,HOGAR_H24A,El hogar tiene internet en la vivienda,2,No,94
+260141004,HOGAR_H24B,El hogar tiene celular con internet,1,Sí,210
+260141004,HOGAR_H24B,El hogar tiene celular con internet,2,No,46
+260141004,HOGAR_H24C,"El hogar tiene computadora, tablet",1,Sí,131
+260141004,HOGAR_H24C,"El hogar tiene computadora, tablet",2,No,125
+260141004,HOGAR_INMAT,Calidad de los materiales,1,Calidad I,195
+260141004,HOGAR_INMAT,Calidad de los materiales,2,Calidad II,11
+260141004,HOGAR_INMAT,Calidad de los materiales,3,Calidad III,27
+260141004,HOGAR_INMAT,Calidad de los materiales,4,Calidad IV,3
+260141004,HOGAR_INMAT,Calidad de los materiales,9,Ignorado,20
+260141004,HOGAR_IPMH,Indice de privación material de los hogares,1,Sin privación,176
+260141004,HOGAR_IPMH,Indice de privación material de los hogares,2,Privación solo de recursos corrientes,43
+260141004,HOGAR_IPMH,Indice de privación material de los hogares,3,Privación solo recursos patrimoniales,29
+260141004,HOGAR_IPMH,Indice de privación material de los hogares,4,Privación Convergente,8
+260141004,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,1,Sí,11
+260141004,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,2,No,245
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,1,Hogar unipersonal,72
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,2,Hogar nuclear completo de pareja sola,44
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,3,Hogar nuclear completo de pareja e hijos,78
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,4,Hogar nuclear incompleto,31
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,6,Hogar nuclear completo de pareja e hijos con otros familiares,10
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,7,Hogar nuclear incompleto con otros familiares,11
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,8,Hogar sin núcleo familiar con otros familiares,7
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,11,Hogar nuclear incompleto con otros no familiares (con o sin otros familiares),1
+260141004,HOGAR_TIPHOGAR,Tipo de hogar agregado,13,Hogar multipersonal no familiar (jefes y otros no familiares),2
+260141004,PERSONA_CONDACT,Condición de actividad económica,1,Ocupado,341
+260141004,PERSONA_CONDACT,Condición de actividad económica,2,Desocupado,16
+260141004,PERSONA_CONDACT,Condición de actividad económica,3,Inactivo,166
+260141004,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,1,Le descuentan,132
+260141004,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,2,Aporta por si mismo,56
+260141004,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,3,No le descuentan ni aporta,145
+260141004,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,9,Ignorado,8
+260141004,PERSONA_EDADGRU,Edad en grandes grupos,1,HASTA 14 AÑOS,135
+260141004,PERSONA_EDADGRU,Edad en grandes grupos,2,15 A 64 AÑOS,442
+260141004,PERSONA_EDADGRU,Edad en grandes grupos,3,65 AÑOS Y MÁS,72
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),1,"A. Agricultura, Ganadería, Caza, Silvicultura Y Pesca",8
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),3,C. Industria Manufacturera,14
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),4,"D. Suministro De Electricidad, Gas, Vapor Y Aire Acondicionado",1
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),5,"E. Suministro De Agua; Cloacas; Gestión De Residuos, Recuperación De Materiales Y Saneamiento Publico",2
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),6,F. Construcción,29
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),7,G. Comercio Al Por Mayor Y Al Por Menor; Reparación De Vehículos Automotores Y Motocicletas,49
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),8,H. Servicio De Transporte Y Almacenamiento,8
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),9,I. Servicios De Alojamiento Y Servicios De Comida,5
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),10,J. Información Y Comunicaciones,4
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),11,K. Intermediación Financiera Y Servicios De Seguros,1
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),12,L. Servicios Inmobiliarios,1
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),13,"M. Servicios Profesionales, Científicos Y Técnicos",1
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),14,N. Actividades Administrativas Y Servicios De Apoyo,4
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),15,"O. Administración Pública, Defensa Y Seguridad Social Obligatoria",24
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),16,P. Enseñanza,35
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),17,Q. Salud Humana Y Servicios Sociales,13
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),18,"R. Servicios Artísticos, Culturales, Deportivos Y De Esparcimiento",4
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),19,S. Servicios De Asociaciones Y Servicios Personales,3
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),20,T. Actividades De Los Hogares Como Empleadores De Personal Doméstico; Actividades De Los Hogares Como Productores De Bienes O Servicios Para Uso Propio,15
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),22,V. Sin respuesta,80
+260141004,PERSONA_LETRA,Rama de actividad económica (primer nivel),23,Z. Información insuficiente para codificar,40
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,1,Sin instrucción,66
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,2,Primario incompleto,108
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,3,Primario completo,80
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,4,Secundario incompleto,144
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,5,Secundario completo,87
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,6,Terciario incompleto,41
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,7,Terciario completo,50
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,8,Universitario incompleto,32
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,9,Universitario completo,17
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,10,Posgrado incompleto,6
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,11,Posgrado completo,9
+260141004,PERSONA_MNI,Máximo nivel de instrucción alcanzado,99,Ignorado,9
+260141004,PERSONA_P02,Sexo registrado al nacer,1,Mujer / Femenino,335
+260141004,PERSONA_P02,Sexo registrado al nacer,2,Varón / Masculino,314
+260141004,PERSONA_P13,Lugar de nacimiento,1,Esta provincia,454
+260141004,PERSONA_P13,Lugar de nacimiento,2,Otra provincia argentina,184
+260141004,PERSONA_P13,Lugar de nacimiento,3,Otro país,11
+260141004,PERSONA_P17,Lugar de residencia hace 5 años,1,Esta localidad o paraje,495
+260141004,PERSONA_P17,Lugar de residencia hace 5 años,2,Otra localidad o paraje de esta provincia,58
+260141004,PERSONA_P17,Lugar de residencia hace 5 años,3,Otra provincia argentina,52
+260141004,PERSONA_P17,Lugar de residencia hace 5 años,4,Otro paÍs,3
+260141004,PERSONA_P17,Lugar de residencia hace 5 años,5,No habÍa nacido,41
+260141004,PERSONA_P19,Cobertura de salud,1,Obra social o prepaga (incluye PAMI),384
+260141004,PERSONA_P19,Cobertura de salud,2,Programas o planes estatales de salud,24
+260141004,PERSONA_P19,Cobertura de salud,3,"No tiene obra social, prepaga ni plan estatal",241
+260141004,PERSONA_P20,Cobra jubilación o pensión,1,Sí,122
+260141004,PERSONA_P20,Cobra jubilación o pensión,2,No,527
+260141004,PERSONA_P30,Ese trabajo ¿lo hace como…,1,Servicio doméstico,15
+260141004,PERSONA_P30,Ese trabajo ¿lo hace como…,2,Empleada(o) u obrera(o),157
+260141004,PERSONA_P30,Ese trabajo ¿lo hace como…,3,Cuenta propia,131
+260141004,PERSONA_P30,Ese trabajo ¿lo hace como…,4,Patrón(a) o empleador(a),9
+260141004,PERSONA_P30,Ese trabajo ¿lo hace como…,5,Trabajador(a) familiar,13
+260141004,PERSONA_P30,Ese trabajo ¿lo hace como…,9,Ignorado,16
+260141004,VIVIENDA_CODLOC,Localidad,26014060,Epuyén,281
+260141004,VIVIENDA_V01,Tipo de vivienda,1,Casa,266
+260141004,VIVIENDA_V01,Tipo de vivienda,2,Rancho,3
+260141004,VIVIENDA_V01,Tipo de vivienda,4,Departamento,9
+260141004,VIVIENDA_V01,Tipo de vivienda,5,"Pieza en inquilinato, hotel familiar o pensión",1
+260141004,VIVIENDA_V01,Tipo de vivienda,6,Local no construido para habitación ocupado,1
+260141004,VIVIENDA_V01,Tipo de vivienda,7,Vivienda móvil ocupada,1
+260141004,VIVIENDA_V02,Condición de ocupación,1,Hay personas presentes,256
+260141004,VIVIENDA_V02,Condición de ocupación,2,No hay personas presentes,25
+260141004,VIVIENDA_V04,Motivo por el que no realizó la entrevista,1,"La vivienda se usa para vacaciones, fin de semana, como segunda residencia u otro uso temporal",10
+260141004,VIVIENDA_V04,Motivo por el que no realizó la entrevista,2,"La vivienda se usa como oficina, consultorio o comercio",4
+260141004,VIVIENDA_V04,Motivo por el que no realizó la entrevista,3,La vivienda está en alquiler o venta,1
+260141004,VIVIENDA_V04,Motivo por el que no realizó la entrevista,4,La vivienda está en construcción,2
+260141004,VIVIENDA_V04,Motivo por el que no realizó la entrevista,5,"Habitualmente viven personas, pero no se encuentran presentes",7
+260141004,VIVIENDA_V04,Motivo por el que no realizó la entrevista,6,Otra situación,1
+260141005,HOGAR_H14,Procedencia del agua para beber y cocinar,1,Red pública (agua corriente),215
+260141005,HOGAR_H14,Procedencia del agua para beber y cocinar,2,Perforación con bomba a motor,2
+260141005,HOGAR_H14,Procedencia del agua para beber y cocinar,5,"Transporte por cisterna, agua de lluvia, río, canal, arroyo o acequia",5
+260141005,HOGAR_H14,Procedencia del agua para beber y cocinar,6,Otra procedencia,1
+260141005,HOGAR_H18,Desagüe del inodoro,1,A red pública (cloaca),76
+260141005,HOGAR_H18,Desagüe del inodoro,2,A cámara séptica y pozo ciego,120
+260141005,HOGAR_H18,Desagüe del inodoro,3,Sólo pozo ciego,20
+260141005,HOGAR_H18,Desagüe del inodoro,4,"A hoyo, excavación en la tierra, etc.",7
+260141005,HOGAR_H19,Combustible usado principalmente para cocinar,1,Electricidad,7
+260141005,HOGAR_H19,Combustible usado principalmente para cocinar,2,Gas de red,151
+260141005,HOGAR_H19,Combustible usado principalmente para cocinar,3,Gas en tubo o a granel (zeppelin),8
+260141005,HOGAR_H19,Combustible usado principalmente para cocinar,4,Gas en garrafa,55
+260141005,HOGAR_H19,Combustible usado principalmente para cocinar,5,Leña o carbón,2
+260141005,HOGAR_H20CP,Hacinamiento del hogar,1,Hasta 0.50 personas por cuarto,55
+260141005,HOGAR_H20CP,Hacinamiento del hogar,2,0.51 - 0.99 personas por cuarto,36
+260141005,HOGAR_H20CP,Hacinamiento del hogar,3,1.00 - 1.49 personas por cuarto,81
+260141005,HOGAR_H20CP,Hacinamiento del hogar,4,1.50 - 1.99 personas por cuarto,14
+260141005,HOGAR_H20CP,Hacinamiento del hogar,5,2.00 - 3.00 personas por cuarto,34
+260141005,HOGAR_H20CP,Hacinamiento del hogar,6,Más de 3.00 personas por cuarto,3
+260141005,HOGAR_H22,Propiedad de la vivienda,1,Propia,161
+260141005,HOGAR_H22,Propiedad de la vivienda,2,Alquilada,26
+260141005,HOGAR_H22,Propiedad de la vivienda,3,Cedida por trabajo,6
+260141005,HOGAR_H22,Propiedad de la vivienda,4,Prestada,21
+260141005,HOGAR_H22,Propiedad de la vivienda,5,Otra situación,9
+260141005,HOGAR_H23,Tenencia de escritura o boleto,1,Escritura,67
+260141005,HOGAR_H23,Tenencia de escritura o boleto,2,Boleto de compra-venta,14
+260141005,HOGAR_H23,Tenencia de escritura o boleto,3,Otra documentación,58
+260141005,HOGAR_H23,Tenencia de escritura o boleto,4,No tiene documentación,22
+260141005,HOGAR_H24A,El hogar tiene internet en la vivienda,1,Si,158
+260141005,HOGAR_H24A,El hogar tiene internet en la vivienda,2,No,65
+260141005,HOGAR_H24B,El hogar tiene celular con internet,1,Sí,200
+260141005,HOGAR_H24B,El hogar tiene celular con internet,2,No,23
+260141005,HOGAR_H24C,"El hogar tiene computadora, tablet",1,Sí,119
+260141005,HOGAR_H24C,"El hogar tiene computadora, tablet",2,No,104
+260141005,HOGAR_INMAT,Calidad de los materiales,1,Calidad I,193
+260141005,HOGAR_INMAT,Calidad de los materiales,2,Calidad II,5
+260141005,HOGAR_INMAT,Calidad de los materiales,3,Calidad III,18
+260141005,HOGAR_INMAT,Calidad de los materiales,4,Calidad IV,2
+260141005,HOGAR_INMAT,Calidad de los materiales,9,Ignorado,5
+260141005,HOGAR_IPMH,Indice de privación material de los hogares,1,Sin privación,155
+260141005,HOGAR_IPMH,Indice de privación material de los hogares,2,Privación solo de recursos corrientes,45
+260141005,HOGAR_IPMH,Indice de privación material de los hogares,3,Privación solo recursos patrimoniales,15
+260141005,HOGAR_IPMH,Indice de privación material de los hogares,4,Privación Convergente,8
+260141005,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,1,Sí,6
+260141005,HOGAR_NBI_TOT,Necesidades básicas insatisfechas,2,No,217
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,1,Hogar unipersonal,55
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,2,Hogar nuclear completo de pareja sola,24
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,3,Hogar nuclear completo de pareja e hijos,81
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,4,Hogar nuclear incompleto,45
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,5,Hogar nuclear completo de pareja sola con otros familiares,2
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,6,Hogar nuclear completo de pareja e hijos con otros familiares,5
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,7,Hogar nuclear incompleto con otros familiares,3
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,8,Hogar sin núcleo familiar con otros familiares,6
+260141005,HOGAR_TIPHOGAR,Tipo de hogar agregado,13,Hogar multipersonal no familiar (jefes y otros no familiares),2
+260141005,PERSONA_CONDACT,Condición de actividad económica,1,Ocupado,300
+260141005,PERSONA_CONDACT,Condición de actividad económica,2,Desocupado,24
+260141005,PERSONA_CONDACT,Condición de actividad económica,3,Inactivo,134
+260141005,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,1,Le descuentan,130
+260141005,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,2,Aporta por si mismo,40
+260141005,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,3,No le descuentan ni aporta,119
+260141005,PERSONA_DESCAPOR,Descuento o aporte jubilatorio,9,Ignorado,11
+260141005,PERSONA_EDADGRU,Edad en grandes grupos,1,HASTA 14 AÑOS,186
+260141005,PERSONA_EDADGRU,Edad en grandes grupos,2,15 A 64 AÑOS,410
+260141005,PERSONA_EDADGRU,Edad en grandes grupos,3,65 AÑOS Y MÁS,33
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),1,"A. Agricultura, Ganadería, Caza, Silvicultura Y Pesca",7
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),2,B. Explotación De Minas Y Canteras,2
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),3,C. Industria Manufacturera,11
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),4,"D. Suministro De Electricidad, Gas, Vapor Y Aire Acondicionado",1
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),6,F. Construcción,29
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),7,G. Comercio Al Por Mayor Y Al Por Menor; Reparación De Vehículos Automotores Y Motocicletas,25
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),8,H. Servicio De Transporte Y Almacenamiento,2
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),9,I. Servicios De Alojamiento Y Servicios De Comida,3
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),11,K. Intermediación Financiera Y Servicios De Seguros,1
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),13,"M. Servicios Profesionales, Científicos Y Técnicos",1
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),14,N. Actividades Administrativas Y Servicios De Apoyo,3
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),15,"O. Administración Pública, Defensa Y Seguridad Social Obligatoria",33
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),16,P. Enseñanza,31
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),17,Q. Salud Humana Y Servicios Sociales,10
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),18,"R. Servicios Artísticos, Culturales, Deportivos Y De Esparcimiento",4
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),19,S. Servicios De Asociaciones Y Servicios Personales,6
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),20,T. Actividades De Los Hogares Como Empleadores De Personal Doméstico; Actividades De Los Hogares Como Productores De Bienes O Servicios Para Uso Propio,17
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),22,V. Sin respuesta,58
+260141005,PERSONA_LETRA,Rama de actividad económica (primer nivel),23,Z. Información insuficiente para codificar,56
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,1,Sin instrucción,49
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,2,Primario incompleto,110
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,3,Primario completo,51
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,4,Secundario incompleto,166
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,5,Secundario completo,100
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,6,Terciario incompleto,45
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,7,Terciario completo,43
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,8,Universitario incompleto,27
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,9,Universitario completo,26
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,10,Posgrado incompleto,2
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,11,Posgrado completo,4
+260141005,PERSONA_MNI,Máximo nivel de instrucción alcanzado,99,Ignorado,6
+260141005,PERSONA_P02,Sexo registrado al nacer,1,Mujer / Femenino,338
+260141005,PERSONA_P02,Sexo registrado al nacer,2,Varón / Masculino,291
+260141005,PERSONA_P13,Lugar de nacimiento,1,Esta provincia,403
+260141005,PERSONA_P13,Lugar de nacimiento,2,Otra provincia argentina,215
+260141005,PERSONA_P13,Lugar de nacimiento,3,Otro país,11
+260141005,PERSONA_P17,Lugar de residencia hace 5 años,1,Esta localidad o paraje,507
+260141005,PERSONA_P17,Lugar de residencia hace 5 años,2,Otra localidad o paraje de esta provincia,47
+260141005,PERSONA_P17,Lugar de residencia hace 5 años,3,Otra provincia argentina,36
+260141005,PERSONA_P17,Lugar de residencia hace 5 años,4,Otro paÍs,1
+260141005,PERSONA_P17,Lugar de residencia hace 5 años,5,No habÍa nacido,38
+260141005,PERSONA_P19,Cobertura de salud,1,Obra social o prepaga (incluye PAMI),388
+260141005,PERSONA_P19,Cobertura de salud,2,Programas o planes estatales de salud,45
+260141005,PERSONA_P19,Cobertura de salud,3,"No tiene obra social, prepaga ni plan estatal",196
+260141005,PERSONA_P20,Cobra jubilación o pensión,1,Sí,66
+260141005,PERSONA_P20,Cobra jubilación o pensión,2,No,563
+260141005,PERSONA_P30,Ese trabajo ¿lo hace como…,1,Servicio doméstico,17
+260141005,PERSONA_P30,Ese trabajo ¿lo hace como…,2,Empleada(o) u obrera(o),156
+260141005,PERSONA_P30,Ese trabajo ¿lo hace como…,3,Cuenta propia,100
+260141005,PERSONA_P30,Ese trabajo ¿lo hace como…,4,Patrón(a) o empleador(a),4
+260141005,PERSONA_P30,Ese trabajo ¿lo hace como…,5,Trabajador(a) familiar,12
+260141005,PERSONA_P30,Ese trabajo ¿lo hace como…,9,Ignorado,11
+260141005,VIVIENDA_CODLOC,Localidad,26014060,Epuyén,276
+260141005,VIVIENDA_V01,Tipo de vivienda,1,Casa,271
+260141005,VIVIENDA_V01,Tipo de vivienda,2,Rancho,1
+260141005,VIVIENDA_V01,Tipo de vivienda,3,Casilla,2
+260141005,VIVIENDA_V01,Tipo de vivienda,4,Departamento,2
+260141005,VIVIENDA_V02,Condición de ocupación,1,Hay personas presentes,222
+260141005,VIVIENDA_V02,Condición de ocupación,2,No hay personas presentes,54
+260141005,VIVIENDA_V04,Motivo por el que no realizó la entrevista,1,"La vivienda se usa para vacaciones, fin de semana, como segunda residencia u otro uso temporal",8
+260141005,VIVIENDA_V04,Motivo por el que no realizó la entrevista,2,"La vivienda se usa como oficina, consultorio o comercio",3
+260141005,VIVIENDA_V04,Motivo por el que no realizó la entrevista,3,La vivienda está en alquiler o venta,6
+260141005,VIVIENDA_V04,Motivo por el que no realizó la entrevista,4,La vivienda está en construcción,14
+260141005,VIVIENDA_V04,Motivo por el que no realizó la entrevista,5,"Habitualmente viven personas, pero no se encuentran presentes",6
+260141005,VIVIENDA_V04,Motivo por el que no realizó la entrevista,6,Otra situación,17

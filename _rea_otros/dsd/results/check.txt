@@ -1,0 +1,30 @@
+OK   date January 1928
+OK   dynamic mode
+OK   resources 3, dues 3, budget 2
+OK   hand of 4 -> main.main_easy
+OK   starting advisors
+OK   pro_republic 59
+     votes: spd 27.9, kpd 11.4, z 15.1, ddp 4.7, dvp 8.6, dnvp 15.2, nsdap 2.6, other 14.5
+OK   vote model matches engine (spd) -> 27.9 vs 27.9
+OK   vote model matches engine (kpd) -> 11.4 vs 11.4
+OK   vote model matches engine (z) -> 15.1 vs 15.1
+OK   vote model matches engine (nsdap) -> 2.6 vs 2.6
+     workers (weight 48): spd 55, kpd 22, z 5, ddp 2, dnvp 6, other 10
+     old_middle (weight 13): spd 4, z 6, ddp 10, dvp 27, dnvp 24, nsdap 9, other 20
+     new_middle (weight 14): spd 8, kpd 1, z 10, ddp 23, dvp 22, dnvp 10, nsdap 4, other 22
+     rural (weight 25): spd 9, z 5, ddp 4, dvp 15, dnvp 47, nsdap 3, other 16
+     unemployed (weight 8.6): spd 22, kpd 52, z 1, dnvp 4, nsdap 14, other 7
+     catholics (weight 30): spd 21, kpd 2, z 50, dvp 5, dnvp 5, other 16
+     factions: left 15.8/20, center 31.6/0, labor 26.3/5, reformist 26.3/5 dissent 5.8
+     economy: growth 4.4, inflation 2.9, unemployed 8.6
+OK   juchacz fundraising +2 resources -> 3 -> 5
+OK   advisor timer 6 -> 6
+OK   advisor action keeps the month
+OK   branch isolation
+OK   nazi chancellor is a loss
+OK   normalcy is a strong win
+OK   same seed repeats the game -> nazi m34
+OK   first election May 1928 -> SPD 30.7, NSDAP 2.7, Weimar 47.9, grand 60.3, grand_coalition/Müller
+OK   best game reaches August 1934 -> survived m79 SPD 37.7
+OK   replay matches stored result -> 37.7 vs 37.7
+     engine errors: {"shuffle_leadership.remove_none: Cannot read properties of undefined (reading 'length')":8}

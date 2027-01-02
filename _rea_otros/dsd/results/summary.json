@@ -1,0 +1,8682 @@
+{
+ "total": 1982,
+ "suites": {
+  "search": [
+   {
+    "cfg": "mod_base",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 33.3,
+    "spd": 32.3,
+    "nsdap": 4.8,
+    "peakN": 16,
+    "spd32": 29.9,
+    "nsdap32": 9.5,
+    "u32": 12.6,
+    "peakU": 16.6,
+    "u": 6.7,
+    "rep": 81.3,
+    "kpd": 9.2,
+    "dis": 6.6,
+    "fac": "2/18/25/55",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 24.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 57.6,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 29.3,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "return_to_normalcy": 6,
+     "reparations_resolved": 6,
+     "lvp_formed": 2,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 5,
+     "Braun": 1
+    },
+    "ch": {
+     "Brüning": 4,
+     "Wels": 2
+    },
+    "z": {
+     "Guérard": 5,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 10,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_wels",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 50,
+    "spd": 35.9,
+    "nsdap": 4.1,
+    "peakN": 16.3,
+    "spd32": 28,
+    "nsdap32": 11.3,
+    "u32": 15,
+    "peakU": 17.9,
+    "u": 6.4,
+    "rep": 84.2,
+    "kpd": 8,
+    "dis": 4.8,
+    "fac": "3/16/26/55",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 25.7,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 62.8,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 24.8,
+    "repAt": 55.8,
+    "d_spd": 3.7,
+    "se_spd": 1.6,
+    "d_peakN": 0.3,
+    "se_peakN": 1.5,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "return_to_normalcy": 6,
+     "reparations_resolved": 5,
+     "schacht_exposed": 2,
+     "lvp_formed": 2
+    },
+    "pres": {
+     "Eckener": 6
+    },
+    "ch": {
+     "Brüning": 3,
+     "Wels": 3
+    },
+    "z": {
+     "Brüning": 3,
+     "Guérard": 2,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 10,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_sender",
+    "n": 6,
+    "survived": 100,
+    "strong": 66.7,
+    "spdWin": 16.7,
+    "spd": 30.7,
+    "nsdap": 7.2,
+    "peakN": 16.7,
+    "spd32": 25.3,
+    "nsdap32": 12,
+    "u32": 17.2,
+    "peakU": 20.6,
+    "u": 9.6,
+    "rep": 72.3,
+    "kpd": 9.6,
+    "dis": 3.5,
+    "fac": "28/2/22/47",
+    "adopted": 100,
+    "paused": 83.3,
+    "gov": 68.2,
+    "own": 100,
+    "ownAt": 26.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 50.7,
+    "elections": 2,
+    "early": 33.3,
+    "broken": 0,
+    "planAt": 25.8,
+    "repAt": 46.8,
+    "d_spd": -1.5,
+    "se_spd": 2.6,
+    "d_peakN": 0.7,
+    "se_peakN": 1.3,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "reparations_resolved": 5,
+     "return_to_normalcy": 4,
+     "schacht_exposed": 2,
+     "left_split": 1
+    },
+    "pres": {
+     "Eckener": 6
+    },
+    "ch": {
+     "Brüning": 5,
+     "Wels": 1
+    },
+    "z": {
+     "Brüning": 6
+    },
+    "coal": {
+     "grand_coalition": 10,
+     "toleration": 1,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_radio",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 33.3,
+    "spd": 33.1,
+    "nsdap": 5.2,
+    "peakN": 15.9,
+    "spd32": 29.2,
+    "nsdap32": 10.6,
+    "u32": 12.9,
+    "peakU": 16.2,
+    "u": 7.7,
+    "rep": 79.9,
+    "kpd": 9,
+    "dis": 4.8,
+    "fac": "1/18/27/55",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 58.5,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 29.7,
+    "d_spd": 0.9,
+    "se_spd": 1.9,
+    "d_peakN": -0.1,
+    "se_peakN": 0.6,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "return_to_normalcy": 6,
+     "reparations_resolved": 6,
+     "schacht_exposed": 2,
+     "lvp_formed": 2
+    },
+    "pres": {
+     "Eckener": 5,
+     "Braun": 1
+    },
+    "ch": {
+     "Brüning": 4,
+     "Wels": 2
+    },
+    "z": {
+     "Guérard": 5,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 10,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_reserve",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 66.7,
+    "spd": 35.1,
+    "nsdap": 4.7,
+    "peakN": 16,
+    "spd32": 29.7,
+    "nsdap32": 10.3,
+    "u32": 14,
+    "peakU": 16.4,
+    "u": 7,
+    "rep": 81.6,
+    "kpd": 8.7,
+    "dis": 8.8,
+    "fac": "4/17/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 24.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 63.7,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28,
+    "d_spd": 2.8,
+    "se_spd": 1.3,
+    "d_peakN": 0,
+    "se_peakN": 0.1,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "return_to_normalcy": 6,
+     "reparations_resolved": 6,
+     "lvp_formed": 2,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 5,
+     "Braun": 1
+    },
+    "ch": {
+     "Wels": 4,
+     "Brüning": 2
+    },
+    "z": {
+     "Guérard": 5,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 8,
+     "weimar_coalition": 4
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_spend",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 83.3,
+    "spd": 34.7,
+    "nsdap": 4.5,
+    "peakN": 15.7,
+    "spd32": 30.8,
+    "nsdap32": 9.2,
+    "u32": 12.5,
+    "peakU": 16.2,
+    "u": 7.1,
+    "rep": 81.3,
+    "kpd": 8.6,
+    "dis": 6.1,
+    "fac": "3/16/25/55",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.7,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 65.1,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28.3,
+    "d_spd": 2.4,
+    "se_spd": 1.7,
+    "d_peakN": -0.3,
+    "se_peakN": 0.2,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "return_to_normalcy": 6,
+     "reparations_resolved": 6,
+     "lvp_formed": 2,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 6
+    },
+    "ch": {
+     "Wels": 5,
+     "Brüning": 1
+    },
+    "z": {
+     "Guérard": 5,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 7,
+     "weimar_coalition": 5
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_joos",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 33.3,
+    "spd": 32.5,
+    "nsdap": 4.8,
+    "peakN": 15.9,
+    "spd32": 29.4,
+    "nsdap32": 9.2,
+    "u32": 12.6,
+    "peakU": 16.5,
+    "u": 7.1,
+    "rep": 80.6,
+    "kpd": 9.5,
+    "dis": 4.1,
+    "fac": "2/17/25/57",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 24.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 57.9,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28.5,
+    "d_spd": 0.3,
+    "se_spd": 2.3,
+    "d_peakN": -0.1,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "return_to_normalcy": 6,
+     "reparations_resolved": 6,
+     "lvp_formed": 2,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 6
+    },
+    "ch": {
+     "Brüning": 4,
+     "Wels": 2
+    },
+    "z": {
+     "Guérard": 6
+    },
+    "coal": {
+     "grand_coalition": 10,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_keepleft",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 16.7,
+    "spd": 32.3,
+    "nsdap": 5.1,
+    "peakN": 16.4,
+    "spd32": 28.1,
+    "nsdap32": 10.9,
+    "u32": 14,
+    "peakU": 16.6,
+    "u": 7.2,
+    "rep": 79.4,
+    "kpd": 9.4,
+    "dis": 4.6,
+    "fac": "2/18/26/55",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 24.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 55.8,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28.7,
+    "d_spd": 0.1,
+    "se_spd": 2.1,
+    "d_peakN": 0.5,
+    "se_peakN": 0.7,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "return_to_normalcy": 6,
+     "reparations_resolved": 6,
+     "left_split": 5,
+     "schacht_exposed": 1,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Eckener": 5,
+     "Adenauer": 1
+    },
+    "ch": {
+     "Brüning": 5,
+     "Wels": 1
+    },
+    "z": {
+     "Guérard": 4,
+     "Brüning": 1,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 11,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_gov2",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 33.3,
+    "spd": 32.3,
+    "nsdap": 5.6,
+    "peakN": 18.2,
+    "spd32": 26.2,
+    "nsdap32": 13,
+    "u32": 14.5,
+    "peakU": 16.5,
+    "u": 7.6,
+    "rep": 79.9,
+    "kpd": 9.7,
+    "dis": 6.6,
+    "fac": "1/18/24/55",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 25.3,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 56.6,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 31.7,
+    "d_spd": 0.1,
+    "se_spd": 1.8,
+    "d_peakN": 2.2,
+    "se_peakN": 0.5,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "return_to_normalcy": 6,
+     "reparations_resolved": 6,
+     "lvp_formed": 2,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 6
+    },
+    "ch": {
+     "Brüning": 4,
+     "Wels": 2
+    },
+    "z": {
+     "Brüning": 5,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 10,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_nopoor",
+    "n": 6,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 33.3,
+    "spd": 32.3,
+    "nsdap": 4.8,
+    "peakN": 16,
+    "spd32": 29.9,
+    "nsdap32": 9.5,
+    "u32": 12.6,
+    "peakU": 16.6,
+    "u": 6.7,
+    "rep": 81.3,
+    "kpd": 9.2,
+    "dis": 6.6,
+    "fac": "2/18/25/55",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 24.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 57.6,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 29.3,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "return_to_normalcy": 6,
+     "reparations_resolved": 6,
+     "lvp_formed": 2,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 5,
+     "Braun": 1
+    },
+    "ch": {
+     "Brüning": 4,
+     "Wels": 2
+    },
+    "z": {
+     "Guérard": 5,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 10,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_a",
+    "n": 6,
+    "survived": 100,
+    "strong": 16.7,
+    "spdWin": 0,
+    "spd": 25.3,
+    "nsdap": 10.1,
+    "peakN": 20.2,
+    "spd32": 21.3,
+    "nsdap32": 15.8,
+    "u32": 29.3,
+    "peakU": 31.3,
+    "u": 16.3,
+    "rep": 55.7,
+    "kpd": 9.9,
+    "dis": 11.4,
+    "fac": "2/13/62/20",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 37.2,
+    "own": 16.7,
+    "ownAt": 31,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 36.9,
+    "elections": 2,
+    "early": 83.3,
+    "broken": 5,
+    "planAt": 30.7,
+    "repAt": 32.7,
+    "d_spd": -6.9,
+    "se_spd": 3.9,
+    "d_peakN": 4.2,
+    "se_peakN": 1.3,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "centrists_resign": 6,
+     "unemployment_insurance_gov_destroyed": 5,
+     "reparations_resolved": 2,
+     "return_to_normalcy": 1,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 6
+    },
+    "ch": {
+     "Brüning": 6
+    },
+    "z": {
+     "Kaas": 5,
+     "Brüning": 1
+    },
+    "coal": {
+     "grand_coalition": 7,
+     "toleration": 5
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_b",
+    "n": 6,
+    "survived": 100,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 22.3,
+    "nsdap": 11,
+    "peakN": 21,
+    "spd32": 17.7,
+    "nsdap32": 17.6,
+    "u32": 36.1,
+    "peakU": 36.1,
+    "u": 19.6,
+    "rep": 49.9,
+    "kpd": 11,
+    "dis": 7.3,
+    "fac": "1/16/66/12",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 28.5,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 100,
+    "sacked": 50,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 31.8,
+    "elections": 2,
+    "early": 100,
+    "broken": 3,
+    "planAt": 30.5,
+    "repAt": 54,
+    "d_spd": -9.9,
+    "se_spd": 2.4,
+    "d_peakN": 5,
+    "se_peakN": 0.8,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "reparations_resolved": 6,
+     "centrists_resign": 5,
+     "schacht_exposed": 3,
+     "unemployment_insurance_gov_destroyed": 3
+    },
+    "pres": {
+     "Luther": 5,
+     "Jarres": 1
+    },
+    "ch": {
+     "Brüning": 6
+    },
+    "z": {
+     "Kaas": 6
+    },
+    "coal": {
+     "grand_coalition": 6,
+     "toleration": 6
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_c",
+    "n": 6,
+    "survived": 100,
+    "strong": 33.3,
+    "spdWin": 16.7,
+    "spd": 26.1,
+    "nsdap": 9.4,
+    "peakN": 20.3,
+    "spd32": 22.8,
+    "nsdap32": 14.7,
+    "u32": 29.8,
+    "peakU": 31.7,
+    "u": 17.6,
+    "rep": 55,
+    "kpd": 10.1,
+    "dis": 11.9,
+    "fac": "2/13/62/19",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 37.7,
+    "own": 16.7,
+    "ownAt": 31,
+    "anyWorks": 83.3,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 40.9,
+    "elections": 2.3,
+    "early": 83.3,
+    "broken": 5,
+    "planAt": 30.2,
+    "repAt": 36.7,
+    "d_spd": -6.2,
+    "se_spd": 4,
+    "d_peakN": 4.3,
+    "se_peakN": 1.2,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "centrists_resign": 6,
+     "unemployment_insurance_gov_destroyed": 5,
+     "reparations_resolved": 3,
+     "schacht_exposed": 3,
+     "return_to_normalcy": 1,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Eckener": 5,
+     "Braun": 1
+    },
+    "ch": {
+     "Brüning": 5,
+     "Wels": 1
+    },
+    "z": {
+     "Kaas": 5,
+     "Guérard": 1
+    },
+    "coal": {
+     "grand_coalition": 6,
+     "toleration": 6,
+     "weimar_coalition": 1,
+     "out": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_d",
+    "n": 6,
+    "survived": 100,
+    "strong": 33.3,
+    "spdWin": 33.3,
+    "spd": 27.9,
+    "nsdap": 8.5,
+    "peakN": 19.8,
+    "spd32": 23.8,
+    "nsdap32": 13,
+    "u32": 25.3,
+    "peakU": 29.6,
+    "u": 15.4,
+    "rep": 59.8,
+    "kpd": 9.8,
+    "dis": 5.6,
+    "fac": "1/14/64/18",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 45,
+    "own": 33.3,
+    "ownAt": 32,
+    "anyWorks": 83.3,
+    "sacked": 16.7,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 44.6,
+    "elections": 2.3,
+    "early": 66.7,
+    "broken": 3,
+    "planAt": 30.8,
+    "repAt": 40.7,
+    "d_spd": -4.4,
+    "se_spd": 4.6,
+    "d_peakN": 3.9,
+    "se_peakN": 0.8,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "centrists_resign": 6,
+     "reparations_resolved": 5,
+     "unemployment_insurance_gov_destroyed": 3,
+     "return_to_normalcy": 2,
+     "lvp_formed": 1,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 4,
+     "Braun": 1,
+     "Gessler": 1
+    },
+    "ch": {
+     "Brüning": 4,
+     "Wels": 2
+    },
+    "z": {
+     "Kaas": 4,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 7,
+     "toleration": 5,
+     "weimar_coalition": 1,
+     "out": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_e",
+    "n": 6,
+    "survived": 100,
+    "strong": 50,
+    "spdWin": 16.7,
+    "spd": 27.9,
+    "nsdap": 8.1,
+    "peakN": 19.5,
+    "spd32": 22.5,
+    "nsdap32": 14.5,
+    "u32": 24.1,
+    "peakU": 26.9,
+    "u": 14.1,
+    "rep": 65.5,
+    "kpd": 9.4,
+    "dis": 9.3,
+    "fac": "2/15/64/16",
+    "adopted": 100,
+    "paused": 83.3,
+    "gov": 47.5,
+    "own": 50,
+    "ownAt": 31,
+    "anyWorks": 100,
+    "sacked": 16.7,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 44.8,
+    "elections": 2,
+    "early": 50,
+    "broken": 2,
+    "planAt": 29.8,
+    "repAt": 54,
+    "d_spd": -4.4,
+    "se_spd": 3.5,
+    "d_peakN": 3.5,
+    "se_peakN": 1,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "centrists_resign": 6,
+     "reparations_resolved": 5,
+     "schacht_exposed": 4,
+     "return_to_normalcy": 3,
+     "unemployment_insurance_gov_destroyed": 2
+    },
+    "pres": {
+     "Eckener": 4,
+     "Stegerwald": 1,
+     "Luther": 1
+    },
+    "ch": {
+     "Brüning": 5,
+     "Wels": 1
+    },
+    "z": {
+     "Brüning": 3,
+     "Kaas": 3
+    },
+    "coal": {
+     "grand_coalition": 7,
+     "toleration": 4,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_f",
+    "n": 6,
+    "survived": 100,
+    "strong": 33.3,
+    "spdWin": 33.3,
+    "spd": 29.1,
+    "nsdap": 8.7,
+    "peakN": 19.7,
+    "spd32": 25.1,
+    "nsdap32": 13.7,
+    "u32": 24.3,
+    "peakU": 28.2,
+    "u": 13.5,
+    "rep": 61.7,
+    "kpd": 9.1,
+    "dis": 4,
+    "fac": "1/17/51/26",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 46.3,
+    "own": 33.3,
+    "ownAt": 32,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 45.9,
+    "elections": 2,
+    "early": 66.7,
+    "broken": 4,
+    "planAt": 30.7,
+    "repAt": 32.7,
+    "d_spd": -3.1,
+    "se_spd": 5.3,
+    "d_peakN": 3.8,
+    "se_peakN": 1,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "centrists_resign": 5,
+     "unemployment_insurance_gov_destroyed": 4,
+     "reparations_resolved": 3,
+     "return_to_normalcy": 2,
+     "schacht_exposed": 2
+    },
+    "pres": {
+     "Eckener": 4,
+     "Braun": 2
+    },
+    "ch": {
+     "Brüning": 4,
+     "Wels": 2
+    },
+    "z": {
+     "Kaas": 4,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 6,
+     "toleration": 4,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_g",
+    "n": 6,
+    "survived": 100,
+    "strong": 16.7,
+    "spdWin": 16.7,
+    "spd": 25,
+    "nsdap": 10,
+    "peakN": 20,
+    "spd32": 20.8,
+    "nsdap32": 15.8,
+    "u32": 29.3,
+    "peakU": 31.3,
+    "u": 16.5,
+    "rep": 55.5,
+    "kpd": 9.9,
+    "dis": 3.8,
+    "fac": "1/15/61/19",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 37.2,
+    "own": 16.7,
+    "ownAt": 31,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 38.3,
+    "elections": 2,
+    "early": 83.3,
+    "broken": 5,
+    "planAt": 30.7,
+    "repAt": 32.7,
+    "d_spd": -7.3,
+    "se_spd": 4.6,
+    "d_peakN": 4,
+    "se_peakN": 1.3,
+    "kinds": {
+     "survived": 6
+    },
+    "flags": {
+     "left_split": 6,
+     "centrists_resign": 6,
+     "unemployment_insurance_gov_destroyed": 5,
+     "reparations_resolved": 2,
+     "return_to_normalcy": 1,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 5,
+     "Luther": 1
+    },
+    "ch": {
+     "Brüning": 5,
+     "Wels": 1
+    },
+    "z": {
+     "Kaas": 5,
+     "Brüning": 1
+    },
+    "coal": {
+     "grand_coalition": 6,
+     "toleration": 5,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "left_a",
+    "n": 6,
+    "survived": 66.7,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 16.4,
+    "nsdap": 16.6,
+    "peakN": 26.2,
+    "spd32": 15.5,
+    "nsdap32": 23.7,
+    "u32": 37.3,
+    "peakU": 37.3,
+    "u": 22.5,
+    "rep": 33.9,
+    "kpd": 11.6,
+    "dis": 1.9,
+    "fac": "72/16/3/3",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 21.7,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 66.7,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 74,
+    "score": 16.6,
+    "elections": 3.7,
+    "early": 100,
+    "broken": 5,
+    "planAt": 27.7,
+    "repAt": 54,
+    "d_spd": -15.9,
+    "se_spd": 2.3,
+    "d_peakN": 10.2,
+    "se_peakN": 2.3,
+    "kinds": {
+     "survived": 4,
+     "nazi": 1,
+     "dictatorship": 1
+    },
+    "flags": {
+     "reparations_resolved": 6,
+     "unemployment_insurance_gov_destroyed": 5,
+     "rubicon": 2,
+     "civil_war_seen": 1,
+     "schacht_exposed": 1,
+     "unions_independent": 1
+    },
+    "pres": {
+     "Luther": 3,
+     "Hindenburg": 2,
+     "Jarres": 1
+    },
+    "ch": {
+     "Brüning": 4,
+     "Hitler": 1,
+     "Schleicher": 1
+    },
+    "z": {
+     "Kaas": 5,
+     "Bracht": 1
+    },
+    "coal": {
+     "toleration": 10,
+     "grand_coalition": 6,
+     "out": 6
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_a",
+    "n": 6,
+    "survived": 0,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 14,
+    "nsdap": 25,
+    "peakN": 28.7,
+    "spd32": 14,
+    "nsdap32": 25,
+    "u32": 28.1,
+    "peakU": 28.1,
+    "u": 28.1,
+    "rep": 21.5,
+    "kpd": 17.9,
+    "dis": 7,
+    "fac": "53/17/19/7",
+    "adopted": 66.7,
+    "paused": 0,
+    "gov": 17.7,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 16.7,
+    "leftFront": 0,
+    "conciliators": 33.3,
+    "endM": 44.2,
+    "score": -0.4,
+    "elections": 3,
+    "early": 100,
+    "broken": 0,
+    "planAt": 43.5,
+    "repAt": null,
+    "d_spd": -18.3,
+    "se_spd": 2.2,
+    "d_peakN": 12.7,
+    "se_peakN": 1.8,
+    "kinds": {
+     "long_war": 6
+    },
+    "flags": {
+     "civil_war_seen": 6
+    },
+    "pres": {
+     "Hindenburg": 6
+    },
+    "ch": {
+     "Hitler": 6
+    },
+    "z": {
+     "Kaas": 6
+    },
+    "coal": {
+     "grand_coalition": 6,
+     "toleration": 6,
+     "out": 6
+    },
+    "errors": {}
+   }
+  ],
+  "search2": [
+   {
+    "cfg": "mod_base",
+    "n": 12,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 66.7,
+    "spd": 36.2,
+    "nsdap": 4.4,
+    "peakN": 15.3,
+    "spd32": 32.2,
+    "nsdap32": 9.2,
+    "u32": 12.7,
+    "peakU": 15.8,
+    "u": 7.1,
+    "rep": 81.8,
+    "kpd": 8.5,
+    "dis": 5.6,
+    "fac": "2/17/26/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 22.9,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 65.3,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.4,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "return_to_normalcy": 12,
+     "reparations_resolved": 12,
+     "lvp_formed": 7,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 12
+    },
+    "ch": {
+     "Wels": 8,
+     "Brüning": 4
+    },
+    "z": {
+     "Guérard": 8,
+     "Joos": 4
+    },
+    "coal": {
+     "grand_coalition": 16,
+     "weimar_coalition": 8
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_wels_spend",
+    "n": 12,
+    "survived": 100,
+    "strong": 75,
+    "spdWin": 50,
+    "spd": 34.4,
+    "nsdap": 5.7,
+    "peakN": 15.9,
+    "spd32": 28.7,
+    "nsdap32": 10.7,
+    "u32": 15.1,
+    "peakU": 17.4,
+    "u": 8.7,
+    "rep": 76.7,
+    "kpd": 9.3,
+    "dis": 5.4,
+    "fac": "2/17/25/57",
+    "adopted": 100,
+    "paused": 75,
+    "gov": 74.7,
+    "own": 100,
+    "ownAt": 24.4,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 58.9,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 23.5,
+    "repAt": 45,
+    "d_spd": -1.8,
+    "se_spd": 1.5,
+    "d_peakN": 0.7,
+    "se_peakN": 0.6,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "return_to_normalcy": 9,
+     "reparations_resolved": 9,
+     "schacht_exposed": 3,
+     "lvp_formed": 2
+    },
+    "pres": {
+     "Eckener": 12
+    },
+    "ch": {
+     "Wels": 6,
+     "Brüning": 6
+    },
+    "z": {
+     "Brüning": 10,
+     "Guérard": 1,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 18,
+     "weimar_coalition": 6
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_wels_reserve",
+    "n": 12,
+    "survived": 100,
+    "strong": 91.7,
+    "spdWin": 33.3,
+    "spd": 34.1,
+    "nsdap": 4.9,
+    "peakN": 16.2,
+    "spd32": 28.4,
+    "nsdap32": 10.3,
+    "u32": 13.8,
+    "peakU": 17.4,
+    "u": 6.8,
+    "rep": 80.5,
+    "kpd": 8.3,
+    "dis": 4.5,
+    "fac": "2/17/25/56",
+    "adopted": 100,
+    "paused": 91.7,
+    "gov": 74.7,
+    "own": 100,
+    "ownAt": 25.2,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 58.5,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 24.3,
+    "repAt": 41.9,
+    "d_spd": -2.1,
+    "se_spd": 1.5,
+    "d_peakN": 0.9,
+    "se_peakN": 0.5,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "return_to_normalcy": 11,
+     "reparations_resolved": 11,
+     "schacht_exposed": 3,
+     "lvp_formed": 2
+    },
+    "pres": {
+     "Eckener": 12
+    },
+    "ch": {
+     "Brüning": 8,
+     "Wels": 4
+    },
+    "z": {
+     "Brüning": 10,
+     "Joos": 1,
+     "Guérard": 1
+    },
+    "coal": {
+     "grand_coalition": 20,
+     "weimar_coalition": 4
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_wels_juchacz",
+    "n": 12,
+    "survived": 100,
+    "strong": 91.7,
+    "spdWin": 100,
+    "spd": 39.9,
+    "nsdap": 5.6,
+    "peakN": 16.4,
+    "spd32": 35.5,
+    "nsdap32": 10.2,
+    "u32": 14.5,
+    "peakU": 18.4,
+    "u": 9.8,
+    "rep": 77.8,
+    "kpd": 8,
+    "dis": 7.8,
+    "fac": "4/16/26/54",
+    "adopted": 100,
+    "paused": 75,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 27.1,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 70.9,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 23.9,
+    "repAt": 44.2,
+    "d_spd": 3.7,
+    "se_spd": 1.5,
+    "d_peakN": 1.2,
+    "se_peakN": 0.9,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "return_to_normalcy": 9,
+     "reparations_resolved": 8,
+     "lvp_formed": 6,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 6,
+     "Braun": 6
+    },
+    "ch": {
+     "Wels": 12
+    },
+    "z": {
+     "Brüning": 5,
+     "Guérard": 4,
+     "Kaas": 3
+    },
+    "coal": {
+     "grand_coalition": 13,
+     "weimar_coalition": 11
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_wels_leipart",
+    "n": 12,
+    "survived": 100,
+    "strong": 75,
+    "spdWin": 41.7,
+    "spd": 33.9,
+    "nsdap": 5.9,
+    "peakN": 17.1,
+    "spd32": 28.3,
+    "nsdap32": 11,
+    "u32": 15.7,
+    "peakU": 19.7,
+    "u": 8.3,
+    "rep": 77.6,
+    "kpd": 8.2,
+    "dis": 3.9,
+    "fac": "2/19/48/31",
+    "adopted": 100,
+    "paused": 91.7,
+    "gov": 69,
+    "own": 91.7,
+    "ownAt": 25,
+    "anyWorks": 91.7,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 57,
+    "elections": 2.2,
+    "early": 16.7,
+    "broken": 0,
+    "planAt": 23.4,
+    "repAt": 48.4,
+    "d_spd": -2.3,
+    "se_spd": 1.7,
+    "d_peakN": 1.9,
+    "se_peakN": 0.9,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "reparations_resolved": 11,
+     "return_to_normalcy": 9,
+     "schacht_exposed": 5,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Eckener": 9,
+     "Braun": 2,
+     "Brüning": 1
+    },
+    "ch": {
+     "Brüning": 7,
+     "Wels": 5
+    },
+    "z": {
+     "Brüning": 9,
+     "Guérard": 2,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 17,
+     "weimar_coalition": 5,
+     "toleration": 2,
+     "out": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_juchacz",
+    "n": 12,
+    "survived": 100,
+    "strong": 75,
+    "spdWin": 41.7,
+    "spd": 34,
+    "nsdap": 6.8,
+    "peakN": 17.1,
+    "spd32": 27.7,
+    "nsdap32": 12.1,
+    "u32": 15.5,
+    "peakU": 18.4,
+    "u": 8.8,
+    "rep": 76.9,
+    "kpd": 7.5,
+    "dis": 8,
+    "fac": "1/1/24/73",
+    "adopted": 100,
+    "paused": 91.7,
+    "gov": 71.7,
+    "own": 100,
+    "ownAt": 26.2,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 57.2,
+    "elections": 2,
+    "early": 8.3,
+    "broken": 0,
+    "planAt": 25.3,
+    "repAt": 45.3,
+    "d_spd": -2.2,
+    "se_spd": 1.1,
+    "d_peakN": 1.8,
+    "se_peakN": 0.6,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 10,
+     "reparations_resolved": 10,
+     "return_to_normalcy": 9,
+     "schacht_exposed": 4,
+     "lvp_formed": 3
+    },
+    "pres": {
+     "Eckener": 10,
+     "Braun": 1,
+     "Adenauer": 1
+    },
+    "ch": {
+     "Brüning": 7,
+     "Wels": 5
+    },
+    "z": {
+     "Brüning": 8,
+     "Joos": 3,
+     "Guérard": 1
+    },
+    "coal": {
+     "grand_coalition": 18,
+     "weimar_coalition": 5,
+     "toleration": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_wels_radio",
+    "n": 12,
+    "survived": 100,
+    "strong": 66.7,
+    "spdWin": 58.3,
+    "spd": 34.1,
+    "nsdap": 6.4,
+    "peakN": 16.8,
+    "spd32": 27.8,
+    "nsdap32": 12.1,
+    "u32": 17.6,
+    "peakU": 19.9,
+    "u": 10.6,
+    "rep": 76,
+    "kpd": 9.3,
+    "dis": 4.7,
+    "fac": "2/17/24/56",
+    "adopted": 100,
+    "paused": 91.7,
+    "gov": 65.5,
+    "own": 91.7,
+    "ownAt": 24.4,
+    "anyWorks": 100,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 58.2,
+    "elections": 2,
+    "early": 25,
+    "broken": 0,
+    "planAt": 23.8,
+    "repAt": 49.2,
+    "d_spd": -2.2,
+    "se_spd": 1.8,
+    "d_peakN": 1.6,
+    "se_peakN": 1,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "reparations_resolved": 10,
+     "return_to_normalcy": 7,
+     "schacht_exposed": 5,
+     "lvp_formed": 4
+    },
+    "pres": {
+     "Eckener": 11,
+     "Braun": 1
+    },
+    "ch": {
+     "Wels": 7,
+     "Brüning": 5
+    },
+    "z": {
+     "Brüning": 7,
+     "Joos": 2,
+     "Guérard": 2,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 16,
+     "weimar_coalition": 5,
+     "toleration": 3
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_court",
+    "n": 12,
+    "survived": 100,
+    "strong": 66.7,
+    "spdWin": 25,
+    "spd": 30.4,
+    "nsdap": 7.4,
+    "peakN": 17.8,
+    "spd32": 24.3,
+    "nsdap32": 12.5,
+    "u32": 16,
+    "peakU": 19.3,
+    "u": 8.9,
+    "rep": 72.6,
+    "kpd": 9.3,
+    "dis": 6,
+    "fac": "2/18/25/53",
+    "adopted": 100,
+    "paused": 83.3,
+    "gov": 71.8,
+    "own": 100,
+    "ownAt": 26.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 50.6,
+    "elections": 2,
+    "early": 16.7,
+    "broken": 0,
+    "planAt": 24.5,
+    "repAt": 48.9,
+    "d_spd": -5.9,
+    "se_spd": 2.4,
+    "d_peakN": 2.6,
+    "se_peakN": 1,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "reparations_resolved": 10,
+     "return_to_normalcy": 8,
+     "schacht_exposed": 4,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Eckener": 8,
+     "Braun": 2,
+     "Brüning": 1,
+     "Adenauer": 1
+    },
+    "ch": {
+     "Brüning": 8,
+     "Wels": 3,
+     "Wirth": 1
+    },
+    "z": {
+     "Joos": 6,
+     "Brüning": 4,
+     "Kaas": 2
+    },
+    "coal": {
+     "grand_coalition": 20,
+     "weimar_coalition": 3,
+     "toleration": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_court_noprussia",
+    "n": 12,
+    "survived": 100,
+    "strong": 41.7,
+    "spdWin": 25,
+    "spd": 26.6,
+    "nsdap": 9.4,
+    "peakN": 19.6,
+    "spd32": 20.6,
+    "nsdap32": 14.9,
+    "u32": 19.4,
+    "peakU": 21.7,
+    "u": 11.9,
+    "rep": 64.1,
+    "kpd": 10.2,
+    "dis": 6.4,
+    "fac": "3/18/26/52",
+    "adopted": 100,
+    "paused": 83.3,
+    "gov": 67.8,
+    "own": 100,
+    "ownAt": 27.2,
+    "anyWorks": 100,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 43.5,
+    "elections": 2,
+    "early": 50,
+    "broken": 0,
+    "planAt": 23.9,
+    "repAt": 51.1,
+    "d_spd": -9.6,
+    "se_spd": 2.2,
+    "d_peakN": 4.3,
+    "se_peakN": 1.4,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "reparations_resolved": 10,
+     "return_to_normalcy": 5
+    },
+    "pres": {
+     "Eckener": 7,
+     "Brüning": 2,
+     "Braun": 1,
+     "Stegerwald": 1,
+     "Adenauer": 1
+    },
+    "ch": {
+     "Brüning": 5,
+     "Wirth": 4,
+     "Wels": 3
+    },
+    "z": {
+     "Joos": 8,
+     "Brüning": 2,
+     "Kaas": 2
+    },
+    "coal": {
+     "grand_coalition": 20,
+     "weimar_coalition": 3,
+     "toleration": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_r1",
+    "n": 12,
+    "survived": 83.3,
+    "strong": 33.3,
+    "spdWin": 25,
+    "spd": 27.8,
+    "nsdap": 9.3,
+    "peakN": 20.2,
+    "spd32": 23.8,
+    "nsdap32": 13.3,
+    "u32": 22.9,
+    "peakU": 27.2,
+    "u": 15.6,
+    "rep": 60.9,
+    "kpd": 10,
+    "dis": 8,
+    "fac": "2/13/65/16",
+    "adopted": 100,
+    "paused": 83.3,
+    "gov": 43.3,
+    "own": 41.7,
+    "ownAt": 31.2,
+    "anyWorks": 83.3,
+    "sacked": 25,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 72.6,
+    "score": 40.2,
+    "elections": 2.1,
+    "early": 66.7,
+    "broken": 4,
+    "planAt": 29.7,
+    "repAt": 33.2,
+    "d_spd": -8.5,
+    "se_spd": 3,
+    "d_peakN": 4.9,
+    "se_peakN": 0.9,
+    "kinds": {
+     "survived": 10,
+     "long_war": 2
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "reparations_resolved": 6,
+     "return_to_normalcy": 4,
+     "unemployment_insurance_gov_destroyed": 4,
+     "civil_war_seen": 2,
+     "schacht_exposed": 2
+    },
+    "pres": {
+     "Eckener": 7,
+     "Hindenburg": 2,
+     "Braun": 1,
+     "Luther": 1,
+     "Stegerwald": 1
+    },
+    "ch": {
+     "Brüning": 7,
+     "Wels": 3,
+     "Hitler": 2
+    },
+    "z": {
+     "Kaas": 8,
+     "Brüning": 4
+    },
+    "coal": {
+     "grand_coalition": 13,
+     "toleration": 7,
+     "weimar_coalition": 3,
+     "out": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_r2",
+    "n": 12,
+    "survived": 75,
+    "strong": 16.7,
+    "spdWin": 0,
+    "spd": 22.6,
+    "nsdap": 10.8,
+    "peakN": 21,
+    "spd32": 19.4,
+    "nsdap32": 15.9,
+    "u32": 31.8,
+    "peakU": 33,
+    "u": 20.8,
+    "rep": 49.4,
+    "kpd": 12.1,
+    "dis": 7.5,
+    "fac": "1/14/60/20",
+    "adopted": 100,
+    "paused": 83.3,
+    "gov": 31.8,
+    "own": 8.3,
+    "ownAt": 31,
+    "anyWorks": 66.7,
+    "sacked": 50,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 71.5,
+    "score": 28.8,
+    "elections": 2.6,
+    "early": 91.7,
+    "broken": 4,
+    "planAt": 30.6,
+    "repAt": 53.2,
+    "d_spd": -13.6,
+    "se_spd": 1.8,
+    "d_peakN": 5.7,
+    "se_peakN": 0.7,
+    "kinds": {
+     "survived": 9,
+     "long_war": 2,
+     "dictatorship": 1
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "reparations_resolved": 10,
+     "unemployment_insurance_gov_destroyed": 4,
+     "civil_war_seen": 3,
+     "lvp_formed": 2,
+     "return_to_normalcy": 1,
+     "schacht_exposed": 1,
+     "rubicon": 1
+    },
+    "pres": {
+     "Eckener": 9,
+     "Hindenburg": 3
+    },
+    "ch": {
+     "Brüning": 9,
+     "Hitler": 2,
+     "Papen": 1
+    },
+    "z": {
+     "Kaas": 11,
+     "Brüning": 1
+    },
+    "coal": {
+     "grand_coalition": 13,
+     "toleration": 11,
+     "out": 7
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_r3",
+    "n": 12,
+    "survived": 91.7,
+    "strong": 25,
+    "spdWin": 0,
+    "spd": 21.9,
+    "nsdap": 15.5,
+    "peakN": 24,
+    "spd32": 20.2,
+    "nsdap32": 17.7,
+    "u32": 28.2,
+    "peakU": 30.7,
+    "u": 19.2,
+    "rep": 47.6,
+    "kpd": 11.9,
+    "dis": 8.6,
+    "fac": "1/16/62/16",
+    "adopted": 100,
+    "paused": 75,
+    "gov": 40.3,
+    "own": 41.7,
+    "ownAt": 31,
+    "anyWorks": 66.7,
+    "sacked": 50,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 76.4,
+    "score": 30.7,
+    "elections": 3.6,
+    "early": 66.7,
+    "broken": 1,
+    "planAt": 30.4,
+    "repAt": 54,
+    "d_spd": -14.3,
+    "se_spd": 3.2,
+    "d_peakN": 8.8,
+    "se_peakN": 1.9,
+    "kinds": {
+     "survived": 11,
+     "nazi": 1
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "schacht_exposed": 10,
+     "reparations_resolved": 9,
+     "lvp_formed": 3,
+     "return_to_normalcy": 3,
+     "unemployment_insurance_gov_destroyed": 1
+    },
+    "pres": {
+     "Eckener": 8,
+     "Stegerwald": 2,
+     "Brüning": 1,
+     "Hindenburg": 1
+    },
+    "ch": {
+     "Brüning": 11,
+     "Hitler": 1
+    },
+    "z": {
+     "Kaas": 8,
+     "Brüning": 4
+    },
+    "coal": {
+     "out": 16,
+     "grand_coalition": 15,
+     "toleration": 12
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_r4",
+    "n": 12,
+    "survived": 50,
+    "strong": 33.3,
+    "spdWin": 16.7,
+    "spd": 24,
+    "nsdap": 14.4,
+    "peakN": 22.8,
+    "spd32": 21,
+    "nsdap32": 18.8,
+    "u32": 25.9,
+    "peakU": 28.1,
+    "u": 19.6,
+    "rep": 46.9,
+    "kpd": 11.5,
+    "dis": 12,
+    "fac": "3/12/65/16",
+    "adopted": 100,
+    "paused": 41.7,
+    "gov": 40.8,
+    "own": 33.3,
+    "ownAt": 30.8,
+    "anyWorks": 50,
+    "sacked": 50,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 63.5,
+    "score": 27.6,
+    "elections": 2.6,
+    "early": 66.7,
+    "broken": 0,
+    "planAt": 30.8,
+    "repAt": 54,
+    "d_spd": -12.2,
+    "se_spd": 2.6,
+    "d_peakN": 7.5,
+    "se_peakN": 1.8,
+    "kinds": {
+     "survived": 6,
+     "long_war": 4,
+     "dictatorship": 1,
+     "nazi": 1
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "schacht_exposed": 8,
+     "reparations_resolved": 5,
+     "civil_war_seen": 5,
+     "return_to_normalcy": 4,
+     "rubicon": 1,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Eckener": 6,
+     "Hindenburg": 5,
+     "Hammerstein": 1
+    },
+    "ch": {
+     "Hitler": 5,
+     "Brüning": 4,
+     "Wels": 2,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Kaas": 7,
+     "Brüning": 4,
+     "Bracht": 1
+    },
+    "coal": {
+     "grand_coalition": 15,
+     "out": 9,
+     "toleration": 6,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_r5",
+    "n": 12,
+    "survived": 58.3,
+    "strong": 33.3,
+    "spdWin": 0,
+    "spd": 23.4,
+    "nsdap": 13.8,
+    "peakN": 23.8,
+    "spd32": 20.5,
+    "nsdap32": 19.7,
+    "u32": 29.1,
+    "peakU": 30.6,
+    "u": 21.3,
+    "rep": 48.3,
+    "kpd": 11.2,
+    "dis": 8.7,
+    "fac": "3/13/57/19",
+    "adopted": 100,
+    "paused": 58.3,
+    "gov": 35.8,
+    "own": 33.3,
+    "ownAt": 31.3,
+    "anyWorks": 58.3,
+    "sacked": 50,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 68.1,
+    "score": 26.5,
+    "elections": 2.5,
+    "early": 75,
+    "broken": 1,
+    "planAt": 31,
+    "repAt": 54,
+    "d_spd": -12.8,
+    "se_spd": 1.8,
+    "d_peakN": 8.6,
+    "se_peakN": 1.8,
+    "kinds": {
+     "survived": 7,
+     "long_war": 3,
+     "nazi": 1,
+     "dictatorship": 1
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "reparations_resolved": 7,
+     "schacht_exposed": 6,
+     "civil_war_seen": 4,
+     "return_to_normalcy": 3,
+     "unions_independent": 1,
+     "rubicon": 1,
+     "unemployment_insurance_gov_destroyed": 1
+    },
+    "pres": {
+     "Eckener": 7,
+     "Hindenburg": 2,
+     "Hitler": 2,
+     "Hammerstein": 1
+    },
+    "ch": {
+     "Brüning": 7,
+     "Hitler": 4,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Kaas": 8,
+     "Brüning": 3,
+     "Bracht": 1
+    },
+    "coal": {
+     "grand_coalition": 14,
+     "toleration": 9,
+     "out": 7
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_r6",
+    "n": 12,
+    "survived": 75,
+    "strong": 41.7,
+    "spdWin": 16.7,
+    "spd": 24.1,
+    "nsdap": 11.1,
+    "peakN": 20.3,
+    "spd32": 21.2,
+    "nsdap32": 15.4,
+    "u32": 24.8,
+    "peakU": 28,
+    "u": 17,
+    "rep": 52.5,
+    "kpd": 11.3,
+    "dis": 8.9,
+    "fac": "2/12/69/13",
+    "adopted": 100,
+    "paused": 75,
+    "gov": 38.2,
+    "own": 33.3,
+    "ownAt": 30.8,
+    "anyWorks": 75,
+    "sacked": 25,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 68,
+    "score": 34.8,
+    "elections": 2,
+    "early": 75,
+    "broken": 3,
+    "planAt": 29.8,
+    "repAt": 39.4,
+    "d_spd": -12.1,
+    "se_spd": 2.6,
+    "d_peakN": 5.1,
+    "se_peakN": 1,
+    "kinds": {
+     "survived": 9,
+     "long_war": 2,
+     "nazi": 1
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "reparations_resolved": 7,
+     "return_to_normalcy": 3,
+     "unemployment_insurance_gov_destroyed": 3,
+     "civil_war_seen": 3,
+     "schacht_exposed": 2,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Hindenburg": 3,
+     "Luther": 3,
+     "Eckener": 2,
+     "Braun": 2,
+     "Jarres": 1,
+     "Stegerwald": 1
+    },
+    "ch": {
+     "Brüning": 7,
+     "Hitler": 3,
+     "Wels": 2
+    },
+    "z": {
+     "Kaas": 9,
+     "Brüning": 3
+    },
+    "coal": {
+     "grand_coalition": 13,
+     "toleration": 6,
+     "out": 3,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_r7",
+    "n": 12,
+    "survived": 75,
+    "strong": 33.3,
+    "spdWin": 0,
+    "spd": 22.9,
+    "nsdap": 12.7,
+    "peakN": 22.2,
+    "spd32": 19.2,
+    "nsdap32": 17.3,
+    "u32": 27.3,
+    "peakU": 29.4,
+    "u": 19.9,
+    "rep": 53.1,
+    "kpd": 12.1,
+    "dis": 6.2,
+    "fac": "2/14/68/12",
+    "adopted": 100,
+    "paused": 66.7,
+    "gov": 36.4,
+    "own": 33.3,
+    "ownAt": 31.3,
+    "anyWorks": 75,
+    "sacked": 33.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 70.8,
+    "score": 30.1,
+    "elections": 2.3,
+    "early": 66.7,
+    "broken": 4,
+    "planAt": 30.6,
+    "repAt": 54,
+    "d_spd": -13.3,
+    "se_spd": 2,
+    "d_peakN": 7,
+    "se_peakN": 1.6,
+    "kinds": {
+     "survived": 9,
+     "nazi": 2,
+     "long_war": 1
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "schacht_exposed": 9,
+     "reparations_resolved": 8,
+     "unemployment_insurance_gov_destroyed": 4,
+     "return_to_normalcy": 4,
+     "civil_war_seen": 3
+    },
+    "pres": {
+     "Luther": 4,
+     "Hindenburg": 3,
+     "Eckener": 3,
+     "Stegerwald": 1,
+     "Jarres": 1
+    },
+    "ch": {
+     "Brüning": 9,
+     "Hitler": 3
+    },
+    "z": {
+     "Kaas": 8,
+     "Brüning": 4
+    },
+    "coal": {
+     "grand_coalition": 13,
+     "toleration": 10,
+     "out": 5
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "left_b",
+    "n": 12,
+    "survived": 33.3,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 14.3,
+    "nsdap": 21.1,
+    "peakN": 26.7,
+    "spd32": 14.3,
+    "nsdap32": 22.8,
+    "u32": 32.9,
+    "peakU": 33,
+    "u": 27.8,
+    "rep": 30.4,
+    "kpd": 16.9,
+    "dis": 3.3,
+    "fac": "74/16/6/2",
+    "adopted": 100,
+    "paused": 33.3,
+    "gov": 21.4,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 25,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 54.8,
+    "score": 7.6,
+    "elections": 3,
+    "early": 100,
+    "broken": 7,
+    "planAt": 27.8,
+    "repAt": 54,
+    "d_spd": -21.9,
+    "se_spd": 1.5,
+    "d_peakN": 11.5,
+    "se_peakN": 1.1,
+    "kinds": {
+     "nazi": 5,
+     "survived": 4,
+     "long_war": 3
+    },
+    "flags": {
+     "civil_war_seen": 8,
+     "unemployment_insurance_gov_destroyed": 7,
+     "schacht_exposed": 5,
+     "reparations_resolved": 4,
+     "reformists_resign": 3,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Hindenburg": 8,
+     "Stegerwald": 2,
+     "Jarres": 1,
+     "Luther": 1
+    },
+    "ch": {
+     "Hitler": 8,
+     "Brüning": 4
+    },
+    "z": {
+     "Kaas": 12
+    },
+    "coal": {
+     "toleration": 14,
+     "grand_coalition": 12,
+     "out": 10
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "left_c",
+    "n": 12,
+    "survived": 25,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 15.1,
+    "nsdap": 18.7,
+    "peakN": 27.6,
+    "spd32": 14.8,
+    "nsdap32": 23.2,
+    "u32": 34,
+    "peakU": 34.4,
+    "u": 25,
+    "rep": 23,
+    "kpd": 13.1,
+    "dis": 5.3,
+    "fac": "57/17/18/3",
+    "adopted": 100,
+    "paused": 58.3,
+    "gov": 21.8,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 25,
+    "sacked": 16.7,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 60.8,
+    "score": 6.3,
+    "elections": 4.1,
+    "early": 100,
+    "broken": 7,
+    "planAt": 28.1,
+    "repAt": 54.1,
+    "d_spd": -21.1,
+    "se_spd": 1.7,
+    "d_peakN": 12.3,
+    "se_peakN": 1.5,
+    "kinds": {
+     "long_war": 3,
+     "nazi": 3,
+     "dictatorship": 3,
+     "survived": 3
+    },
+    "flags": {
+     "unemployment_insurance_gov_destroyed": 7,
+     "reparations_resolved": 7,
+     "civil_war_seen": 6,
+     "rubicon": 3,
+     "schacht_exposed": 3,
+     "unions_independent": 1,
+     "lvp_formed": 1,
+     "reformists_resign": 1
+    },
+    "pres": {
+     "Hindenburg": 7,
+     "Luther": 2,
+     "Brüning": 1,
+     "Hammerstein": 1,
+     "Jarres": 1
+    },
+    "ch": {
+     "Hitler": 6,
+     "Brüning": 3,
+     "Schleicher": 2,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Kaas": 9,
+     "Bracht": 3
+    },
+    "coal": {
+     "out": 26,
+     "grand_coalition": 12,
+     "toleration": 11
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_b",
+    "n": 12,
+    "survived": 0,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 11.1,
+    "nsdap": 28,
+    "peakN": 32.9,
+    "spd32": 11.3,
+    "nsdap32": 26.5,
+    "u32": 30.9,
+    "peakU": 31,
+    "u": 30.1,
+    "rep": 19.4,
+    "kpd": 18.1,
+    "dis": 8.2,
+    "fac": "34/30/8/24",
+    "adopted": 8.3,
+    "paused": 8.3,
+    "gov": 17.8,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 47.6,
+    "score": -5.3,
+    "elections": 3.8,
+    "early": 100,
+    "broken": 1,
+    "planAt": 50,
+    "repAt": 54,
+    "d_spd": -25.1,
+    "se_spd": 1.3,
+    "d_peakN": 17.6,
+    "se_peakN": 1.4,
+    "kinds": {
+     "nazi": 7,
+     "long_war": 5
+    },
+    "flags": {
+     "civil_war_seen": 10,
+     "reparations_resolved": 1,
+     "unemployment_insurance_gov_destroyed": 1,
+     "left_split": 1
+    },
+    "pres": {
+     "Hindenburg": 12
+    },
+    "ch": {
+     "Hitler": 12
+    },
+    "z": {
+     "Kaas": 12
+    },
+    "coal": {
+     "out": 23,
+     "grand_coalition": 12,
+     "toleration": 11
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_c",
+    "n": 12,
+    "survived": 8.3,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 9.6,
+    "nsdap": 26.6,
+    "peakN": 32.3,
+    "spd32": 10,
+    "nsdap32": 26.2,
+    "u32": 32.9,
+    "peakU": 33.4,
+    "u": 30.5,
+    "rep": 21.4,
+    "kpd": 19.1,
+    "dis": 7.3,
+    "fac": "30/27/12/28",
+    "adopted": 50,
+    "paused": 25,
+    "gov": 21.8,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 8.3,
+    "sacked": 83.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 51.9,
+    "score": -4.9,
+    "elections": 4,
+    "early": 100,
+    "broken": 0,
+    "planAt": 43,
+    "repAt": 54.3,
+    "d_spd": -26.6,
+    "se_spd": 1.2,
+    "d_peakN": 17.1,
+    "se_peakN": 1.5,
+    "kinds": {
+     "nazi": 7,
+     "long_war": 4,
+     "survived": 1
+    },
+    "flags": {
+     "civil_war_seen": 6,
+     "reparations_resolved": 3,
+     "lvp_formed": 2,
+     "schacht_exposed": 2,
+     "left_split": 1,
+     "rubicon": 1
+    },
+    "pres": {
+     "Hindenburg": 10,
+     "Göring": 1,
+     "Stegerwald": 1
+    },
+    "ch": {
+     "Hitler": 11,
+     "Brüning": 1
+    },
+    "z": {
+     "Kaas": 12
+    },
+    "coal": {
+     "out": 26,
+     "grand_coalition": 12,
+     "toleration": 10
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_d",
+    "n": 12,
+    "survived": 0,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 15.2,
+    "nsdap": 25.2,
+    "peakN": 35.4,
+    "spd32": 11.8,
+    "nsdap32": 32.5,
+    "u32": 33.5,
+    "peakU": 33.5,
+    "u": 26.2,
+    "rep": 21,
+    "kpd": 13.1,
+    "dis": 6.6,
+    "fac": "69/18/4/4",
+    "adopted": 91.7,
+    "paused": 33.3,
+    "gov": 17,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 57.2,
+    "score": -2.5,
+    "elections": 3.6,
+    "early": 100,
+    "broken": 0,
+    "planAt": 31.5,
+    "repAt": 54.3,
+    "d_spd": -21,
+    "se_spd": 1.7,
+    "d_peakN": 20.1,
+    "se_peakN": 1.4,
+    "kinds": {
+     "long_war": 7,
+     "dictatorship": 4,
+     "nazi": 1
+    },
+    "flags": {
+     "civil_war_seen": 8,
+     "rubicon": 4,
+     "reparations_resolved": 4
+    },
+    "pres": {
+     "Hindenburg": 4,
+     "Hitler": 4,
+     "Hammerstein": 4
+    },
+    "ch": {
+     "Hitler": 8,
+     "Goerdeler": 4
+    },
+    "z": {
+     "Kaas": 8,
+     "Bracht": 4
+    },
+    "coal": {
+     "out": 20,
+     "grand_coalition": 12,
+     "toleration": 11
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_e",
+    "n": 12,
+    "survived": 0,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 14.1,
+    "nsdap": 23,
+    "peakN": 29.5,
+    "spd32": 13.3,
+    "nsdap32": 24.7,
+    "u32": 27.8,
+    "peakU": 27.8,
+    "u": 25.9,
+    "rep": 19.6,
+    "kpd": 16.4,
+    "dis": 8.9,
+    "fac": "39/17/20/22",
+    "adopted": 100,
+    "paused": 8.3,
+    "gov": 17,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 46.1,
+    "score": -0.7,
+    "elections": 3.3,
+    "early": 100,
+    "broken": 0,
+    "planAt": 30.5,
+    "repAt": 54,
+    "d_spd": -22.1,
+    "se_spd": 1.5,
+    "d_peakN": 14.3,
+    "se_peakN": 0.9,
+    "kinds": {
+     "long_war": 9,
+     "nazi": 2,
+     "dictatorship": 1
+    },
+    "flags": {
+     "civil_war_seen": 11,
+     "left_split": 1,
+     "rubicon": 1,
+     "reparations_resolved": 1
+    },
+    "pres": {
+     "Hindenburg": 11,
+     "Hammerstein": 1
+    },
+    "ch": {
+     "Hitler": 11,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Kaas": 11,
+     "Bracht": 1
+    },
+    "coal": {
+     "out": 15,
+     "grand_coalition": 12,
+     "toleration": 12
+    },
+    "errors": {}
+   }
+  ],
+  "search3": [
+   {
+    "cfg": "mod_base",
+    "n": 12,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 66.7,
+    "spd": 36.2,
+    "nsdap": 4.4,
+    "peakN": 15.3,
+    "spd32": 32.2,
+    "nsdap32": 9.2,
+    "u32": 12.7,
+    "peakU": 15.8,
+    "u": 7.1,
+    "rep": 81.8,
+    "kpd": 8.5,
+    "dis": 5.6,
+    "fac": "2/17/26/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 22.9,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 65.3,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.4,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "return_to_normalcy": 12,
+     "reparations_resolved": 12,
+     "lvp_formed": 7,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 12
+    },
+    "ch": {
+     "Wels": 8,
+     "Brüning": 4
+    },
+    "z": {
+     "Guérard": 8,
+     "Joos": 4
+    },
+    "coal": {
+     "grand_coalition": 16,
+     "weimar_coalition": 8
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_juchacz_save",
+    "n": 12,
+    "survived": 100,
+    "strong": 66.7,
+    "spdWin": 83.3,
+    "spd": 36.2,
+    "nsdap": 6.9,
+    "peakN": 16.1,
+    "spd32": 32.2,
+    "nsdap32": 11.2,
+    "u32": 15.5,
+    "peakU": 18.2,
+    "u": 10.4,
+    "rep": 73.7,
+    "kpd": 8.4,
+    "dis": 7.5,
+    "fac": "3/17/25/55",
+    "adopted": 100,
+    "paused": 66.7,
+    "gov": 71.4,
+    "own": 91.7,
+    "ownAt": 24.5,
+    "anyWorks": 100,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 63.2,
+    "elections": 2,
+    "early": 8.3,
+    "broken": 0,
+    "planAt": 23.4,
+    "repAt": 44.4,
+    "d_spd": 0,
+    "se_spd": 1.2,
+    "d_peakN": 0.8,
+    "se_peakN": 1,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "reparations_resolved": 8,
+     "return_to_normalcy": 6,
+     "lvp_formed": 5,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Eckener": 8,
+     "Braun": 4
+    },
+    "ch": {
+     "Wels": 10,
+     "Brüning": 2
+    },
+    "z": {
+     "Guérard": 6,
+     "Brüning": 3,
+     "Kaas": 2,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 14,
+     "weimar_coalition": 9,
+     "toleration": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_breit_juchacz",
+    "n": 12,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 91.7,
+    "spd": 38.9,
+    "nsdap": 3.9,
+    "peakN": 15,
+    "spd32": 33.5,
+    "nsdap32": 8.8,
+    "u32": 12.5,
+    "peakU": 15.7,
+    "u": 6.9,
+    "rep": 83.7,
+    "kpd": 7.7,
+    "dis": 8.5,
+    "fac": "4/17/26/53",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 22.9,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 70.6,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.4,
+    "d_spd": 2.7,
+    "se_spd": 0.9,
+    "d_peakN": -0.3,
+    "se_peakN": 0.2,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "return_to_normalcy": 12,
+     "reparations_resolved": 12,
+     "lvp_formed": 7,
+     "schacht_exposed": 1
+    },
+    "pres": {
+     "Eckener": 11,
+     "Braun": 1
+    },
+    "ch": {
+     "Wels": 11,
+     "Brüning": 1
+    },
+    "z": {
+     "Guérard": 12
+    },
+    "coal": {
+     "grand_coalition": 13,
+     "weimar_coalition": 11
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_s1",
+    "n": 12,
+    "survived": 100,
+    "strong": 41.7,
+    "spdWin": 33.3,
+    "spd": 30.1,
+    "nsdap": 8.5,
+    "peakN": 19.7,
+    "spd32": 25.5,
+    "nsdap32": 13.4,
+    "u32": 21.6,
+    "peakU": 26.7,
+    "u": 12.3,
+    "rep": 65.2,
+    "kpd": 8.2,
+    "dis": 9.3,
+    "fac": "3/16/52/26",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 49.4,
+    "own": 41.7,
+    "ownAt": 31,
+    "anyWorks": 100,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 47.7,
+    "elections": 2,
+    "early": 58.3,
+    "broken": 6,
+    "planAt": 30,
+    "repAt": 33.9,
+    "d_spd": -6.2,
+    "se_spd": 2.5,
+    "d_peakN": 4.5,
+    "se_peakN": 0.5,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "reparations_resolved": 8,
+     "unemployment_insurance_gov_destroyed": 6,
+     "return_to_normalcy": 5
+    },
+    "pres": {
+     "Eckener": 10,
+     "Braun": 2
+    },
+    "ch": {
+     "Brüning": 8,
+     "Wels": 4
+    },
+    "z": {
+     "Kaas": 7,
+     "Brüning": 5
+    },
+    "coal": {
+     "grand_coalition": 13,
+     "toleration": 7,
+     "weimar_coalition": 4
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_s2",
+    "n": 12,
+    "survived": 100,
+    "strong": 16.7,
+    "spdWin": 16.7,
+    "spd": 25.2,
+    "nsdap": 10.1,
+    "peakN": 20.6,
+    "spd32": 21.6,
+    "nsdap32": 15.9,
+    "u32": 28.9,
+    "peakU": 30.9,
+    "u": 16.6,
+    "rep": 55.2,
+    "kpd": 9.7,
+    "dis": 5.4,
+    "fac": "1/14/62/19",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 38.1,
+    "own": 16.7,
+    "ownAt": 30.5,
+    "anyWorks": 91.7,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 38.3,
+    "elections": 2.2,
+    "early": 83.3,
+    "broken": 9,
+    "planAt": 30,
+    "repAt": 31.8,
+    "d_spd": -11,
+    "se_spd": 2.1,
+    "d_peakN": 5.3,
+    "se_peakN": 0.6,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "unemployment_insurance_gov_destroyed": 9,
+     "reparations_resolved": 4,
+     "return_to_normalcy": 2,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Eckener": 11,
+     "Braun": 1
+    },
+    "ch": {
+     "Brüning": 10,
+     "Wels": 2
+    },
+    "z": {
+     "Kaas": 10,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 12,
+     "toleration": 11,
+     "weimar_coalition": 2,
+     "out": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_s3",
+    "n": 12,
+    "survived": 100,
+    "strong": 83.3,
+    "spdWin": 0,
+    "spd": 37.2,
+    "nsdap": 5.1,
+    "peakN": 18.3,
+    "spd32": 31.9,
+    "nsdap32": 8.7,
+    "u32": 10.3,
+    "peakU": 20.1,
+    "u": 6.9,
+    "rep": 80,
+    "kpd": 5.8,
+    "dis": 14.9,
+    "fac": "3/13/65/18",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 67.5,
+    "own": 83.3,
+    "ownAt": 30.9,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 56.4,
+    "elections": 2,
+    "early": 16.7,
+    "broken": 2,
+    "planAt": 29.4,
+    "repAt": 27.2,
+    "d_spd": 1,
+    "se_spd": 2.2,
+    "d_peakN": 3,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 12
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "return_to_normalcy": 10,
+     "reparations_resolved": 10,
+     "schacht_exposed": 5,
+     "unemployment_insurance_gov_destroyed": 2,
+     "lvp_formed": 2
+    },
+    "pres": {
+     "Eckener": 8,
+     "Braun": 3,
+     "Luther": 1
+    },
+    "ch": {
+     "Brüning": 12
+    },
+    "z": {
+     "Brüning": 10,
+     "Kaas": 2
+    },
+    "coal": {
+     "grand_coalition": 15,
+     "weimar_coalition": 7,
+     "toleration": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "wtb_s4",
+    "n": 12,
+    "survived": 91.7,
+    "strong": 25,
+    "spdWin": 16.7,
+    "spd": 26.1,
+    "nsdap": 8.8,
+    "peakN": 20.3,
+    "spd32": 22.2,
+    "nsdap32": 16,
+    "u32": 30.2,
+    "peakU": 32.3,
+    "u": 16.3,
+    "rep": 52.7,
+    "kpd": 8.6,
+    "dis": 10.3,
+    "fac": "1/14/64/18",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 37,
+    "own": 16.7,
+    "ownAt": 31.5,
+    "anyWorks": 91.7,
+    "sacked": 33.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 38.4,
+    "elections": 2.3,
+    "early": 83.3,
+    "broken": 6,
+    "planAt": 30.8,
+    "repAt": 43.2,
+    "d_spd": -10.2,
+    "se_spd": 2.2,
+    "d_peakN": 5.1,
+    "se_peakN": 1.1,
+    "kinds": {
+     "survived": 11,
+     "dictatorship": 1
+    },
+    "flags": {
+     "left_split": 12,
+     "centrists_resign": 12,
+     "reparations_resolved": 10,
+     "unemployment_insurance_gov_destroyed": 6,
+     "schacht_exposed": 3,
+     "return_to_normalcy": 2,
+     "rubicon": 1
+    },
+    "pres": {
+     "Eckener": 10,
+     "Braun": 1,
+     "Hammerstein": 1
+    },
+    "ch": {
+     "Brüning": 9,
+     "Wels": 2,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Kaas": 9,
+     "Guérard": 1,
+     "Bracht": 1,
+     "Brüning": 1
+    },
+    "coal": {
+     "grand_coalition": 12,
+     "toleration": 10,
+     "out": 4,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_f",
+    "n": 12,
+    "survived": 33.3,
+    "strong": 0,
+    "spdWin": 16.7,
+    "spd": 13.9,
+    "nsdap": 18.6,
+    "peakN": 29.4,
+    "spd32": 13.1,
+    "nsdap32": 21.1,
+    "u32": 35.1,
+    "peakU": 35.8,
+    "u": 26.9,
+    "rep": 38.6,
+    "kpd": 17.5,
+    "dis": 5.2,
+    "fac": "30/29/15/21",
+    "adopted": 50,
+    "paused": 50,
+    "gov": 27.5,
+    "own": 16.7,
+    "ownAt": 61.5,
+    "anyWorks": 33.3,
+    "sacked": 16.7,
+    "leftFront": 16.7,
+    "conciliators": 75,
+    "endM": 63.4,
+    "score": 7.6,
+    "elections": 4.4,
+    "early": 100,
+    "broken": 2,
+    "planAt": 53.8,
+    "repAt": 56,
+    "d_spd": -22.3,
+    "se_spd": 2.1,
+    "d_peakN": 14.1,
+    "se_peakN": 1.4,
+    "kinds": {
+     "long_war": 5,
+     "survived": 4,
+     "nazi": 2,
+     "dictatorship": 1
+    },
+    "flags": {
+     "lvp_formed": 6,
+     "reparations_resolved": 6,
+     "civil_war_seen": 5,
+     "unemployment_insurance_gov_destroyed": 2,
+     "unions_independent": 1,
+     "rubicon": 1
+    },
+    "pres": {
+     "Hindenburg": 7,
+     "Brüning": 4,
+     "Göring": 1
+    },
+    "ch": {
+     "Hitler": 7,
+     "Breitscheid": 2,
+     "Brüning": 2,
+     "Schleicher": 1
+    },
+    "z": {
+     "Kaas": 11,
+     "Bracht": 1
+    },
+    "coal": {
+     "out": 25,
+     "toleration": 14,
+     "grand_coalition": 12,
+     "popular_front": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_g",
+    "n": 12,
+    "survived": 41.7,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 12.5,
+    "nsdap": 19.8,
+    "peakN": 27.5,
+    "spd32": 12.7,
+    "nsdap32": 21.5,
+    "u32": 32.2,
+    "peakU": 32.9,
+    "u": 27,
+    "rep": 37.5,
+    "kpd": 19.6,
+    "dis": 10.1,
+    "fac": "34/23/21/19",
+    "adopted": 100,
+    "paused": 41.7,
+    "gov": 22.7,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 16.7,
+    "sacked": 41.7,
+    "leftFront": 0,
+    "conciliators": 58.3,
+    "endM": 59.3,
+    "score": 7,
+    "elections": 3.1,
+    "early": 100,
+    "broken": 6,
+    "planAt": 32.6,
+    "repAt": 54,
+    "d_spd": -23.8,
+    "se_spd": 1.4,
+    "d_peakN": 12.3,
+    "se_peakN": 1.1,
+    "kinds": {
+     "long_war": 6,
+     "survived": 5,
+     "nazi": 1
+    },
+    "flags": {
+     "lvp_formed": 8,
+     "civil_war_seen": 6,
+     "unemployment_insurance_gov_destroyed": 6,
+     "reparations_resolved": 5,
+     "left_split": 1
+    },
+    "pres": {
+     "Hindenburg": 7,
+     "Brüning": 3,
+     "Münzenberg": 1,
+     "Stegerwald": 1
+    },
+    "ch": {
+     "Hitler": 7,
+     "Brüning": 5
+    },
+    "z": {
+     "Kaas": 12
+    },
+    "coal": {
+     "toleration": 15,
+     "grand_coalition": 12,
+     "out": 10
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_h",
+    "n": 12,
+    "survived": 8.3,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 14.7,
+    "nsdap": 19.5,
+    "peakN": 29.6,
+    "spd32": 14.9,
+    "nsdap32": 21.8,
+    "u32": 35.6,
+    "peakU": 35.8,
+    "u": 32.9,
+    "rep": 38.4,
+    "kpd": 18.8,
+    "dis": 2.2,
+    "fac": "57/18/4/12",
+    "adopted": 100,
+    "paused": 16.7,
+    "gov": 22.1,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 8.3,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 83.3,
+    "endM": 53.5,
+    "score": 1.6,
+    "elections": 3.7,
+    "early": 100,
+    "broken": 10,
+    "planAt": 34.3,
+    "repAt": 54,
+    "d_spd": -21.5,
+    "se_spd": 1.2,
+    "d_peakN": 14.4,
+    "se_peakN": 0.9,
+    "kinds": {
+     "long_war": 10,
+     "survived": 1,
+     "dictatorship": 1
+    },
+    "flags": {
+     "civil_war_seen": 10,
+     "unemployment_insurance_gov_destroyed": 10,
+     "lvp_formed": 7,
+     "reparations_resolved": 2,
+     "unions_independent": 1,
+     "rubicon": 1
+    },
+    "pres": {
+     "Hindenburg": 11,
+     "Stegerwald": 1
+    },
+    "ch": {
+     "Hitler": 10,
+     "Brüning": 1,
+     "Schleicher": 1
+    },
+    "z": {
+     "Kaas": 11,
+     "Bracht": 1
+    },
+    "coal": {
+     "toleration": 18,
+     "out": 14,
+     "grand_coalition": 12
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "front_i",
+    "n": 12,
+    "survived": 41.7,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 11.9,
+    "nsdap": 12.2,
+    "peakN": 28.7,
+    "spd32": 11.3,
+    "nsdap32": 22.3,
+    "u32": 34.5,
+    "peakU": 35.5,
+    "u": 22,
+    "rep": 22.9,
+    "kpd": 13.4,
+    "dis": 9.8,
+    "fac": "31/25/17/17",
+    "adopted": 91.7,
+    "paused": 83.3,
+    "gov": 24.1,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 25,
+    "sacked": 66.7,
+    "leftFront": 0,
+    "conciliators": 33.3,
+    "endM": 70.6,
+    "score": 5.8,
+    "elections": 4.2,
+    "early": 100,
+    "broken": 0,
+    "planAt": 44.3,
+    "repAt": 54.1,
+    "d_spd": -24.4,
+    "se_spd": 1.4,
+    "d_peakN": 13.5,
+    "se_peakN": 1.4,
+    "kinds": {
+     "survived": 5,
+     "dictatorship": 5,
+     "nazi": 1,
+     "long_war": 1
+    },
+    "flags": {
+     "reparations_resolved": 10,
+     "rubicon": 5,
+     "lvp_formed": 4,
+     "civil_war_seen": 2,
+     "unions_independent": 1
+    },
+    "pres": {
+     "Hindenburg": 6,
+     "Brüning": 2,
+     "Stegerwald": 2,
+     "Jarres": 1,
+     "Hammerstein": 1
+    },
+    "ch": {
+     "Brüning": 5,
+     "Schleicher": 4,
+     "Hitler": 2,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Kaas": 7,
+     "Bracht": 5
+    },
+    "coal": {
+     "out": 23,
+     "toleration": 15,
+     "grand_coalition": 12
+    },
+    "errors": {}
+   }
+  ],
+  "tiebreak": [
+   {
+    "cfg": "mod_base",
+    "n": 20,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 45,
+    "spd": 34.3,
+    "nsdap": 4.4,
+    "peakN": 15,
+    "spd32": 29.6,
+    "nsdap32": 9.1,
+    "u32": 13.2,
+    "peakU": 15.8,
+    "u": 7.5,
+    "rep": 81.6,
+    "kpd": 9,
+    "dis": 6.3,
+    "fac": "3/18/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 61.3,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.7,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 20
+    },
+    "flags": {
+     "left_split": 20,
+     "return_to_normalcy": 20,
+     "reparations_resolved": 18,
+     "lvp_formed": 6,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Eckener": 19,
+     "Braun": 1
+    },
+    "ch": {
+     "Brüning": 11,
+     "Wels": 9
+    },
+    "z": {
+     "Guérard": 15,
+     "Joos": 3,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 31,
+     "weimar_coalition": 9
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_wels_juchacz",
+    "n": 20,
+    "survived": 100,
+    "strong": 90,
+    "spdWin": 75,
+    "spd": 36.7,
+    "nsdap": 5.9,
+    "peakN": 15.8,
+    "spd32": 31.8,
+    "nsdap32": 10.4,
+    "u32": 14,
+    "peakU": 17.1,
+    "u": 8.9,
+    "rep": 78.9,
+    "kpd": 8.2,
+    "dis": 7.5,
+    "fac": "2/17/25/55",
+    "adopted": 100,
+    "paused": 80,
+    "gov": 73.2,
+    "own": 100,
+    "ownAt": 24.9,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 65.3,
+    "elections": 2,
+    "early": 5,
+    "broken": 0,
+    "planAt": 22.9,
+    "repAt": 48.2,
+    "d_spd": 2.4,
+    "se_spd": 1.3,
+    "d_peakN": 0.8,
+    "se_peakN": 0.6,
+    "kinds": {
+     "survived": 20
+    },
+    "flags": {
+     "left_split": 18,
+     "reparations_resolved": 14,
+     "return_to_normalcy": 13,
+     "lvp_formed": 6,
+     "schacht_exposed": 6
+    },
+    "pres": {
+     "Eckener": 14,
+     "Braun": 6
+    },
+    "ch": {
+     "Wels": 15,
+     "Brüning": 5
+    },
+    "z": {
+     "Guérard": 11,
+     "Brüning": 8,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 25,
+     "weimar_coalition": 14,
+     "toleration": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "mod_breit_juchacz",
+    "n": 20,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 65,
+    "spd": 37.6,
+    "nsdap": 4,
+    "peakN": 15,
+    "spd32": 31.8,
+    "nsdap32": 8.8,
+    "u32": 12.7,
+    "peakU": 15.8,
+    "u": 7.5,
+    "rep": 82.7,
+    "kpd": 8.2,
+    "dis": 8.7,
+    "fac": "3/17/26/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 66.6,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.7,
+    "d_spd": 3.3,
+    "se_spd": 0.6,
+    "d_peakN": -0.1,
+    "se_peakN": 0.1,
+    "kinds": {
+     "survived": 20
+    },
+    "flags": {
+     "left_split": 20,
+     "return_to_normalcy": 20,
+     "reparations_resolved": 20,
+     "lvp_formed": 6,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Eckener": 19,
+     "Braun": 1
+    },
+    "ch": {
+     "Wels": 13,
+     "Brüning": 7
+    },
+    "z": {
+     "Guérard": 15,
+     "Joos": 3,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "weimar_coalition": 13
+    },
+    "errors": {}
+   }
+  ],
+  "main": [
+   {
+    "cfg": "random",
+    "n": 100,
+    "survived": 5,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 4.5,
+    "nsdap": 26.7,
+    "peakN": 31.8,
+    "spd32": 4.8,
+    "nsdap32": 25.8,
+    "u32": 26.4,
+    "peakU": 26.6,
+    "u": 24.8,
+    "rep": 17.6,
+    "kpd": 20,
+    "dis": 31.2,
+    "fac": "14/39/15/23",
+    "adopted": 15,
+    "paused": 18,
+    "gov": 13.5,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 10,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 46.2,
+    "score": -10.4,
+    "elections": 5.1,
+    "early": 95,
+    "broken": 5,
+    "planAt": 52.1,
+    "repAt": 54.1,
+    "d_spd": -33.5,
+    "se_spd": 0.8,
+    "d_peakN": 17.5,
+    "se_peakN": 1.5,
+    "kinds": {
+     "nazi": 86,
+     "dictatorship": 6,
+     "survived": 5,
+     "defeat": 3
+    },
+    "flags": {
+     "left_split": 76,
+     "unions_independent": 74,
+     "civil_war_seen": 50,
+     "lvp_formed": 30,
+     "centrists_resign": 27,
+     "reparations_resolved": 18,
+     "reformists_resign": 18,
+     "march_on_berlin_seen": 7,
+     "rubicon": 6,
+     "unemployment_insurance_gov_destroyed": 5
+    },
+    "pres": {
+     "Hindenburg": 84,
+     "Adenauer": 8,
+     "Hitler": 4,
+     "Gessler": 2,
+     "Hammerstein": 1,
+     "Stegerwald": 1
+    },
+    "ch": {
+     "Hitler": 86,
+     "Brüning": 8,
+     "Schleicher": 5,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Stegerwald": 75,
+     "Kaas": 25
+    },
+    "coal": {
+     "out": 344,
+     "grand_coalition": 80,
+     "toleration": 56,
+     "right_coalition": 28,
+     "center_right_coalition": 2,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "greedy",
+    "n": 24,
+    "survived": 0,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 13.2,
+    "nsdap": 24.3,
+    "peakN": 30,
+    "spd32": 13.3,
+    "nsdap32": 25.1,
+    "u32": 29,
+    "peakU": 29,
+    "u": 28.3,
+    "rep": 14.2,
+    "kpd": 19.2,
+    "dis": 19.4,
+    "fac": "14/56/10/9",
+    "adopted": 0,
+    "paused": 4.2,
+    "gov": 18.1,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 95.8,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 44.8,
+    "score": -1.8,
+    "elections": 3.9,
+    "early": 100,
+    "broken": 0,
+    "planAt": null,
+    "repAt": 54,
+    "d_spd": -24.6,
+    "se_spd": 0.8,
+    "d_peakN": 14.7,
+    "se_peakN": 0.8,
+    "kinds": {
+     "nazi": 23,
+     "dictatorship": 1
+    },
+    "flags": {
+     "unions_independent": 24,
+     "civil_war_seen": 23,
+     "left_split": 21,
+     "rubicon": 1,
+     "reparations_resolved": 1,
+     "lvp_formed": 1
+    },
+    "pres": {
+     "Hindenburg": 24
+    },
+    "ch": {
+     "Hitler": 23,
+     "Schleicher": 1
+    },
+    "z": {
+     "Kaas": 23,
+     "Bracht": 1
+    },
+    "coal": {
+     "toleration": 33,
+     "grand_coalition": 32,
+     "out": 27,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "best",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 66.7,
+    "spd": 37.8,
+    "nsdap": 4.3,
+    "peakN": 15.3,
+    "spd32": 31.9,
+    "nsdap32": 9.6,
+    "u32": 13,
+    "peakU": 16,
+    "u": 7,
+    "rep": 82.4,
+    "kpd": 8.2,
+    "dis": 9.1,
+    "fac": "3/17/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.6,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 66.8,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.6,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 12,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 22,
+     "Braun": 2
+    },
+    "ch": {
+     "Wels": 16,
+     "Brüning": 8
+    },
+    "z": {
+     "Guérard": 20,
+     "Brüning": 2,
+     "Joos": 1,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 32,
+     "weimar_coalition": 16
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "alt_base",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 62.5,
+    "spd": 35.1,
+    "nsdap": 4.7,
+    "peakN": 15.4,
+    "spd32": 30.2,
+    "nsdap32": 9.9,
+    "u32": 12.4,
+    "peakU": 16,
+    "u": 7.3,
+    "rep": 81,
+    "kpd": 9,
+    "dis": 6,
+    "fac": "2/17/26/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.6,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 63.7,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.6,
+    "d_spd": -2.7,
+    "se_spd": 0.5,
+    "d_peakN": 0.1,
+    "se_peakN": 0.1,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "left_split": 23,
+     "reparations_resolved": 23,
+     "lvp_formed": 12,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 23,
+     "Braun": 1
+    },
+    "ch": {
+     "Wels": 15,
+     "Brüning": 9
+    },
+    "z": {
+     "Guérard": 18,
+     "Joos": 4,
+     "Kaas": 1,
+     "Brüning": 1
+    },
+    "coal": {
+     "grand_coalition": 33,
+     "weimar_coalition": 15
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "alt_wels",
+    "n": 24,
+    "survived": 100,
+    "strong": 91.7,
+    "spdWin": 75,
+    "spd": 37.5,
+    "nsdap": 5.1,
+    "peakN": 16,
+    "spd32": 32,
+    "nsdap32": 10.6,
+    "u32": 13.7,
+    "peakU": 17.4,
+    "u": 7.6,
+    "rep": 81.4,
+    "kpd": 7.7,
+    "dis": 7.2,
+    "fac": "2/17/26/54",
+    "adopted": 100,
+    "paused": 87.5,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 25.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 66.2,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 24.3,
+    "repAt": 46.3,
+    "d_spd": -0.3,
+    "se_spd": 0.9,
+    "d_peakN": 0.7,
+    "se_peakN": 0.5,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 23,
+     "return_to_normalcy": 20,
+     "reparations_resolved": 19,
+     "lvp_formed": 8,
+     "schacht_exposed": 7
+    },
+    "pres": {
+     "Eckener": 15,
+     "Braun": 9
+    },
+    "ch": {
+     "Wels": 18,
+     "Brüning": 6
+    },
+    "z": {
+     "Brüning": 13,
+     "Guérard": 11
+    },
+    "coal": {
+     "grand_coalition": 30,
+     "weimar_coalition": 18
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "coal_grand",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 54.2,
+    "spd": 37.7,
+    "nsdap": 4.3,
+    "peakN": 15.3,
+    "spd32": 31.8,
+    "nsdap32": 9.7,
+    "u32": 13.1,
+    "peakU": 16,
+    "u": 7,
+    "rep": 82.6,
+    "kpd": 8.2,
+    "dis": 8.8,
+    "fac": "3/17/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.6,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 65.5,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.6,
+    "d_spd": -0.1,
+    "se_spd": 0.3,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 12,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 22,
+     "Braun": 2
+    },
+    "ch": {
+     "Wels": 13,
+     "Brüning": 11
+    },
+    "z": {
+     "Guérard": 20,
+     "Brüning": 2,
+     "Joos": 1,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 48
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "coal_opposition",
+    "n": 24,
+    "survived": 100,
+    "strong": 58.3,
+    "spdWin": 0,
+    "spd": 36.6,
+    "nsdap": 7.4,
+    "peakN": 16.1,
+    "spd32": 28,
+    "nsdap32": 11.8,
+    "u32": 15.5,
+    "peakU": 17.5,
+    "u": 13.5,
+    "rep": 75.4,
+    "kpd": 9.6,
+    "dis": 5.2,
+    "fac": "2/19/24/55",
+    "adopted": 100,
+    "paused": 95.8,
+    "gov": 41.7,
+    "own": 100,
+    "ownAt": 23.2,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 54.4,
+    "elections": 2,
+    "early": 4.2,
+    "broken": 1,
+    "planAt": 22,
+    "repAt": 41.4,
+    "d_spd": -1.2,
+    "se_spd": 0.9,
+    "d_peakN": 0.8,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "lvp_formed": 15,
+     "reparations_resolved": 12,
+     "return_to_normalcy": 7,
+     "schacht_exposed": 7,
+     "unemployment_insurance_gov_destroyed": 1
+    },
+    "pres": {
+     "Eckener": 22,
+     "Stegerwald": 1,
+     "Luther": 1
+    },
+    "ch": {
+     "Brüning": 24
+    },
+    "z": {
+     "Brüning": 24
+    },
+    "coal": {
+     "right_coalition": 24,
+     "toleration": 23,
+     "out": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "coal_z_chancellor",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 0,
+    "spd": 37.4,
+    "nsdap": 4,
+    "peakN": 14.9,
+    "spd32": 33.4,
+    "nsdap32": 8.4,
+    "u32": 10.3,
+    "peakU": 15.6,
+    "u": 6.4,
+    "rep": 82.8,
+    "kpd": 8.2,
+    "dis": 7.3,
+    "fac": "3/17/26/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 59.9,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.1,
+    "d_spd": -0.5,
+    "se_spd": 0.8,
+    "d_peakN": -0.5,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 16,
+     "schacht_exposed": 7
+    },
+    "pres": {
+     "Eckener": 23,
+     "Braun": 1
+    },
+    "ch": {
+     "Brüning": 24
+    },
+    "z": {
+     "Brüning": 24
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "weimar_coalition": 21
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "coal_no_dvp_prussia",
+    "n": 24,
+    "survived": 100,
+    "strong": 91.7,
+    "spdWin": 58.3,
+    "spd": 37,
+    "nsdap": 5.1,
+    "peakN": 17.2,
+    "spd32": 30,
+    "nsdap32": 11.3,
+    "u32": 15,
+    "peakU": 17.2,
+    "u": 8.9,
+    "rep": 77.5,
+    "kpd": 8.9,
+    "dis": 7.6,
+    "fac": "3/17/24/55",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 71.7,
+    "own": 95.8,
+    "ownAt": 23.4,
+    "anyWorks": 95.8,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 63.4,
+    "elections": 2,
+    "early": 8.3,
+    "broken": 1,
+    "planAt": 22,
+    "repAt": 27.5,
+    "d_spd": -0.9,
+    "se_spd": 0.8,
+    "d_peakN": 1.8,
+    "se_peakN": 0.7,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 23,
+     "return_to_normalcy": 22,
+     "reparations_resolved": 22,
+     "lvp_formed": 7,
+     "unemployment_insurance_gov_destroyed": 1
+    },
+    "pres": {
+     "Eckener": 24
+    },
+    "ch": {
+     "Wels": 14,
+     "Brüning": 10
+    },
+    "z": {
+     "Guérard": 13,
+     "Brüning": 7,
+     "Kaas": 3,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 32,
+     "weimar_coalition": 14,
+     "toleration": 3
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "coal_joos",
+    "n": 24,
+    "survived": 100,
+    "strong": 95.8,
+    "spdWin": 54.2,
+    "spd": 36.6,
+    "nsdap": 4.7,
+    "peakN": 16.3,
+    "spd32": 30.6,
+    "nsdap32": 10.3,
+    "u32": 12.9,
+    "peakU": 16.4,
+    "u": 7.3,
+    "rep": 81.7,
+    "kpd": 8.3,
+    "dis": 7.9,
+    "fac": "3/18/26/53",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 74.8,
+    "own": 100,
+    "ownAt": 24,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 63.4,
+    "elections": 2,
+    "early": 0,
+    "broken": 1,
+    "planAt": 22,
+    "repAt": 28.3,
+    "d_spd": -1.2,
+    "se_spd": 0.9,
+    "d_peakN": 1,
+    "se_peakN": 0.5,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 23,
+     "reparations_resolved": 23,
+     "lvp_formed": 10,
+     "schacht_exposed": 3,
+     "unemployment_insurance_gov_destroyed": 1
+    },
+    "pres": {
+     "Eckener": 22,
+     "Braun": 1,
+     "Adenauer": 1
+    },
+    "ch": {
+     "Wels": 13,
+     "Brüning": 10,
+     "Wirth": 1
+    },
+    "z": {
+     "Guérard": 12,
+     "Joos": 7,
+     "Brüning": 3,
+     "Kaas": 2
+    },
+    "coal": {
+     "grand_coalition": 36,
+     "weimar_coalition": 13
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "eco_none",
+    "n": 24,
+    "survived": 91.7,
+    "strong": 0,
+    "spdWin": 4.2,
+    "spd": 23.6,
+    "nsdap": 18.6,
+    "peakN": 26.1,
+    "spd32": 22.3,
+    "nsdap32": 22.1,
+    "u32": 26.8,
+    "peakU": 28.3,
+    "u": 20.2,
+    "rep": 42.9,
+    "kpd": 14.3,
+    "dis": 7.6,
+    "fac": "1/24/24/48",
+    "adopted": 0,
+    "paused": 100,
+    "gov": 55.6,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 4.2,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 77.3,
+    "score": 29.3,
+    "elections": 3.1,
+    "early": 16.7,
+    "broken": 0,
+    "planAt": null,
+    "repAt": 27.4,
+    "d_spd": -14.2,
+    "se_spd": 1.4,
+    "d_peakN": 10.7,
+    "se_peakN": 1.1,
+    "kinds": {
+     "survived": 22,
+     "nazi": 2
+    },
+    "flags": {
+     "left_split": 24,
+     "reparations_resolved": 9,
+     "schacht_exposed": 5,
+     "lvp_formed": 4,
+     "civil_war_seen": 2,
+     "rubicon": 1
+    },
+    "pres": {
+     "Eckener": 13,
+     "Adenauer": 6,
+     "Luther": 2,
+     "Hindenburg": 2,
+     "Braun": 1
+    },
+    "ch": {
+     "Brüning": 21,
+     "Hitler": 2,
+     "Wels": 1
+    },
+    "z": {
+     "Brüning": 13,
+     "Guérard": 10,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 31,
+     "out": 28,
+     "toleration": 15,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "none_break_1930",
+    "n": 24,
+    "survived": 100,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 23.7,
+    "nsdap": 12.8,
+    "peakN": 21.4,
+    "spd32": 21.1,
+    "nsdap32": 19.5,
+    "u32": 34.7,
+    "peakU": 34.9,
+    "u": 19.8,
+    "rep": 49.6,
+    "kpd": 12.2,
+    "dis": 4.3,
+    "fac": "1/23/22/51",
+    "adopted": 0,
+    "paused": 100,
+    "gov": 25.2,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 83.3,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 33.1,
+    "elections": 2.7,
+    "early": 100,
+    "broken": 24,
+    "planAt": null,
+    "repAt": 46.3,
+    "d_spd": 0.1,
+    "se_spd": 1.5,
+    "d_peakN": -4.7,
+    "se_peakN": 1.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "unemployment_insurance_gov_destroyed": 24,
+     "left_split": 17,
+     "reparations_resolved": 17,
+     "schacht_exposed": 5,
+     "lvp_formed": 4
+    },
+    "pres": {
+     "Eckener": 18,
+     "Luther": 2,
+     "Stegerwald": 2,
+     "Jarres": 1,
+     "Brüning": 1
+    },
+    "ch": {
+     "Brüning": 24
+    },
+    "z": {
+     "Kaas": 22,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 34,
+     "toleration": 29,
+     "weimar_coalition": 1
+    },
+    "errors": {},
+    "ref": "eco_none"
+   },
+   {
+    "cfg": "none_break_notol",
+    "n": 24,
+    "survived": 29.2,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 15.9,
+    "nsdap": 28.1,
+    "peakN": 35.3,
+    "spd32": 16.9,
+    "nsdap32": 24.7,
+    "u32": 32.8,
+    "peakU": 33.4,
+    "u": 28.4,
+    "rep": 37,
+    "kpd": 13.3,
+    "dis": 5.7,
+    "fac": "3/26/22/42",
+    "adopted": 0,
+    "paused": 62.5,
+    "gov": 27.3,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 62.1,
+    "score": 4.1,
+    "elections": 8.7,
+    "early": 100,
+    "broken": 24,
+    "planAt": null,
+    "repAt": 41.7,
+    "d_spd": -7.8,
+    "se_spd": 1.1,
+    "d_peakN": 13.9,
+    "se_peakN": 1.2,
+    "kinds": {
+     "long_war": 11,
+     "survived": 7,
+     "nazi": 6
+    },
+    "flags": {
+     "unemployment_insurance_gov_destroyed": 24,
+     "left_split": 18,
+     "civil_war_seen": 17,
+     "reparations_resolved": 8,
+     "schacht_exposed": 5,
+     "lvp_formed": 4,
+     "march_on_berlin_seen": 1
+    },
+    "pres": {
+     "Hindenburg": 13,
+     "Göring": 4,
+     "Eckener": 4,
+     "Stegerwald": 2,
+     "Jarres": 1
+    },
+    "ch": {
+     "Hitler": 17,
+     "Brüning": 6,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Kaas": 22,
+     "Brüning": 2
+    },
+    "coal": {
+     "out": 174,
+     "grand_coalition": 33,
+     "weimar_coalition": 1,
+     "toleration": 1
+    },
+    "errors": {},
+    "ref": "none_break_1930"
+   },
+   {
+    "cfg": "eco_no_tax",
+    "n": 24,
+    "survived": 100,
+    "strong": 95.8,
+    "spdWin": 58.3,
+    "spd": 38.1,
+    "nsdap": 6.6,
+    "peakN": 18.4,
+    "spd32": 29.9,
+    "nsdap32": 13.5,
+    "u32": 16.7,
+    "peakU": 18.1,
+    "u": 11,
+    "rep": 76.6,
+    "kpd": 10.3,
+    "dis": 8,
+    "fac": "2/17/27/52",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 73.5,
+    "own": 100,
+    "ownAt": 29.6,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 64.3,
+    "elections": 2,
+    "early": 4.2,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28,
+    "d_spd": 0.3,
+    "se_spd": 1,
+    "d_peakN": 3,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 23,
+     "reparations_resolved": 23,
+     "lvp_formed": 13,
+     "schacht_exposed": 6
+    },
+    "pres": {
+     "Eckener": 23,
+     "Braun": 1
+    },
+    "ch": {
+     "Wels": 14,
+     "Brüning": 10
+    },
+    "z": {
+     "Brüning": 10,
+     "Guérard": 6,
+     "Joos": 4,
+     "Kaas": 4
+    },
+    "coal": {
+     "grand_coalition": 35,
+     "weimar_coalition": 12,
+     "toleration": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "eco_no_reparations",
+    "n": 24,
+    "survived": 100,
+    "strong": 29.2,
+    "spdWin": 58.3,
+    "spd": 34,
+    "nsdap": 8.5,
+    "peakN": 15,
+    "spd32": 28.4,
+    "nsdap32": 10.7,
+    "u32": 15.1,
+    "peakU": 16.3,
+    "u": 13.5,
+    "rep": 67.7,
+    "kpd": 10.6,
+    "dis": 7.8,
+    "fac": "3/17/25/54",
+    "adopted": 100,
+    "paused": 0,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 55.2,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": null,
+    "d_spd": -3.8,
+    "se_spd": 0.7,
+    "d_peakN": -0.3,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 23,
+     "lvp_formed": 9,
+     "return_to_normalcy": 6,
+     "schacht_exposed": 5
+    },
+    "pres": {
+     "Eckener": 19,
+     "Braun": 3,
+     "Adenauer": 1,
+     "Luther": 1
+    },
+    "ch": {
+     "Wels": 14,
+     "Brüning": 10
+    },
+    "z": {
+     "Brüning": 13,
+     "Guérard": 10,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 35,
+     "weimar_coalition": 13
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "eco_no_saving",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 75,
+    "spd": 39.2,
+    "nsdap": 4.8,
+    "peakN": 16.2,
+    "spd32": 33.2,
+    "nsdap32": 10.8,
+    "u32": 15.1,
+    "peakU": 17.2,
+    "u": 9,
+    "rep": 80.8,
+    "kpd": 8.4,
+    "dis": 9.7,
+    "fac": "3/16/27/53",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 27,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 68.6,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.7,
+    "d_spd": 1.3,
+    "se_spd": 0.8,
+    "d_peakN": 0.8,
+    "se_peakN": 0.5,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "lvp_formed": 12,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 17,
+     "Braun": 7
+    },
+    "ch": {
+     "Wels": 18,
+     "Brüning": 6
+    },
+    "z": {
+     "Guérard": 19,
+     "Brüning": 4,
+     "Joos": 1
+    },
+    "coal": {
+     "grand_coalition": 31,
+     "weimar_coalition": 17
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "min_no_foreign",
+    "n": 24,
+    "survived": 100,
+    "strong": 58.3,
+    "spdWin": 29.2,
+    "spd": 30.5,
+    "nsdap": 8.4,
+    "peakN": 17.1,
+    "spd32": 23.8,
+    "nsdap32": 13.2,
+    "u32": 18.4,
+    "peakU": 20.3,
+    "u": 13.2,
+    "rep": 67.3,
+    "kpd": 10.5,
+    "dis": 7.8,
+    "fac": "2/19/27/53",
+    "adopted": 100,
+    "paused": 91.7,
+    "gov": 65.3,
+    "own": 95.8,
+    "ownAt": 23,
+    "anyWorks": 95.8,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 50.7,
+    "elections": 2,
+    "early": 25,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 54,
+    "d_spd": -7.3,
+    "se_spd": 0.9,
+    "d_peakN": 1.8,
+    "se_peakN": 0.7,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "reparations_resolved": 22,
+     "schacht_exposed": 14,
+     "return_to_normalcy": 11,
+     "lvp_formed": 8
+    },
+    "pres": {
+     "Eckener": 18,
+     "Braun": 5,
+     "Stegerwald": 1
+    },
+    "ch": {
+     "Brüning": 17,
+     "Wels": 7
+    },
+    "z": {
+     "Guérard": 12,
+     "Brüning": 10,
+     "Kaas": 2
+    },
+    "coal": {
+     "grand_coalition": 34,
+     "weimar_coalition": 7,
+     "toleration": 6,
+     "out": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "min_no_interior",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 70.8,
+    "spd": 38.1,
+    "nsdap": 4.3,
+    "peakN": 15.3,
+    "spd32": 32.1,
+    "nsdap32": 9.4,
+    "u32": 13.8,
+    "peakU": 16,
+    "u": 7.7,
+    "rep": 82.3,
+    "kpd": 8.4,
+    "dis": 8.6,
+    "fac": "3/17/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.7,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 67.6,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.5,
+    "d_spd": 0.3,
+    "se_spd": 0.6,
+    "d_peakN": -0.1,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 9
+    },
+    "pres": {
+     "Eckener": 24
+    },
+    "ch": {
+     "Wels": 17,
+     "Brüning": 7
+    },
+    "z": {
+     "Guérard": 20,
+     "Joos": 2,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 32,
+     "weimar_coalition": 16
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "fac_labor",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 66.7,
+    "spd": 38.9,
+    "nsdap": 4,
+    "peakN": 15.2,
+    "spd32": 33.2,
+    "nsdap32": 8.9,
+    "u32": 12.3,
+    "peakU": 15.9,
+    "u": 7,
+    "rep": 83.3,
+    "kpd": 7.6,
+    "dis": 7.8,
+    "fac": "3/17/33/47",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.8,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 68,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22.5,
+    "repAt": 27.3,
+    "d_spd": 1.1,
+    "se_spd": 0.9,
+    "d_peakN": -0.2,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "lvp_formed": 10,
+     "schacht_exposed": 5
+    },
+    "pres": {
+     "Eckener": 18,
+     "Braun": 6
+    },
+    "ch": {
+     "Wels": 16,
+     "Brüning": 8
+    },
+    "z": {
+     "Guérard": 19,
+     "Brüning": 5
+    },
+    "coal": {
+     "grand_coalition": 32,
+     "weimar_coalition": 16
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "fac_left",
+    "n": 24,
+    "survived": 100,
+    "strong": 79.2,
+    "spdWin": 25,
+    "spd": 31,
+    "nsdap": 6.3,
+    "peakN": 17.1,
+    "spd32": 26.3,
+    "nsdap32": 10.5,
+    "u32": 16.6,
+    "peakU": 19.3,
+    "u": 10.8,
+    "rep": 72.7,
+    "kpd": 10.6,
+    "dis": 8.7,
+    "fac": "16/17/23/42",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 66.4,
+    "own": 87.5,
+    "ownAt": 23.8,
+    "anyWorks": 87.5,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 52.8,
+    "elections": 2.2,
+    "early": 20.8,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 33.8,
+    "d_spd": -6.8,
+    "se_spd": 1.8,
+    "d_peakN": 1.8,
+    "se_peakN": 0.8,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "reparations_resolved": 21,
+     "return_to_normalcy": 18,
+     "lvp_formed": 8,
+     "left_split": 6,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Eckener": 16,
+     "Luther": 4,
+     "Gessler": 2,
+     "Brüning": 1,
+     "Stegerwald": 1
+    },
+    "ch": {
+     "Brüning": 18,
+     "Wels": 6
+    },
+    "z": {
+     "Guérard": 13,
+     "Brüning": 8,
+     "Kaas": 3
+    },
+    "coal": {
+     "grand_coalition": 38,
+     "toleration": 6,
+     "weimar_coalition": 5,
+     "out": 3
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "fac_center",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 83.3,
+    "spd": 39,
+    "nsdap": 4.7,
+    "peakN": 15.8,
+    "spd32": 32.6,
+    "nsdap32": 10.7,
+    "u32": 13.7,
+    "peakU": 16.2,
+    "u": 7.6,
+    "rep": 82.1,
+    "kpd": 8.2,
+    "dis": 7.7,
+    "fac": "3/24/25/48",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 24.7,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 69.4,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28,
+    "d_spd": 1.2,
+    "se_spd": 0.6,
+    "d_peakN": 0.5,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "lvp_formed": 17,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 20,
+     "Braun": 4
+    },
+    "ch": {
+     "Wels": 20,
+     "Brüning": 4
+    },
+    "z": {
+     "Guérard": 19,
+     "Brüning": 3,
+     "Kaas": 2
+    },
+    "coal": {
+     "grand_coalition": 28,
+     "weimar_coalition": 20
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "fac_balanced",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 66.7,
+    "spd": 37.4,
+    "nsdap": 4.2,
+    "peakN": 15.2,
+    "spd32": 31.6,
+    "nsdap32": 9.1,
+    "u32": 12.4,
+    "peakU": 16.1,
+    "u": 7.1,
+    "rep": 82.4,
+    "kpd": 8.4,
+    "dis": 9.3,
+    "fac": "3/22/26/49",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.6,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 66.5,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.5,
+    "d_spd": -0.4,
+    "se_spd": 0.7,
+    "d_peakN": -0.2,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 22,
+     "lvp_formed": 11,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 22,
+     "Braun": 2
+    },
+    "ch": {
+     "Wels": 16,
+     "Brüning": 8
+    },
+    "z": {
+     "Guérard": 20,
+     "Kaas": 2,
+     "Joos": 1,
+     "Brüning": 1
+    },
+    "coal": {
+     "grand_coalition": 32,
+     "weimar_coalition": 16
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "fac_ignore_dissent",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 58.3,
+    "spd": 33.4,
+    "nsdap": 4.8,
+    "peakN": 15.1,
+    "spd32": 28,
+    "nsdap32": 9.7,
+    "u32": 12.4,
+    "peakU": 15.7,
+    "u": 7.3,
+    "rep": 77.9,
+    "kpd": 11.3,
+    "dis": 23.1,
+    "fac": "5/18/22/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 61.7,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.5,
+    "d_spd": -4.4,
+    "se_spd": 1.3,
+    "d_peakN": -0.2,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 24,
+     "reparations_resolved": 19,
+     "lvp_formed": 15,
+     "unions_independent": 14,
+     "schacht_exposed": 9
+    },
+    "pres": {
+     "Eckener": 17,
+     "Brüning": 5,
+     "Braun": 2
+    },
+    "ch": {
+     "Wels": 14,
+     "Brüning": 10
+    },
+    "z": {
+     "Guérard": 15,
+     "Joos": 9
+    },
+    "coal": {
+     "grand_coalition": 34,
+     "weimar_coalition": 14
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "fac_keep_left",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 62.5,
+    "spd": 37.4,
+    "nsdap": 4.1,
+    "peakN": 15.2,
+    "spd32": 32.9,
+    "nsdap32": 8.8,
+    "u32": 12.6,
+    "peakU": 15.9,
+    "u": 7.2,
+    "rep": 82.9,
+    "kpd": 8.1,
+    "dis": 8.1,
+    "fac": "4/17/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.4,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 66,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.9,
+    "d_spd": -0.5,
+    "se_spd": 0.6,
+    "d_peakN": -0.1,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 20,
+     "lvp_formed": 10,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Eckener": 21,
+     "Braun": 3
+    },
+    "ch": {
+     "Wels": 15,
+     "Brüning": 9
+    },
+    "z": {
+     "Guérard": 19,
+     "Brüning": 3,
+     "Joos": 2
+    },
+    "coal": {
+     "grand_coalition": 33,
+     "weimar_coalition": 15
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "adv_off",
+    "n": 24,
+    "survived": 95.8,
+    "strong": 25,
+    "spdWin": 0,
+    "spd": 24.3,
+    "nsdap": 10.9,
+    "peakN": 20.5,
+    "spd32": 20,
+    "nsdap32": 16.1,
+    "u32": 25.7,
+    "peakU": 26.9,
+    "u": 16.5,
+    "rep": 58.4,
+    "kpd": 12.7,
+    "dis": 4.8,
+    "fac": "1/18/23/55",
+    "adopted": 100,
+    "paused": 95.8,
+    "gov": 45.3,
+    "own": 75,
+    "ownAt": 29.2,
+    "anyWorks": 91.7,
+    "sacked": 37.5,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 77.6,
+    "score": 35.7,
+    "elections": 2,
+    "early": 70.8,
+    "broken": 0,
+    "planAt": 29.8,
+    "repAt": 51.8,
+    "d_spd": -13.5,
+    "se_spd": 1.5,
+    "d_peakN": 5.1,
+    "se_peakN": 0.6,
+    "kinds": {
+     "survived": 23,
+     "nazi": 1
+    },
+    "flags": {
+     "left_split": 23,
+     "reparations_resolved": 23,
+     "return_to_normalcy": 6,
+     "schacht_exposed": 4,
+     "civil_war_seen": 1
+    },
+    "pres": {
+     "Eckener": 20,
+     "Stegerwald": 3,
+     "Hindenburg": 1
+    },
+    "ch": {
+     "Brüning": 23,
+     "Hitler": 1
+    },
+    "z": {
+     "Brüning": 13,
+     "Kaas": 11
+    },
+    "coal": {
+     "grand_coalition": 30,
+     "toleration": 18,
+     "out": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "adv_no_hold",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 66.7,
+    "spd": 37.6,
+    "nsdap": 5.5,
+    "peakN": 17.2,
+    "spd32": 33.2,
+    "nsdap32": 12,
+    "u32": 15.4,
+    "peakU": 17.8,
+    "u": 8.9,
+    "rep": 80,
+    "kpd": 8.5,
+    "dis": 8.1,
+    "fac": "2/18/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 27,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 65.7,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 25,
+    "repAt": 27.9,
+    "d_spd": -0.2,
+    "se_spd": 0.5,
+    "d_peakN": 1.9,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 13,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 19,
+     "Braun": 5
+    },
+    "ch": {
+     "Wels": 16,
+     "Brüning": 8
+    },
+    "z": {
+     "Brüning": 11,
+     "Guérard": 8,
+     "Kaas": 3,
+     "Joos": 2
+    },
+    "coal": {
+     "grand_coalition": 34,
+     "weimar_coalition": 14
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "time_1930_07",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 62.5,
+    "spd": 37.8,
+    "nsdap": 5.1,
+    "peakN": 17.8,
+    "spd32": 30.8,
+    "nsdap32": 11.8,
+    "u32": 14.8,
+    "peakU": 17.3,
+    "u": 8.2,
+    "rep": 81.1,
+    "kpd": 8.4,
+    "dis": 8.1,
+    "fac": "2/17/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 31.2,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 65.2,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.9,
+    "d_spd": 0,
+    "se_spd": 0.5,
+    "d_peakN": 2.4,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "lvp_formed": 11,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 24
+    },
+    "ch": {
+     "Wels": 15,
+     "Brüning": 9
+    },
+    "z": {
+     "Brüning": 12,
+     "Guérard": 7,
+     "Kaas": 3,
+     "Joos": 2
+    },
+    "coal": {
+     "grand_coalition": 36,
+     "weimar_coalition": 12
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "time_1931_01",
+    "n": 24,
+    "survived": 100,
+    "strong": 95.8,
+    "spdWin": 50,
+    "spd": 36.1,
+    "nsdap": 6,
+    "peakN": 19.1,
+    "spd32": 31.1,
+    "nsdap32": 11.3,
+    "u32": 13.5,
+    "peakU": 19.4,
+    "u": 7.9,
+    "rep": 79.5,
+    "kpd": 9.1,
+    "dis": 9.4,
+    "fac": "3/17/26/53",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 37,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 61.1,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.9,
+    "d_spd": -1.7,
+    "se_spd": 0.8,
+    "d_peakN": 3.8,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 23,
+     "reparations_resolved": 23,
+     "lvp_formed": 11,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 23,
+     "Luther": 1
+    },
+    "ch": {
+     "Brüning": 12,
+     "Wels": 12
+    },
+    "z": {
+     "Brüning": 22,
+     "Joos": 1,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 37,
+     "weimar_coalition": 11
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "time_1931_07",
+    "n": 24,
+    "survived": 95.8,
+    "strong": 29.2,
+    "spdWin": 16.7,
+    "spd": 27.9,
+    "nsdap": 13.4,
+    "peakN": 23.3,
+    "spd32": 23.2,
+    "nsdap32": 18.9,
+    "u32": 24.6,
+    "peakU": 26.6,
+    "u": 17.2,
+    "rep": 57.7,
+    "kpd": 12.6,
+    "dis": 6.1,
+    "fac": "2/19/25/52",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 50,
+    "own": 83.3,
+    "ownAt": 43,
+    "anyWorks": 83.3,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 77.7,
+    "score": 40,
+    "elections": 2.2,
+    "early": 70.8,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.9,
+    "d_spd": -9.9,
+    "se_spd": 1,
+    "d_peakN": 8,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 23,
+     "nazi": 1
+    },
+    "flags": {
+     "left_split": 24,
+     "lvp_formed": 11,
+     "return_to_normalcy": 7,
+     "reparations_resolved": 7,
+     "schacht_exposed": 4,
+     "civil_war_seen": 1
+    },
+    "pres": {
+     "Eckener": 22,
+     "Brüning": 1,
+     "Hindenburg": 1
+    },
+    "ch": {
+     "Brüning": 19,
+     "Wels": 4,
+     "Hitler": 1
+    },
+    "z": {
+     "Kaas": 14,
+     "Brüning": 10
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "toleration": 19,
+     "weimar_coalition": 4,
+     "out": 3
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "time_1932_01",
+    "n": 24,
+    "survived": 95.8,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 19.8,
+    "nsdap": 20.3,
+    "peakN": 27.8,
+    "spd32": 19.3,
+    "nsdap32": 21.4,
+    "u32": 32.7,
+    "peakU": 34.2,
+    "u": 24,
+    "rep": 34,
+    "kpd": 14.4,
+    "dis": 7.1,
+    "fac": "2/19/25/52",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 40.9,
+    "own": 4.2,
+    "ownAt": 49,
+    "anyWorks": 4.2,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 77.7,
+    "score": 25,
+    "elections": 4.5,
+    "early": 87.5,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.9,
+    "d_spd": -18,
+    "se_spd": 1.3,
+    "d_peakN": 12.5,
+    "se_peakN": 1.1,
+    "kinds": {
+     "survived": 23,
+     "nazi": 1
+    },
+    "flags": {
+     "left_split": 24,
+     "lvp_formed": 11,
+     "schacht_exposed": 4,
+     "civil_war_seen": 1
+    },
+    "pres": {
+     "Eckener": 21,
+     "Brüning": 2,
+     "Hindenburg": 1
+    },
+    "ch": {
+     "Brüning": 17,
+     "Goerdeler": 6,
+     "Hitler": 1
+    },
+    "z": {
+     "Kaas": 14,
+     "Brüning": 10
+    },
+    "coal": {
+     "out": 67,
+     "grand_coalition": 24,
+     "toleration": 16
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "pres_braun",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 100,
+    "spd": 39.4,
+    "nsdap": 4.3,
+    "peakN": 15.4,
+    "spd32": 33.5,
+    "nsdap32": 9.6,
+    "u32": 13,
+    "peakU": 16.1,
+    "u": 7.4,
+    "rep": 83.6,
+    "kpd": 7.5,
+    "dis": 8.8,
+    "fac": "3/18/26/52",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.6,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 71.7,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.6,
+    "d_spd": 1.6,
+    "se_spd": 0.4,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 12,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Braun": 24
+    },
+    "ch": {
+     "Wels": 24
+    },
+    "z": {
+     "Guérard": 20,
+     "Brüning": 2,
+     "Joos": 1,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 26,
+     "weimar_coalition": 22
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "pres_hindenburg",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 66.7,
+    "spd": 37.7,
+    "nsdap": 4.2,
+    "peakN": 15.3,
+    "spd32": 31.7,
+    "nsdap32": 9.6,
+    "u32": 13,
+    "peakU": 16,
+    "u": 7,
+    "rep": 82.4,
+    "kpd": 8.3,
+    "dis": 9,
+    "fac": "3/17/25/54",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.6,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 66.7,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.6,
+    "d_spd": -0.1,
+    "se_spd": 0.1,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 12,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 24
+    },
+    "ch": {
+     "Wels": 16,
+     "Brüning": 8
+    },
+    "z": {
+     "Guérard": 20,
+     "Brüning": 2,
+     "Joos": 1,
+     "Kaas": 1
+    },
+    "coal": {
+     "grand_coalition": 32,
+     "weimar_coalition": 16
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "route_wtb",
+    "n": 24,
+    "survived": 95.8,
+    "strong": 54.2,
+    "spdWin": 0,
+    "spd": 31.8,
+    "nsdap": 7.8,
+    "peakN": 19.9,
+    "spd32": 27.7,
+    "nsdap32": 12.3,
+    "u32": 18.4,
+    "peakU": 24.9,
+    "u": 11.9,
+    "rep": 67.5,
+    "kpd": 8.1,
+    "dis": 12.5,
+    "fac": "2/14/66/16",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 54.5,
+    "own": 54.2,
+    "ownAt": 31.3,
+    "anyWorks": 87.5,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 77.5,
+    "score": 46.4,
+    "elections": 2.1,
+    "early": 45.8,
+    "broken": 11,
+    "planAt": 29.5,
+    "repAt": 27.6,
+    "d_spd": -6,
+    "se_spd": 1.8,
+    "d_peakN": 4.5,
+    "se_peakN": 0.7,
+    "kinds": {
+     "survived": 23,
+     "nazi": 1
+    },
+    "flags": {
+     "left_split": 24,
+     "centrists_resign": 23,
+     "return_to_normalcy": 13,
+     "reparations_resolved": 13,
+     "unemployment_insurance_gov_destroyed": 11,
+     "schacht_exposed": 10,
+     "lvp_formed": 4,
+     "civil_war_seen": 1
+    },
+    "pres": {
+     "Eckener": 16,
+     "Luther": 3,
+     "Braun": 3,
+     "Gessler": 1,
+     "Hindenburg": 1
+    },
+    "ch": {
+     "Brüning": 23,
+     "Hitler": 1
+    },
+    "z": {
+     "Brüning": 13,
+     "Kaas": 11
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "toleration": 12,
+     "weimar_coalition": 10,
+     "out": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "route_wtb_spd",
+    "n": 24,
+    "survived": 100,
+    "strong": 41.7,
+    "spdWin": 41.7,
+    "spd": 30.1,
+    "nsdap": 8.1,
+    "peakN": 19.4,
+    "spd32": 26.6,
+    "nsdap32": 12.5,
+    "u32": 21.9,
+    "peakU": 27,
+    "u": 12.8,
+    "rep": 64.4,
+    "kpd": 8.6,
+    "dis": 10.5,
+    "fac": "2/15/65/16",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 49.1,
+    "own": 41.7,
+    "ownAt": 31.1,
+    "anyWorks": 91.7,
+    "sacked": 4.2,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 48.8,
+    "elections": 2.2,
+    "early": 58.3,
+    "broken": 13,
+    "planAt": 30.4,
+    "repAt": 31,
+    "d_spd": -1.6,
+    "se_spd": 2.7,
+    "d_peakN": -0.4,
+    "se_peakN": 0.7,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 23,
+     "centrists_resign": 22,
+     "reparations_resolved": 13,
+     "unemployment_insurance_gov_destroyed": 13,
+     "return_to_normalcy": 10,
+     "schacht_exposed": 5,
+     "lvp_formed": 3
+    },
+    "pres": {
+     "Eckener": 12,
+     "Luther": 7,
+     "Braun": 5
+    },
+    "ch": {
+     "Brüning": 14,
+     "Wels": 10
+    },
+    "z": {
+     "Kaas": 14,
+     "Brüning": 8,
+     "Guérard": 2
+    },
+    "coal": {
+     "grand_coalition": 25,
+     "toleration": 17,
+     "weimar_coalition": 9,
+     "out": 2
+    },
+    "errors": {},
+    "ref": "route_wtb"
+   },
+   {
+    "cfg": "route_wtb_nodeficit",
+    "n": 24,
+    "survived": 95.8,
+    "strong": 54.2,
+    "spdWin": 0,
+    "spd": 31.8,
+    "nsdap": 7.8,
+    "peakN": 19.9,
+    "spd32": 27.7,
+    "nsdap32": 12.3,
+    "u32": 18.4,
+    "peakU": 24.9,
+    "u": 11.9,
+    "rep": 67.5,
+    "kpd": 8.1,
+    "dis": 12.5,
+    "fac": "2/14/66/16",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 54.5,
+    "own": 54.2,
+    "ownAt": 31.3,
+    "anyWorks": 87.5,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 77.5,
+    "score": 46.4,
+    "elections": 2.1,
+    "early": 45.8,
+    "broken": 11,
+    "planAt": 29.5,
+    "repAt": 27.6,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 23,
+     "nazi": 1
+    },
+    "flags": {
+     "left_split": 24,
+     "centrists_resign": 23,
+     "return_to_normalcy": 13,
+     "reparations_resolved": 13,
+     "unemployment_insurance_gov_destroyed": 11,
+     "schacht_exposed": 10,
+     "lvp_formed": 4,
+     "civil_war_seen": 1
+    },
+    "pres": {
+     "Eckener": 16,
+     "Luther": 3,
+     "Braun": 3,
+     "Gessler": 1,
+     "Hindenburg": 1
+    },
+    "ch": {
+     "Brüning": 23,
+     "Hitler": 1
+    },
+    "z": {
+     "Brüning": 13,
+     "Kaas": 11
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "toleration": 12,
+     "weimar_coalition": 10,
+     "out": 2
+    },
+    "errors": {},
+    "ref": "route_wtb"
+   },
+   {
+    "cfg": "route_left",
+    "n": 24,
+    "survived": 58.3,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 15.5,
+    "nsdap": 15.6,
+    "peakN": 26.2,
+    "spd32": 14.9,
+    "nsdap32": 23.2,
+    "u32": 36.4,
+    "peakU": 36.7,
+    "u": 23.9,
+    "rep": 29.1,
+    "kpd": 11.1,
+    "dis": 5.3,
+    "fac": "71/15/3/3",
+    "adopted": 100,
+    "paused": 87.5,
+    "gov": 22.5,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 37.5,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 71.7,
+    "score": 14.1,
+    "elections": 3.7,
+    "early": 83.3,
+    "broken": 24,
+    "planAt": 28.2,
+    "repAt": 51.5,
+    "d_spd": -22.3,
+    "se_spd": 1,
+    "d_peakN": 10.8,
+    "se_peakN": 1,
+    "kinds": {
+     "survived": 14,
+     "dictatorship": 6,
+     "nazi": 4
+    },
+    "flags": {
+     "unemployment_insurance_gov_destroyed": 24,
+     "reparations_resolved": 19,
+     "rubicon": 7,
+     "unions_independent": 5,
+     "civil_war_seen": 4,
+     "lvp_formed": 3,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Hindenburg": 10,
+     "Luther": 6,
+     "Jarres": 4,
+     "Stegerwald": 3,
+     "Gessler": 1
+    },
+    "ch": {
+     "Brüning": 14,
+     "Schleicher": 6,
+     "Hitler": 4
+    },
+    "z": {
+     "Kaas": 18,
+     "Bracht": 6
+    },
+    "coal": {
+     "toleration": 33,
+     "out": 31,
+     "grand_coalition": 24
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "route_front",
+    "n": 24,
+    "survived": 20.8,
+    "strong": 0,
+    "spdWin": 4.2,
+    "spd": 9.7,
+    "nsdap": 28.5,
+    "peakN": 35,
+    "spd32": 11.1,
+    "nsdap32": 22.6,
+    "u32": 33.9,
+    "peakU": 34.7,
+    "u": 28.2,
+    "rep": 28,
+    "kpd": 17.6,
+    "dis": 5.4,
+    "fac": "32/30/14/21",
+    "adopted": 58.3,
+    "paused": 50,
+    "gov": 23.4,
+    "own": 4.2,
+    "ownAt": 62,
+    "anyWorks": 4.2,
+    "sacked": 20.8,
+    "leftFront": 4.2,
+    "conciliators": 83.3,
+    "endM": 63,
+    "score": -3.2,
+    "elections": 6.5,
+    "early": 100,
+    "broken": 3,
+    "planAt": 50.7,
+    "repAt": 54.7,
+    "d_spd": -28.1,
+    "se_spd": 1.6,
+    "d_peakN": 19.6,
+    "se_peakN": 2,
+    "kinds": {
+     "long_war": 13,
+     "nazi": 5,
+     "survived": 5,
+     "dictatorship": 1
+    },
+    "flags": {
+     "civil_war_seen": 15,
+     "lvp_formed": 14,
+     "reparations_resolved": 12,
+     "march_on_berlin_seen": 5,
+     "unemployment_insurance_gov_destroyed": 3,
+     "unions_independent": 1,
+     "rubicon": 1
+    },
+    "pres": {
+     "Hindenburg": 13,
+     "Göring": 6,
+     "Brüning": 3,
+     "Stegerwald": 1,
+     "Gessler": 1
+    },
+    "ch": {
+     "Hitler": 18,
+     "Brüning": 4,
+     "Schleicher": 1,
+     "Breitscheid": 1
+    },
+    "z": {
+     "Kaas": 23,
+     "Bracht": 1
+    },
+    "coal": {
+     "out": 106,
+     "toleration": 26,
+     "grand_coalition": 24,
+     "popular_front": 1
+    },
+    "errors": {}
+   }
+  ],
+  "confirm": [
+   {
+    "cfg": "best",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 79.2,
+    "spd": 38.5,
+    "nsdap": 4.4,
+    "peakN": 15.5,
+    "spd32": 34.3,
+    "nsdap32": 9.2,
+    "u32": 12.8,
+    "peakU": 16,
+    "u": 7.7,
+    "rep": 82.6,
+    "kpd": 8.2,
+    "dis": 8.5,
+    "fac": "3/17/26/53",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 24,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 68.7,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "lvp_formed": 13,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 18,
+     "Braun": 6
+    },
+    "ch": {
+     "Wels": 19,
+     "Brüning": 5
+    },
+    "z": {
+     "Guérard": 17,
+     "Brüning": 5,
+     "Joos": 2
+    },
+    "coal": {
+     "grand_coalition": 32,
+     "weimar_coalition": 16
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_braun",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 95.8,
+    "spd": 39.1,
+    "nsdap": 4.4,
+    "peakN": 15.5,
+    "spd32": 35.3,
+    "nsdap32": 9.4,
+    "u32": 12.9,
+    "peakU": 16,
+    "u": 7.4,
+    "rep": 83.5,
+    "kpd": 7.4,
+    "dis": 8.9,
+    "fac": "3/17/26/52",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 24,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 71,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28,
+    "d_spd": 0.6,
+    "se_spd": 0.3,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 13,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Braun": 23,
+     "Eckener": 1
+    },
+    "ch": {
+     "Wels": 23,
+     "Brüning": 1
+    },
+    "z": {
+     "Guérard": 17,
+     "Brüning": 5,
+     "Joos": 2
+    },
+    "coal": {
+     "grand_coalition": 28,
+     "weimar_coalition": 20
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_center",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 87.5,
+    "spd": 39.1,
+    "nsdap": 4.4,
+    "peakN": 15.4,
+    "spd32": 33.2,
+    "nsdap32": 9.7,
+    "u32": 12.8,
+    "peakU": 15.9,
+    "u": 7.6,
+    "rep": 82.4,
+    "kpd": 8.3,
+    "dis": 8.7,
+    "fac": "3/24/25/47",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.5,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 70.1,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.6,
+    "d_spd": 0.6,
+    "se_spd": 0.9,
+    "d_peakN": 0,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 17,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Eckener": 22,
+     "Braun": 2
+    },
+    "ch": {
+     "Wels": 21,
+     "Brüning": 3
+    },
+    "z": {
+     "Guérard": 23,
+     "Brüning": 1
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "weimar_coalition": 21
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_labor",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 70.8,
+    "spd": 38.2,
+    "nsdap": 4.1,
+    "peakN": 15,
+    "spd32": 32.6,
+    "nsdap32": 8.7,
+    "u32": 12.5,
+    "peakU": 15.8,
+    "u": 7.1,
+    "rep": 82.7,
+    "kpd": 8.1,
+    "dis": 8.4,
+    "fac": "3/16/33/48",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.4,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 67.8,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22.3,
+    "repAt": 27.5,
+    "d_spd": -0.3,
+    "se_spd": 0.7,
+    "d_peakN": -0.4,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 10,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Eckener": 20,
+     "Braun": 4
+    },
+    "ch": {
+     "Wels": 17,
+     "Brüning": 7
+    },
+    "z": {
+     "Guérard": 19,
+     "Brüning": 5
+    },
+    "coal": {
+     "grand_coalition": 31,
+     "weimar_coalition": 17
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_spend",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 83.3,
+    "spd": 40.8,
+    "nsdap": 4.8,
+    "peakN": 15.4,
+    "spd32": 34.5,
+    "nsdap32": 10.8,
+    "u32": 15.6,
+    "peakU": 16.9,
+    "u": 9.6,
+    "rep": 81.7,
+    "kpd": 8,
+    "dis": 10.2,
+    "fac": "5/17/27/51",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 25.4,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 71.4,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28,
+    "d_spd": 2.3,
+    "se_spd": 0.9,
+    "d_peakN": -0.1,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "reparations_resolved": 24,
+     "return_to_normalcy": 22,
+     "lvp_formed": 17,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Eckener": 14,
+     "Braun": 10
+    },
+    "ch": {
+     "Wels": 20,
+     "Brüning": 4
+    },
+    "z": {
+     "Guérard": 18,
+     "Joos": 4,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 28,
+     "weimar_coalition": 20
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_braun_center",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 95.8,
+    "spd": 39.9,
+    "nsdap": 4.6,
+    "peakN": 15.4,
+    "spd32": 34.7,
+    "nsdap32": 9.8,
+    "u32": 12.8,
+    "peakU": 15.9,
+    "u": 7.7,
+    "rep": 82.7,
+    "kpd": 7.9,
+    "dis": 8.6,
+    "fac": "4/24/26/46",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.5,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 71.8,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.6,
+    "d_spd": 1.4,
+    "se_spd": 0.9,
+    "d_peakN": 0,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 17,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Braun": 22,
+     "Eckener": 2
+    },
+    "ch": {
+     "Wels": 23,
+     "Brüning": 1
+    },
+    "z": {
+     "Guérard": 23,
+     "Brüning": 1
+    },
+    "coal": {
+     "grand_coalition": 25,
+     "weimar_coalition": 23
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_braun_labor",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 100,
+    "spd": 39.1,
+    "nsdap": 4,
+    "peakN": 15,
+    "spd32": 34.3,
+    "nsdap32": 8.6,
+    "u32": 12.5,
+    "peakU": 15.8,
+    "u": 7,
+    "rep": 83.9,
+    "kpd": 7.3,
+    "dis": 9.1,
+    "fac": "4/17/33/46",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 23.4,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 71.6,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22.3,
+    "repAt": 27.5,
+    "d_spd": 0.6,
+    "se_spd": 0.6,
+    "d_peakN": -0.4,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 23,
+     "lvp_formed": 10,
+     "schacht_exposed": 3
+    },
+    "pres": {
+     "Braun": 23,
+     "Eckener": 1
+    },
+    "ch": {
+     "Wels": 24
+    },
+    "z": {
+     "Guérard": 19,
+     "Brüning": 5
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "weimar_coalition": 21
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_braun_spend",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 100,
+    "spd": 41.7,
+    "nsdap": 4.8,
+    "peakN": 15.4,
+    "spd32": 35.3,
+    "nsdap32": 10.8,
+    "u32": 15.6,
+    "peakU": 16.8,
+    "u": 9.5,
+    "rep": 82.3,
+    "kpd": 7.6,
+    "dis": 9.3,
+    "fac": "4/17/27/51",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 25.4,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 74,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 28,
+    "d_spd": 3.2,
+    "se_spd": 0.9,
+    "d_peakN": -0.1,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "left_split": 24,
+     "reparations_resolved": 24,
+     "return_to_normalcy": 22,
+     "lvp_formed": 17,
+     "schacht_exposed": 4
+    },
+    "pres": {
+     "Braun": 23,
+     "Eckener": 1
+    },
+    "ch": {
+     "Wels": 24
+    },
+    "z": {
+     "Guérard": 18,
+     "Joos": 4,
+     "Brüning": 2
+    },
+    "coal": {
+     "grand_coalition": 26,
+     "weimar_coalition": 22
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_braun_center_spend",
+    "n": 24,
+    "survived": 100,
+    "strong": 100,
+    "spdWin": 100,
+    "spd": 40.9,
+    "nsdap": 4.8,
+    "peakN": 15.8,
+    "spd32": 33.8,
+    "nsdap32": 11.4,
+    "u32": 15.6,
+    "peakU": 16.6,
+    "u": 9.4,
+    "rep": 82.2,
+    "kpd": 8,
+    "dis": 8,
+    "fac": "3/23/26/47",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 75,
+    "own": 100,
+    "ownAt": 25.1,
+    "anyWorks": 100,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 73,
+    "elections": 2,
+    "early": 0,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 27.6,
+    "d_spd": 2.4,
+    "se_spd": 0.9,
+    "d_peakN": 0.3,
+    "se_peakN": 0.4,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "return_to_normalcy": 24,
+     "reparations_resolved": 24,
+     "left_split": 20,
+     "lvp_formed": 17,
+     "schacht_exposed": 2
+    },
+    "pres": {
+     "Braun": 23,
+     "Eckener": 1
+    },
+    "ch": {
+     "Wels": 24
+    },
+    "z": {
+     "Guérard": 21,
+     "Brüning": 3
+    },
+    "coal": {
+     "grand_coalition": 26,
+     "weimar_coalition": 22
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_stay_out",
+    "n": 24,
+    "survived": 100,
+    "strong": 8.3,
+    "spdWin": 0,
+    "spd": 23.3,
+    "nsdap": 15.8,
+    "peakN": 25.3,
+    "spd32": 22.6,
+    "nsdap32": 20.5,
+    "u32": 34.4,
+    "peakU": 34.5,
+    "u": 20.3,
+    "rep": 41.2,
+    "kpd": 12.7,
+    "dis": 5.2,
+    "fac": "3/20/23/53",
+    "adopted": 100,
+    "paused": 100,
+    "gov": 0,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 70.8,
+    "sacked": 0,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 79,
+    "score": 31.6,
+    "elections": 4.3,
+    "early": 58.3,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 54,
+    "d_spd": -15.2,
+    "se_spd": 1.8,
+    "d_peakN": 9.8,
+    "se_peakN": 1.3,
+    "kinds": {
+     "survived": 24
+    },
+    "flags": {
+     "lvp_formed": 24,
+     "reparations_resolved": 24,
+     "left_split": 12
+    },
+    "pres": {
+     "Eckener": 20,
+     "Luther": 4
+    },
+    "ch": {
+     "Brüning": 24
+    },
+    "z": {
+     "Kaas": 24
+    },
+    "coal": {
+     "out": 63,
+     "right_coalition": 24,
+     "toleration": 17
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_none",
+    "n": 24,
+    "survived": 91.7,
+    "strong": 0,
+    "spdWin": 4.2,
+    "spd": 23.6,
+    "nsdap": 16.8,
+    "peakN": 26.1,
+    "spd32": 22.3,
+    "nsdap32": 22,
+    "u32": 27.8,
+    "peakU": 29.5,
+    "u": 21,
+    "rep": 43.2,
+    "kpd": 14.5,
+    "dis": 7.9,
+    "fac": "2/24/24/49",
+    "adopted": 0,
+    "paused": 100,
+    "gov": 52.3,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 78.3,
+    "score": 29.3,
+    "elections": 2.6,
+    "early": 33.3,
+    "broken": 0,
+    "planAt": null,
+    "repAt": 27.6,
+    "d_spd": -14.9,
+    "se_spd": 1.7,
+    "d_peakN": 10.7,
+    "se_peakN": 1,
+    "kinds": {
+     "survived": 22,
+     "nazi": 2
+    },
+    "flags": {
+     "left_split": 23,
+     "schacht_exposed": 6,
+     "reparations_resolved": 6,
+     "lvp_formed": 4,
+     "civil_war_seen": 2
+    },
+    "pres": {
+     "Eckener": 19,
+     "Adenauer": 2,
+     "Hindenburg": 2,
+     "Luther": 1
+    },
+    "ch": {
+     "Brüning": 20,
+     "Hitler": 2,
+     "Wels": 1,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Brüning": 13,
+     "Guérard": 9,
+     "Kaas": 2
+    },
+    "coal": {
+     "grand_coalition": 30,
+     "out": 16,
+     "toleration": 16
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "c_none_braun",
+    "n": 24,
+    "survived": 83.3,
+    "strong": 0,
+    "spdWin": 33.3,
+    "spd": 23.9,
+    "nsdap": 17.4,
+    "peakN": 25.9,
+    "spd32": 22.7,
+    "nsdap32": 22.1,
+    "u32": 27.9,
+    "peakU": 29.1,
+    "u": 21.4,
+    "rep": 45.2,
+    "kpd": 14,
+    "dis": 8.7,
+    "fac": "2/25/24/48",
+    "adopted": 0,
+    "paused": 100,
+    "gov": 54.5,
+    "own": 0,
+    "ownAt": null,
+    "anyWorks": 0,
+    "sacked": 8.3,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 75.9,
+    "score": 30.9,
+    "elections": 2.5,
+    "early": 33.3,
+    "broken": 0,
+    "planAt": null,
+    "repAt": 27.6,
+    "d_spd": 0.3,
+    "se_spd": 0.4,
+    "d_peakN": -0.2,
+    "se_peakN": 0.2,
+    "kinds": {
+     "survived": 20,
+     "nazi": 4
+    },
+    "flags": {
+     "left_split": 23,
+     "reparations_resolved": 8,
+     "schacht_exposed": 6,
+     "civil_war_seen": 4,
+     "lvp_formed": 4
+    },
+    "pres": {
+     "Braun": 9,
+     "Stegerwald": 4,
+     "Eckener": 4,
+     "Göring": 2,
+     "Adenauer": 2,
+     "Hindenburg": 2,
+     "Luther": 1
+    },
+    "ch": {
+     "Brüning": 11,
+     "Wels": 8,
+     "Hitler": 4,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Brüning": 13,
+     "Guérard": 9,
+     "Kaas": 2
+    },
+    "coal": {
+     "grand_coalition": 31,
+     "out": 16,
+     "toleration": 12,
+     "weimar_coalition": 1
+    },
+    "errors": {},
+    "ref": "c_none"
+   }
+  ],
+  "impulse": [
+   {
+    "cfg": "imp_control",
+    "n": 20,
+    "survived": 85,
+    "strong": 0,
+    "spdWin": 5,
+    "spd": 13.8,
+    "nsdap": 21.8,
+    "peakN": 23.5,
+    "spd32": 15.8,
+    "nsdap32": 19.9,
+    "u32": 22,
+    "peakU": 22.6,
+    "u": 22.4,
+    "rep": 43.3,
+    "kpd": 16,
+    "dis": 19.8,
+    "fac": "1/22/18/55",
+    "adopted": 100,
+    "paused": 75,
+    "gov": 46.8,
+    "own": 85,
+    "ownAt": 22.9,
+    "anyWorks": 85,
+    "sacked": 60,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 59,
+    "score": 19.5,
+    "elections": 2.3,
+    "early": 60,
+    "broken": 1,
+    "planAt": 22,
+    "repAt": 44.4,
+    "d_spd": 0,
+    "se_spd": 0,
+    "d_peakN": 0,
+    "se_peakN": 0,
+    "kinds": {
+     "survived": 17,
+     "nazi": 3
+    },
+    "flags": {
+     "left_split": 20,
+     "unions_independent": 13,
+     "lvp_formed": 10,
+     "reparations_resolved": 9,
+     "schacht_exposed": 5,
+     "civil_war_seen": 3,
+     "unemployment_insurance_gov_destroyed": 1
+    },
+    "pres": {
+     "Hindenburg": 18,
+     "Eckener": 1,
+     "Brüning": 1
+    },
+    "ch": {
+     "Brüning": 16,
+     "Hitler": 3,
+     "Wels": 1
+    },
+    "z": {
+     "Guérard": 12,
+     "Kaas": 8
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "toleration": 14,
+     "out": 4,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "imp_votes",
+    "n": 20,
+    "survived": 80,
+    "strong": 0,
+    "spdWin": 10,
+    "spd": 13,
+    "nsdap": 22,
+    "peakN": 23.6,
+    "spd32": 15.3,
+    "nsdap32": 20,
+    "u32": 20.7,
+    "peakU": 21.2,
+    "u": 21.2,
+    "rep": 41.7,
+    "kpd": 16.3,
+    "dis": 20.8,
+    "fac": "1/23/17/56",
+    "adopted": 100,
+    "paused": 60,
+    "gov": 48.1,
+    "own": 85,
+    "ownAt": 22.9,
+    "anyWorks": 85,
+    "sacked": 45,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 58.7,
+    "score": 18.2,
+    "elections": 2.2,
+    "early": 45,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 42,
+    "d_spd": -0.7,
+    "se_spd": 0.5,
+    "d_peakN": 0.1,
+    "se_peakN": 0.2,
+    "kinds": {
+     "survived": 16,
+     "nazi": 4
+    },
+    "flags": {
+     "left_split": 20,
+     "unions_independent": 16,
+     "lvp_formed": 10,
+     "reparations_resolved": 6,
+     "schacht_exposed": 5,
+     "civil_war_seen": 4
+    },
+    "pres": {
+     "Hindenburg": 20
+    },
+    "ch": {
+     "Brüning": 14,
+     "Hitler": 4,
+     "Wels": 2
+    },
+    "z": {
+     "Guérard": 12,
+     "Kaas": 8
+    },
+    "coal": {
+     "grand_coalition": 25,
+     "toleration": 13,
+     "out": 4,
+     "weimar_coalition": 2
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "imp_unemp",
+    "n": 20,
+    "survived": 85,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 15.7,
+    "nsdap": 21.1,
+    "peakN": 24.6,
+    "spd32": 15.9,
+    "nsdap32": 20.2,
+    "u32": 28.8,
+    "peakU": 29,
+    "u": 28.8,
+    "rep": 44.9,
+    "kpd": 16,
+    "dis": 16.1,
+    "fac": "1/20/20/56",
+    "adopted": 100,
+    "paused": 90,
+    "gov": 40.2,
+    "own": 85,
+    "ownAt": 22.9,
+    "anyWorks": 85,
+    "sacked": 80,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 58.3,
+    "score": 20.4,
+    "elections": 2.2,
+    "early": 80,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 45.8,
+    "d_spd": 1.9,
+    "se_spd": 0.8,
+    "d_peakN": 1,
+    "se_peakN": 0.5,
+    "kinds": {
+     "survived": 17,
+     "nazi": 3
+    },
+    "flags": {
+     "left_split": 20,
+     "reparations_resolved": 12,
+     "lvp_formed": 10,
+     "unions_independent": 6,
+     "schacht_exposed": 5,
+     "civil_war_seen": 3
+    },
+    "pres": {
+     "Hindenburg": 10,
+     "Eckener": 8,
+     "Stegerwald": 2
+    },
+    "ch": {
+     "Brüning": 15,
+     "Hitler": 3,
+     "Goerdeler": 2
+    },
+    "z": {
+     "Kaas": 13,
+     "Guérard": 7
+    },
+    "coal": {
+     "grand_coalition": 21,
+     "toleration": 17,
+     "out": 6
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "imp_dissent",
+    "n": 20,
+    "survived": 65,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 10.3,
+    "nsdap": 19.3,
+    "peakN": 23.3,
+    "spd32": 10.9,
+    "nsdap32": 18.6,
+    "u32": 22.1,
+    "peakU": 22.6,
+    "u": 22.5,
+    "rep": 45,
+    "kpd": 16.7,
+    "dis": 30,
+    "fac": "1/15/19/63",
+    "adopted": 100,
+    "paused": 75,
+    "gov": 43.1,
+    "own": 85,
+    "ownAt": 22.9,
+    "anyWorks": 85,
+    "sacked": 60,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 58,
+    "score": 11.7,
+    "elections": 2.2,
+    "early": 60,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 40.2,
+    "d_spd": -3.4,
+    "se_spd": 0.5,
+    "d_peakN": -0.3,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 13,
+     "nazi": 7
+    },
+    "flags": {
+     "left_split": 20,
+     "unions_independent": 18,
+     "centrists_resign": 13,
+     "lvp_formed": 10,
+     "reparations_resolved": 9,
+     "civil_war_seen": 7,
+     "schacht_exposed": 5
+    },
+    "pres": {
+     "Hindenburg": 17,
+     "Eckener": 1,
+     "Stegerwald": 1,
+     "Brüning": 1
+    },
+    "ch": {
+     "Brüning": 12,
+     "Hitler": 7,
+     "Goerdeler": 1
+    },
+    "z": {
+     "Guérard": 13,
+     "Kaas": 7
+    },
+    "coal": {
+     "grand_coalition": 20,
+     "toleration": 15,
+     "out": 9
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "imp_anger",
+    "n": 20,
+    "survived": 85,
+    "strong": 0,
+    "spdWin": 5,
+    "spd": 13.8,
+    "nsdap": 20.9,
+    "peakN": 23.4,
+    "spd32": 15.8,
+    "nsdap32": 19.3,
+    "u32": 22.7,
+    "peakU": 23.2,
+    "u": 23.1,
+    "rep": 42.8,
+    "kpd": 16.2,
+    "dis": 19.2,
+    "fac": "1/22/19/56",
+    "adopted": 100,
+    "paused": 85,
+    "gov": 45.9,
+    "own": 85,
+    "ownAt": 22.9,
+    "anyWorks": 85,
+    "sacked": 65,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 59.5,
+    "score": 19.6,
+    "elections": 2.4,
+    "early": 65,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 45.5,
+    "d_spd": 0.1,
+    "se_spd": 0.1,
+    "d_peakN": -0.1,
+    "se_peakN": 0.1,
+    "kinds": {
+     "survived": 17,
+     "nazi": 3
+    },
+    "flags": {
+     "left_split": 20,
+     "unions_independent": 13,
+     "reparations_resolved": 11,
+     "lvp_formed": 10,
+     "schacht_exposed": 5,
+     "civil_war_seen": 3
+    },
+    "pres": {
+     "Hindenburg": 17,
+     "Brüning": 2,
+     "Eckener": 1
+    },
+    "ch": {
+     "Brüning": 16,
+     "Hitler": 3,
+     "Wels": 1
+    },
+    "z": {
+     "Guérard": 12,
+     "Kaas": 8
+    },
+    "coal": {
+     "grand_coalition": 25,
+     "toleration": 17,
+     "out": 5,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "imp_budget",
+    "n": 20,
+    "survived": 85,
+    "strong": 0,
+    "spdWin": 5,
+    "spd": 13.2,
+    "nsdap": 22.2,
+    "peakN": 23.8,
+    "spd32": 15.4,
+    "nsdap32": 20.1,
+    "u32": 19.7,
+    "peakU": 20.1,
+    "u": 20.1,
+    "rep": 44.4,
+    "kpd": 16.2,
+    "dis": 20.1,
+    "fac": "1/23/17/56",
+    "adopted": 100,
+    "paused": 45,
+    "gov": 48.7,
+    "own": 85,
+    "ownAt": 22.9,
+    "anyWorks": 85,
+    "sacked": 30,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 59.1,
+    "score": 18.8,
+    "elections": 2.2,
+    "early": 30,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 38,
+    "d_spd": -0.6,
+    "se_spd": 0.5,
+    "d_peakN": 0.3,
+    "se_peakN": 0.2,
+    "kinds": {
+     "survived": 17,
+     "nazi": 3
+    },
+    "flags": {
+     "left_split": 20,
+     "unions_independent": 16,
+     "lvp_formed": 10,
+     "schacht_exposed": 5,
+     "reparations_resolved": 3,
+     "civil_war_seen": 3
+    },
+    "pres": {
+     "Hindenburg": 18,
+     "Eckener": 1,
+     "Brüning": 1
+    },
+    "ch": {
+     "Brüning": 16,
+     "Hitler": 3,
+     "Wels": 1
+    },
+    "z": {
+     "Guérard": 12,
+     "Kaas": 8
+    },
+    "coal": {
+     "grand_coalition": 26,
+     "toleration": 12,
+     "out": 4,
+     "weimar_coalition": 1
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "imp_nsdap",
+    "n": 20,
+    "survived": 90,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 16.9,
+    "nsdap": 22.2,
+    "peakN": 26.8,
+    "spd32": 17.4,
+    "nsdap32": 22,
+    "u32": 24,
+    "peakU": 24.4,
+    "u": 24.2,
+    "rep": 44.6,
+    "kpd": 13.8,
+    "dis": 16.3,
+    "fac": "1/20/22/55",
+    "adopted": 100,
+    "paused": 95,
+    "gov": 41.6,
+    "own": 85,
+    "ownAt": 22.9,
+    "anyWorks": 85,
+    "sacked": 75,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 59.2,
+    "score": 21.5,
+    "elections": 2.3,
+    "early": 75,
+    "broken": 0,
+    "planAt": 22,
+    "repAt": 44.9,
+    "d_spd": 3.1,
+    "se_spd": 0.8,
+    "d_peakN": 3.3,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 18,
+     "nazi": 2
+    },
+    "flags": {
+     "left_split": 20,
+     "reparations_resolved": 13,
+     "lvp_formed": 10,
+     "schacht_exposed": 5,
+     "unions_independent": 4,
+     "civil_war_seen": 2
+    },
+    "pres": {
+     "Hindenburg": 14,
+     "Eckener": 5,
+     "Brüning": 1
+    },
+    "ch": {
+     "Brüning": 18,
+     "Hitler": 2
+    },
+    "z": {
+     "Kaas": 12,
+     "Guérard": 8
+    },
+    "coal": {
+     "grand_coalition": 21,
+     "toleration": 21,
+     "out": 4
+    },
+    "errors": {}
+   },
+   {
+    "cfg": "imp_rep",
+    "n": 20,
+    "survived": 75,
+    "strong": 0,
+    "spdWin": 0,
+    "spd": 13.8,
+    "nsdap": 20.5,
+    "peakN": 24,
+    "spd32": 15.5,
+    "nsdap32": 19.3,
+    "u32": 22.7,
+    "peakU": 23.2,
+    "u": 23,
+    "rep": 43,
+    "kpd": 16.2,
+    "dis": 19.2,
+    "fac": "1/21/19/57",
+    "adopted": 100,
+    "paused": 80,
+    "gov": 45.6,
+    "own": 85,
+    "ownAt": 22.9,
+    "anyWorks": 85,
+    "sacked": 65,
+    "leftFront": 0,
+    "conciliators": 0,
+    "endM": 59.1,
+    "score": 16.8,
+    "elections": 2.5,
+    "early": 65,
+    "broken": 1,
+    "planAt": 22,
+    "repAt": 45,
+    "d_spd": 0,
+    "se_spd": 0.3,
+    "d_peakN": 0.5,
+    "se_peakN": 0.3,
+    "kinds": {
+     "survived": 15,
+     "nazi": 5
+    },
+    "flags": {
+     "left_split": 20,
+     "unions_independent": 12,
+     "reparations_resolved": 10,
+     "lvp_formed": 10,
+     "schacht_exposed": 5,
+     "civil_war_seen": 5,
+     "unemployment_insurance_gov_destroyed": 1
+    },
+    "pres": {
+     "Hindenburg": 17,
+     "Brüning": 2,
+     "Eckener": 1
+    },
+    "ch": {
+     "Brüning": 15,
+     "Hitler": 5
+    },
+    "z": {
+     "Kaas": 11,
+     "Guérard": 9
+    },
+    "coal": {
+     "grand_coalition": 27,
+     "toleration": 15,
+     "out": 7
+    },
+    "errors": {}
+   }
+  ]
+ },
+ "impulse": {
+  "imp_votes": [
+   {
+    "lag": 0,
+    "n": 20,
+    "spd": 1.4,
+    "nsdap": -0.1,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 0
+   },
+   {
+    "lag": 1,
+    "n": 20,
+    "spd": 1.3,
+    "nsdap": -0.1,
+    "u": 0,
+    "rep": 0.1,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": -0.7
+   },
+   {
+    "lag": 3,
+    "n": 20,
+    "spd": 1.2,
+    "nsdap": -0.1,
+    "u": 0,
+    "rep": 0.1,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": -1.9
+   },
+   {
+    "lag": 6,
+    "n": 20,
+    "spd": 1,
+    "nsdap": -0.1,
+    "u": 0,
+    "rep": 0.2,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": -3.2
+   },
+   {
+    "lag": 12,
+    "n": 20,
+    "spd": 0.9,
+    "nsdap": -0.1,
+    "u": 0,
+    "rep": 0.2,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": -5.9
+   },
+   {
+    "lag": 18,
+    "n": 20,
+    "spd": 0.8,
+    "nsdap": -0.1,
+    "u": 0,
+    "rep": 0.3,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": -6.3
+   },
+   {
+    "lag": 24,
+    "n": 19,
+    "spd": -0.3,
+    "nsdap": 0.4,
+    "u": -0.7,
+    "rep": -0.2,
+    "dis": 0.6,
+    "gov": 0.2,
+    "b": 0,
+    "anger": 0.1
+   },
+   {
+    "lag": 30,
+    "n": 17,
+    "spd": -0.6,
+    "nsdap": 0,
+    "u": -1.5,
+    "rep": -1.1,
+    "dis": 0.1,
+    "gov": 0.1,
+    "b": -0.4,
+    "anger": 13.4
+   },
+   {
+    "lag": 36,
+    "n": 16,
+    "spd": -0.9,
+    "nsdap": 0.2,
+    "u": -1.5,
+    "rep": -1.7,
+    "dis": 0.5,
+    "gov": -0.1,
+    "b": -0.3,
+    "anger": 23.4
+   }
+  ],
+  "imp_unemp": [
+   {
+    "lag": 0,
+    "n": 20,
+    "spd": -0.3,
+    "nsdap": 0.5,
+    "u": 5,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 0
+   },
+   {
+    "lag": 1,
+    "n": 20,
+    "spd": -0.3,
+    "nsdap": 0.5,
+    "u": 5,
+    "rep": -1,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 5.5
+   },
+   {
+    "lag": 3,
+    "n": 20,
+    "spd": -2,
+    "nsdap": 1.2,
+    "u": 4.9,
+    "rep": -3,
+    "dis": 2.5,
+    "gov": 0,
+    "b": 0.9,
+    "anger": 16.1
+   },
+   {
+    "lag": 6,
+    "n": 20,
+    "spd": -1.8,
+    "nsdap": 1.2,
+    "u": 4.8,
+    "rep": -5.1,
+    "dis": 2.7,
+    "gov": 0,
+    "b": 0.9,
+    "anger": 31.5
+   },
+   {
+    "lag": 12,
+    "n": 20,
+    "spd": -1.2,
+    "nsdap": 0.8,
+    "u": 4.7,
+    "rep": -7.9,
+    "dis": 2.2,
+    "gov": 0,
+    "b": 0.7,
+    "anger": 46.6
+   },
+   {
+    "lag": 18,
+    "n": 20,
+    "spd": -3.4,
+    "nsdap": 2.7,
+    "u": 5.9,
+    "rep": -8.8,
+    "dis": 3.8,
+    "gov": -0.4,
+    "b": 1.2,
+    "anger": 43
+   },
+   {
+    "lag": 24,
+    "n": 19,
+    "spd": -0.2,
+    "nsdap": 1.7,
+    "u": 7.8,
+    "rep": -0.2,
+    "dis": -1.3,
+    "gov": -0.2,
+    "b": 0.8,
+    "anger": 9.8
+   },
+   {
+    "lag": 30,
+    "n": 16,
+    "spd": -0.1,
+    "nsdap": 0.7,
+    "u": 7.6,
+    "rep": 0.4,
+    "dis": -4.4,
+    "gov": -0.3,
+    "b": 0.3,
+    "anger": -17.2
+   },
+   {
+    "lag": 36,
+    "n": 15,
+    "spd": 2.3,
+    "nsdap": -0.1,
+    "u": 7.3,
+    "rep": 0.2,
+    "dis": -3.4,
+    "gov": -0.4,
+    "b": 0.5,
+    "anger": -25.5
+   }
+  ],
+  "imp_dissent": [
+   {
+    "lag": 0,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 19.9,
+    "gov": 0,
+    "b": 0,
+    "anger": 0
+   },
+   {
+    "lag": 1,
+    "n": 20,
+    "spd": -0.3,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 20,
+    "gov": 0,
+    "b": 0,
+    "anger": -0.3
+   },
+   {
+    "lag": 3,
+    "n": 20,
+    "spd": -0.2,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 1.4,
+    "dis": 19.2,
+    "gov": 0,
+    "b": 0.4,
+    "anger": -6.2
+   },
+   {
+    "lag": 6,
+    "n": 20,
+    "spd": -0.5,
+    "nsdap": 0.1,
+    "u": 0,
+    "rep": 0.5,
+    "dis": 19.3,
+    "gov": 0,
+    "b": 0.2,
+    "anger": -7.3
+   },
+   {
+    "lag": 12,
+    "n": 20,
+    "spd": -1.2,
+    "nsdap": 0.1,
+    "u": 0,
+    "rep": 0.4,
+    "dis": 19,
+    "gov": 0,
+    "b": 0.2,
+    "anger": -10.1
+   },
+   {
+    "lag": 18,
+    "n": 20,
+    "spd": -3.4,
+    "nsdap": 0.3,
+    "u": 0,
+    "rep": -0.4,
+    "dis": 17.4,
+    "gov": -0.1,
+    "b": 0.2,
+    "anger": -7.2
+   },
+   {
+    "lag": 24,
+    "n": 19,
+    "spd": -5.7,
+    "nsdap": 0.8,
+    "u": 0.3,
+    "rep": 2,
+    "dis": 12.6,
+    "gov": 0,
+    "b": 0.2,
+    "anger": -9.1
+   },
+   {
+    "lag": 30,
+    "n": 16,
+    "spd": -5.3,
+    "nsdap": -0.7,
+    "u": 0.2,
+    "rep": -1.1,
+    "dis": 9.5,
+    "gov": -0.4,
+    "b": 0,
+    "anger": -23.3
+   },
+   {
+    "lag": 36,
+    "n": 12,
+    "spd": -3.4,
+    "nsdap": -0.6,
+    "u": -0.2,
+    "rep": -2.2,
+    "dis": 13,
+    "gov": -0.6,
+    "b": 0.1,
+    "anger": -33.2
+   }
+  ],
+  "imp_anger": [
+   {
+    "lag": 0,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 40
+   },
+   {
+    "lag": 1,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 40
+   },
+   {
+    "lag": 3,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 39.8
+   },
+   {
+    "lag": 6,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 37.3
+   },
+   {
+    "lag": 12,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 25.3
+   },
+   {
+    "lag": 18,
+    "n": 20,
+    "spd": 0.2,
+    "nsdap": -0.1,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": -0.1,
+    "b": 0,
+    "anger": 15.8
+   },
+   {
+    "lag": 24,
+    "n": 19,
+    "spd": 0.1,
+    "nsdap": 0.1,
+    "u": 0.2,
+    "rep": -0.1,
+    "dis": 0,
+    "gov": -0.1,
+    "b": 0,
+    "anger": 11.4
+   },
+   {
+    "lag": 30,
+    "n": 18,
+    "spd": -0.1,
+    "nsdap": -0.5,
+    "u": 0.6,
+    "rep": -0.1,
+    "dis": -1.1,
+    "gov": 0,
+    "b": 0,
+    "anger": -14.3
+   },
+   {
+    "lag": 36,
+    "n": 16,
+    "spd": -0.1,
+    "nsdap": -0.3,
+    "u": 0.6,
+    "rep": -1.1,
+    "dis": -0.3,
+    "gov": -0.1,
+    "b": 0.1,
+    "anger": -13.6
+   }
+  ],
+  "imp_budget": [
+   {
+    "lag": 0,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 3,
+    "anger": 0
+   },
+   {
+    "lag": 1,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 3,
+    "anger": -1.7
+   },
+   {
+    "lag": 3,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 2.9,
+    "anger": -5.1
+   },
+   {
+    "lag": 6,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 2.9,
+    "anger": -9
+   },
+   {
+    "lag": 12,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 2.7,
+    "anger": -15.1
+   },
+   {
+    "lag": 18,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": -0.2,
+    "rep": 0,
+    "dis": 0.2,
+    "gov": 0,
+    "b": 2.7,
+    "anger": -9.6
+   },
+   {
+    "lag": 24,
+    "n": 19,
+    "spd": -0.7,
+    "nsdap": 0,
+    "u": -1,
+    "rep": 2.1,
+    "dis": -0.3,
+    "gov": 0.3,
+    "b": 2,
+    "anger": -11.2
+   },
+   {
+    "lag": 30,
+    "n": 18,
+    "spd": -0.4,
+    "nsdap": 0.2,
+    "u": -2.6,
+    "rep": -0.1,
+    "dis": -0.1,
+    "gov": 0.1,
+    "b": 1.3,
+    "anger": 33.9
+   },
+   {
+    "lag": 36,
+    "n": 17,
+    "spd": -0.6,
+    "nsdap": 0.4,
+    "u": -2.7,
+    "rep": 1.4,
+    "dis": 0.1,
+    "gov": 0,
+    "b": 1.4,
+    "anger": 36.9
+   }
+  ],
+  "imp_nsdap": [
+   {
+    "lag": 0,
+    "n": 20,
+    "spd": -2,
+    "nsdap": 7.4,
+    "u": 0,
+    "rep": 0,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 0
+   },
+   {
+    "lag": 1,
+    "n": 20,
+    "spd": -2,
+    "nsdap": 7.2,
+    "u": 0,
+    "rep": -0.7,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 3.1
+   },
+   {
+    "lag": 3,
+    "n": 20,
+    "spd": -1.8,
+    "nsdap": 7,
+    "u": 0,
+    "rep": -1.2,
+    "dis": -0.2,
+    "gov": 0,
+    "b": 0.1,
+    "anger": 8
+   },
+   {
+    "lag": 6,
+    "n": 20,
+    "spd": -1.8,
+    "nsdap": 6.8,
+    "u": 0,
+    "rep": -1.6,
+    "dis": -0.2,
+    "gov": 0,
+    "b": 0.1,
+    "anger": 15.7
+   },
+   {
+    "lag": 12,
+    "n": 20,
+    "spd": -1.7,
+    "nsdap": 6.4,
+    "u": 0,
+    "rep": -3,
+    "dis": -0.2,
+    "gov": 0,
+    "b": 0.1,
+    "anger": 23.8
+   },
+   {
+    "lag": 18,
+    "n": 20,
+    "spd": -1.4,
+    "nsdap": 6.4,
+    "u": 0.4,
+    "rep": -4.9,
+    "dis": -0.4,
+    "gov": -0.2,
+    "b": 0.1,
+    "anger": 27.7
+   },
+   {
+    "lag": 24,
+    "n": 19,
+    "spd": 0.9,
+    "nsdap": 4.7,
+    "u": 2.2,
+    "rep": -1.2,
+    "dis": -1.9,
+    "gov": -0.2,
+    "b": 0.2,
+    "anger": 3.8
+   },
+   {
+    "lag": 30,
+    "n": 16,
+    "spd": 1.9,
+    "nsdap": 2.5,
+    "u": 1.8,
+    "rep": -0.2,
+    "dis": -4.5,
+    "gov": -0.3,
+    "b": -0.2,
+    "anger": -24.2
+   },
+   {
+    "lag": 36,
+    "n": 15,
+    "spd": 3.5,
+    "nsdap": 0.3,
+    "u": 1.8,
+    "rep": 0.1,
+    "dis": -2.7,
+    "gov": -0.4,
+    "b": -0.1,
+    "anger": -31.7
+   }
+  ],
+  "imp_rep": [
+   {
+    "lag": 0,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": -15,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 0
+   },
+   {
+    "lag": 1,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": -14.9,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 2
+   },
+   {
+    "lag": 3,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": -14.7,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 6.1
+   },
+   {
+    "lag": 6,
+    "n": 20,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0,
+    "rep": -13.6,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 12
+   },
+   {
+    "lag": 12,
+    "n": 20,
+    "spd": -0.1,
+    "nsdap": 0.1,
+    "u": 0,
+    "rep": -10.4,
+    "dis": 0,
+    "gov": 0,
+    "b": 0,
+    "anger": 18.6
+   },
+   {
+    "lag": 18,
+    "n": 20,
+    "spd": -0.2,
+    "nsdap": 0.3,
+    "u": 0,
+    "rep": -5.5,
+    "dis": 0,
+    "gov": -0.1,
+    "b": 0,
+    "anger": 15.8
+   },
+   {
+    "lag": 24,
+    "n": 19,
+    "spd": -0.5,
+    "nsdap": 0.7,
+    "u": 0.4,
+    "rep": -2.4,
+    "dis": -0.1,
+    "gov": -0.1,
+    "b": 0,
+    "anger": 11.1
+   },
+   {
+    "lag": 30,
+    "n": 17,
+    "spd": -0.4,
+    "nsdap": -0.2,
+    "u": 0.6,
+    "rep": -2.8,
+    "dis": -0.8,
+    "gov": -0.1,
+    "b": -0.1,
+    "anger": -8
+   },
+   {
+    "lag": 36,
+    "n": 14,
+    "spd": 0,
+    "nsdap": 0,
+    "u": 0.6,
+    "rep": -1.5,
+    "dis": 0.1,
+    "gov": -0.1,
+    "b": 0,
+    "anger": -4
+   }
+  ]
+ },
+ "wtbSplit": [
+  {
+   "cfg": "wtb_enacted",
+   "n": 23,
+   "survived": 100,
+   "strong": 100,
+   "spdWin": 43.5,
+   "spd": 40.6,
+   "nsdap": 4.4,
+   "peakN": 17.9,
+   "spd32": 36.1,
+   "nsdap32": 7.2,
+   "u32": 5.4,
+   "peakU": 17.3,
+   "u": 4.1,
+   "rep": 84.7,
+   "kpd": 5.1,
+   "dis": 12.2,
+   "fac": "3/14/64/19",
+   "adopted": 100,
+   "paused": 100,
+   "gov": 75,
+   "own": 100,
+   "ownAt": 31.2,
+   "anyWorks": 100,
+   "sacked": 0,
+   "leftFront": 0,
+   "conciliators": 0,
+   "endM": 79,
+   "score": 66,
+   "elections": 2,
+   "early": 0,
+   "broken": 0,
+   "planAt": 29.8,
+   "repAt": 27.2,
+   "kinds": {
+    "survived": 23
+   },
+   "flags": {
+    "left_split": 23,
+    "return_to_normalcy": 23,
+    "reparations_resolved": 23,
+    "centrists_resign": 21,
+    "schacht_exposed": 10,
+    "lvp_formed": 2
+   },
+   "pres": {
+    "Eckener": 15,
+    "Braun": 8
+   },
+   "ch": {
+    "Brüning": 13,
+    "Wels": 10
+   },
+   "z": {
+    "Brüning": 21,
+    "Guérard": 2
+   },
+   "coal": {
+    "grand_coalition": 27,
+    "weimar_coalition": 19
+   },
+   "errors": {}
+  },
+  {
+   "cfg": "wtb_not_enacted",
+   "n": 25,
+   "survived": 96,
+   "strong": 0,
+   "spdWin": 0,
+   "spd": 22.1,
+   "nsdap": 11.3,
+   "peakN": 21.3,
+   "spd32": 19,
+   "nsdap32": 17.1,
+   "u32": 33.7,
+   "peakU": 33.8,
+   "u": 20,
+   "rep": 48.6,
+   "kpd": 11.4,
+   "dis": 10.9,
+   "fac": "1/15/66/14",
+   "adopted": 100,
+   "paused": 100,
+   "gov": 30.5,
+   "own": 0,
+   "ownAt": null,
+   "anyWorks": 80,
+   "sacked": 4,
+   "leftFront": 0,
+   "conciliators": 0,
+   "endM": 77.6,
+   "score": 30.6,
+   "elections": 2.3,
+   "early": 100,
+   "broken": 24,
+   "planAt": 30.1,
+   "repAt": 31.2,
+   "kinds": {
+    "survived": 24,
+    "nazi": 1
+   },
+   "flags": {
+    "left_split": 24,
+    "centrists_resign": 24,
+    "unemployment_insurance_gov_destroyed": 24,
+    "lvp_formed": 5,
+    "schacht_exposed": 5,
+    "reparations_resolved": 3,
+    "civil_war_seen": 1
+   },
+   "pres": {
+    "Eckener": 13,
+    "Luther": 10,
+    "Gessler": 1,
+    "Hindenburg": 1
+   },
+   "ch": {
+    "Brüning": 24,
+    "Hitler": 1
+   },
+   "z": {
+    "Kaas": 25
+   },
+   "coal": {
+    "toleration": 29,
+    "grand_coalition": 25,
+    "out": 4
+   },
+   "errors": {}
+  }
+ ]
+}

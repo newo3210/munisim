@@ -16,3 +16,16 @@ _rea_munisim/save_t4.cjs
 _rea_munisim/sim/distbot.cjs
 _rea_munisim/sim/distprobe.cjs
 _rea_munisim/sim/diststrat.cjs
+
+# Original clients of the other simulators
+_rea_otros/*/client/
+_rea_otros/**/*.gen.*
+
+# Raw downloads of the Epuyén collector
+epuyen/crudo/
+__pycache__/
+
+# EpuyenSim frontend
+epuyensim/node_modules/
+epuyensim/dist/
+epuyensim/.env.local

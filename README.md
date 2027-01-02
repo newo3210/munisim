@@ -29,6 +29,14 @@ MuniSim pone al jugador a cargo de un municipio durante un mandato de 48 meses. 
 | [Partida en Ituzaingó](docs/partida-ituzaingo.md) | Un año completo, con las fórmulas contrastadas en juego |
 | [La partida ideal](docs/partida-ideal.md) | Peso de cada decisión, medido en unas 4.000 partidas simuladas |
 | [Otros simuladores](docs/otros-simuladores.md) | Juegos comparables y qué aprender de cada uno |
+| [Ingobernable](docs/otros/ingobernable.md) | Reservas, inflación, expectativas y campaña en la presidencia argentina |
+| [Dynamic Social Democracy](docs/otros/dynamic-social-democracy.md) | Desempleo, coaliciones y facciones internas en la República de Weimar |
+| [Half-Earth Socialism](docs/otros/half-earth-socialism.md) | Capital político y planificación global de energía y alimentos |
+| [En-ROADS](docs/otros/en-roads.md) | Peso y demora de cada palanca climática |
+| [Simuladores de políticas reales](docs/simuladores-politicas-reales.md) | Herramientas que estiman efectos de políticas con datos observados |
+| [Epuyén: datos y simulación](docs/epuyen-datos-y-simulacion.md) | Datos públicos de un municipio real y diseño de un simulador para su gestión |
+| [Sistema digital de Epuyén](docs/epuyen-sistema-digital.md) | Propuesta para unir Mesa de Entrada, el tablero con mapa y las series públicas |
+| [EpuyenSim](epuyensim/README.md) | Interfaz de gestión con mapa satélite y ventanas al estilo MuniSim |
 
 ## Cómo se relacionan las variables
 
@@ -64,9 +72,13 @@ flowchart LR
 
 ```
 docs/                    Documentación de la investigación
+docs/otros/              Análisis de otros cuatro simuladores
 _rea_munisim/            Scripts de extracción
 _rea_munisim/extract/    Catálogos extraídos y estados de partidas
 _rea_munisim/sim/        Simulador por lotes y resultados
+_rea_otros/<juego>/      Simulador (sim/) y resultados (results/) de cada uno
+epuyen/                  Recolector y datos públicos de Epuyén (Chubut)
+epuyensim/               Interfaz de gestión: mapa satélite y HUD al estilo MuniSim
 ```
 
 ### Simulaciones
@@ -87,6 +99,8 @@ node build.cjs
 node run.cjs best2.cjs 22 salida 101
 ```
 
+Cada carpeta de `_rea_otros/` tiene un `README.md` que explica cómo obtener el cliente y repetir las simulaciones.
+
 ## Nota
 
-Investigación independiente, sin relación con los autores de MuniSim. El juego, sus textos y sus datos pertenecen a sus creadores. Las cifras describen el modelo del juego en sus versiones beta de diciembre de 2026 y no representan a ningún gobierno real.
+Investigación independiente, sin relación con los autores de MuniSim ni de los otros juegos estudiados. Los juegos, sus textos y sus datos pertenecen a sus creadores. Las cifras de los documentos sobre juegos describen sus modelos en diciembre de 2026 y no representan a ningún gobierno real. Las de Epuyén provienen de fuentes públicas.

@@ -1,0 +1,443 @@
+En-ROADS 26.12.0 - 3789 model runs (154s)
+cool = baseline minus scenario temperature in 2100 (C); positive is cooler.
+
+== sanity and baseline ==
+{"version":"26.12.0","inputs":307,"outputs":459,"graphs":202,"assumptionInputs":128,"deterministic":true,"coal1990":[92.9,92.9],"oil1990":[135.4,135.4],"gas1990":[69.6,69.61],"coal2024":[172.7,179.1],"temp2025":[1.471,1.473,1.405],"ghgExclBio2024":[56.77,56.29],"ghg2024":59.51,"budget15":2790,"budget20":3540,"cumco2_2025":2482,"cross15":2027,"cross20":2047,"cross30":2088,"budget15Year":2032,"budget20Year":2049,"popPeak":{"year":2084,"value":10.29},"ndc2030":51,"coalTrough":{"year":2046,"value":145.2},"graphKinds":{"line":140,"slr-map":6,"h-bar":6,"stacked-line":49,"table":1},"graphsWithBaseline":132}
+(2 runs)
+
+== single levers ==
+key=cprice  temp2100=2.699  cool=0.612  cool2050=0.105  warmOpp=0.038  ghg2050=-18.25  ghg2100=-31.13  avoidedCO2=1462  price2040pct=36.1  price2100pct=37.8  elec2040pct=19.2  spend2040pct=20.7  netrev2040=5.48  gdp2100pct=3.9  pvlossSaved=678  pm25_2050pct=-57.6
+key=waste  temp2100=3.024  cool=0.287  cool2050=0.064  warmOpp=null  ghg2050=-6.79  ghg2100=-9.86  avoidedCO2=133  price2040pct=0.1  price2100pct=0.1  elec2040pct=0.2  spend2040pct=0.2  netrev2040=0  gdp2100pct=1.7  pvlossSaved=346  pm25_2050pct=0.5
+key=growth  temp2100=3.058  cool=0.253  cool2050=0.008  warmOpp=0.309  ghg2050=-2.72  ghg2100=-21.26  avoidedCO2=523  price2040pct=-1.5  price2100pct=-1.7  elec2040pct=-1.7  spend2040pct=-3  netrev2040=0.01  gdp2100pct=-37.9  pvlossSaved=1721  pm25_2050pct=-5.5
+key=coal  temp2100=3.076  cool=0.235  cool2050=0.031  warmOpp=0.048  ghg2050=-5.99  ghg2100=-13.17  avoidedCO2=577  price2040pct=3.9  price2100pct=7.7  elec2040pct=3.8  spend2040pct=3.2  netrev2040=0.67  gdp2100pct=1.4  pvlossSaved=226  pm25_2050pct=-45.8
+key=eff_b  temp2100=3.085  cool=0.226  cool2050=0.011  warmOpp=0.245  ghg2050=-3.58  ghg2100=-15.22  avoidedCO2=491  price2040pct=-3  price2100pct=3.4  elec2040pct=-4.3  spend2040pct=-5.4  netrev2040=0.03  gdp2100pct=1.3  pvlossSaved=180  pm25_2050pct=-10.6
+key=cdr_nat  temp2100=3.168  cool=0.143  cool2050=0.025  warmOpp=null  ghg2050=-4.81  ghg2100=-6.15  avoidedCO2=379  price2040pct=0  price2100pct=-0.1  elec2040pct=0.1  spend2040pct=0.1  netrev2040=0  gdp2100pct=0.8  pvlossSaved=151  pm25_2050pct=0.2
+key=newtech  temp2100=3.175  cool=0.136  cool2050=0.001  warmOpp=null  ghg2050=-0.48  ghg2100=-10.32  avoidedCO2=334  price2040pct=-0.9  price2100pct=-7.5  elec2040pct=-2  spend2040pct=-0.5  netrev2040=0  gdp2100pct=0.8  pvlossSaved=88  pm25_2050pct=-1.3
+key=nuclear  temp2100=3.189  cool=0.122  cool2050=0.009  warmOpp=0.027  ghg2050=-3.08  ghg2100=-6.95  avoidedCO2=304  price2040pct=-0.6  price2100pct=-6.5  elec2040pct=0.6  spend2040pct=-0.2  netrev2040=-0.94  gdp2100pct=0.7  pvlossSaved=109  pm25_2050pct=-11.1
+key=renew  temp2100=3.204  cool=0.107  cool2050=0.016  warmOpp=0.108  ghg2050=-4.11  ghg2100=-4.62  avoidedCO2=272  price2040pct=-3.4  price2100pct=-3.8  elec2040pct=-4.4  spend2040pct=-2.6  netrev2040=-0.8  gdp2100pct=0.6  pvlossSaved=115  pm25_2050pct=-14.8
+key=pop  temp2100=3.212  cool=0.099  cool2050=0.008  warmOpp=0.094  ghg2050=-1.49  ghg2100=-7.76  avoidedCO2=174  price2040pct=-0.5  price2100pct=-0.7  elec2040pct=-0.5  spend2040pct=-1.5  netrev2040=0  gdp2100pct=-11.1  pvlossSaved=538  pm25_2050pct=-2.3
+key=deforest  temp2100=3.219  cool=0.092  cool2050=0.013  warmOpp=0.025  ghg2050=-3.05  ghg2100=-3.55  avoidedCO2=249  price2040pct=0.2  price2100pct=1.5  elec2040pct=0.1  spend2040pct=0.1  netrev2040=0  gdp2100pct=0.5  pvlossSaved=94  pm25_2050pct=-1
+key=eff_t  temp2100=3.231  cool=0.08  cool2050=0.003  warmOpp=0.025  ghg2050=-1.18  ghg2100=-6.03  avoidedCO2=187  price2040pct=-0.9  price2100pct=-2.7  elec2040pct=-0.5  spend2040pct=-1.7  netrev2040=0  gdp2100pct=0.4  pvlossSaved=60  pm25_2050pct=-1.7
+key=cdr_tech  temp2100=3.236  cool=0.075  cool2050=0.007  warmOpp=null  ghg2050=-1.91  ghg2100=-3.22  avoidedCO2=159  price2040pct=0.3  price2100pct=-0.2  elec2040pct=0.6  spend2040pct=0.4  netrev2040=0  gdp2100pct=0.4  pvlossSaved=68  pm25_2050pct=1.3
+key=agri  temp2100=3.242  cool=0.069  cool2050=0.022  warmOpp=null  ghg2050=-2.26  ghg2100=-2.15  avoidedCO2=-7  price2040pct=0  price2100pct=0  elec2040pct=0.1  spend2040pct=0.1  netrev2040=0  gdp2100pct=0.4  pvlossSaved=92  pm25_2050pct=0.2
+key=oil  temp2100=3.244  cool=0.067  cool2050=0.017  warmOpp=0.08  ghg2050=-2.63  ghg2100=-2.98  avoidedCO2=166  price2040pct=14.4  price2100pct=3.7  elec2040pct=1.2  spend2040pct=8.6  netrev2040=3.09  gdp2100pct=0.4  pvlossSaved=75  pm25_2050pct=6
+key=bio  temp2100=3.245  cool=0.066  cool2050=0.014  warmOpp=0.042  ghg2050=-2.43  ghg2100=-2.09  avoidedCO2=173  price2040pct=3.9  price2100pct=2.7  elec2040pct=-0.1  spend2040pct=1.8  netrev2040=0.62  gdp2100pct=0.4  pvlossSaved=74  pm25_2050pct=-2.6
+key=gas  temp2100=3.29  cool=0.021  cool2050=0.01  warmOpp=0.007  ghg2050=-1.02  ghg2100=-1.22  avoidedCO2=41  price2040pct=8.9  price2100pct=9.7  elec2040pct=11  spend2040pct=6.4  netrev2040=1.18  gdp2100pct=0.1  pvlossSaved=29  pm25_2050pct=17.7
+key=elec_t  temp2100=3.294  cool=0.017  cool2050=0.004  warmOpp=0.002  ghg2050=-1.16  ghg2100=0.12  avoidedCO2=36  price2040pct=0.1  price2100pct=-0.1  elec2040pct=1.8  spend2040pct=-1.5  netrev2040=-0.02  gdp2100pct=0.1  pvlossSaved=24  pm25_2050pct=1.6
+key=elec_b  temp2100=3.3  cool=0.011  cool2050=0.002  warmOpp=null  ghg2050=-0.44  ghg2100=-0.39  avoidedCO2=31  price2040pct=0.5  price2100pct=0.4  elec2040pct=0.5  spend2040pct=-0.2  netrev2040=0  gdp2100pct=0.1  pvlossSaved=12  pm25_2050pct=-0.2
+-- energy shift in 2060 (EJ/yr)
+key=cprice  d_primary2060=-117.5  d_final2060=-77.7  d_coal2060=-133.9  d_oil2060=-68.5  d_gas2060=-88.9  d_renew2060=120.3  d_bio2060=31.7  d_nuclear2060=21.8  d_newtech2060=0
+key=waste  d_primary2060=7.6  d_final2060=5.4  d_coal2060=1.7  d_oil2060=1.3  d_gas2060=1.6  d_renew2060=2.3  d_bio2060=0.5  d_nuclear2060=0.2  d_newtech2060=0
+key=growth  d_primary2060=-90.8  d_final2060=-65.7  d_coal2060=-20.1  d_oil2060=-16.4  d_gas2060=-19.4  d_renew2060=-26.7  d_bio2060=-6.1  d_nuclear2060=-2.1  d_newtech2060=0
+key=coal  d_primary2060=-44.3  d_final2060=-6.2  d_coal2060=-107.4  d_oil2060=4.6  d_gas2060=24.8  d_renew2060=25.6  d_bio2060=4.8  d_nuclear2060=3.4  d_newtech2060=0
+key=eff_b  d_primary2060=-119.3  d_final2060=-81.7  d_coal2060=-32.6  d_oil2060=-6.3  d_gas2060=-27.1  d_renew2060=-41.8  d_bio2060=-8.2  d_nuclear2060=-3.3  d_newtech2060=0
+key=cdr_nat  d_primary2060=3.1  d_final2060=2.2  d_coal2060=0.7  d_oil2060=0.5  d_gas2060=0.6  d_renew2060=0.9  d_bio2060=0.4  d_nuclear2060=0.1  d_newtech2060=0
+key=newtech  d_primary2060=-25.4  d_final2060=2.4  d_coal2060=-17.9  d_oil2060=-1.4  d_gas2060=-14  d_renew2060=-48.1  d_bio2060=-2.2  d_nuclear2060=-2.6  d_newtech2060=60.9
+key=nuclear  d_primary2060=-27.4  d_final2060=2.3  d_coal2060=-30.5  d_oil2060=-2  d_gas2060=-22.1  d_renew2060=-35  d_bio2060=-3.5  d_nuclear2060=65.8  d_newtech2060=0
+key=renew  d_primary2060=-2.9  d_final2060=-1.1  d_coal2060=-32.6  d_oil2060=-2.3  d_gas2060=-22.1  d_renew2060=61  d_bio2060=-3.5  d_nuclear2060=-3.5  d_newtech2060=0
+key=pop  d_primary2060=-27  d_final2060=-19.3  d_coal2060=-6.2  d_oil2060=-4.5  d_gas2060=-5.8  d_renew2060=-8  d_bio2060=-1.9  d_nuclear2060=-0.6  d_newtech2060=0
+key=deforest  d_primary2060=-9.9  d_final2060=-5.5  d_coal2060=1.9  d_oil2060=1.4  d_gas2060=2.1  d_renew2060=1.5  d_bio2060=-17.1  d_nuclear2060=0.2  d_newtech2060=0
+key=eff_t  d_primary2060=-41.3  d_final2060=-31  d_coal2060=-6.7  d_oil2060=-14.2  d_gas2060=-7.1  d_renew2060=-10.8  d_bio2060=-1.8  d_nuclear2060=-0.8  d_newtech2060=0
+key=cdr_tech  d_primary2060=16.4  d_final2060=9.9  d_coal2060=4.5  d_oil2060=0.5  d_gas2060=2.9  d_renew2060=7.3  d_bio2060=0.5  d_nuclear2060=0.6  d_newtech2060=0
+key=agri  d_primary2060=2.5  d_final2060=1.8  d_coal2060=0.6  d_oil2060=0.4  d_gas2060=0.5  d_renew2060=0.7  d_bio2060=0.2  d_nuclear2060=0.1  d_newtech2060=0
+key=oil  d_primary2060=-38.4  d_final2060=-42.8  d_coal2060=15.4  d_oil2060=-81.7  d_gas2060=12.9  d_renew2060=10.9  d_bio2060=3.2  d_nuclear2060=0.9  d_newtech2060=0
+key=bio  d_primary2060=-17  d_final2060=-10.6  d_coal2060=8.8  d_oil2060=4.9  d_gas2060=8.2  d_renew2060=3.3  d_bio2060=-42.6  d_nuclear2060=0.3  d_newtech2060=0
+key=gas  d_primary2060=-17.3  d_final2060=-20.7  d_coal2060=42.7  d_oil2060=10.3  d_gas2060=-102.3  d_renew2060=22  d_bio2060=7.2  d_nuclear2060=2.9  d_newtech2060=0
+key=elec_t  d_primary2060=-9.2  d_final2060=-15  d_coal2060=5  d_oil2060=-16.9  d_gas2060=-4.2  d_renew2060=8.7  d_bio2060=-2.6  d_nuclear2060=0.8  d_newtech2060=0
+key=elec_b  d_primary2060=-3.1  d_final2060=-6.6  d_coal2060=-0.1  d_oil2060=-2.9  d_gas2060=-4.4  d_renew2060=4.8  d_bio2060=-0.9  d_nuclear2060=0.4  d_newtech2060=0
+(32 runs)
+
+== response curves ==
+key=coal  full=0.235  shareAt20=0.37  f20=0.2  shareAt50=0.71  f50=0.5  bestValue=200  bestCool=0.235
+key=oil  full=0.067  shareAt20=0.33  f20=0.2  shareAt50=0.69  f50=0.5  bestValue=200  bestCool=0.067
+key=gas  full=0.021  shareAt20=0.54  f20=0.2  shareAt50=0.93  f50=0.5  bestValue=154  bestCool=0.021
+key=bio  full=0.066  shareAt20=0.5  f20=0.2  shareAt50=0.85  f50=0.5  bestValue=200  bestCool=0.066
+key=renew  full=0.107  shareAt20=0.2  f20=0.2  shareAt50=0.54  f50=0.49  bestValue=-100  bestCool=0.107
+key=nuclear  full=0.122  shareAt20=0.11  f20=0.2  shareAt50=0.36  f50=0.5  bestValue=-100  bestCool=0.122
+key=newtech  full=0.136  shareAt20=0.9  f20=0.5  shareAt50=0.9  f50=0.5  bestValue=2  bestCool=0.136
+key=cprice  full=0.612  shareAt20=0.4  f20=0.2  shareAt50=0.77  f50=0.5  bestValue=250  bestCool=0.612
+key=eff_t  full=0.08  shareAt20=0.27  f20=0.2  shareAt50=0.62  f50=0.52  bestValue=3  bestCool=0.08
+key=elec_t  full=0.017  shareAt20=0.16  f20=0.21  shareAt50=0.44  f50=0.51  bestValue=50  bestCool=0.017
+key=eff_b  full=0.226  shareAt20=0.28  f20=0.22  shareAt50=0.58  f50=0.5  bestValue=3  bestCool=0.226
+key=elec_b  full=0.011  shareAt20=0.2  f20=0.2  shareAt50=0.51  f50=0.5  bestValue=50  bestCool=0.011
+key=pop  full=0.099  shareAt20=0.17  f20=0.17  shareAt50=0.5  f50=0.5  bestValue=9  bestCool=0.099
+key=growth  full=0.253  shareAt20=0.22  f20=0.2  shareAt50=0.52  f50=0.5  bestValue=0.5  bestCool=0.253
+key=waste  full=0.287  shareAt20=0.28  f20=0.2  shareAt50=0.6  f50=0.5  bestValue=100  bestCool=0.287
+key=agri  full=0.069  shareAt20=0.2  f20=0.2  shareAt50=0.49  f50=0.5  bestValue=100  bestCool=0.069
+key=cdr_nat  full=0.143  shareAt20=0.2  f20=0.2  shareAt50=0.5  f50=0.5  bestValue=100  bestCool=0.143
+key=cdr_tech  full=0.075  shareAt20=0.16  f20=0.2  shareAt50=0.59  f50=0.5  bestValue=100  bestCool=0.075
+key=deforest  full=0.092  shareAt20=0.42  f20=0.2  shareAt50=0.77  f50=0.5  bestValue=-10  bestCool=0.092
+price=0  temp2100=3.349  cool=-0.038  coolPer100=null  price2040pct=-1.5  price2050pct=-2.2  netrev2050=-0.49  coal2060=177  oil2060=167  gas2060=175  ghg2100=68.8
+price=10  temp2100=3.276  cool=0.035  coolPer100=0.704  price2040pct=1.5  price2050pct=2.1  netrev2050=-0.14  coal2060=146  oil2060=165  gas2060=172  ghg2100=65.2
+price=20  temp2100=3.213  cool=0.098  coolPer100=0.652  price2040pct=4.4  price2050pct=5.9  netrev2050=0.16  coal2060=119  oil2060=163  gas2060=169  ghg2100=62.1
+price=40  temp2100=3.118  cool=0.193  coolPer100=0.552  price2040pct=8.7  price2050pct=11  netrev2050=0.69  coal2060=89  oil2060=156  gas2060=159  ghg2100=57.2
+price=60  temp2100=3.044  cool=0.267  coolPer100=0.486  price2040pct=12.2  price2050pct=14.2  netrev2050=1.13  coal2060=72  oil2060=150  gas2060=148  ghg2100=53.2
+price=80  temp2100=2.949  cool=0.362  coolPer100=0.483  price2040pct=15.4  price2050pct=16.9  netrev2050=1.46  coal2060=60  oil2060=143  gas2060=136  ghg2100=47.5
+price=100  temp2100=2.895  cool=0.417  coolPer100=0.438  price2040pct=18.5  price2050pct=19.1  netrev2050=1.74  coal2060=53  oil2060=136  gas2060=128  ghg2100=44.8
+price=150  temp2100=2.804  cool=0.507  coolPer100=0.349  price2040pct=25.5  price2050pct=23.7  netrev2050=2.29  coal2060=40  oil2060=120  gas2060=109  ghg2100=40.6
+price=200  temp2100=2.745  cool=0.566  coolPer100=0.29  price2040pct=31.2  price2050pct=26.1  netrev2050=2.73  coal2060=31  oil2060=107  gas2060=96  ghg2100=37.9
+price=250  temp2100=2.699  cool=0.612  coolPer100=0.25  price2040pct=36.1  price2050pct=26.8  netrev2050=3.14  coal2060=27  oil2060=98  gas2060=85  ghg2100=35.7
+price=300  temp2100=2.673  cool=0.638  coolPer100=0.216  price2040pct=37.7  price2050pct=28.8  netrev2050=3.67  coal2060=24  oil2060=92  gas2060=77  ghg2100=34
+price=400  temp2100=2.63  cool=0.681  coolPer100=0.172  price2040pct=41.1  price2050pct=32.4  netrev2050=4.56  coal2060=21  oil2060=83  gas2060=65  ghg2100=31.5
+price=600  temp2100=2.583  cool=0.728  coolPer100=0.122  price2040pct=47.5  price2050pct=39  netrev2050=5.97  coal2060=18  oil2060=66  gas2060=53  ghg2100=28.1
+price=800  temp2100=2.548  cool=0.763  coolPer100=0.096  price2040pct=53.6  price2050pct=45.1  netrev2050=6.87  coal2060=16  oil2060=51  gas2060=45  ghg2100=25.9
+price=1000  temp2100=2.518  cool=0.793  coolPer100=0.08  price2040pct=59.4  price2050pct=50.5  netrev2050=7.57  coal2060=14  oil2060=41  gas2060=40  ghg2100=24.7
+price=1200  temp2100=2.495  cool=0.816  coolPer100=0.068  price2040pct=65.1  price2050pct=54.6  netrev2050=7.97  coal2060=12  oil2060=31  gas2060=35  ghg2100=23.8
+strength=0.1  temp2100=2.945  peakTemp=2.945  ghg2050=50.3  price2040pct=10.7
+strength=0.2  temp2100=2.674  peakTemp=2.674  ghg2050=43.3  price2040pct=18.4
+strength=0.3  temp2100=2.39  peakTemp=2.39  ghg2050=36.7  price2040pct=24
+strength=0.4  temp2100=2.233  peakTemp=2.233  ghg2050=31.9  price2040pct=29
+strength=0.5  temp2100=2.1  peakTemp=2.1  ghg2050=27.9  price2040pct=33.9
+strength=0.6  temp2100=1.992  peakTemp=1.992  ghg2050=24.4  price2040pct=38.6
+strength=0.7  temp2100=1.897  peakTemp=1.897  ghg2050=21.2  price2040pct=43.5
+strength=0.8  temp2100=1.812  peakTemp=1.843  ghg2050=18.3  price2040pct=48.2
+strength=0.9  temp2100=1.733  peakTemp=1.819  ghg2050=15.6  price2040pct=53.3
+strength=1  temp2100=1.661  peakTemp=1.796  ghg2050=13.1  price2040pct=58.3
+(187 runs)
+
+== timing ==
+set=coal  approx=0  cool2027=0.235  coolMain=0.235  kept2035=0.91  kept2040=0.85  kept2050=0.7  kept2060=0.52  kept2080=0.15
+set=oil  approx=0  cool2027=0.067  coolMain=0.067  kept2035=0.77  kept2040=0.65  kept2050=0.46  kept2060=0.32  kept2080=0.11
+set=gas  approx=0  cool2027=0.021  coolMain=0.021  kept2035=0.89  kept2040=0.83  kept2050=0.73  kept2060=0.68  kept2080=0.41
+set=bio  approx=0  cool2027=0.066  coolMain=0.066  kept2035=0.97  kept2040=0.93  kept2050=0.8  kept2060=0.61  kept2080=0.2
+set=renew  approx=0  cool2027=0.107  coolMain=0.107  kept2035=0.85  kept2040=0.77  kept2050=0.61  kept2060=0.42  kept2080=0.07
+set=nuclear  approx=0  cool2027=0.122  coolMain=0.122  kept2035=0.9  kept2040=0.82  kept2050=0.65  kept2060=0.44  kept2080=0.05
+set=newtech  approx=1  cool2027=0.14  coolMain=0.136  kept2035=0.83  kept2040=0.7  kept2050=0.4  kept2060=0.14  kept2080=0
+set=cprice  approx=0  cool2027=0.612  coolMain=0.612  kept2035=0.87  kept2040=0.79  kept2050=0.63  kept2060=0.47  kept2080=0.15
+set=eff_t  approx=0  cool2027=0.08  coolMain=0.08  kept2035=0.79  kept2040=0.66  kept2050=0.42  kept2060=0.22  kept2080=0.01
+set=elec_t  approx=0  cool2027=0.017  coolMain=0.017  kept2035=0.54  kept2040=0.43  kept2050=0.26  kept2060=0.15  kept2080=0.02
+set=eff_b  approx=0  cool2027=0.226  coolMain=0.226  kept2035=0.8  kept2040=0.68  kept2050=0.46  kept2060=0.27  kept2080=0.03
+set=elec_b  approx=0  cool2027=0.011  coolMain=0.011  kept2035=0.83  kept2040=0.73  kept2050=0.52  kept2060=0.33  kept2080=0.06
+set=waste  approx=0  cool2027=0.287  coolMain=0.287  kept2035=0.93  kept2040=0.88  kept2050=0.76  kept2060=0.6  kept2080=0.19
+set=agri  approx=0  cool2027=0.069  coolMain=0.069  kept2035=0.93  kept2040=0.88  kept2050=0.76  kept2060=0.62  kept2080=0.23
+set=cdr_nat  approx=0  cool2027=0.143  coolMain=0.143  kept2035=0.88  kept2040=0.79  kept2050=0.61  kept2060=0.43  kept2080=0.11
+set=cdr_tech  approx=1  cool2027=0.078  coolMain=0.075  kept2035=0.84  kept2040=0.74  kept2050=0.55  kept2060=0.37  kept2080=0.08
+set=deforest  approx=1  cool2027=0.091  coolMain=0.092  kept2035=0.83  kept2040=0.72  kept2050=0.5  kept2060=0.29  kept2080=0.02
+set=ALL17  approx=1  cool2027=1.652  coolMain=1.65  kept2035=0.88  kept2040=0.8  kept2050=0.64  kept2060=0.47  kept2080=0.14
+set=cprice+waste+eff_b  approx=0  cool2027=0.975  coolMain=0.975  kept2035=0.88  kept2040=0.81  kept2050=0.65  kept2060=0.49  kept2080=0.15
+start=2027  temp2100=1.659  peakTemp=1.796
+start=2030  temp2100=1.734  peakTemp=1.868
+start=2035  temp2100=1.859  peakTemp=1.985
+start=2040  temp2100=1.987  peakTemp=2.103
+start=2045  temp2100=2.12  peakTemp=2.223
+start=2050  temp2100=2.256  peakTemp=2.345
+start=2060  temp2100=2.538  peakTemp=2.595
+start=2070  temp2100=2.824  peakTemp=2.85
+start=2080  temp2100=3.087  peakTemp=3.087
+latest start for <2C with all 17: 2040
+(182 runs)
+
+== delays ==
+key=coal  ghgMaxCut=13.17  ghgMaxAfter=73  ghg10=5  ghg50=26  ghg1Gt=4  temp10=21  temp50=47  temp0_05=30  temp0_1=43  worstEarlyRise=0
+key=oil  ghgMaxCut=2.98  ghgMaxAfter=73  ghg10=3  ghg50=9  ghg1Gt=7  temp10=15  temp50=39  temp0_05=56  temp0_1=null  worstEarlyRise=0
+key=gas  ghgMaxCut=1.22  ghgMaxAfter=73  ghg10=2  ghg50=6  ghg1Gt=10  temp10=11  temp50=25  temp0_05=null  temp0_1=null  worstEarlyRise=0
+key=bio  ghgMaxCut=3.36  ghgMaxAfter=49  ghg10=4  ghg50=12  ghg1Gt=7  temp10=16  temp50=40  temp0_05=55  temp0_1=null  worstEarlyRise=0
+key=renew  ghgMaxCut=5.43  ghgMaxAfter=38  ghg10=9  ghg50=16  ghg1Gt=11  temp10=21  temp50=41  temp0_05=39  temp0_1=68  worstEarlyRise=0
+key=nuclear  ghgMaxCut=6.95  ghgMaxAfter=73  ghg10=13  ghg50=25  ghg1Gt=14  temp10=26  temp50=48  temp0_05=43  temp0_1=64  worstEarlyRise=0
+key=newtech  ghgMaxCut=10.32  ghgMaxAfter=73  ghg10=29  ghg50=38  ghg1Gt=28  temp10=39  temp50=55  temp0_05=51  temp0_1=64  worstEarlyRise=0
+key=cprice  ghgMaxCut=31.13  ghgMaxAfter=73  ghg10=4  ghg50=18  ghg1Gt=2  temp10=18  temp50=45  temp0_05=16  temp0_1=23  worstEarlyRise=0
+key=eff_t  ghgMaxCut=6.03  ghgMaxAfter=73  ghg10=18  ghg50=39  ghg1Gt=22  temp10=31  temp50=53  temp0_05=59  temp0_1=null  worstEarlyRise=0
+key=elec_t  ghgMaxCut=1.24  ghgMaxAfter=27  ghg10=9  ghg50=15  ghg1Gt=20  temp10=18  temp50=30  temp0_05=null  temp0_1=null  worstEarlyRise=0.12
+key=eff_b  ghgMaxCut=15.22  ghgMaxAfter=73  ghg10=16  ghg50=36  ghg1Gt=13  temp10=29  temp50=52  temp0_05=38  temp0_1=50  worstEarlyRise=0
+key=elec_b  ghgMaxCut=0.65  ghgMaxAfter=40  ghg10=8  ghg50=19  ghg1Gt=null  temp10=21  temp50=41  temp0_05=null  temp0_1=null  worstEarlyRise=0
+key=pop  ghgMaxCut=7.76  ghgMaxAfter=73  ghg10=14  ghg50=45  ghg1Gt=17  temp10=26  temp50=54  temp0_05=54  temp0_1=null  worstEarlyRise=0
+key=growth  ghgMaxCut=21.26  ghgMaxAfter=73  ghg10=21  ghg50=45  ghg1Gt=15  temp10=33  temp50=56  temp0_05=40  temp0_1=51  worstEarlyRise=0
+key=waste  ghgMaxCut=9.86  ghgMaxAfter=73  ghg10=4  ghg50=16  ghg1Gt=4  temp10=16  temp50=38  temp0_05=21  temp0_1=30  worstEarlyRise=0
+key=agri  ghgMaxCut=2.44  ghgMaxAfter=36  ghg10=4  ghg50=11  ghg1Gt=9  temp10=14  temp50=31  temp0_05=43  temp0_1=null  worstEarlyRise=0
+key=cdr_nat  ghgMaxCut=6.95  ghgMaxAfter=53  ghg10=5  ghg50=15  ghg1Gt=6  temp10=18  temp50=43  temp0_05=34  temp0_1=54  worstEarlyRise=0
+key=cdr_tech  ghgMaxCut=3.22  ghgMaxAfter=73  ghg10=10  ghg50=20  ghg1Gt=15  temp10=24  temp50=47  temp0_05=56  temp0_1=null  worstEarlyRise=0
+key=deforest  ghgMaxCut=4.98  ghgMaxAfter=47  ghg10=5  ghg50=20  ghg1Gt=10  temp10=21  temp50=43  temp0_05=46  temp0_1=null  worstEarlyRise=0
+key=ALL17  ghgMaxCut=67.37  ghgMaxAfter=63  ghg10=4  ghg50=15  ghg1Gt=1  temp10=18  temp50=43  temp0_05=11  temp0_1=14  worstEarlyRise=0
+key=cprice_1yr_ramp  ghgMaxCut=31.11  ghgMaxAfter=73  ghg10=1  ghg50=17  ghg1Gt=1  temp10=15  temp50=44  temp0_05=13  temp0_1=20  worstEarlyRise=0
+year=2027  tSales=87.9  tStock=92.3  tStockBase=92.3  bSales=46.8  bStock=53.4  bStockBase=53.4
+year=2030  tSales=72.1  tStock=89.9  tStockBase=90.9  bSales=37  bStock=50.8  bStockBase=51.4
+year=2033  tSales=36.2  tStock=81.7  tStockBase=88.9  bSales=14.2  bStock=45  bStockBase=49.5
+year=2037  tSales=15.6  tStock=62.9  tStockBase=85.3  bSales=0  bStock=33.3  bStockBase=47.1
+year=2040  tSales=15.5  tStock=50.5  tStockBase=81.6  bSales=0  bStock=25.9  bStockBase=45.5
+year=2045  tSales=15.4  tStock=36.5  tStockBase=73.9  bSales=0  bStock=17  bStockBase=43.2
+year=2050  tSales=15.3  tStock=29.1  tStockBase=65.4  bSales=0  bStock=11.1  bStockBase=41.1
+year=2060  tSales=15  tStock=23.9  tStockBase=51.2  bSales=0  bStock=4.8  bStockBase=38
+year=2070  tSales=14.9  tStock=22.9  tStockBase=42.8  bSales=0  bStock=2  bStockBase=35.8
+year=2080  tSales=14.8  tStock=22.8  tStockBase=38.7  bSales=0  bStock=0.9  bStockBase=34.3
+year=2100  tSales=14.7  tStock=22.7  tStockBase=35.6  bSales=0  bStock=0.2  bStockBase=32.5
+year=2030  forest=0.02  soil=0.12  biochar=0.09  dac=0  oae=0  mineral=0  landMha=27.04  dacBn=0  oaeBn=0  dacCost=648.55  dacEJ=0  oaeEJ=0  minEJ=0
+year=2035  forest=0.25  soil=0.84  biochar=0.64  dac=0  oae=0  mineral=0.2  landMha=202.13  dacBn=2.1  oaeBn=6.58  dacCost=644.89  dacEJ=0.01  oaeEJ=0.07  minEJ=0.4
+year=2040  forest=0.73  soil=1.42  biochar=1.12  dac=0.06  oae=0.03  mineral=0.77  landMha=460.22  dacBn=59.43  oaeBn=76.61  dacCost=637.35  dacEJ=0.4  oaeEJ=0.8  minEJ=1.46
+year=2050  forest=2.14  soil=1.7  biochar=1.42  dac=0.42  oae=0.41  mineral=1.37  landMha=767.98  dacBn=328.59  oaeBn=278.69  dacCost=564.58  dacEJ=2.38  oaeEJ=3.18  minEJ=2.52
+year=2060  forest=3.54  soil=1.59  biochar=1.43  dac=0.72  oae=0.78  mineral=1.47  landMha=883.98  dacBn=473.38  oaeBn=364.98  dacCost=497.45  dacEJ=3.71  oaeEJ=4.55  minEJ=2.68
+year=2080  forest=5.03  soil=1.3  biochar=1.38  dac=1  oae=1.09  mineral=1.49  landMha=955.58  dacBn=559.37  oaeBn=403.5  dacCost=434.46  dacEJ=4.76  oaeEJ=5.4  minEJ=2.7
+year=2100  forest=4.88  soil=1.07  biochar=1.32  dac=1.1  oae=1.2  mineral=1.49  landMha=969.52  dacBn=568.35  oaeBn=405.31  dacCost=407.87  dacEJ=5  oaeEJ=5.55  minEJ=2.7
+(4 runs)
+
+== impulse and decay ==
+key=coal  stop=2040  ghgMaxCut=3.67  ghgMaxYear=2040  halfLifeAfterPeak=13  cut2060=0.46  cut2100=0.16  coolMax=0.028  coolMaxYear=2061  cool2100=0.018  keptVsPermanent=0.08
+key=oil  stop=2040  ghgMaxCut=2.19  ghgMaxYear=2040  halfLifeAfterPeak=10  cut2060=0.48  cut2100=-0.17  coolMax=0.016  coolMaxYear=2078  cool2100=0.015  keptVsPermanent=0.22
+key=gas  stop=2040  ghgMaxCut=1.07  ghgMaxYear=2040  halfLifeAfterPeak=1  cut2060=-0.87  cut2100=0.27  coolMax=0.007  coolMaxYear=2050  cool2100=0.002  keptVsPermanent=0.1
+key=bio  stop=2040  ghgMaxCut=1.8  ghgMaxYear=2040  halfLifeAfterPeak=10  cut2060=-0.46  cut2100=-0.22  coolMax=0.011  coolMaxYear=2056  cool2100=-0.005  keptVsPermanent=-0.08
+key=renew  stop=2040  ghgMaxCut=2.84  ghgMaxYear=2045  halfLifeAfterPeak=13  cut2060=1.12  cut2100=1.44  coolMax=0.032  coolMaxYear=2100  cool2100=0.032  keptVsPermanent=0.3
+key=nuclear  stop=2040  ghgMaxCut=2.77  ghgMaxYear=2061  halfLifeAfterPeak=18  cut2060=2.76  cut2100=-0.35  coolMax=0.037  coolMaxYear=2086  cool2100=0.034  keptVsPermanent=0.28
+key=elec_t  stop=2040  ghgMaxCut=0.83  ghgMaxYear=2051  halfLifeAfterPeak=19  cut2060=0.68  cut2100=-0.3  coolMax=0.01  coolMaxYear=2078  cool2100=0.008  keptVsPermanent=0.47
+key=elec_b  stop=2040  ghgMaxCut=0.21  ghgMaxYear=2046  halfLifeAfterPeak=22  cut2060=0.17  cut2100=-0.03  coolMax=0.002  coolMaxYear=2076  cool2100=0.002  keptVsPermanent=0.19
+key=cprice  stop=2040  ghgMaxCut=12.38  ghgMaxYear=2040  halfLifeAfterPeak=10  cut2060=-0.21  cut2100=0.6  coolMax=0.09  coolMaxYear=2058  cool2100=0.067  keptVsPermanent=0.11
+key=coal  stop=2050  ghgMaxCut=5.99  ghgMaxYear=2050  halfLifeAfterPeak=14  cut2060=4.43  cut2100=0.18  coolMax=0.063  coolMaxYear=2068  cool2100=0.04  keptVsPermanent=0.17
+key=oil  stop=2050  ghgMaxCut=2.64  ghgMaxYear=2049  halfLifeAfterPeak=10  cut2060=1.13  cut2100=-0.17  coolMax=0.027  coolMaxYear=2068  cool2100=0.024  keptVsPermanent=0.36
+key=gas  stop=2050  ghgMaxCut=1.11  ghgMaxYear=2044  halfLifeAfterPeak=7  cut2060=-0.66  cut2100=0.8  coolMax=0.012  coolMaxYear=2058  cool2100=0.001  keptVsPermanent=0.06
+key=bio  stop=2050  ghgMaxCut=2.43  ghgMaxYear=2050  halfLifeAfterPeak=12  cut2060=1.47  cut2100=-1.49  coolMax=0.024  coolMaxYear=2066  cool2100=-0.004  keptVsPermanent=-0.06
+key=renew  stop=2050  ghgMaxCut=4.42  ghgMaxYear=2053  halfLifeAfterPeak=14  cut2060=3.52  cut2100=1.32  coolMax=0.049  coolMaxYear=2100  cool2100=0.049  keptVsPermanent=0.45
+key=nuclear  stop=2050  ghgMaxCut=3.74  ghgMaxYear=2060  halfLifeAfterPeak=22  cut2060=3.74  cut2100=-0.06  coolMax=0.053  coolMaxYear=2091  cool2100=0.051  keptVsPermanent=0.42
+key=elec_t  stop=2050  ghgMaxCut=1.17  ghgMaxYear=2051  halfLifeAfterPeak=19  cut2060=0.97  cut2100=-0.4  coolMax=0.014  coolMaxYear=2078  cool2100=0.011  keptVsPermanent=0.64
+key=elec_b  stop=2050  ghgMaxCut=0.44  ghgMaxYear=2051  halfLifeAfterPeak=21  cut2060=0.4  cut2100=-0.06  coolMax=0.005  coolMaxYear=2080  cool2100=0.004  keptVsPermanent=0.4
+key=cprice  stop=2050  ghgMaxCut=18.25  ghgMaxYear=2050  halfLifeAfterPeak=12  cut2060=11.19  cut2100=1.86  coolMax=0.189  coolMaxYear=2067  cool2100=0.108  keptVsPermanent=0.18
+(18 runs)
+
+== interactions ==
+-- most sub-additive
+a=coal  b=cprice  sum=0.847  joint=0.624  diff=-0.223  ratio=0.74  co2Ratio=0.73
+a=cprice  b=eff_b  sum=0.838  joint=0.716  diff=-0.123  ratio=0.85  co2Ratio=0.84
+a=cprice  b=growth  sum=0.865  joint=0.757  diff=-0.108  ratio=0.88  co2Ratio=0.86
+a=renew  b=cprice  sum=0.719  joint=0.641  diff=-0.079  ratio=0.89  co2Ratio=0.88
+a=newtech  b=cprice  sum=0.748  joint=0.683  diff=-0.066  ratio=0.91  co2Ratio=0.91
+a=coal  b=eff_b  sum=0.461  joint=0.401  diff=-0.06  ratio=0.87  co2Ratio=0.85
+a=nuclear  b=newtech  sum=0.258  joint=0.203  diff=-0.055  ratio=0.79  co2Ratio=0.79
+a=bio  b=deforest  sum=0.157  joint=0.104  diff=-0.053  ratio=0.66  co2Ratio=0.66
+a=nuclear  b=cprice  sum=0.734  joint=0.682  diff=-0.052  ratio=0.93  co2Ratio=0.92
+a=eff_b  b=growth  sum=0.479  joint=0.429  diff=-0.051  ratio=0.89  co2Ratio=0.88
+a=coal  b=growth  sum=0.488  joint=0.442  diff=-0.046  ratio=0.91  co2Ratio=0.88
+a=coal  b=renew  sum=0.342  joint=0.301  diff=-0.041  ratio=0.88  co2Ratio=0.87
+-- most super-additive
+a=bio  b=cprice  sum=0.678  joint=0.758  diff=0.08  ratio=1.12  co2Ratio=1.11
+a=coal  b=gas  sum=0.255  joint=0.334  diff=0.078  ratio=1.31  co2Ratio=1.29
+a=cprice  b=deforest  sum=0.704  joint=0.759  diff=0.055  ratio=1.08  co2Ratio=1.06
+a=gas  b=nuclear  sum=0.142  joint=0.173  diff=0.031  ratio=1.22  co2Ratio=1.23
+a=gas  b=newtech  sum=0.157  joint=0.187  diff=0.03  ratio=1.19  co2Ratio=1.2
+a=cprice  b=cdr_tech  sum=0.687  joint=0.712  diff=0.025  ratio=1.04  co2Ratio=1.04
+a=coal  b=oil  sum=0.302  joint=0.326  diff=0.024  ratio=1.08  co2Ratio=1.07
+a=coal  b=bio  sum=0.3  joint=0.323  diff=0.022  ratio=1.07  co2Ratio=1.07
+a=gas  b=cprice  sum=0.633  joint=0.653  diff=0.02  ratio=1.03  co2Ratio=1.03
+a=coal  b=deforest  sum=0.326  joint=0.342  diff=0.015  ratio=1.05  co2Ratio=1.04
+a=coal  b=cdr_tech  sum=0.31  joint=0.321  diff=0.012  ratio=1.04  co2Ratio=1.05
+a=cprice  b=cdr_nat  sum=0.755  joint=0.764  diff=0.009  ratio=1.01  co2Ratio=0.99
+{"pairs":171,"sub":46,"sup":19,"meanRatio":0.989}
+group=fossil_taxes  n=3  temp2100=2.863  sum=0.322  joint=0.448  ratio=1.39  co2Ratio=1.36
+group=clean_supply  n=3  temp2100=3.041  sum=0.365  joint=0.27  ratio=0.74  co2Ratio=0.73
+group=all_supply  n=8  temp2100=2.389  sum=1.365  joint=0.922  ratio=0.68  co2Ratio=0.65
+group=efficiency  n=2  temp2100=3.002  sum=0.307  joint=0.309  ratio=1.01  co2Ratio=1
+group=electrification  n=2  temp2100=3.284  sum=0.027  joint=0.027  ratio=1  co2Ratio=1
+group=all_demand  n=4  temp2100=2.976  sum=0.334  joint=0.335  ratio=1  co2Ratio=0.99
+group=all_energy  n=12  temp2100=2.318  sum=1.699  joint=0.993  ratio=0.58  co2Ratio=0.55
+group=other_sources  n=3  temp2100=2.855  sum=0.448  joint=0.456  ratio=1.02  co2Ratio=0.99
+group=removal  n=2  temp2100=3.092  sum=0.218  joint=0.219  ratio=1.01  co2Ratio=1
+group=non_energy  n=5  temp2100=2.635  sum=0.666  joint=0.676  ratio=1.02  co2Ratio=0.97
+group=clean_plus_electrify  n=5  temp2100=3.001  sum=0.393  joint=0.31  ratio=0.79  co2Ratio=0.78
+group=growth  n=2  temp2100=2.975  sum=0.352  joint=0.337  ratio=0.96  co2Ratio=0.94
+group=all17  n=17  temp2100=1.661  sum=2.365  joint=1.65  ratio=0.7  co2Ratio=0.62
+group=all19  n=19  temp2100=1.596  sum=2.717  joint=1.715  ratio=0.63  co2Ratio=0.56
+key=coal  alone=0.235  onTopOfCprice=0.012  insideAll17=0.014
+key=oil  alone=0.067  onTopOfCprice=0.054  insideAll17=0.045
+key=gas  alone=0.021  onTopOfCprice=0.041  insideAll17=0.024
+key=bio  alone=0.066  onTopOfCprice=0.146  insideAll17=0.048
+key=renew  alone=0.107  onTopOfCprice=0.029  insideAll17=0.004
+key=nuclear  alone=0.122  onTopOfCprice=0.07  insideAll17=0.002
+key=newtech  alone=0.136  onTopOfCprice=0.071  insideAll17=0.003
+key=cprice  alone=0.612  onTopOfCprice=null  insideAll17=0.17
+key=eff_t  alone=0.08  onTopOfCprice=0.04  insideAll17=0.013
+key=elec_t  alone=0.017  onTopOfCprice=0.015  insideAll17=0.008
+key=eff_b  alone=0.226  onTopOfCprice=0.104  insideAll17=0.016
+key=elec_b  alone=0.011  onTopOfCprice=0.009  insideAll17=0.007
+key=pop  alone=0.099  onTopOfCprice=0.071  insideAll17=null
+key=growth  alone=0.253  onTopOfCprice=0.145  insideAll17=null
+key=waste  alone=0.287  onTopOfCprice=0.281  insideAll17=0.27
+key=agri  alone=0.069  onTopOfCprice=0.075  insideAll17=0.083
+key=cdr_nat  alone=0.143  onTopOfCprice=0.152  insideAll17=0.163
+key=cdr_tech  alone=0.075  onTopOfCprice=0.1  insideAll17=0.114
+key=deforest  alone=0.092  onTopOfCprice=0.147  insideAll17=0.03
+(197 runs)
+
+== advanced levers ==
+key=cut_fossil  needs=  coolAlone=0.709  price2040pct=36.5  price2060pct=58.6  coolOnAll17=0.134
+key=ces_100  needs=  coolAlone=0.449  price2040pct=-10.8  price2060pct=3.2  coolOnAll17=0.032
+key=no_new_fossil  needs=  coolAlone=0.418  price2040pct=13.3  price2060pct=36.7  coolOnAll17=0.004
+key=eps_10  needs=  coolAlone=0.412  price2040pct=-17.8  price2060pct=-6.2  coolOnAll17=0.008
+key=cp_1200  needs=cprice  coolAlone=0.204  price2040pct=65.1  price2060pct=31.9  coolOnAll17=0.106
+key=ban_fuel_b  needs=  coolAlone=0.14  price2040pct=10.4  price2060pct=11.5  coolOnAll17=0.058
+key=clean_rd  needs=  coolAlone=0.139  price2040pct=-2.8  price2060pct=-1.9  coolOnAll17=0.003
+key=h2_sub  needs=  coolAlone=0.129  price2040pct=-0.7  price2060pct=-11.4  coolOnAll17=0.021
+key=ban_fuel_t  needs=  coolAlone=0.109  price2040pct=2.1  price2060pct=0.2  coolOnAll17=0.045
+key=coal_retire  needs=  coolAlone=0.091  price2040pct=0.6  price2060pct=-1.7  coolOnAll17=0.033
+key=diet  needs=  coolAlone=0.091  price2040pct=0  price2060pct=0.1  coolOnAll17=0.076
+key=cp_bio  needs=cprice  coolAlone=0.075  price2040pct=41.7  price2060pct=32.5  coolOnAll17=0.001
+key=ccs_sub  needs=  coolAlone=0.069  price2040pct=0.5  price2060pct=-1.2  coolOnAll17=-0.005
+key=newtech_max  needs=newtech  coolAlone=0.055  price2040pct=-4.5  price2060pct=-6.8  coolOnAll17=-0.002
+key=food_waste  needs=  coolAlone=0.051  price2040pct=0  price2060pct=0.1  coolOnAll17=0.033
+key=cp_fast  needs=cprice  coolAlone=0.033  price2040pct=30.4  price2060pct=27.9  coolOnAll17=0.023
+key=forest_fast  needs=cdr_nat  coolAlone=0.026  price2040pct=0.1  price2060pct=0  coolOnAll17=0.029
+key=deforest_fast  needs=deforest  coolAlone=0.017  price2040pct=0.6  price2060pct=2  coolOnAll17=0.008
+key=waste_fast  needs=waste  coolAlone=0.014  price2040pct=0.3  price2060pct=0  coolOnAll17=0.015
+key=cdr_early  needs=cdr_tech  coolAlone=0.005  price2040pct=0.6  price2060pct=-0.7  coolOnAll17=0.006
+key=agri_fast  needs=agri  coolAlone=0.004  price2040pct=0.1  price2060pct=0  coolOnAll17=0.006
+key=beccs_sub  needs=  coolAlone=-0.014  price2040pct=0.2  price2060pct=-0.1  coolOnAll17=-0.002
+combo=ces_100+ban_fuel_t  sum=0.557  joint=0.626  ratio=1.12  elec2040pct=6.6
+combo=ces_100+ban_fuel_b  sum=0.589  joint=0.755  ratio=1.28  elec2040pct=13.4
+combo=ces_100+ban_fuel_t+ban_fuel_b  sum=0.697  joint=0.928  ratio=1.33  elec2040pct=25.4
+combo=eps_10+ban_fuel_t+ban_fuel_b  sum=0.66  joint=0.569  ratio=0.86  elec2040pct=-24.2
+combo=renew+ban_fuel_t+ban_fuel_b  sum=0.356  joint=0.35  ratio=0.98  elec2040pct=10.6
+combo=cprice+ban_fuel_t+ban_fuel_b  sum=0.861  joint=0.752  ratio=0.87  elec2040pct=43
+part=waste_energy_ch4  cool=0.031  cool2050=0.009  price2040pct=0  elec2040pct=0
+part=waste_waste  cool=0.055  cool2050=0.021  price2040pct=0.1  elec2040pct=0.1
+part=waste_industry_co2  cool=0.057  cool2050=0.009  price2040pct=0  elec2040pct=0
+part=waste_industry_n2o  cool=0.011  cool2050=0.002  price2040pct=0  elec2040pct=0
+part=waste_fgas  cool=0.13  cool2050=0.022  price2040pct=0  elec2040pct=0
+part=agri_livestock  cool=0.011  cool2050=0.005  price2040pct=0  elec2040pct=0
+part=agri_crops  cool=0.057  cool2050=0.017  price2040pct=0  elec2040pct=0
+part=cdr_forest  cool=0.091  cool2050=0.007  price2040pct=0  elec2040pct=0
+part=cdr_soil  cool=0.018  cool2050=0.01  price2040pct=0  elec2040pct=0
+part=cdr_biochar  cool=0.034  cool2050=0.008  price2040pct=0  elec2040pct=0
+part=cdr_dac  cool=0.018  cool2050=0.002  price2040pct=0.2  elec2040pct=0.5
+part=cdr_oae  cool=0.024  cool2050=0.001  price2040pct=0.2  elec2040pct=0.4
+part=cdr_mineral  cool=0.033  cool2050=0.006  price2040pct=0  elec2040pct=0
+part=ev_subsidy  cool=0.012  cool2050=0.003  price2040pct=0  elec2040pct=0.9
+part=ev_charging  cool=0.007  cool2050=0.002  price2040pct=0  elec2040pct=1
+part=cprice_no_ccs  cool=0.587  cool2050=0.1  price2040pct=35.6  elec2040pct=18
+part=growth_near_low  cool=0.191  cool2050=0.027  price2040pct=-2.8  elec2040pct=-2.8
+part=growth_near_high  cool=-0.344  cool2050=-0.045  price2040pct=4.6  elec2040pct=4.8
+part=remove_fossil_subsidies  cool=0.07  cool2050=0.013  price2040pct=3.6  elec2040pct=5.9
+part=remove_renew_subsidy  cool=-0.03  cool2050=-0.005  price2040pct=1  elec2040pct=1.3
+part=ces_default_75  cool=0.202  cool2050=0.033  price2040pct=-1.6  elec2040pct=1.2
+part=eps_400  cool=0.228  cool2050=0.019  price2040pct=-12  elec2040pct=-24.9
+part=ban_road_only  cool=0.06  cool2050=0.015  price2040pct=0.7  elec2040pct=4.7
+part=ban_air_water_only  cool=0.05  cool2050=-0.001  price2040pct=0.8  elec2040pct=3.1
+part=bio_wood_tax  cool=0.096  cool2050=0.031  price2040pct=1.2  elec2040pct=0
+part=bio_crop_tax  cool=0.001  cool2050=-0.004  price2040pct=0.3  elec2040pct=0
+part=bio_other_tax  cool=-0.033  cool2050=-0.014  price2040pct=-0.1  elec2040pct=-0.1
+(75 runs)
+
+== strategy search ==
+greedy full cprice:2.699 > waste:2.418 > cdr_nat:2.264 > bio:2.105 > cdr_tech:1.999 > agri:1.918 > gas:1.855 > oil:1.788 > deforest:1.755 > eff_b:1.725 > coal:1.708 > eff_t:1.693 > newtech:1.682 > elec_t:1.675 > elec_b:1.668 > renew:1.663 > nuclear:1.661
+greedy half cprice:2.838 > waste:2.664 > deforest:2.564 > cdr_nat:2.49 > newtech:2.428 > cdr_tech:2.367 > oil:2.318 > gas:2.274 > bio:2.232 > agri:2.193 > eff_b:2.162 > coal:2.14 > eff_t:2.124 > renew:2.116 > elec_b:2.11 > elec_t:2.105 > nuclear:2.1
+greedy incl growth cprice:2.699 > waste:2.418 > cdr_nat:2.264 > bio:2.105 > cdr_tech:1.999 > growth:1.904 > agri:1.825 > oil:1.776 > gas:1.724 > pop:1.689 > deforest:1.668 > eff_b:1.648 > coal:1.633 > eff_t:1.623 > elec_t:1.616 > newtech:1.608 > elec_b:1.602 > renew:1.598 > nuclear:1.596
+greedy no cprice waste:3.024 > coal:2.79 > cdr_nat:2.641 > eff_b:2.491 > cdr_tech:2.398 > oil:2.303 > gas:2.206 > bio:2.092 > agri:2.012 > newtech:1.944 > deforest:1.912 > eff_t:1.885 > renew:1.864 > nuclear:1.852 > elec_b:1.841 > elec_t:1.831
+greedy no cdr cprice:2.699 > waste:2.418 > bio:2.268 > agri:2.187 > gas:2.127 > oil:2.062 > deforest:2.023 > eff_b:1.996 > coal:1.979 > eff_t:1.966 > newtech:1.957 > elec_t:1.949 > elec_b:1.943 > renew:1.939 > nuclear:1.937
+beam <2: 1 bio+cdr_nat+cdr_tech+cprice+waste=1.999
+exhaustive smaller sets: 560 best cprice+bio+waste+cdr_nat=2.105  cprice+waste+cdr_nat+deforest=2.119  cprice+waste+cdr_nat+cdr_tech=2.16
+beam <1.95: 6 agri+bio+cdr_nat+cdr_tech+cprice+waste=1.918  agri+cdr_nat+cdr_tech+cprice+deforest+waste=1.933  bio+cdr_nat+cdr_tech+cprice+gas+waste=1.936  bio+cdr_nat+cdr_tech+cprice+oil+waste=1.939  bio+cdr_nat+cdr_tech+cprice+eff_b+waste=1.946
+greedy extended cut_fossil:2.602 > waste:2.314 > bio:2.075 > cdr_nat:1.909 > cdr_tech:1.797 > diet:1.689 > cprice:1.601 > agri:1.534 > ban_fuel_b:1.481 > cp_1200:1.443 > cp_fast:1.363 > food_waste:1.334 > forest_fast:1.306 > ces_100:1.287 > waste_fast:1.272 > oil:1.261 > deforest:1.252 > cp_bio:1.246 > cdr_early:1.24 > agri_fast:1.234 > eff_b:1.229 > coal_retire:1.225 > eff_t:1.222 > deforest_fast:1.22
+greedy extended <2 cut_fossil:2.602 > waste:2.314 > bio:2.075 > cdr_nat:1.909
+greedy extended no cut_fossil cprice:2.699 > waste:2.418 > cp_1200:2.226 > bio:2.031 > cdr_nat:1.865 > cdr_tech:1.752 > cp_fast:1.641 > diet:1.532 > agri:1.465
+pruned min15 9 1.481 cut_fossil+waste+bio+cdr_nat+cdr_tech+diet+cprice+agri+ban_fuel_b
+pruned near15 8 1.534 cut_fossil+waste+bio+cdr_nat+cdr_tech+diet+cprice+agri
+pruned alt15 9 1.465 cprice+waste+cp_1200+bio+cdr_nat+cdr_tech+cp_fast+diet+agri
+effort for <2: 5@0.996 6@0.898 7@0.828 8@0.758 9@0.719 10@0.68 11@0.656 12@0.641 13@0.617 14@0.609 15@0.605 16@0.598 17@0.594
+greedy cs=2.5 cprice:2.317 > waste:2.073 > cdr_nat:1.939
+greedy cs=4 cprice:3.409 > waste:3.063 > cdr_nat:2.874 > bio:2.678 > cdr_tech:2.547 > agri:2.446 > gas:2.368 > oil:2.285 > deforest:2.242 > eff_b:2.205 > coal:2.183 > eff_t:2.165 > newtech:2.152 > elec_t:2.142 > elec_b:2.134 > renew:2.128 > nuclear:2.125
+(2317 runs)
+
+== sensitivity ==
+id=78  label=Climate sensitivity  min=2  default=3  max=5  baseline_lo=-0.946  baseline_hi=1.629  min2_lo=-0.595  min2_hi=1.057  all17_lo=-0.509  all17_hi=0.902
+id=533  label=Change in other forcings from chosen trajectory  min=-1  default=0  max=1  baseline_lo=-0.535  baseline_hi=0.542  min2_lo=-0.558  min2_hi=0.572  all17_lo=-0.571  all17_hi=0.577
+id=80  label=CO2 fertilization coefficient  min=0.2  default=0.3  max=0.7  baseline_lo=0.189  baseline_hi=-0.543  min2_lo=0.181  min2_hi=-0.474  all17_lo=0.167  all17_hi=-0.421
+id=318  label=CO2 fertilization limit  min=1.1  default=1.31  max=3  baseline_lo=0.308  baseline_hi=-0.178  min2_lo=0.222  min2_hi=-0.088  all17_lo=0.182  all17_hi=-0.068
+id=79  label=Ocean mixing  min=0.7  default=1.05  max=1.3  baseline_lo=0.238  baseline_hi=-0.131  min2_lo=0.141  min2_hi=-0.08  all17_lo=0.114  all17_hi=-0.066
+id=496  label=Maximum economic productivity boost from AI  min=0  default=0  max=25  baseline_lo=0  baseline_hi=0.254  min2_lo=0  min2_hi=0.1  all17_lo=0  all17_hi=0.042
+id=506  label=OAE market at cost parity  min=0.1  default=0.3  max=2  baseline_lo=0  baseline_hi=0  min2_lo=0.024  min2_hi=-0.205  all17_lo=0.026  all17_hi=-0.226
+id=82  label=Effect of temperature on ocean carbon uptake  min=0  default=0.3  max=0.7  baseline_lo=-0.083  baseline_hi=0.115  min2_lo=-0.066  min2_hi=0.095  all17_lo=-0.061  all17_hi=0.087
+id=365  label=DACCS market at cost parity  min=0.1  default=0.3  max=2  baseline_lo=0  baseline_hi=0  min2_lo=0.018  min2_hi=-0.16  all17_lo=0.02  all17_hi=-0.176
+id=327  label=Livestock feed conversion ratio  min=5  default=10  max=15  baseline_lo=-0.075  baseline_hi=0.1  min2_lo=-0.079  min2_hi=0.114  all17_lo=-0.035  all17_hi=0.015
+id=171  label=Progress ratio (Renewables)  min=0.6  default=0.8  max=1  baseline_lo=-0.045  baseline_hi=0.102  min2_lo=-0.013  min2_hi=0.021  all17_lo=-0.001  all17_hi=0
+id=214  label=Land available for afforestation and reforestation  min=100  default=550  max=900  baseline_lo=0  baseline_hi=0  min2_lo=0.083  min2_hi=-0.064  all17_lo=0.082  all17_hi=-0.063
+id=251  label=Electric equipment progress ratio  min=0.6  default=0.8  max=1  baseline_lo=-0.061  baseline_hi=0.07  min2_lo=-0.043  min2_hi=0.069  all17_lo=-0.012  all17_hi=0.017
+id=447  label=Rate of improvement in feedstock intensity of GDP  min=-1.5  default=1.5  max=3  baseline_lo=0.107  baseline_hi=-0.017  min2_lo=0.046  min2_hi=-0.005  all17_lo=0.014  all17_hi=-0.001
+id=237  label=Land available for mineralization  min=100  default=300  max=900  baseline_lo=0  baseline_hi=0  min2_lo=0.029  min2_hi=-0.088  all17_lo=0.031  all17_hi=-0.093
+id=95  label=Biochar  min=1  default=1.5  max=5  baseline_lo=0  baseline_hi=0  min2_lo=0.013  min2_hi=-0.094  all17_lo=0.014  all17_hi=-0.098
+id=319  label=Effect of temperature on CO2 respiration rates  min=0  default=1.5  max=2  baseline_lo=-0.08  baseline_hi=0.028  min2_lo=-0.059  min2_hi=0.021  all17_lo=-0.052  all17_hi=0.018
+id=424  label=Equilibrium carbon density of biomass  min=70  default=107  max=135  baseline_lo=0  baseline_hi=0  min2_lo=0.044  min2_hi=-0.03  all17_lo=0.044  all17_hi=-0.031
+id=96  label=Agricultural soil carbon  min=1  default=2  max=10  baseline_lo=0  baseline_hi=0  min2_lo=0.008  min2_hi=-0.062  all17_lo=0.008  all17_hi=-0.064
+id=238  label=Mineralization rock application  min=12  default=25  max=48  baseline_lo=0  baseline_hi=0  min2_lo=0.023  min2_hi=-0.04  all17_lo=0.024  all17_hi=-0.043
+id=253  label=CO2 storage leak rate  min=0  default=0  max=5  baseline_lo=0  baseline_hi=0.001  min2_lo=0  min2_hi=0.056  all17_lo=0  all17_hi=0.035
+id=495  label=Strength of cumulative data center use on compute intensity of GDP  min=0  default=0.5  max=1  baseline_lo=-0.018  baseline_hi=0.036  min2_lo=-0.003  min2_hi=0.007  all17_lo=-0.001  all17_hi=0.001
+id=531  label=Max reduction of industrial process CO2  min=25  default=80  max=90  baseline_lo=0  baseline_hi=0  min2_lo=0.044  min2_hi=-0.008  all17_lo=0.045  all17_hi=-0.008
+id=170  label=Progress ratio (Nuclear)  min=0.6  default=0.98  max=1  baseline_lo=-0.049  baseline_hi=0.001  min2_lo=-0.029  min2_hi=0.002  all17_lo=-0.001  all17_hi=0
+id=432  label=Max reduction of industrial F-gas, CH4, and N2O emissions from practices  min=25  default=50  max=90  baseline_lo=0  baseline_hi=0  min2_lo=0.018  min2_hi=-0.03  all17_lo=0.017  all17_hi=-0.028
+id=78  label=Climate sensitivity  slr_lo=-0.19  slr_hi=0.32
+id=533  label=Change in other forcings from chosen trajectory  slr_lo=-0.07  slr_hi=0.08
+id=80  label=CO2 fertilization coefficient  slr_lo=0.05  slr_hi=-0.13
+id=285  label=Contribution to sea level rise from ice sheet melt in Antarctica  slr_lo=-0.09  slr_hi=0.45
+id=286  label=Contribution to sea level rise from ice sheet melt in Greenland  slr_lo=-0.11  slr_hi=0.48
+sensitivity=2  baseline=2.365  min2=1.403  all17=1.153  cprice=1.915  min15=1.017
+sensitivity=2.5  baseline=2.852  min2=1.71  all17=1.414  cprice=2.317  min15=1.255
+sensitivity=3  baseline=3.311  min2=1.999  all17=1.661  cprice=2.699  min15=1.481
+sensitivity=3.5  baseline=3.746  min2=2.278  all17=1.896  cprice=3.062  min15=1.696
+sensitivity=4  baseline=4.161  min2=2.547  all17=2.125  cprice=3.409  min15=1.903
+sensitivity=4.5  baseline=4.558  min2=2.806  all17=2.348  cprice=3.742  min15=2.107
+sensitivity=5  baseline=4.94  min2=3.056  all17=2.563  cprice=4.063  min15=2.306
+case=burke2018  baseline=3.311  min2=1.999  all17=1.661  damage2100=25.7  gdp2100=627  pvloss=7164  pvlossSavedMin2=1769
+case=burke2015  baseline=3.098  min2=1.965  all17=1.649  damage2100=56.9  gdp2100=466  pvloss=15293  pvlossSavedMin2=4506
+case=dietz_stern  baseline=3.352  min2=2.023  all17=1.671  damage2100=25.1  gdp2100=560  pvloss=3372  pvlossSavedMin2=2791
+case=howard_sterner  baseline=3.388  min2=2.019  all17=1.669  damage2100=13.1  gdp2100=661  pvloss=2777  pvlossSavedMin2=1343
+case=no_damage  baseline=3.465  min2=2.029  all17=1.672  damage2100=0  gdp2100=741  pvloss=0  pvlossSavedMin2=0
+case=ssp1_19_forcing  baseline=3.296  min2=1.982  all17=1.644  damage2100=25.6  gdp2100=629  pvloss=7240  pvlossSavedMin2=1761
+case=ssp3_70_forcing  baseline=3.246  min2=1.934  all17=1.595  damage2100=25.3  gdp2100=627  pvloss=7057  pvlossSavedMin2=1831
+curve=_burke_lr_pooled_damage  t1=6.4  t1.5=21.3  t2=34.5  t3=55.3  t4=69.3  t5=78.6
+curve=_burke_sr_pooled_damage  t1=2.6  t1.5=11  t2=16.9  t3=24.1  t4=28.5  t5=32.1
+curve=_dietzstern_damage  t1=0.7  t1.5=1.6  t2=3.3  t3=16.2  t4=52.6  t5=83.2
+curve=_howard_and_sterner_damage  t1=1.1  t1.5=2.6  t2=4.6  t3=10.3  t4=18.3  t5=28.6
+discount=0  damage=undefined  scc=5880  pvloss=7164
+discount=1  damage=undefined  scc=1504  pvloss=4641
+discount=2  damage=undefined  scc=690  pvloss=3154
+discount=3  damage=undefined  scc=440  pvloss=2252
+discount=5  damage=undefined  scc=258  pvloss=1321
+discount=2  damage=burke2015  scc=1644  pvloss=6653
+discount=2  damage=dietz_stern  scc=1675  pvloss=1136
+discount=2  damage=howard_sterner  scc=810  pvloss=1118
+(761 runs)
+
+== key scenarios ==
+baseline {"temp2100":3.311,"temp2050":2.095,"peakTemp":3.311,"peakYear":2100,"ghg2030":60.7,"ghg2050":61,"ghg2100":66.9,"netZeroCO2":null,"ppm2100":625,"avoidedCO2":0,"slr2100":0.73,"price2040":31.8,"price2100":35.8,"spend2040":14.9,"gdp2100":627,"damage2100":25.7,"pvloss":7164,"heatdeaths2100":26.2,"pm25_2050":20.7,"cdr2100":0,"backBelow15":null}
+carbon_price_250 {"temp2100":2.699,"temp2050":1.99,"peakTemp":2.699,"peakYear":2100,"ghg2030":57.9,"ghg2050":42.7,"ghg2100":35.7,"netZeroCO2":null,"ppm2100":507,"avoidedCO2":1462,"slr2100":0.67,"price2040":43.3,"price2100":49.3,"spend2040":18,"gdp2100":651,"damage2100":22.3,"pvloss":6485,"heatdeaths2100":18.2,"pm25_2050":8.8,"cdr2100":0.8,"backBelow15":null}
+carbon_price_until_2040 {"temp2100":3.244,"temp2050":2.018,"peakTemp":3.244,"peakYear":2100,"ghg2030":57.9,"ghg2050":54.9,"ghg2100":66.3,"netZeroCO2":null,"ppm2100":613,"avoidedCO2":178,"slr2100":0.72,"price2040":43.3,"price2100":35.9,"spend2040":18,"gdp2100":629,"damage2100":25.3,"pvloss":7018,"heatdeaths2100":25.2,"pm25_2050":16.7,"cdr2100":0,"backBelow15":null}
+all17 {"temp2100":1.661,"temp2050":1.796,"peakTemp":1.796,"peakYear":2049,"ghg2030":55.1,"ghg2050":13.1,"ghg2100":-0.2,"netZeroCO2":2055,"ppm2100":389,"avoidedCO2":3096,"slr2100":0.56,"price2040":50.3,"price2100":37.8,"spend2040":18,"gdp2100":719,"damage2100":13.1,"pvloss":4722,"heatdeaths2100":9.8,"pm25_2050":4.6,"cdr2100":10.8,"backBelow15":null}
+all17_from_2040 {"temp2100":1.987,"temp2050":2.051,"peakTemp":2.103,"peakYear":2060,"ghg2030":60.7,"ghg2050":36,"ghg2100":-1.3,"netZeroCO2":2067,"ppm2100":425,"avoidedCO2":2428,"slr2100":0.62,"price2040":31.8,"price2100":38,"spend2040":14.9,"gdp2100":693,"damage2100":16.7,"pvloss":5754,"heatdeaths2100":11.9,"pm25_2050":9.8,"cdr2100":11.5,"backBelow15":null}
+all17_half {"temp2100":2.1,"temp2050":1.912,"peakTemp":2.1,"peakYear":2100,"ghg2030":57.6,"ghg2050":27.9,"ghg2100":13.7,"netZeroCO2":null,"ppm2100":437,"avoidedCO2":2379,"slr2100":0.61,"price2040":42.6,"price2100":40.1,"spend2040":17.2,"gdp2100":685,"damage2100":17.8,"pvloss":5641,"heatdeaths2100":12.7,"pm25_2050":7.6,"cdr2100":6.3,"backBelow15":null}
+all19 {"temp2100":1.596,"temp2050":1.789,"peakTemp":1.791,"peakYear":2048,"ghg2030":55,"ghg2050":12.2,"ghg2100":-4.1,"netZeroCO2":2054,"ppm2100":385,"avoidedCO2":3159,"slr2100":0.56,"price2040":49.5,"price2100":36.8,"spend2040":17.3,"gdp2100":392,"damage2100":12.3,"pvloss":3516,"heatdeaths2100":9.4,"pm25_2050":4.5,"cdr2100":10.9,"backBelow15":null}
+worst19 {"temp2100":4.631,"temp2050":2.185,"peakTemp":4.631,"peakYear":2100,"ghg2030":61.3,"ghg2050":87.8,"ghg2100":193.5,"netZeroCO2":null,"ppm2100":962,"avoidedCO2":-3485,"slr2100":0.84,"price2040":30,"price2100":35.7,"spend2040":15.3,"gdp2100":1082,"damage2100":30.8,"pvloss":11431,"heatdeaths2100":58,"pm25_2050":33.7,"cdr2100":0,"backBelow15":null}
+min_below_2 {"temp2100":1.999,"temp2050":1.868,"peakTemp":1.999,"peakYear":2100,"ghg2030":56.7,"ghg2050":23,"ghg2100":13.4,"netZeroCO2":2075,"ppm2100":426,"avoidedCO2":2553,"slr2100":0.6,"price2040":46.4,"price2100":52,"spend2040":18.4,"gdp2100":692,"damage2100":16.8,"pvloss":5395,"heatdeaths2100":11.9,"pm25_2050":6.7,"cdr2100":11.2,"backBelow15":null}
+min_below_1_95 {"temp2100":1.918,"temp2050":1.844,"peakTemp":1.918,"peakYear":2100,"ghg2030":56.5,"ghg2050":20.7,"ghg2100":11.2,"netZeroCO2":2075,"ppm2100":425,"avoidedCO2":2550,"slr2100":0.59,"price2040":46.4,"price2100":52,"spend2040":18.4,"gdp2100":698,"damage2100":16,"pvloss":5217,"heatdeaths2100":11.4,"pm25_2050":6.7,"cdr2100":11.2,"backBelow15":null}
+min_below_1_5 {"temp2100":1.481,"temp2050":1.778,"peakTemp":1.782,"peakYear":2047,"ghg2030":54.5,"ghg2050":9.4,"ghg2100":-6.9,"netZeroCO2":2051,"ppm2100":374,"avoidedCO2":3338,"slr2100":0.54,"price2040":56.1,"price2100":54.8,"spend2040":18.9,"gdp2100":737,"damage2100":10.8,"pvloss":4354,"heatdeaths2100":8.8,"pm25_2050":3.2,"cdr2100":10.7,"backBelow15":2097}
+below_1_5_no_cut {"temp2100":1.465,"temp2050":1.704,"peakTemp":1.712,"peakYear":2046,"ghg2030":41.7,"ghg2050":8.6,"ghg2100":-5.3,"netZeroCO2":2051,"ppm2100":374,"avoidedCO2":3374,"slr2100":0.53,"price2040":68.6,"price2100":57.1,"spend2040":19.9,"gdp2100":738,"damage2100":10.5,"pvloss":4194,"heatdeaths2100":8.7,"pm25_2050":3.7,"cdr2100":11,"backBelow15":2093}
+max_extended {"temp2100":1.22,"temp2050":1.532,"peakTemp":1.629,"peakYear":2036,"ghg2030":31.3,"ghg2050":-3.7,"ghg2100":-6.6,"netZeroCO2":2040,"ppm2100":351,"avoidedCO2":3829,"slr2100":0.49,"price2040":60.6,"price2100":56.4,"spend2040":16.2,"gdp2100":767,"damage2100":6.7,"pvloss":3222,"heatdeaths2100":7.5,"pm25_2050":1,"cdr2100":9.8,"backBelow15":2054}
+scenario=baseline  series=_semi_aggregated_gdp_per_capita[_us_6r]  y2025=75948.6  y2100=212931.7
+scenario=baseline  series=_semi_aggregated_gdp_per_capita[_eu_6r]  y2025=55092.7  y2100=150955.5
+scenario=baseline  series=_semi_aggregated_gdp_per_capita[_china_6r]  y2025=24849.8  y2100=155396.7
+scenario=baseline  series=_semi_aggregated_gdp_per_capita[_india_6r]  y2025=10380.4  y2100=59231.7
+scenario=baseline  series=_semi_aggregated_gdp_per_capita[_other_developed_6r]  y2025=42169.1  y2100=115544.4
+scenario=baseline  series=_semi_aggregated_gdp_per_capita[_other_developing_6r]  y2025=12985.6  y2100=33965.1
+scenario=baseline  series=_heat_related_excess_mortality[_southeast_asia]  y2025=14.3  y2100=51.8
+scenario=baseline  series=_heat_related_excess_mortality[_west_asia]  y2025=8.1  y2100=20.4
+scenario=baseline  series=_heat_related_excess_mortality[_east_asia]  y2025=7.1  y2100=17.8
+scenario=baseline  series=_heat_related_excess_mortality[_south_europe]  y2025=19.6  y2100=49.2
+scenario=baseline  series=_heat_related_excess_mortality[_central_europe]  y2025=13.8  y2100=34.6
+scenario=baseline  series=_heat_related_excess_mortality[_north_europe]  y2025=5  y2100=12.6
+scenario=baseline  series=_heat_related_excess_mortality[_africa]  y2025=8.4  y2100=30.5
+scenario=baseline  series=_heat_related_excess_mortality[_south_america]  y2025=8.3  y2100=20.9
+scenario=baseline  series=_heat_related_excess_mortality[_north_america]  y2025=5.6  y2100=16.8
+scenario=baseline  series=_heat_related_excess_mortality[_central_america]  y2025=3.4  y2100=12.2
+scenario=baseline  series=_heat_related_excess_mortality[_australia]  y2025=4  y2100=9.9
+scenario=min_below_2  series=_semi_aggregated_gdp_per_capita[_us_6r]  y2025=75948.6  y2100=235119.3
+scenario=min_below_2  series=_semi_aggregated_gdp_per_capita[_eu_6r]  y2025=55092.7  y2100=166685.1
+scenario=min_below_2  series=_semi_aggregated_gdp_per_capita[_china_6r]  y2025=24849.8  y2100=171589.2
+scenario=min_below_2  series=_semi_aggregated_gdp_per_capita[_india_6r]  y2025=10380.4  y2100=65403.7
+scenario=min_below_2  series=_semi_aggregated_gdp_per_capita[_other_developed_6r]  y2025=42169.1  y2100=127584.2
+scenario=min_below_2  series=_semi_aggregated_gdp_per_capita[_other_developing_6r]  y2025=12985.6  y2100=37504.3
+scenario=min_below_2  series=_heat_related_excess_mortality[_southeast_asia]  y2025=14.3  y2100=20.7
+scenario=min_below_2  series=_heat_related_excess_mortality[_west_asia]  y2025=8.1  y2100=10.6
+scenario=min_below_2  series=_heat_related_excess_mortality[_east_asia]  y2025=7.1  y2100=9.2
+scenario=min_below_2  series=_heat_related_excess_mortality[_south_europe]  y2025=19.6  y2100=25.5
+scenario=min_below_2  series=_heat_related_excess_mortality[_central_europe]  y2025=13.8  y2100=17.9
+scenario=min_below_2  series=_heat_related_excess_mortality[_north_europe]  y2025=5  y2100=6.5
+scenario=min_below_2  series=_heat_related_excess_mortality[_africa]  y2025=8.4  y2100=12.2
+scenario=min_below_2  series=_heat_related_excess_mortality[_south_america]  y2025=8.3  y2100=10.9
+scenario=min_below_2  series=_heat_related_excess_mortality[_north_america]  y2025=5.6  y2100=7.6
+scenario=min_below_2  series=_heat_related_excess_mortality[_central_america]  y2025=3.4  y2100=4.9
+scenario=min_below_2  series=_heat_related_excess_mortality[_australia]  y2025=4  y2100=5.2
+(13 runs)
+
+{"version":"26.12.0","totalRuns":3789,"seconds":154,"runsPerStage":{"sanity and baseline":2,"single levers":32,"response curves":187,"timing":182,"delays":4,"impulse and decay":18,"interactions":197,"advanced levers":75,"strategy search":2317,"sensitivity":761,"key scenarios":13}}

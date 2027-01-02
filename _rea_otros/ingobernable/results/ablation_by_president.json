@@ -1,0 +1,402 @@
+{
+ "base": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "eventos al azar": {
+  "peron": 100,
+  "cefelina": 62.5,
+  "menem": 62.5,
+  "nestor": 50,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "mitad de eventos al azar": {
+  "peron": 100,
+  "cefelina": 62.5,
+  "menem": 87.5,
+  "nestor": 100,
+  "milanga": 75,
+  "duhalde": 87.5
+ },
+ "sin obras": {
+  "peron": 75,
+  "cefelina": 0,
+  "menem": 12.5,
+  "nestor": 100,
+  "milanga": 37.5,
+  "duhalde": 100
+ },
+ "obras desde el mes 15": {
+  "peron": 100,
+  "cefelina": 12.5,
+  "menem": 37.5,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "obras: solo industria": {
+  "peron": 0,
+  "cefelina": 0,
+  "menem": 0,
+  "nestor": 0,
+  "milanga": 0,
+  "duhalde": 12.5
+ },
+ "obras: solo agro": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 25,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "obras: solo turismo": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 62.5,
+  "duhalde": 100
+ },
+ "obras: petroleo y mineria": {
+  "peron": 62.5,
+  "cefelina": 0,
+  "menem": 0,
+  "nestor": 87.5,
+  "milanga": 50,
+  "duhalde": 87.5
+ },
+ "obras: doble ritmo": {
+  "peron": 100,
+  "cefelina": 100,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "presupuesto congelado": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 37.5,
+  "nestor": 100,
+  "milanga": 75,
+  "duhalde": 100
+ },
+ "gasto social +10": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 50,
+  "nestor": 100,
+  "milanga": 75,
+  "duhalde": 100
+ },
+ "trabajo +10 desde el inicio": {
+  "peron": 100,
+  "cefelina": 62.5,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "salud +10": {
+  "peron": 100,
+  "cefelina": 50,
+  "menem": 87.5,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 87.5
+ },
+ "educacion +10": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 62.5,
+  "nestor": 87.5,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "seguridad +10": {
+  "peron": 100,
+  "cefelina": 50,
+  "menem": 37.5,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "importaciones +10": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 62.5,
+  "duhalde": 100
+ },
+ "recorte parejo (-5 en 4 rubros)": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "impuestos fijos 25": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 87.5
+ },
+ "impuestos fijos 35": {
+  "peron": 100,
+  "cefelina": 100,
+  "menem": 100,
+  "nestor": 100,
+  "milanga": 75,
+  "duhalde": 100
+ },
+ "impuestos fijos 18": {
+  "peron": 100,
+  "cefelina": 50,
+  "menem": 0,
+  "nestor": 87.5,
+  "milanga": 25,
+  "duhalde": 87.5
+ },
+ "retenciones agro 30": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 100,
+  "nestor": 100,
+  "milanga": 37.5,
+  "duhalde": 100
+ },
+ "retenciones agro 0": {
+  "peron": 100,
+  "cefelina": 0,
+  "menem": 0,
+  "nestor": 25,
+  "milanga": 37.5,
+  "duhalde": 0
+ },
+ "coparticipacion -5": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 62.5,
+  "nestor": 75,
+  "milanga": 62.5,
+  "duhalde": 25
+ },
+ "coparticipacion +8": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 50,
+  "nestor": 100,
+  "milanga": 62.5,
+  "duhalde": 100
+ },
+ "coparticipacion sin tocar": {
+  "peron": 100,
+  "cefelina": 62.5,
+  "menem": 50,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "aceptar todos los pedidos": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "rechazar todos los pedidos": {
+  "peron": 100,
+  "cefelina": 50,
+  "menem": 50,
+  "nestor": 87.5,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "emitir siempre": {
+  "peron": 0,
+  "cefelina": 0,
+  "menem": 0,
+  "nestor": 0,
+  "milanga": 0,
+  "duhalde": 0
+ },
+ "cepo permanente": {
+  "peron": 87.5,
+  "cefelina": 25,
+  "menem": 12.5,
+  "nestor": 50,
+  "milanga": 0,
+  "duhalde": 62.5
+ },
+ "nunca cepo": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "devaluar con brecha > 25": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "no devaluar por brecha": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "deuda grande al inicio": {
+  "peron": 12.5,
+  "cefelina": 0,
+  "menem": 75,
+  "nestor": 12.5,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "vender todas las empresas": {
+  "peron": 87.5,
+  "cefelina": 37.5,
+  "menem": 50,
+  "nestor": 87.5,
+  "milanga": 62.5,
+  "duhalde": 87.5
+ },
+ "sin rescates de emergencia": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "ignorar metas del FMI": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 37.5,
+  "duhalde": 87.5
+ },
+ "sin auditorias": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 75
+ },
+ "auditar desde 30": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "sin mesa de dialogo": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "sin leyes": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 75,
+  "duhalde": 100
+ },
+ "las tres leyes": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 75,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 100
+ },
+ "negociar votos": {
+  "peron": 100,
+  "cefelina": 62.5,
+  "menem": 37.5,
+  "nestor": 100,
+  "milanga": 62.5,
+  "duhalde": 75
+ },
+ "congelar precios": {
+  "peron": 100,
+  "cefelina": 62.5,
+  "menem": 87.5,
+  "nestor": 100,
+  "milanga": 87.5,
+  "duhalde": 87.5
+ },
+ "juego sucio": {
+  "peron": 25,
+  "cefelina": 12.5,
+  "menem": 0,
+  "nestor": 0,
+  "milanga": 0,
+  "duhalde": 25
+ },
+ "sin adaptacion al presidente": {
+  "peron": 100,
+  "cefelina": 87.5,
+  "menem": 50,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 37.5
+ },
+ "sin campaña": {
+  "peron": 100,
+  "cefelina": 62.5,
+  "menem": 50,
+  "nestor": 100,
+  "milanga": 25,
+  "duhalde": 75
+ },
+ "campaña: solo actos": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 100
+ },
+ "campaña: solo promesas y gasto": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 87.5
+ },
+ "campaña: actos solo en la mayor": {
+  "peron": 100,
+  "cefelina": 75,
+  "menem": 62.5,
+  "nestor": 100,
+  "milanga": 50,
+  "duhalde": 75
+ }
+}

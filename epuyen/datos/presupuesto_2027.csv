@@ -1,0 +1,153 @@
+tipo,clase,grupo,concepto,monto
+ingreso,corriente,Impuestos,Impuesto inmobiliario,165420000.0
+ingreso,corriente,Impuestos,Ingresos brutos,54846080.0
+ingreso,corriente,Impuestos,Impuesto automotor,129765600.0
+ingreso,corriente,Impuestos,Impuestos atrasados,69500000.0
+ingreso,corriente,Tasas,"Habilitación, inspección e higiene de comercio, industria y servicios",84210000.0
+ingreso,corriente,Tasas,Recolección y procesamiento de residuos,85000000.0
+ingreso,corriente,Tasas,Mantenimiento de red cloacal,24500000.0
+ingreso,corriente,Tasas,Tasas diversas,25000000.0
+ingreso,corriente,Tasas,Tasas atrasadas,5000000.0
+ingreso,corriente,Tasas,Mantenimiento de alumbrado público,8285000.0
+ingreso,corriente,Derechos,Registros y aranceles,9580000.0
+ingreso,corriente,Derechos,Derechos de construcción,9000000.0
+ingreso,corriente,Derechos,Ocupación en parque industrial,1500000.0
+ingreso,corriente,Derechos,Acceso Parque Municipal Puerto Bonito y Cerro Coihue,164950000.0
+ingreso,corriente,Derechos,"Concesiones de locales, puestos y gimnasio",22000000.0
+ingreso,corriente,Derechos,Uso de salones y espacios culturales,2245000.0
+ingreso,corriente,Derechos,Uso del gimnasio municipal,28400000.0
+ingreso,corriente,Otros propios,Infracciones a ordenanzas,106000000.0
+ingreso,corriente,Otros propios,Radio municipal,8500000.0
+ingreso,corriente,Extraordinarios,Devoluciones,1.0
+ingreso,corriente,Extraordinarios,Recupero créditos turismo - Caña Colihue,15075.0
+ingreso,corriente,Extraordinarios,Intereses plazo fijo,1.0
+ingreso,corriente,Coparticipación,Impuestos federales,1070320587.0
+ingreso,corriente,Coparticipación,Regalías petroleras,844953390.0
+ingreso,corriente,Coparticipación,Regalías gasíferas,14500000.0
+ingreso,corriente,Coparticipación,Regalías hidroeléctricas,4700000.0
+ingreso,corriente,Coparticipación,Ingresos brutos directos,110176241.0
+ingreso,corriente,Coparticipación,Bono compensación a municipios,53820000.0
+ingreso,corriente,Transferencias provinciales,"SPD - Niñez, adolescencia y familia",65400000.0
+ingreso,corriente,Transferencias provinciales,Plan Calor,36960000.0
+ingreso,corriente,Transferencias provinciales,Encuentro Provincial de Artesanos y eventos populares,25000000.0
+ingreso,corriente,Transferencias provinciales,Subsidios por desequilibrios financieros,264000000.0
+ingreso,capital,Capital propio,Venta de lotes,50000000.0
+ingreso,capital,Capital propio,Recupero vivienda obra delegada y Casa Propia,25000000.0
+ingreso,capital,Capital propio,Recupero red de gas,210000.0
+ingreso,capital,Capital propio,Recupero programa Nuevas Ideas,24800.0
+ingreso,capital,Capital propio,Recupero programa Raíces,10000000.0
+ingreso,capital,Obras financiadas por Provincia,Consenso Fiscal I c,189493418.0
+ingreso,capital,Obras financiadas por Provincia,Consenso Fiscal II a,32029328.0
+ingreso,capital,Obras financiadas por Provincia,Ampliación y refacción comisaría,94673.34
+ingreso,capital,Obras financiadas por Provincia,Refacción 3 viviendas Salud,1096187.44
+ingreso,capital,Obras financiadas por Provincia,Limpieza de línea 2022 - DGSP,6000000.0
+ingreso,capital,Obras financiadas por Provincia,Programa Mejor Vivir I a VI,341925.45
+ingreso,capital,Obras financiadas por Provincia,Construcción 10 viviendas obra delegada,19423308.25
+ingreso,capital,Obras financiadas por Provincia,Construcción 10 viviendas obra delegada infraestructura,19061067.46
+ingreso,capital,Obras financiadas por Provincia,Construcción oficina administrativa IPV,3634149.88
+ingreso,capital,Obras financiadas por Provincia,Red de gas Lago III,136937.82
+ingreso,capital,Obras financiadas por Provincia,Red de gas La Rinconada,454859.24
+ingreso,capital,Obras financiadas por Provincia,"Captación, conducción y acumulación de agua zona alto urbana",115720877.8
+ingreso,capital,Obras financiadas por Provincia,Captación y conducción de agua Servicios Públicos,96094227.8
+ingreso,capital,Obras financiadas por Provincia,3 monoambientes,177405209.89
+ingreso,capital,Obras financiadas por Provincia,Obra delegada IPV 2 viviendas,120336423.92
+ingreso,capital,Obras financiadas por Provincia,Red de gas La Angostura,71632255.63
+ingreso,capital,Obras financiadas por Provincia,Materiales para restablecer conexiones de agua,193935296.03
+ingreso,financiero,Excedentes de ejercicios anteriores,Corrientes,213321727.62
+ingreso,financiero,Excedentes de ejercicios anteriores,De capital,342283387.8
+gasto,corriente,Personal,Personal superior / ejecutivo,102144316.48
+gasto,corriente,Personal,Personal administrativo / operativo,1253429965.21
+gasto,corriente,Personal,Personal temporario,162347909.3
+gasto,corriente,Personal,Asignaciones familiares,155496558.17
+gasto,corriente,Personal,Aportes y contribuciones jubilatorios,529139179.4
+gasto,corriente,Personal,Aportes y contribuciones obra social,214901175.62
+gasto,corriente,Personal,Otros conceptos salariales,298960912.33
+gasto,corriente,Bienes de consumo,Alimentos,13500000.0
+gasto,corriente,Bienes de consumo,Combustibles y lubricantes,40500000.0
+gasto,corriente,Bienes de consumo,Indumentaria,22000000.0
+gasto,corriente,Bienes de consumo,Repuestos,24000000.0
+gasto,corriente,Bienes de consumo,Útiles de oficina,16500000.0
+gasto,corriente,Bienes de consumo,Artículos eléctricos y de computación,4800000.0
+gasto,corriente,Bienes de consumo,Artículos de limpieza,9000000.0
+gasto,corriente,Bienes de consumo,Insumos,8580000.0
+gasto,corriente,Bienes de consumo,Materiales,14500000.0
+gasto,corriente,Bienes de consumo,Otros bienes,8500000.0
+gasto,corriente,Servicios,Servicios públicos,63000000.0
+gasto,corriente,Servicios,Pasajes,9320000.0
+gasto,corriente,Servicios,Viáticos y movilidad,34394914.0
+gasto,corriente,Servicios,Publicidad y propaganda,6950000.0
+gasto,corriente,Servicios,Seguros y comisiones,24656973.0
+gasto,corriente,Servicios,Cortesía y homenaje,35000000.0
+gasto,corriente,Servicios,Contrato de servicios temporales,73654000.0
+gasto,corriente,Servicios,Contratos de servicios/personal,263489739.0
+gasto,corriente,Servicios,Mantenimiento de infraestructura municipal,8862383.49
+gasto,corriente,Servicios,Contratos de servicios específicos,56344381.0
+gasto,corriente,Servicios,Otros servicios,15175047.0
+gasto,corriente,Programas municipales,Cultura y educación,11092000.0
+gasto,corriente,Programas municipales,Deportes y recreación,25000000.0
+gasto,corriente,Programas municipales,Turismo y ambiente,14933892.5
+gasto,corriente,Programas municipales,Minoridad y familia (inc. SPD),65400000.0
+gasto,corriente,Programas municipales,Desarrollo productivo,5000000.0
+gasto,corriente,Programas municipales,Punto Digital,5000000.0
+gasto,corriente,Programas municipales,Control vial,50000000.0
+gasto,corriente,Programas provinciales,Plan Calor,56063130.0
+gasto,corriente,Programas provinciales,Sistema de energía solar,16391091.6
+gasto,corriente,Programas provinciales,Servicios públicos alumbrado,24374000.0
+gasto,corriente,Acción social directa,"Asistencia alimenticia, sanitaria y social",17000000.0
+gasto,corriente,Acción social directa,Bomberos,4092000.0
+gasto,corriente,Acción social directa,Jardín maternal,3300000.0
+gasto,corriente,Acción social directa,Casa estudiantil y aportes a escuelas,13780800.0
+gasto,corriente,Acción social directa,Biblioteca,589248.0
+gasto,corriente,Acción social directa,Aporte a instituciones,4092000.0
+gasto,corriente,Fondos especiales,Programa Nuevas Ideas (préstamos),110959.58
+gasto,corriente,Fondos especiales,Recupero caña colihue,18693.0
+gasto,corriente,Fondos especiales,Mesa de prevención de hantavirus,850000.0
+gasto,corriente,Fondos especiales,Consejo de Discapacidad,3426000.0
+gasto,corriente,Fondos especiales,"Área de la Mujer, Género y Diversidades",2674000.0
+gasto,corriente,Fondos especiales,Radio municipal,3410000.0
+gasto,corriente,Fondos especiales,Egresos extraordinarios,1.0
+gasto,corriente,Fondos especiales,Logística catástrofe ígnea,1920000.0
+gasto,corriente,Fondos especiales,Subsidio Ministerio de Desarrollo Humano,6264696.14
+gasto,corriente,Fondos especiales,Programa Raíces Chubut,10000000.0
+gasto,corriente,Fondos especiales,Eventos populares - Encuentro Provincial del Artesano,25000000.0
+gasto,corriente,Crédito adicional,A compensar otras partidas,19323657.0
+gasto,corriente,Concejo Deliberante - personal,Gastos de representación,141771194.0
+gasto,corriente,Concejo Deliberante - personal,Secretario administrativo,26000000.0
+gasto,corriente,Concejo Deliberante - personal,Secretario legislativo,26000000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Insumos de oficina,3000000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Bienes de uso y equipamiento,1000000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Mantenimiento del edificio,1500000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Gastos de bloques,12300000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Viáticos y movilidad,3000000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,"Conectividad, hosting y comunicación",4800000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Soporte informático,500000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Asesoría legal,10800000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Asesoría contable y financiera,1000000.0
+gasto,corriente,Concejo Deliberante - funcionamiento,Ayuda social directa,2500000.0
+gasto,capital,Bienes de capital,Bienes de uso,15000000.0
+gasto,capital,Bienes de capital,Máquinas,3000000.0
+gasto,capital,Equipamiento,Equipamiento general,3900000.0
+gasto,capital,Equipamiento,Muebles y útiles,4000000.0
+gasto,capital,Equipamiento,Herramientas,5500000.0
+gasto,capital,Trabajos públicos,Consenso Fiscal I c,189493418.0
+gasto,capital,Trabajos públicos,Consenso Fiscal II a,32029328.0
+gasto,capital,Trabajos públicos,Ampliación y refacción comisaría,94673.34
+gasto,capital,Trabajos públicos,Refacción 3 viviendas Salud,1096187.44
+gasto,capital,Trabajos públicos,Limpieza de línea 2022 - DGSP,6000000.0
+gasto,capital,Trabajos públicos,Programa Mejor Vivir I a VI,341925.45
+gasto,capital,Trabajos públicos,Construcción 10 viviendas obra delegada,19423308.25
+gasto,capital,Trabajos públicos,Construcción 10 viviendas obra delegada infraestructura,19061067.46
+gasto,capital,Trabajos públicos,Construcción oficina administrativa IPV,3634149.88
+gasto,capital,Trabajos públicos,Red de gas Lago III,136937.82
+gasto,capital,Trabajos públicos,Red de gas La Rinconada,454859.24
+gasto,capital,Trabajos públicos,"Captación, conducción y acumulación de agua zona alto urbana",115720877.8
+gasto,capital,Trabajos públicos,Captación y conducción de agua Servicios Públicos,96094227.8
+gasto,capital,Trabajos públicos,3 monoambientes,177405209.89
+gasto,capital,Trabajos públicos,Obra delegada IPV 2 viviendas,120336423.92
+gasto,capital,Trabajos públicos,Perforaciones en Barrio Alto y Rinconada,16914590.0
+gasto,capital,Trabajos públicos,Red de gas La Angostura,23877418.55
+gasto,capital,Trabajos públicos,Poda de línea eléctrica 2026,9979900.0
+gasto,capital,Trabajos públicos,Materiales para restablecer conexiones de agua,193935296.03
+gasto,financiero,Amortización de deuda,FEIG,250000.0
+gasto,financiero,Amortización de deuda,Convenios AVP,7172420.68
+gasto,financiero,Amortización de deuda,IPV,24000000.0

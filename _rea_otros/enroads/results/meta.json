@@ -1,0 +1,18 @@
+{
+ "version": "26.12.0",
+ "totalRuns": 3789,
+ "seconds": 154,
+ "runsPerStage": {
+  "sanity and baseline": 2,
+  "single levers": 32,
+  "response curves": 187,
+  "timing": 182,
+  "delays": 4,
+  "impulse and decay": 18,
+  "interactions": 197,
+  "advanced levers": 75,
+  "strategy search": 2317,
+  "sensitivity": 761,
+  "key scenarios": 13
+ }
+}

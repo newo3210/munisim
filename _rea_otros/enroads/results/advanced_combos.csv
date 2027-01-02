@@ -1,0 +1,7 @@
+combo,sum,joint,ratio,elec2040pct
+ces_100+ban_fuel_t,0.557,0.626,1.12,6.6
+ces_100+ban_fuel_b,0.589,0.755,1.28,13.4
+ces_100+ban_fuel_t+ban_fuel_b,0.697,0.928,1.33,25.4
+eps_10+ban_fuel_t+ban_fuel_b,0.66,0.569,0.86,-24.2
+renew+ban_fuel_t+ban_fuel_b,0.356,0.35,0.98,10.6
+cprice+ban_fuel_t+ban_fuel_b,0.861,0.752,0.87,43

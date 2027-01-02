@@ -1,0 +1,400 @@
+{
+ "base": {
+  "n": 90,
+  "reelecto": 80,
+  "completo": 95.6,
+  "meses": 44.6,
+  "legislativas": 50.1,
+  "voto_pre": 52.8,
+  "voto": 61.1,
+  "inflacion": 15.9,
+  "reservas": 251.8,
+  "estabilidad": 74.4,
+  "satisfaccion": 68.5,
+  "desarrollo": 67.1,
+  "corrupcion": 41.7,
+  "fit": 150.1,
+  "ends": {
+   "REELECTO": 72,
+   "PERDIO_ELECCIONES": 14,
+   "COLAPSO_SOCIAL": 4
+  }
+ },
+ "mejor": {
+  "n": 90,
+  "reelecto": 97.8,
+  "completo": 100,
+  "meses": 45,
+  "legislativas": 54.2,
+  "voto_pre": 59.9,
+  "voto": 70.5,
+  "inflacion": 6.1,
+  "reservas": 441.2,
+  "estabilidad": 94.5,
+  "satisfaccion": 74.2,
+  "desarrollo": 71.9,
+  "corrupcion": 30.9,
+  "fit": 172.7,
+  "ends": {
+   "REELECTO": 88,
+   "PERDIO_ELECCIONES": 2
+  }
+ },
+ "solo tax": {
+  "n": 90,
+  "reelecto": 92.2,
+  "completo": 98.9,
+  "meses": 44.8,
+  "legislativas": 49.9,
+  "voto_pre": 55,
+  "voto": 63.9,
+  "inflacion": 9.8,
+  "reservas": 324.5,
+  "estabilidad": 79.4,
+  "satisfaccion": 70.3,
+  "desarrollo": 68.3,
+  "corrupcion": 42.2,
+  "fit": 164.3,
+  "ends": {
+   "REELECTO": 83,
+   "PERDIO_ELECCIONES": 6,
+   "ESTALLIDO_SOCIAL": 1
+  }
+ },
+ "sin tax": {
+  "n": 90,
+  "reelecto": 96.7,
+  "completo": 98.9,
+  "meses": 44.9,
+  "legislativas": 54.6,
+  "voto_pre": 60.6,
+  "voto": 71.3,
+  "inflacion": 7.2,
+  "reservas": 362.2,
+  "estabilidad": 92.2,
+  "satisfaccion": 74.9,
+  "desarrollo": 71.2,
+  "corrupcion": 31.1,
+  "fit": 171.5,
+  "ends": {
+   "REELECTO": 87,
+   "COLAPSO_SOCIAL": 1,
+   "PERDIO_ELECCIONES": 2
+  }
+ },
+ "solo budget": {
+  "n": 90,
+  "reelecto": 85.6,
+  "completo": 92.2,
+  "meses": 44.2,
+  "legislativas": 54.3,
+  "voto_pre": 57.3,
+  "voto": 66.4,
+  "inflacion": 19.4,
+  "reservas": 268.2,
+  "estabilidad": 68.8,
+  "satisfaccion": 69.6,
+  "desarrollo": 69,
+  "corrupcion": 42,
+  "fit": 157.2,
+  "ends": {
+   "REELECTO": 77,
+   "COLAPSO_SOCIAL": 6,
+   "PERDIO_ELECCIONES": 6,
+   "GOLPE_MILITAR": 1
+  }
+ },
+ "sin budget": {
+  "n": 90,
+  "reelecto": 98.9,
+  "completo": 100,
+  "meses": 45,
+  "legislativas": 49.8,
+  "voto_pre": 56.5,
+  "voto": 66.8,
+  "inflacion": 4.8,
+  "reservas": 421.7,
+  "estabilidad": 94.9,
+  "satisfaccion": 73.1,
+  "desarrollo": 69.9,
+  "corrupcion": 30.3,
+  "fit": 172.1,
+  "ends": {
+   "REELECTO": 89,
+   "PERDIO_ELECCIONES": 1
+  }
+ },
+ "solo audit": {
+  "n": 90,
+  "reelecto": 88.9,
+  "completo": 94.4,
+  "meses": 44.5,
+  "legislativas": 50.3,
+  "voto_pre": 54.8,
+  "voto": 63.9,
+  "inflacion": 13,
+  "reservas": 257.2,
+  "estabilidad": 82,
+  "satisfaccion": 70.1,
+  "desarrollo": 66.4,
+  "corrupcion": 36.2,
+  "fit": 159.8,
+  "ends": {
+   "REELECTO": 80,
+   "PERDIO_ELECCIONES": 5,
+   "COLAPSO_SOCIAL": 4,
+   "ESTALLIDO_SOCIAL": 1
+  }
+ },
+ "sin audit": {
+  "n": 90,
+  "reelecto": 97.8,
+  "completo": 100,
+  "meses": 45,
+  "legislativas": 53,
+  "voto_pre": 58.2,
+  "voto": 68.8,
+  "inflacion": 7.5,
+  "reservas": 417.3,
+  "estabilidad": 88.1,
+  "satisfaccion": 73.3,
+  "desarrollo": 71.1,
+  "corrupcion": 37.8,
+  "fit": 171.9,
+  "ends": {
+   "REELECTO": 88,
+   "PERDIO_ELECCIONES": 2
+  }
+ },
+ "solo laws": {
+  "n": 90,
+  "reelecto": 84.4,
+  "completo": 96.7,
+  "meses": 44.7,
+  "legislativas": 50.3,
+  "voto_pre": 53.5,
+  "voto": 62.1,
+  "inflacion": 13.5,
+  "reservas": 240.2,
+  "estabilidad": 79.8,
+  "satisfaccion": 69.5,
+  "desarrollo": 66.8,
+  "corrupcion": 39.5,
+  "fit": 155.3,
+  "ends": {
+   "REELECTO": 76,
+   "PERDIO_ELECCIONES": 11,
+   "COLAPSO_SOCIAL": 3
+  }
+ },
+ "sin laws": {
+  "n": 90,
+  "reelecto": 97.8,
+  "completo": 100,
+  "meses": 45,
+  "legislativas": 54.2,
+  "voto_pre": 59.7,
+  "voto": 69.8,
+  "inflacion": 7.7,
+  "reservas": 454.4,
+  "estabilidad": 90.9,
+  "satisfaccion": 73.5,
+  "desarrollo": 71.4,
+  "corrupcion": 31.4,
+  "fit": 172.6,
+  "ends": {
+   "REELECTO": 88,
+   "PERDIO_ELECCIONES": 2
+  }
+ },
+ "solo ret": {
+  "n": 90,
+  "reelecto": 88.9,
+  "completo": 97.8,
+  "meses": 44.7,
+  "legislativas": 50.1,
+  "voto_pre": 54.5,
+  "voto": 63.6,
+  "inflacion": 11.8,
+  "reservas": 330.5,
+  "estabilidad": 81.8,
+  "satisfaccion": 70.7,
+  "desarrollo": 69.5,
+  "corrupcion": 39,
+  "fit": 160.2,
+  "ends": {
+   "REELECTO": 80,
+   "PERDIO_ELECCIONES": 8,
+   "COLAPSO_SOCIAL": 1,
+   "GOLPE_MILITAR": 1
+  }
+ },
+ "sin ret": {
+  "n": 90,
+  "reelecto": 100,
+  "completo": 100,
+  "meses": 45,
+  "legislativas": 54.7,
+  "voto_pre": 60.2,
+  "voto": 69.9,
+  "inflacion": 7.3,
+  "reservas": 356.2,
+  "estabilidad": 93.9,
+  "satisfaccion": 73.8,
+  "desarrollo": 69.7,
+  "corrupcion": 31.3,
+  "fit": 175.1,
+  "ends": {
+   "REELECTO": 90
+  }
+ },
+ "mejor + impuestos 35": {
+  "n": 90,
+  "reelecto": 100,
+  "completo": 100,
+  "meses": 45,
+  "legislativas": 53.6,
+  "voto_pre": 60.4,
+  "voto": 71,
+  "inflacion": 5.3,
+  "reservas": 511.4,
+  "estabilidad": 96.5,
+  "satisfaccion": 73.7,
+  "desarrollo": 72.1,
+  "corrupcion": 30.2,
+  "fit": 175.2,
+  "ends": {
+   "REELECTO": 90
+  }
+ },
+ "mejor + retenciones 25": {
+  "n": 90,
+  "reelecto": 92.2,
+  "completo": 95.6,
+  "meses": 44.4,
+  "legislativas": 51.9,
+  "voto_pre": 59.1,
+  "voto": 70.1,
+  "inflacion": 8,
+  "reservas": 616.3,
+  "estabilidad": 93.3,
+  "satisfaccion": 72.7,
+  "desarrollo": 72.5,
+  "corrupcion": 30.2,
+  "fit": 165.2,
+  "ends": {
+   "REELECTO": 83,
+   "GOLPE_MILITAR": 1,
+   "PERDIO_ELECCIONES": 3,
+   "ESTALLIDO_SOCIAL": 3
+  }
+ },
+ "mejor sin obras": {
+  "n": 90,
+  "reelecto": 35.6,
+  "completo": 55.6,
+  "meses": 39.1,
+  "legislativas": 48.8,
+  "voto_pre": 48.6,
+  "voto": 52.1,
+  "inflacion": 44.8,
+  "reservas": 26.4,
+  "estabilidad": 52.6,
+  "satisfaccion": 54,
+  "desarrollo": 63.7,
+  "corrupcion": 30,
+  "fit": 89.7,
+  "ends": {
+   "REELECTO": 32,
+   "COLAPSO_ECONOMICO": 19,
+   "PERDIO_ELECCIONES": 18,
+   "COLAPSO_SOCIAL": 9,
+   "ESTALLIDO_SOCIAL": 6,
+   "DEFAULT_DEUDA": 6
+  }
+ },
+ "base alfonsin": {
+  "n": 30,
+  "reelecto": 0,
+  "completo": 0,
+  "meses": 15.9,
+  "legislativas": 26.9,
+  "voto_pre": null,
+  "voto": null,
+  "inflacion": 57.7,
+  "reservas": 44.2,
+  "estabilidad": 11.8,
+  "satisfaccion": 40.6,
+  "desarrollo": 51.8,
+  "corrupcion": 42.4,
+  "fit": 15.9,
+  "ends": {
+   "ESTALLIDO_SOCIAL": 19,
+   "COLAPSO_SOCIAL": 9,
+   "COLAPSO_ECONOMICO": 1,
+   "DEFAULT_DEUDA": 1
+  }
+ },
+ "mejor alfonsin": {
+  "n": 30,
+  "reelecto": 6.7,
+  "completo": 6.7,
+  "meses": 20.3,
+  "legislativas": 37.7,
+  "voto_pre": 41.4,
+  "voto": 75.1,
+  "inflacion": 53.6,
+  "reservas": 42.2,
+  "estabilidad": 11.8,
+  "satisfaccion": 50.2,
+  "desarrollo": 56.3,
+  "corrupcion": 41.3,
+  "fit": 29,
+  "ends": {
+   "COLAPSO_SOCIAL": 13,
+   "ESTALLIDO_SOCIAL": 15,
+   "REELECTO": 2
+  }
+ },
+ "base de-la-rua": {
+  "n": 30,
+  "reelecto": 0,
+  "completo": 0,
+  "meses": 22.4,
+  "legislativas": 30.2,
+  "voto_pre": null,
+  "voto": null,
+  "inflacion": 42.5,
+  "reservas": 90.8,
+  "estabilidad": 8.5,
+  "satisfaccion": 53.8,
+  "desarrollo": 38.4,
+  "corrupcion": 59.4,
+  "fit": 22.4,
+  "ends": {
+   "COLAPSO_SOCIAL": 15,
+   "ESTALLIDO_SOCIAL": 15
+  }
+ },
+ "mejor de-la-rua": {
+  "n": 30,
+  "reelecto": 10,
+  "completo": 10,
+  "meses": 30.6,
+  "legislativas": 36.6,
+  "voto_pre": 35.1,
+  "voto": 61.3,
+  "inflacion": 49,
+  "reservas": 122.7,
+  "estabilidad": 6,
+  "satisfaccion": 57.9,
+  "desarrollo": 46.1,
+  "corrupcion": 52.6,
+  "fit": 42.4,
+  "ends": {
+   "ESTALLIDO_SOCIAL": 11,
+   "COLAPSO_SOCIAL": 16,
+   "REELECTO": 3
+  }
+ }
+}

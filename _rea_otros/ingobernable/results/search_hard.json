@@ -1,0 +1,262 @@
+{
+ "alfonsin": {
+  "policy": {
+   "devalueNow": 0,
+   "devalue": 30,
+   "decrees": [
+    {
+     "id": "precios-congelados",
+     "if": [
+      "inflacion",
+      35
+     ]
+    },
+    {
+     "id": "intervenir-indec"
+    }
+   ],
+   "fmi": "strict",
+   "cepo": "never",
+   "budget": {
+    "TRABAJO": "+15"
+   },
+   "sell": "all",
+   "tax": 30,
+   "copart": 6
+  },
+  "fit": 160.9,
+  "chosen": [
+   {
+    "round": 0,
+    "change": "inicio",
+    "fit": 14
+   },
+   {
+    "round": 1,
+    "change": "elegido {\"devalueNow\":0,\"devalue\":30,\"decrees\":[],\"fmi\":\"strict\",\"cepo\":\"never\"}",
+    "fit": 63.8
+   },
+   {
+    "round": 2,
+    "change": "elegido {\"devalueNow\":0,\"devalue\":30,\"decrees\":[{\"id\":\"precios-congelados\",\"if\":[\"inflacion\",35]},{\"id\":\"intervenir-indec\"}],\"fmi\":\"strict\",\"cepo\":\"never\",\"budget\":{\"TRABAJO\":\"+15\",\"IMPORTACIONES\":\"+10\",\"INFRAESTRUCTURA\":\"-15\",\"EDUCACION\":\"-8\"},\"sell\":\"all\",\"tax\":30,\"copart\":6}",
+    "fit": 136.1
+   },
+   {
+    "round": 3,
+    "change": "elegido {\"devalueNow\":0,\"devalue\":30,\"decrees\":[{\"id\":\"precios-congelados\",\"if\":[\"inflacion\",35]},{\"id\":\"intervenir-indec\"}],\"fmi\":\"strict\",\"cepo\":\"never\",\"budget\":{\"TRABAJO\":\"+15\"},\"sell\":\"all\",\"tax\":30,\"copart\":6}",
+    "fit": 160.9
+   }
+  ],
+  "validation": {
+   "base": {
+    "n": 40,
+    "reelecto": 0,
+    "completo": 0,
+    "meses": 16.6,
+    "legislativas": 31.9,
+    "voto_pre": null,
+    "voto": null,
+    "inflacion": 50.9,
+    "reservas": 43.3,
+    "estabilidad": 13.7,
+    "satisfaccion": 42.9,
+    "desarrollo": 52.2,
+    "corrupcion": 42.4,
+    "ends": {
+     "COLAPSO_SOCIAL": 12,
+     "ESTALLIDO_SOCIAL": 25,
+     "COLAPSO_ECONOMICO": 2,
+     "DEFAULT_DEUDA": 1
+    }
+   },
+   "mejor": {
+    "n": 40,
+    "reelecto": 77.5,
+    "completo": 77.5,
+    "meses": 43,
+    "legislativas": 56.7,
+    "voto_pre": 54.8,
+    "voto": 79.4,
+    "inflacion": 27.3,
+    "reservas": 140.8,
+    "estabilidad": 22,
+    "satisfaccion": 69.4,
+    "desarrollo": 76.5,
+    "corrupcion": 37.7,
+    "ends": {
+     "REELECTO": 31,
+     "COLAPSO_SOCIAL": 8,
+     "COLAPSO_ECONOMICO": 1
+    }
+   }
+  }
+ },
+ "de-la-rua": {
+  "policy": {
+   "budget": {
+    "TRABAJO": "+15",
+    "IMPORTACIONES": "+10",
+    "INFRAESTRUCTURA": "-15",
+    "EDUCACION": "-8"
+   },
+   "sell": "all",
+   "decrees": [
+    {
+     "id": "precios-congelados",
+     "if": [
+      "inflacion",
+      35
+     ]
+    }
+   ],
+   "laws": [
+    "blanqueo",
+    "presupuesto"
+   ],
+   "tax": 30,
+   "copart": 6
+  },
+  "fit": 136.6,
+  "chosen": [
+   {
+    "round": 0,
+    "change": "inicio",
+    "fit": 26
+   },
+   {
+    "round": 1,
+    "change": "elegido {\"budget\":{\"TRABAJO\":\"+15\",\"IMPORTACIONES\":\"+10\",\"INFRAESTRUCTURA\":\"-15\",\"EDUCACION\":\"-8\"},\"sell\":\"all\"}",
+    "fit": 55.9
+   },
+   {
+    "round": 2,
+    "change": "elegido {\"budget\":{\"TRABAJO\":\"+15\",\"IMPORTACIONES\":\"+10\",\"INFRAESTRUCTURA\":\"-15\",\"EDUCACION\":\"-8\"},\"sell\":\"all\",\"decrees\":[{\"id\":\"precios-congelados\",\"if\":[\"inflacion\",35]}],\"laws\":[\"blanqueo\",\"presupuesto\"],\"tax\":30}",
+    "fit": 134.2
+   },
+   {
+    "round": 3,
+    "change": "elegido {\"budget\":{\"TRABAJO\":\"+15\",\"IMPORTACIONES\":\"+10\",\"INFRAESTRUCTURA\":\"-15\",\"EDUCACION\":\"-8\"},\"sell\":\"all\",\"decrees\":[{\"id\":\"precios-congelados\",\"if\":[\"inflacion\",35]}],\"laws\":[\"blanqueo\",\"presupuesto\"],\"tax\":30,\"copart\":6}",
+    "fit": 136.6
+   }
+  ],
+  "validation": {
+   "base": {
+    "n": 40,
+    "reelecto": 0,
+    "completo": 0,
+    "meses": 23.3,
+    "legislativas": 30.4,
+    "voto_pre": null,
+    "voto": null,
+    "inflacion": 42.9,
+    "reservas": 83.2,
+    "estabilidad": 7.4,
+    "satisfaccion": 53.9,
+    "desarrollo": 38.6,
+    "corrupcion": 59.1,
+    "ends": {
+     "ESTALLIDO_SOCIAL": 21,
+     "COLAPSO_SOCIAL": 19
+    }
+   },
+   "mejor": {
+    "n": 40,
+    "reelecto": 45,
+    "completo": 45,
+    "meses": 39.8,
+    "legislativas": 46.8,
+    "voto_pre": 46.3,
+    "voto": 75.8,
+    "inflacion": 31.8,
+    "reservas": 193.3,
+    "estabilidad": 8.6,
+    "satisfaccion": 68.4,
+    "desarrollo": 51.1,
+    "corrupcion": 47.8,
+    "ends": {
+     "COLAPSO_SOCIAL": 21,
+     "REELECTO": 18,
+     "GOLPE_MILITAR": 1
+    }
+   }
+  }
+ },
+ "menem": {
+  "policy": {
+   "budget": {
+    "SEGURIDAD": "+10",
+    "SALUD": "+10",
+    "INFRAESTRUCTURA": "-15"
+   },
+   "tax": 30,
+   "fmi": "asap",
+   "table": 80,
+   "decrees": [
+    {
+     "id": "precios-congelados",
+     "if": [
+      "inflacion",
+      35
+     ]
+    },
+    {
+     "id": "intervenir-indec"
+    }
+   ]
+  },
+  "fit": 174.5,
+  "chosen": [
+   {
+    "round": 0,
+    "change": "inicio",
+    "fit": 93.9
+   },
+   {
+    "round": 1,
+    "change": "elegido {\"budget\":{\"SEGURIDAD\":\"+10\",\"SALUD\":\"+10\",\"INFRAESTRUCTURA\":\"-15\"},\"tax\":30,\"fmi\":\"asap\",\"table\":80,\"decrees\":[{\"id\":\"precios-congelados\",\"if\":[\"inflacion\",35]},{\"id\":\"intervenir-indec\"}]}",
+    "fit": 174.5
+   }
+  ],
+  "validation": {
+   "base": {
+    "n": 40,
+    "reelecto": 77.5,
+    "completo": 80,
+    "meses": 42.8,
+    "legislativas": 52.3,
+    "voto_pre": 48.4,
+    "voto": 71.8,
+    "inflacion": 45,
+    "reservas": 157.4,
+    "estabilidad": 30.1,
+    "satisfaccion": 55.7,
+    "desarrollo": 67.9,
+    "corrupcion": 45.8,
+    "ends": {
+     "REELECTO": 31,
+     "PERDIO_ELECCIONES": 1,
+     "COLAPSO_SOCIAL": 8
+    }
+   },
+   "mejor": {
+    "n": 40,
+    "reelecto": 97.5,
+    "completo": 97.5,
+    "meses": 44.7,
+    "legislativas": 53.6,
+    "voto_pre": 56.7,
+    "voto": 82.8,
+    "inflacion": 10.5,
+    "reservas": 214.7,
+    "estabilidad": 72.6,
+    "satisfaccion": 71.6,
+    "desarrollo": 62.9,
+    "corrupcion": 42.2,
+    "ends": {
+     "REELECTO": 39,
+     "COLAPSO_SOCIAL": 1
+    }
+   }
+  }
+ }
+}

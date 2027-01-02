@@ -1,0 +1,1092 @@
+/* Theme tokens - CRT black, phosphor green, amber alerts, monospace CUI. */
+:root {
+  --bg: #07090a;
+  --panel: rgba(8, 12, 10, 0.92);
+  --panel-2: #101612;
+  --line: #3d5a40;
+  --line-strong: #7cff6b;
+  --text: #d7f5d0;
+  --muted: #7f9a7c;
+  --amber: #f5c542;
+  --danger: #ff6b4a;
+  --ok: #7cff6b;
+  --hud: rgba(6, 10, 8, 0.82);
+  --font: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 13px;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.app {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.mapa-lienzo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #111;
+}
+
+/* Polygon tool - crosshair cursor while the area tool is selected. */
+.mapa-lienzo.cursor-mira,
+.mapa-lienzo.cursor-mira.leaflet-grab,
+.mapa-lienzo.cursor-mira .leaflet-interactive {
+  cursor: crosshair;
+}
+
+.leaflet-container {
+  font-family: var(--font);
+  background: #111;
+  z-index: 0;
+}
+
+.leaflet-control-attribution {
+  background: rgba(0, 0, 0, 0.55) !important;
+  color: #cfe8c8 !important;
+  font-size: 10px;
+}
+
+/* Boot screen - centered DOS card over a dark CRT field. */
+.arranque {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 20%, #143018 0%, transparent 45%),
+    var(--bg);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* DOS card - labeled frame used by boot, layers and zone inspect. */
+.cui-card {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  min-width: 280px;
+  max-width: 420px;
+}
+
+.cui-card-title {
+  margin-top: -0.7em;
+  padding: 0 10px;
+  color: var(--line-strong);
+}
+
+.cui-card-title span {
+  background: var(--bg);
+  padding: 0 6px;
+}
+
+.cui-card-body {
+  padding: 12px 14px 14px;
+  display: grid;
+  gap: 8px;
+}
+
+.cui-oneline,
+.cui-barloader,
+.cui-blockloader {
+  color: var(--ok);
+}
+
+.cui-barloader {
+  display: grid;
+  gap: 2px;
+}
+
+.cui-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.cui-table th,
+.cui-table td {
+  border: 1px solid var(--line);
+  padding: 4px 6px;
+  text-align: left;
+}
+
+.cui-table th {
+  color: var(--amber);
+}
+
+.cui-cell-changed {
+  animation: flash 0.8s ease;
+}
+
+@keyframes flash {
+  from {
+    background: #2d5a28;
+  }
+  to {
+    background: transparent;
+  }
+}
+
+.cui-tree-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 2px 0;
+  color: var(--text);
+}
+
+.cui-tree-children {
+  padding-left: 1.2em;
+}
+
+.cui-btn {
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  padding: 6px 10px;
+}
+
+.cui-btn-primary {
+  border-color: var(--line-strong);
+  color: #041006;
+  background: var(--line-strong);
+}
+
+/* Window chrome - MuniSim sheets restyled as CUI frames. */
+.cui-window {
+  width: min(440px, calc(100vw - 24px));
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.cui-window-wide {
+  width: min(560px, calc(100vw - 24px));
+}
+
+.cui-window-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  color: var(--line-strong);
+}
+
+.cui-window-close {
+  background: none;
+  border: 0;
+  font-size: 18px;
+}
+
+.cui-window-body {
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+  max-height: min(72vh, 640px);
+  overflow: auto;
+}
+
+.cui-dialog-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.cui-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.cui-popover {
+  position: absolute;
+  z-index: 18;
+  top: 128px;
+  width: 280px;
+  padding: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+}
+
+.pop-izq {
+  left: 16px;
+}
+
+.pop-centro {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.pop-der {
+  right: 72px;
+}
+
+.pop-fila {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 3px 0;
+  border-bottom: 1px dotted #244028;
+}
+
+/* Top HUD - same three-slot layout as MuniSim, drawn as terminal chrome. */
+.hud {
+  position: absolute;
+  z-index: 16;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    'id metricas menu'
+    'avisos avisos avisos';
+  gap: 8px 12px;
+  align-items: center;
+  padding: 8px 12px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.45));
+}
+
+.hud-id {
+  grid-area: id;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+
+.hud-reloj {
+  display: grid;
+  flex-shrink: 0;
+  line-height: 1.2;
+}
+
+.hud-reloj span {
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.hud-reloj b {
+  font-size: 16px;
+}
+
+.hud-metricas {
+  grid-area: metricas;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.hud-metrica {
+  position: relative;
+  text-align: left;
+  background: var(--hud);
+  border: 1px solid var(--line);
+  padding: 6px 8px 10px;
+}
+
+.hud-metrica span {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.hud-metrica b {
+  font-size: 18px;
+}
+
+.hud-metrica b.sin-dato {
+  font-size: 12px;
+  color: var(--amber);
+}
+
+.hud-metrica i {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--ok);
+}
+
+.hud-metrica i.warn {
+  background: var(--danger);
+}
+
+.hud-icono,
+.fab {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  background: var(--hud);
+}
+
+.hud-icono {
+  grid-area: menu;
+}
+
+.hud-bajo {
+  position: absolute;
+  z-index: 15;
+  top: 122px;
+  left: 12px;
+  right: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 28vh;
+  overflow: auto;
+  pointer-events: none;
+}
+
+.hud-aviso {
+  pointer-events: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: var(--hud);
+  border: 1px solid var(--line);
+  padding: 4px 8px;
+}
+
+.hud-aviso span {
+  min-width: 0;
+}
+
+.hud-aviso button {
+  margin-left: auto;
+  background: none;
+  border: 0;
+  color: var(--amber);
+  padding: 0;
+}
+
+.fabs {
+  position: absolute;
+  z-index: 16;
+  top: 154px;
+  right: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.fab.on {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.fab-notas {
+  position: relative;
+}
+
+.fab-notas em {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  font-style: normal;
+  background: var(--danger);
+  color: #1a0500;
+  min-width: 16px;
+  padding: 0 4px;
+  font-size: 10px;
+}
+
+.panel-capas,
+.panel-zona {
+  position: absolute;
+  z-index: 17;
+  right: 56px;
+}
+
+.panel-capas {
+  top: 110px;
+  max-height: calc(100vh - 190px);
+  overflow: auto;
+}
+
+.panel-zona {
+  top: 280px;
+}
+
+.capa-ops {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.aviso-herramienta {
+  position: absolute;
+  z-index: 18;
+  left: 50%;
+  top: 108px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: var(--panel);
+  border: 1px solid var(--amber);
+  padding: 6px 8px;
+}
+
+/* Claim card - bottom center, collapsed or expanded, above the dock. */
+.reclamo {
+  position: absolute;
+  z-index: 19;
+  left: 50%;
+  bottom: 62px;
+  transform: translateX(-50%);
+  width: min(520px, calc(100vw - 24px));
+  background: var(--panel);
+  border: 1px solid var(--line-strong);
+}
+
+.reclamo.vacio {
+  padding: 8px 10px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.reclamo-top,
+.reclamo-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+
+.reclamo-top {
+  padding: 6px 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.reclamo-nav button,
+.reclamo-titulo {
+  background: none;
+  border: 0;
+}
+
+.reclamo-titulo {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0 10px 8px;
+  color: var(--amber);
+}
+
+.reclamo-cuerpo {
+  padding: 0 10px 10px;
+  display: grid;
+  gap: 6px;
+}
+
+.reclamo-opcion,
+.lista-item {
+  display: grid;
+  gap: 2px;
+  text-align: left;
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  padding: 8px;
+}
+
+.lista-item.estatico {
+  cursor: default;
+}
+
+/* Bottom dock - management tabs without Acciones, then SUBIR beside Caja. */
+.dock {
+  position: absolute;
+  z-index: 20;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  background: #050806;
+  border-top: 1px solid var(--line);
+}
+
+.dock-btn {
+  position: relative;
+  min-height: 52px;
+  border: 0;
+  border-right: 1px solid #1b2a1c;
+  background: transparent;
+}
+
+.dock-btn.on {
+  background: #122016;
+  color: var(--line-strong);
+}
+
+.dock-btn em {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  font-style: normal;
+  background: var(--danger);
+  color: #1a0500;
+  min-width: 16px;
+  padding: 0 4px;
+}
+
+.dock-btn small {
+  display: block;
+  color: var(--muted);
+}
+
+.sheet-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  background: rgba(0, 0, 0, 0.35);
+  display: grid;
+  place-items: end center;
+  padding-bottom: 64px;
+}
+
+.sheet-menu {
+  place-self: center;
+}
+
+.caja-saldo {
+  font-size: 28px;
+  color: var(--line-strong);
+}
+
+/* Council arc - seven seats, party ring and vote fill. */
+.concejo-arco {
+  display: grid;
+  gap: 8px;
+}
+
+.concejo-arco svg {
+  width: 100%;
+  height: auto;
+  background: #0b140c;
+  border: 1px solid var(--line);
+}
+
+.banca-punto {
+  cursor: pointer;
+  stroke: #041006;
+  stroke-width: 2;
+}
+
+.banca-punto.on {
+  stroke: #fff;
+}
+
+.banca-jxc {
+  fill: #7cff6b;
+}
+
+.banca-arriba {
+  fill: #6ec8ff;
+}
+
+.banca-ptp {
+  fill: #f5c542;
+}
+
+.banca-voto-favor {
+  fill: #7cff6b;
+}
+
+.banca-voto-contra {
+  fill: #ff6b4a;
+}
+
+.banca-voto-abstencion {
+  fill: #f5c542;
+}
+
+.banca-voto-ausente {
+  fill: #6d7a6c;
+}
+
+.banca-sin-dato {
+  fill: #1a241b;
+  stroke: #f5c542;
+  stroke-dasharray: 3 2;
+}
+
+.banca-nro {
+  fill: #041006;
+  font-size: 10px;
+  font-family: var(--font);
+  pointer-events: none;
+}
+
+.banca-sin-dato + .banca-nro,
+.banca-voto-ausente + .banca-nro {
+  fill: #d7f5d0;
+}
+
+.banca-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.banca-lista button {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  gap: 2px 8px;
+  width: 100%;
+  text-align: left;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  padding: 6px 8px;
+}
+
+.banca-lista button.on {
+  border-color: var(--line-strong);
+}
+
+.banca-lista i {
+  grid-row: span 2;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  align-self: center;
+}
+
+.banca-lista small {
+  color: var(--muted);
+}
+
+.banca-ficha,
+.banca-conteo,
+.voto-resumen {
+  border: 1px solid var(--line);
+  padding: 8px;
+}
+
+.banca-ficha .pop-fila span:last-child,
+.banca-conteo .pop-fila span:last-child,
+.voto-resumen .pop-fila span:last-child {
+  text-align: right;
+  max-width: 72%;
+}
+
+/* Norm navigator - prev/next cursor, 2026 calendar and same-day chips. */
+.norma-nav {
+  display: grid;
+  gap: 8px;
+}
+
+.norma-pedir {
+  width: 100%;
+}
+
+.norma-cursor,
+.norma-cal-bar {
+  display: grid;
+  grid-template-columns: 36px 1fr 36px;
+  gap: 8px;
+  align-items: center;
+}
+
+.norma-actual {
+  text-align: center;
+}
+
+.norma-actual span,
+.norma-cal-dow {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.norma-cal {
+  border: 1px solid var(--line);
+  padding: 8px;
+}
+
+.norma-cal-bar b {
+  text-align: center;
+}
+
+.norma-cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.norma-cal-dow {
+  text-align: center;
+}
+
+.norma-cal-dia {
+  min-height: 28px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+}
+
+.norma-cal-dia.sesion {
+  border-color: var(--line);
+  color: var(--text);
+  background: var(--panel-2);
+}
+
+.norma-cal-dia.on {
+  border-color: var(--line-strong);
+  color: #041006;
+  background: var(--line-strong);
+}
+
+.norma-cal-dia:disabled {
+  cursor: default;
+}
+
+.norma-dia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.credito {
+  position: absolute;
+  z-index: 14;
+  right: 8px;
+  bottom: 56px;
+  font-size: 10px;
+  color: #d7f5d0;
+  background: rgba(0, 0, 0, 0.45);
+  padding: 2px 6px;
+}
+
+.mapa-glifo {
+  background: transparent;
+  border: 0;
+}
+
+.mapa-glifo span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid #041006;
+  background: #0b140c;
+  color: var(--ok);
+  font-size: 12px;
+}
+
+.glifo-reclamo span {
+  background: #3a120c;
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.glifo-obra span {
+  color: var(--amber);
+  border-color: var(--amber);
+}
+
+.glifo-vertice span {
+  color: var(--amber);
+  border-color: var(--amber);
+}
+
+.ficha-lectura {
+  display: grid;
+  gap: 8px;
+}
+
+.ficha-coords,
+.ficha-coords-vista {
+  white-space: pre-wrap;
+}
+
+.ficha-check {
+  display: flex !important;
+  align-items: center;
+  gap: 8px;
+  color: var(--text) !important;
+}
+
+.capa-lista {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.capa-fila {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px;
+  align-items: center;
+}
+
+.capa-fila button {
+  text-align: left;
+}
+
+.capa-fila .on {
+  border-color: var(--line-strong);
+  color: var(--line-strong);
+}
+
+.capa-alta {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.capa-alta input {
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--text);
+  font: inherit;
+  padding: 6px 8px;
+}
+
+.material-form textarea.ficha-coords {
+  color: var(--muted);
+}
+
+/* Header due notices - chips beside week close, colored by days remaining. */
+.hud-avisos {
+  grid-area: avisos;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.hud-aviso-cursor {
+  width: 28px;
+  min-width: 28px;
+  padding: 0;
+}
+
+.hud-aviso-chip {
+  flex: 0 0 auto;
+  height: 36px;
+  padding: 0 8px;
+  border: 1px solid var(--ok);
+  background: var(--hud);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.hud-aviso-chip.on {
+  background: var(--panel-2);
+}
+
+/* Notice panel - detail, queue and manual form. */
+.aviso-detalle,
+.aviso-form,
+.aviso-cola {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.aviso-form label {
+  display: grid;
+  gap: 4px;
+  color: var(--muted);
+}
+
+.aviso-form input {
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--text);
+  font: inherit;
+  padding: 6px 8px;
+}
+
+/* Upload form - local file or link, then the note fields for the Notas queue. */
+.material-form {
+  display: grid;
+  gap: 8px;
+}
+
+.material-form label {
+  display: grid;
+  gap: 4px;
+  color: var(--muted);
+}
+
+.material-form input,
+.material-form select,
+.material-form textarea {
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--text);
+  font: inherit;
+  padding: 6px 8px;
+}
+
+.material-origen {
+  display: flex;
+  gap: 12px;
+}
+
+.material-origen label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text);
+}
+
+.material-archivo {
+  position: relative;
+}
+
+.material-archivo-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.material-archivo .cui-btn {
+  justify-self: start;
+}
+
+.material-imagen {
+  max-width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+}
+
+.material-texto {
+  white-space: pre-wrap;
+  max-height: 120px;
+  overflow: auto;
+}
+
+.aviso-acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.caja-historial {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.cierres-periodo {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.lista-item.on {
+  border-color: var(--line-strong);
+}
+
+@media (max-width: 860px) {
+  .hud {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      'id menu'
+      'avisos avisos'
+      'metricas metricas';
+    gap: 6px;
+  }
+
+  .hud-id {
+    grid-area: id;
+    flex-wrap: wrap;
+  }
+
+  .hud-icono {
+    grid-area: menu;
+  }
+
+  .hud-metricas {
+    grid-area: metricas;
+  }
+
+  .hud-aviso-chip {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: auto;
+    min-height: 36px;
+    white-space: normal;
+    line-height: 1.2;
+    padding: 4px 8px;
+  }
+
+  .hud-bajo {
+    top: 158px;
+    right: 12px;
+    left: 8px;
+    flex-direction: column;
+  }
+
+  .fabs {
+    top: 204px;
+  }
+
+  .cui-popover {
+    top: 196px;
+    left: 8px;
+    right: 8px;
+    width: auto;
+    transform: none;
+  }
+
+  .reclamo {
+    width: calc(100vw - 16px);
+    bottom: 70px;
+  }
+
+  .dock-btn {
+    min-height: 58px;
+    padding: 4px 2px;
+  }
+
+  .dock-btn span {
+    display: block;
+    font-size: 10px;
+    line-height: 1.2;
+  }
+
+  .dock-btn small {
+    display: none;
+  }
+
+  .credito {
+    display: none;
+  }
+}

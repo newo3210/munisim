@@ -1,0 +1,85 @@
+{
+ "commit": "6ee55f87",
+ "date": "2026-12-10",
+ "assets_identical": {
+  "climates.json": true,
+  "DEFAULT.world": true,
+  "icon_events.json": true,
+  "npcs.json": true
+ },
+ "audio_sri_match": true,
+ "git_hash_found": false,
+ "ui_strings": {
+  "checked": 107,
+  "found": 107,
+  "missing": []
+ },
+ "catalog": {
+  "regions": 20,
+  "industries": 9,
+  "projects": 123,
+  "processes": 29,
+  "events": 238,
+  "kinds": {
+   "Research": 27,
+   "Policy": 44,
+   "Initiative": 52
+  },
+  "locked_projects": 64,
+  "gradual": 21,
+  "locked_processes": 9,
+  "phases": {
+   "WorldMain": 148,
+   "WorldStart": 3,
+   "PlanningPlan": 24,
+   "PlanningRegions": 1,
+   "PlanningPlanChange": 4,
+   "PlanningStart": 8,
+   "Icon": 22,
+   "InterstitialStart": 9,
+   "BreakStart": 7,
+   "PlanningPolicies": 1,
+   "PlanningDashboard": 1,
+   "CutsceneIntro": 1,
+   "PlanningResearch": 2,
+   "PlanningInitiatives": 2,
+   "PlanningProcesses": 1,
+   "PlanningParliament": 1,
+   "InterstitialWin": 1,
+   "ReportStart": 1,
+   "EndStart": 1
+  },
+  "locked_events": 75,
+  "events_with_effects": 172,
+  "projects_claimed_ext": 32,
+  "events_claimed_ext": 29,
+  "projects_inert_energy": [
+   "Luxury for All",
+   "Crack Down on Crypto-Mining",
+   "Sewage Treatment Plants",
+   "Consumerist Curriculum",
+   "Gadgets, Fast Fashion, and Endless TV",
+   "Artificial Moons",
+   "Energy Quotas",
+   "Stakhanovite Shock Workers",
+   "Rien Faire Comme une B\u00eate",
+   "(Mostly) Full Automation",
+   "Energy Conservation Campaign"
+  ],
+  "projects_hidden": 18,
+  "events_hidden": 52,
+  "arcs": 35,
+  "income": {
+   "LowerMiddle": 6,
+   "High": 5,
+   "UpperMiddle": 6,
+   "Low": 3
+  },
+  "materials": [
+   2.2531416,
+   4.3768,
+   15.43,
+   25.9541
+  ]
+ }
+}

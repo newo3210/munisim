@@ -1,0 +1,23 @@
+key,label,needs,coolAlone,price2040pct,price2060pct,coolOnAll17
+cut_fossil,Cut fossil utilization 100% (40-year ramp),,0.709,36.5,58.6,0.134
+ces_100,Clean electricity standard 100% in 5 years,,0.449,-10.8,3.2,0.032
+no_new_fossil,No new fossil infrastructure,,0.418,13.3,36.7,0.004
+eps_10,Emissions performance standard 10 t/GWh,,0.412,-17.8,-6.2,0.008
+cp_1200,Carbon price rising to $1200/t,cprice,0.204,65.1,31.9,0.106
+ban_fuel_b,Ban fuel-powered equipment sales in 10 years,,0.14,10.4,11.5,0.058
+clean_rd,"Renewables, storage and nuclear R&D breakthroughs in 2027",,0.139,-2.8,-1.9,0.003
+h2_sub,Hydrogen subsidies at maximum,,0.129,-0.7,-11.4,0.021
+ban_fuel_t,Ban fuel-powered transport sales in 10 years,,0.109,2.1,0.2,0.045
+coal_retire,Coal plant retirement +10%/year,,0.091,0.6,-1.7,0.033
+diet,Animal food 10% of diet by 2100,,0.091,0,0.1,0.076
+cp_bio,Carbon price applies to bioenergy,cprice,0.075,41.7,32.5,0.001
+ccs_sub,Fossil CCS subsidy $150/t,,0.069,0.5,-1.2,-0.005
+newtech_max,"New zero-carbon at 0.1x coal cost, 1 year to commercialize",newtech,0.055,-4.5,-6.8,-0.002
+food_waste,Food waste 10% by 2100,,0.051,0,0.1,0.033
+cp_fast,Carbon price phased in over 1 year,cprice,0.033,30.4,27.9,0.023
+forest_fast,Secure and plant land in 1 year each,cdr_nat,0.026,0.1,0,0.029
+deforest_fast,End deforestation in 5 years,deforest,0.017,0.6,2,0.008
+waste_fast,Waste and leakage actions in 10 years,waste,0.014,0.3,0,0.015
+cdr_early,Tech CDR at $1000/t starting 2027,cdr_tech,0.005,0.6,-0.7,0.006
+agri_fast,Agricultural actions in 10 years,agri,0.004,0.1,0,0.006
+beccs_sub,BECCS subsidy $250/t,,-0.014,0.2,-0.1,-0.002

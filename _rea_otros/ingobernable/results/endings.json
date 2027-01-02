@@ -1,0 +1,386 @@
+{
+ "FACIL|peron|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 3,
+  "COLAPSO_ECONOMICO": 6,
+  "PERDIO_ELECCIONES": 3
+ },
+ "FACIL|peron|ordenado": {
+  "REELECTO": 12
+ },
+ "FACIL|peron|ordenado sin campaña": {
+  "REELECTO": 12
+ },
+ "FACIL|cefelina|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 12
+ },
+ "FACIL|cefelina|ordenado": {
+  "REELECTO": 10,
+  "ESTALLIDO_SOCIAL": 1,
+  "COLAPSO_SOCIAL": 1
+ },
+ "FACIL|cefelina|ordenado sin campaña": {
+  "REELECTO": 10,
+  "ESTALLIDO_SOCIAL": 1,
+  "COLAPSO_SOCIAL": 1
+ },
+ "FACIL|menem|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 12
+ },
+ "FACIL|menem|ordenado": {
+  "COLAPSO_SOCIAL": 6,
+  "REELECTO": 6
+ },
+ "FACIL|menem|ordenado sin campaña": {
+  "COLAPSO_SOCIAL": 6,
+  "REELECTO": 6
+ },
+ "FACIL|nestor|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 9,
+  "COLAPSO_SOCIAL": 3
+ },
+ "FACIL|nestor|ordenado": {
+  "REELECTO": 12
+ },
+ "FACIL|nestor|ordenado sin campaña": {
+  "REELECTO": 11,
+  "PERDIO_ELECCIONES": 1
+ },
+ "FACIL|alfonsin|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 6,
+  "DEFAULT_DEUDA": 2,
+  "COLAPSO_SOCIAL": 2,
+  "COLAPSO_ECONOMICO": 2
+ },
+ "FACIL|alfonsin|ordenado": {
+  "COLAPSO_SOCIAL": 5,
+  "ESTALLIDO_SOCIAL": 7
+ },
+ "FACIL|alfonsin|ordenado sin campaña": {
+  "COLAPSO_SOCIAL": 5,
+  "ESTALLIDO_SOCIAL": 7
+ },
+ "FACIL|duhalde|inactivo (eventos al azar)": {
+  "DEFAULT_DEUDA": 7,
+  "COLAPSO_ECONOMICO": 1,
+  "COLAPSO_SOCIAL": 2,
+  "ESTALLIDO_SOCIAL": 2
+ },
+ "FACIL|duhalde|ordenado": {
+  "REELECTO": 12
+ },
+ "FACIL|duhalde|ordenado sin campaña": {
+  "PERDIO_ELECCIONES": 1,
+  "REELECTO": 11
+ },
+ "FACIL|milanga|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 3,
+  "COLAPSO_SOCIAL": 2,
+  "DEFAULT_DEUDA": 5,
+  "COLAPSO_ECONOMICO": 2
+ },
+ "FACIL|milanga|ordenado": {
+  "REELECTO": 12
+ },
+ "FACIL|milanga|ordenado sin campaña": {
+  "REELECTO": 12
+ },
+ "FACIL|de-la-rua|inactivo (eventos al azar)": {
+  "COLAPSO_ECONOMICO": 8,
+  "COLAPSO_SOCIAL": 4
+ },
+ "FACIL|de-la-rua|ordenado": {
+  "COLAPSO_SOCIAL": 9,
+  "ESTALLIDO_SOCIAL": 3
+ },
+ "FACIL|de-la-rua|ordenado sin campaña": {
+  "COLAPSO_SOCIAL": 9,
+  "ESTALLIDO_SOCIAL": 3
+ },
+ "MEDIO|peron|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 5,
+  "PERDIO_ELECCIONES": 11,
+  "COLAPSO_ECONOMICO": 1,
+  "COLAPSO_SOCIAL": 3
+ },
+ "MEDIO|peron|solo eventos bien elegidos": {
+  "PERDIO_ELECCIONES": 18,
+  "ESTALLIDO_SOCIAL": 1,
+  "COLAPSO_ECONOMICO": 1
+ },
+ "MEDIO|peron|solo campaña": {
+  "REELECTO": 13,
+  "ESTALLIDO_SOCIAL": 1,
+  "PERDIO_ELECCIONES": 5,
+  "COLAPSO_ECONOMICO": 1
+ },
+ "MEDIO|peron|ordenado": {
+  "REELECTO": 20
+ },
+ "MEDIO|peron|ordenado sin campaña": {
+  "REELECTO": 20
+ },
+ "MEDIO|cefelina|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 19,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "MEDIO|cefelina|solo eventos bien elegidos": {
+  "COLAPSO_SOCIAL": 18,
+  "ESTALLIDO_SOCIAL": 2
+ },
+ "MEDIO|cefelina|solo campaña": {
+  "COLAPSO_SOCIAL": 18,
+  "ESTALLIDO_SOCIAL": 2
+ },
+ "MEDIO|cefelina|ordenado": {
+  "REELECTO": 17,
+  "COLAPSO_SOCIAL": 3
+ },
+ "MEDIO|cefelina|ordenado sin campaña": {
+  "PERDIO_ELECCIONES": 5,
+  "REELECTO": 12,
+  "COLAPSO_SOCIAL": 3
+ },
+ "MEDIO|menem|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 7,
+  "COLAPSO_SOCIAL": 10,
+  "COLAPSO_ECONOMICO": 3
+ },
+ "MEDIO|menem|solo eventos bien elegidos": {
+  "COLAPSO_SOCIAL": 11,
+  "ESTALLIDO_SOCIAL": 9
+ },
+ "MEDIO|menem|solo campaña": {
+  "COLAPSO_SOCIAL": 11,
+  "ESTALLIDO_SOCIAL": 9
+ },
+ "MEDIO|menem|ordenado": {
+  "REELECTO": 14,
+  "COLAPSO_SOCIAL": 6
+ },
+ "MEDIO|menem|ordenado sin campaña": {
+  "REELECTO": 8,
+  "PERDIO_ELECCIONES": 5,
+  "COLAPSO_SOCIAL": 7
+ },
+ "MEDIO|nestor|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 20
+ },
+ "MEDIO|nestor|solo eventos bien elegidos": {
+  "ESTALLIDO_SOCIAL": 15,
+  "PERDIO_ELECCIONES": 4,
+  "DEFAULT_DEUDA": 1
+ },
+ "MEDIO|nestor|solo campaña": {
+  "ESTALLIDO_SOCIAL": 15,
+  "REELECTO": 4,
+  "DEFAULT_DEUDA": 1
+ },
+ "MEDIO|nestor|ordenado": {
+  "REELECTO": 20
+ },
+ "MEDIO|nestor|ordenado sin campaña": {
+  "REELECTO": 18,
+  "PERDIO_ELECCIONES": 2
+ },
+ "MEDIO|alfonsin|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 10,
+  "COLAPSO_ECONOMICO": 5,
+  "GOLPE_MILITAR": 3,
+  "COLAPSO_SOCIAL": 2
+ },
+ "MEDIO|alfonsin|solo eventos bien elegidos": {
+  "ESTALLIDO_SOCIAL": 18,
+  "DEFAULT_DEUDA": 2
+ },
+ "MEDIO|alfonsin|solo campaña": {
+  "ESTALLIDO_SOCIAL": 18,
+  "DEFAULT_DEUDA": 2
+ },
+ "MEDIO|alfonsin|ordenado": {
+  "ESTALLIDO_SOCIAL": 15,
+  "COLAPSO_SOCIAL": 5
+ },
+ "MEDIO|alfonsin|ordenado sin campaña": {
+  "ESTALLIDO_SOCIAL": 15,
+  "COLAPSO_SOCIAL": 5
+ },
+ "MEDIO|duhalde|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 16,
+  "ESTALLIDO_SOCIAL": 3,
+  "DEFAULT_DEUDA": 1
+ },
+ "MEDIO|duhalde|solo eventos bien elegidos": {
+  "ESTALLIDO_SOCIAL": 9,
+  "COLAPSO_SOCIAL": 4,
+  "DEFAULT_DEUDA": 6,
+  "COLAPSO_ECONOMICO": 1
+ },
+ "MEDIO|duhalde|solo campaña": {
+  "ESTALLIDO_SOCIAL": 9,
+  "COLAPSO_SOCIAL": 4,
+  "DEFAULT_DEUDA": 6,
+  "COLAPSO_ECONOMICO": 1
+ },
+ "MEDIO|duhalde|ordenado": {
+  "REELECTO": 20
+ },
+ "MEDIO|duhalde|ordenado sin campaña": {
+  "PERDIO_ELECCIONES": 2,
+  "REELECTO": 18
+ },
+ "MEDIO|milanga|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 5,
+  "DEFAULT_DEUDA": 10,
+  "COLAPSO_SOCIAL": 4,
+  "COLAPSO_ECONOMICO": 1
+ },
+ "MEDIO|milanga|solo eventos bien elegidos": {
+  "ESTALLIDO_SOCIAL": 8,
+  "DEFAULT_DEUDA": 11,
+  "COLAPSO_SOCIAL": 1
+ },
+ "MEDIO|milanga|solo campaña": {
+  "ESTALLIDO_SOCIAL": 8,
+  "DEFAULT_DEUDA": 11,
+  "REELECTO": 1
+ },
+ "MEDIO|milanga|ordenado": {
+  "COLAPSO_SOCIAL": 5,
+  "REELECTO": 14,
+  "GOLPE_MILITAR": 1
+ },
+ "MEDIO|milanga|ordenado sin campaña": {
+  "COLAPSO_SOCIAL": 6,
+  "PERDIO_ELECCIONES": 2,
+  "GOLPE_MILITAR": 1,
+  "REELECTO": 11
+ },
+ "MEDIO|de-la-rua|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 9,
+  "COLAPSO_ECONOMICO": 11
+ },
+ "MEDIO|de-la-rua|solo eventos bien elegidos": {
+  "COLAPSO_SOCIAL": 9,
+  "COLAPSO_ECONOMICO": 11
+ },
+ "MEDIO|de-la-rua|solo campaña": {
+  "COLAPSO_SOCIAL": 9,
+  "COLAPSO_ECONOMICO": 11
+ },
+ "MEDIO|de-la-rua|ordenado": {
+  "ESTALLIDO_SOCIAL": 12,
+  "COLAPSO_SOCIAL": 8
+ },
+ "MEDIO|de-la-rua|ordenado sin campaña": {
+  "ESTALLIDO_SOCIAL": 12,
+  "COLAPSO_SOCIAL": 8
+ },
+ "REALISTA|peron|inactivo (eventos al azar)": {
+  "COLAPSO_ECONOMICO": 2,
+  "ESTALLIDO_SOCIAL": 6,
+  "COLAPSO_SOCIAL": 2
+ },
+ "REALISTA|peron|ordenado": {
+  "REELECTO": 10
+ },
+ "REALISTA|peron|ordenado sin campaña": {
+  "REELECTO": 10
+ },
+ "REALISTA|cefelina|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 10
+ },
+ "REALISTA|cefelina|ordenado": {
+  "REELECTO": 2,
+  "ESTALLIDO_SOCIAL": 4,
+  "COLAPSO_SOCIAL": 3,
+  "GOLPE_MILITAR": 1
+ },
+ "REALISTA|cefelina|ordenado sin campaña": {
+  "PERDIO_ELECCIONES": 2,
+  "ESTALLIDO_SOCIAL": 4,
+  "COLAPSO_SOCIAL": 3,
+  "GOLPE_MILITAR": 1
+ },
+ "REALISTA|menem|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 9,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "REALISTA|menem|ordenado": {
+  "PERDIO_ELECCIONES": 1,
+  "COLAPSO_SOCIAL": 8,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "REALISTA|menem|ordenado sin campaña": {
+  "PERDIO_ELECCIONES": 1,
+  "COLAPSO_SOCIAL": 8,
+  "ESTALLIDO_SOCIAL": 1
+ },
+ "REALISTA|nestor|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 10
+ },
+ "REALISTA|nestor|ordenado": {
+  "REELECTO": 8,
+  "COLAPSO_SOCIAL": 1,
+  "CRISIS_FEDERAL": 1
+ },
+ "REALISTA|nestor|ordenado sin campaña": {
+  "PERDIO_ELECCIONES": 5,
+  "REELECTO": 3,
+  "COLAPSO_SOCIAL": 1,
+  "CRISIS_FEDERAL": 1
+ },
+ "REALISTA|alfonsin|inactivo (eventos al azar)": {
+  "COLAPSO_ECONOMICO": 4,
+  "GOLPE_MILITAR": 2,
+  "ESTALLIDO_SOCIAL": 2,
+  "COLAPSO_SOCIAL": 2
+ },
+ "REALISTA|alfonsin|ordenado": {
+  "ESTALLIDO_SOCIAL": 4,
+  "COLAPSO_SOCIAL": 6
+ },
+ "REALISTA|alfonsin|ordenado sin campaña": {
+  "ESTALLIDO_SOCIAL": 4,
+  "COLAPSO_SOCIAL": 6
+ },
+ "REALISTA|duhalde|inactivo (eventos al azar)": {
+  "COLAPSO_SOCIAL": 10
+ },
+ "REALISTA|duhalde|ordenado": {
+  "REELECTO": 10
+ },
+ "REALISTA|duhalde|ordenado sin campaña": {
+  "REELECTO": 9,
+  "PERDIO_ELECCIONES": 1
+ },
+ "REALISTA|milanga|inactivo (eventos al azar)": {
+  "ESTALLIDO_SOCIAL": 3,
+  "DEFAULT_DEUDA": 6,
+  "COLAPSO_SOCIAL": 1
+ },
+ "REALISTA|milanga|ordenado": {
+  "REELECTO": 7,
+  "ESTALLIDO_SOCIAL": 1,
+  "COLAPSO_SOCIAL": 1,
+  "GOLPE_MILITAR": 1
+ },
+ "REALISTA|milanga|ordenado sin campaña": {
+  "REELECTO": 6,
+  "ESTALLIDO_SOCIAL": 1,
+  "PERDIO_ELECCIONES": 1,
+  "COLAPSO_SOCIAL": 1,
+  "GOLPE_MILITAR": 1
+ },
+ "REALISTA|de-la-rua|inactivo (eventos al azar)": {
+  "COLAPSO_ECONOMICO": 5,
+  "COLAPSO_SOCIAL": 5
+ },
+ "REALISTA|de-la-rua|ordenado": {
+  "COLAPSO_SOCIAL": 8,
+  "ESTALLIDO_SOCIAL": 2
+ },
+ "REALISTA|de-la-rua|ordenado sin campaña": {
+  "COLAPSO_SOCIAL": 8,
+  "ESTALLIDO_SOCIAL": 2
+ }
+}

@@ -1,0 +1,551 @@
+{
+ "policy": {
+  "tax": 30,
+  "budget": {
+   "TRABAJO": "+10",
+   "INFRAESTRUCTURA": "-10"
+  },
+  "audit": 35,
+  "laws": [
+   "presupuesto"
+  ],
+  "ret": {
+   "AGRO": 15
+  }
+ },
+ "fit": 175.7,
+ "log": [
+  {
+   "round": 0,
+   "change": "inicio",
+   "fit": 158.9
+  },
+  {
+   "round": 1,
+   "change": "tax=30",
+   "fit": 172.1
+  },
+  {
+   "round": 1,
+   "change": "budget={\"TRABAJO\":\"+10\",\"INFRAESTRUCTURA\":\"-10\"}",
+   "fit": 170.7
+  },
+  {
+   "round": 1,
+   "change": "audit=35",
+   "fit": 169.7
+  },
+  {
+   "round": 1,
+   "change": "laws=[\"presupuesto\"]",
+   "fit": 169.2
+  },
+  {
+   "round": 1,
+   "change": "ret={\"AGRO\":15}",
+   "fit": 168.2
+  },
+  {
+   "round": 1,
+   "change": "fmi=\"asap\"",
+   "fit": 167.4
+  },
+  {
+   "round": 1,
+   "change": "followMax=6",
+   "fit": 167.1
+  },
+  {
+   "round": 1,
+   "change": "invest=1.5",
+   "fit": 164
+  },
+  {
+   "round": 1,
+   "change": "table=70",
+   "fit": 163.7
+  },
+  {
+   "round": 1,
+   "change": "budget={\"TRABAJO\":\"+10\",\"EDUCACION\":\"-8\"}",
+   "fit": 163.3
+  },
+  {
+   "round": 1,
+   "change": "follow=-8",
+   "fit": 161.9
+  },
+  {
+   "round": 1,
+   "change": "follow=10",
+   "fit": 161.6
+  },
+  {
+   "round": 1,
+   "change": "follow=5",
+   "fit": 161.5
+  },
+  {
+   "round": 1,
+   "change": "budget={\"TRABAJO\":\"+8\"}",
+   "fit": 160.7
+  },
+  {
+   "round": 1,
+   "change": "follow=null",
+   "fit": 160.6
+  },
+  {
+   "round": 1,
+   "change": "tags=[\"AGRO\",\"TURISMO\"]",
+   "fit": 160.5
+  },
+  {
+   "round": 1,
+   "change": "laws=[\"blanqueo\",\"presupuesto\"]",
+   "fit": 160.2
+  },
+  {
+   "round": 1,
+   "change": "laws=[]",
+   "fit": 159.7
+  },
+  {
+   "round": 1,
+   "change": "fmi=\"strict\"",
+   "fit": 159.3
+  },
+  {
+   "round": 1,
+   "change": "budget={\"SALUD\":\"+8\"}",
+   "fit": 159
+  },
+  {
+   "round": 1,
+   "change": "tags=[\"AGRO\",\"TURISMO\",\"INDUSTRIA\"]",
+   "fit": 159
+  },
+  {
+   "round": 1,
+   "change": "devalue=0",
+   "fit": 158.9
+  },
+  {
+   "round": 1,
+   "change": "devalue=35",
+   "fit": 158.9
+  },
+  {
+   "round": 1,
+   "change": "cepo=\"never\"",
+   "fit": 158.9
+  },
+  {
+   "round": 1,
+   "change": "table=40",
+   "fit": 158.7
+  },
+  {
+   "round": 1,
+   "change": "invest=2",
+   "fit": 158.2
+  },
+  {
+   "round": 1,
+   "change": "copart=0",
+   "fit": 157.6
+  },
+  {
+   "round": 1,
+   "change": "budget={\"IMPORTACIONES\":\"+8\"}",
+   "fit": 156.2
+  },
+  {
+   "round": 1,
+   "change": "decrees=[{\"id\":\"precios-congelados\",\"if\":[\"inflacion\",30]}]",
+   "fit": 156.1
+  },
+  {
+   "round": 1,
+   "change": "followMax=20",
+   "fit": 154.7
+  },
+  {
+   "round": 1,
+   "change": "audit=0",
+   "fit": 154.7
+  },
+  {
+   "round": 1,
+   "change": "requests=\"all\"",
+   "fit": 153.9
+  },
+  {
+   "round": 1,
+   "change": "copart=5",
+   "fit": 152.9
+  },
+  {
+   "round": 1,
+   "change": "fmi=\"ignore\"",
+   "fit": 152.6
+  },
+  {
+   "round": 1,
+   "change": "requests=\"none\"",
+   "fit": 152.3
+  },
+  {
+   "round": 1,
+   "change": "budget={\"SEGURIDAD\":\"+8\"}",
+   "fit": 151.6
+  },
+  {
+   "round": 1,
+   "change": "reserve=6000",
+   "fit": 151.2
+  },
+  {
+   "round": 1,
+   "change": "invest=0.5",
+   "fit": 148.7
+  },
+  {
+   "round": 1,
+   "change": "reserve=1000",
+   "fit": 146
+  },
+  {
+   "round": 1,
+   "change": "investCap=80",
+   "fit": 141.9
+  },
+  {
+   "round": 1,
+   "change": "ret={\"AGRO\":5}",
+   "fit": 139.7
+  },
+  {
+   "round": 1,
+   "change": "tax=20",
+   "fit": 138.6
+  },
+  {
+   "round": 1,
+   "change": "elegido {\"tax\":30,\"budget\":{\"TRABAJO\":\"+10\",\"INFRAESTRUCTURA\":\"-10\"},\"audit\":35,\"laws\":[\"presupuesto\"],\"ret\":{\"AGRO\":15}}",
+   "fit": 175.7
+  },
+  {
+   "round": 2,
+   "change": "decrees=[{\"id\":\"precios-congelados\",\"if\":[\"inflacion\",30]}]",
+   "fit": 176.5
+  },
+  {
+   "round": 2,
+   "change": "follow=5",
+   "fit": 176.2
+  },
+  {
+   "round": 2,
+   "change": "follow=10",
+   "fit": 176.2
+  },
+  {
+   "round": 2,
+   "change": "fmi=\"asap\"",
+   "fit": 176
+  },
+  {
+   "round": 2,
+   "change": "tax=20",
+   "fit": 175.8
+  },
+  {
+   "round": 2,
+   "change": "copart=5",
+   "fit": 175.8
+  },
+  {
+   "round": 2,
+   "change": "followMax=20",
+   "fit": 175.7
+  },
+  {
+   "round": 2,
+   "change": "devalue=0",
+   "fit": 175.7
+  },
+  {
+   "round": 2,
+   "change": "devalue=35",
+   "fit": 175.7
+  },
+  {
+   "round": 2,
+   "change": "cepo=\"never\"",
+   "fit": 175.7
+  },
+  {
+   "round": 2,
+   "change": "followMax=6",
+   "fit": 175.6
+  },
+  {
+   "round": 2,
+   "change": "requests=\"all\"",
+   "fit": 175.6
+  },
+  {
+   "round": 2,
+   "change": "table=40",
+   "fit": 175.6
+  },
+  {
+   "round": 2,
+   "change": "laws=[\"blanqueo\",\"presupuesto\"]",
+   "fit": 175.6
+  },
+  {
+   "round": 2,
+   "change": "tags=[\"AGRO\",\"TURISMO\"]",
+   "fit": 175.6
+  },
+  {
+   "round": 2,
+   "change": "reserve=1000",
+   "fit": 175.5
+  },
+  {
+   "round": 2,
+   "change": "reserve=6000",
+   "fit": 175.5
+  },
+  {
+   "round": 2,
+   "change": "fmi=\"strict\"",
+   "fit": 175.5
+  },
+  {
+   "round": 2,
+   "change": "budget={\"TRABAJO\":\"+10\",\"EDUCACION\":\"-8\"}",
+   "fit": 175.4
+  },
+  {
+   "round": 2,
+   "change": "tags=[\"AGRO\",\"TURISMO\",\"INDUSTRIA\"]",
+   "fit": 175.4
+  },
+  {
+   "round": 2,
+   "change": "invest=1.5",
+   "fit": 175.3
+  },
+  {
+   "round": 2,
+   "change": "budget={\"TRABAJO\":\"+8\"}",
+   "fit": 175.3
+  },
+  {
+   "round": 2,
+   "change": "requests=\"none\"",
+   "fit": 175.2
+  },
+  {
+   "round": 2,
+   "change": "audit=0",
+   "fit": 175.2
+  },
+  {
+   "round": 2,
+   "change": "laws=[]",
+   "fit": 175.2
+  },
+  {
+   "round": 2,
+   "change": "budget={\"SEGURIDAD\":\"+8\"}",
+   "fit": 175.1
+  },
+  {
+   "round": 2,
+   "change": "invest=0.5",
+   "fit": 174.9
+  },
+  {
+   "round": 2,
+   "change": "fmi=\"ignore\"",
+   "fit": 174.9
+  },
+  {
+   "round": 2,
+   "change": "invest=2",
+   "fit": 174.8
+  },
+  {
+   "round": 2,
+   "change": "copart=0",
+   "fit": 174.8
+  },
+  {
+   "round": 2,
+   "change": "budget={\"IMPORTACIONES\":\"+8\"}",
+   "fit": 174.7
+  },
+  {
+   "round": 2,
+   "change": "follow=null",
+   "fit": 174.4
+  },
+  {
+   "round": 2,
+   "change": "budget={\"SALUD\":\"+8\"}",
+   "fit": 172.9
+  },
+  {
+   "round": 2,
+   "change": "table=70",
+   "fit": 171.5
+  },
+  {
+   "round": 2,
+   "change": "follow=-8",
+   "fit": 171.2
+  },
+  {
+   "round": 2,
+   "change": "ret={\"AGRO\":5}",
+   "fit": 170.6
+  },
+  {
+   "round": 2,
+   "change": "investCap=80",
+   "fit": 162.5
+  }
+ ],
+ "validation": {
+  "base": {
+   "n": 150,
+   "reelecto": 90.7,
+   "completo": 91.3,
+   "meses": 44.2,
+   "legislativas": 49.5,
+   "voto_pre": 52.5,
+   "voto": 78.8,
+   "inflacion": 19.8,
+   "reservas": 233.4,
+   "estabilidad": 65.1,
+   "satisfaccion": 67.3,
+   "desarrollo": 67,
+   "corrupcion": 45.5,
+   "fit": 159.7,
+   "ends": {
+    "REELECTO": 136,
+    "COLAPSO_SOCIAL": 13,
+    "PERDIO_ELECCIONES": 1
+   }
+  },
+  "mejor": {
+   "n": 150,
+   "reelecto": 100,
+   "completo": 100,
+   "meses": 45,
+   "legislativas": 54.1,
+   "voto_pre": 60.2,
+   "voto": 84.2,
+   "inflacion": 6.3,
+   "reservas": 456.8,
+   "estabilidad": 94,
+   "satisfaccion": 74.5,
+   "desarrollo": 72.5,
+   "corrupcion": 30.2,
+   "fit": 175.1,
+   "ends": {
+    "REELECTO": 150
+   }
+  },
+  "base sin campaña": {
+   "n": 90,
+   "reelecto": 74.4,
+   "completo": 94.4,
+   "meses": 44.6,
+   "legislativas": 50,
+   "voto_pre": 52.3,
+   "voto": 59.7,
+   "inflacion": 18.4,
+   "reservas": 236.3,
+   "estabilidad": 65.6,
+   "satisfaccion": 67.2,
+   "desarrollo": 67.8,
+   "corrupcion": 44.7,
+   "fit": 144.6,
+   "ends": {
+    "REELECTO": 67,
+    "PERDIO_ELECCIONES": 18,
+    "COLAPSO_SOCIAL": 5
+   }
+  },
+  "mejor sin campaña": {
+   "n": 90,
+   "reelecto": 98.9,
+   "completo": 100,
+   "meses": 45,
+   "legislativas": 54,
+   "voto_pre": 60.4,
+   "voto": 70.7,
+   "inflacion": 6,
+   "reservas": 458.1,
+   "estabilidad": 93.7,
+   "satisfaccion": 74.2,
+   "desarrollo": 72.5,
+   "corrupcion": 30.3,
+   "fit": 174.1,
+   "ends": {
+    "REELECTO": 89,
+    "PERDIO_ELECCIONES": 1
+   }
+  },
+  "base realista": {
+   "n": 30,
+   "reelecto": 63.3,
+   "completo": 63.3,
+   "meses": 39.7,
+   "legislativas": 44,
+   "voto_pre": 46.1,
+   "voto": 72.6,
+   "inflacion": 33.2,
+   "reservas": 195.6,
+   "estabilidad": 53.2,
+   "satisfaccion": 57.8,
+   "desarrollo": 59.6,
+   "corrupcion": 49.1,
+   "fit": 118.4,
+   "ends": {
+    "REELECTO": 19,
+    "CRISIS_FEDERAL": 1,
+    "COLAPSO_SOCIAL": 9,
+    "GOLPE_MILITAR": 1
+   }
+  },
+  "mejor realista": {
+   "n": 30,
+   "reelecto": 70,
+   "completo": 70,
+   "meses": 41.4,
+   "legislativas": 48.3,
+   "voto_pre": 55.7,
+   "voto": 77.5,
+   "inflacion": 26.7,
+   "reservas": 251.1,
+   "estabilidad": 73.5,
+   "satisfaccion": 62.5,
+   "desarrollo": 63.9,
+   "corrupcion": 32.2,
+   "fit": 130.9,
+   "ends": {
+    "REELECTO": 21,
+    "COLAPSO_SOCIAL": 4,
+    "ESTALLIDO_SOCIAL": 4,
+    "CRISIS_FEDERAL": 1
+   }
+  }
+ }
+}
